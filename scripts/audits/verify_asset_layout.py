@@ -136,6 +136,12 @@ def verify_game_catalog(path, reference):
     if not isinstance(catalog, dict) or set(catalog) != set(reference):
         raise ValueError(f"{path}: catalog keys must match the platform reference")
     for key, entries in catalog.items():
+        if key == "equiposVersus":
+            if not isinstance(entries, str) or not entries.strip() or entries.count("****") != 1:
+                raise ValueError(f"{path}: equiposVersus must be a single localized template with one ****")
+            if any(entries.count(marker) != reference[key].count(marker) for marker in ("----", "####")):
+                raise ValueError(f"{path}: equiposVersus has different player markers from the platform reference")
+            continue
         if not isinstance(entries, list) or any(not isinstance(entry, str) or not entry.strip() for entry in entries):
             raise ValueError(f"{path}: {key} must be a nonempty-string list")
         if len(entries) != len(reference[key]):
@@ -144,12 +150,9 @@ def verify_game_catalog(path, reference):
             if any(entry.count(marker) != original.count(marker) for marker in ("----", "****", "####")):
                 raise ValueError(f"{path}: {key}[{index}] has different player/minigame markers from the platform reference")
     teams = catalog["equipos"]
-    markers = [index for index, entry in enumerate(teams) if "****" in entry]
-    if len(markers) != 33:
-        raise ValueError(f"{path}: expected 33 Teams minigame entries, got {len(markers)}")
-    first = 14 if path.parent.parent.name == "ios" else 18
-    if markers != list(range(first, first + 33)):
-        raise ValueError(f"{path}: Teams minigame entries must match the Spanish catalog positions")
+    expected = 81 if path.parent.parent.name == "ios" else 96
+    if len(teams) != expected or any("****" in entry for entry in teams):
+        raise ValueError(f"{path}: expected {expected} regular Teams entries without Versus templates")
 
 
 def main():

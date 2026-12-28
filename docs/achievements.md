@@ -64,7 +64,7 @@ Standard achievements unlock when their condition is met. Incremental achievemen
 | `halloween_jokers` | The Four Jokers of the Apocalypse | Reveal all four Halloween jokers from both decks. | Incremental (4) | 40 | 35 | 18 | `CgkIrrqRrvASEAIQIg` |
 | `christmas_list_switch` | Christmas: Naughty or Nice? | Move a player between Santa's nice and naughty lists during Christmas. | Standard | 25 | 10 | 5 | `CgkIrrqRrvASEAIQIw` |
 | `easter_eggs` | Easter: Egg Hunter | Find all seven hidden eggs during Easter. | Incremental (7) | 100 | 45 | 23 | `CgkIrrqRrvASEAIQJA` |
-| `minigame_explorer` | Minigame Explorer | Play every minigame in the gallery. | Incremental (dynamic) | 60 | 35 | 18 | `CgkIrrqRrvASEAIQJg` |
+| `minigame_explorer` | Minigame Explorer | Play every minigame in the gallery. | Incremental (dynamic) | 60 | 35 | 19 | `CgkIrrqRrvASEAIQJg` |
 | `impostor_role_master` | Master of All Roles | Win as a civilian, impostor and infiltrator with the same player. | Incremental (3) | 40 | 20 | 10 | `CgkIrrqRrvASEAIQJQ` |
 | `filthy_rich` | Filthy Rich | Hold 1,000 in-game points at once. | Standard | 500 | 100 | 50 | `CgkIrrqRrvASEAIQJw` |
 

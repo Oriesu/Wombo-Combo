@@ -1,11 +1,57 @@
+import 'dart:convert';
+
 import '../common/platform_configuration.dart';
+import '../screens/versus/versus_challenge.dart';
+import 'teams_prompt_pool.dart';
 import 'prompt_pool_keys.dart';
 
 const teamsNewGameCount = 5;
 const teamsNewGameStart = usesIosTarget ? 43 : 47;
 const teamsPreviousLength = usesIosTarget ? 110 : 125;
 const teamsV4RemainingKey = 'shared_prompt_pool_remaining_v4_equipos';
-const teamsRemainingKey = 'shared_prompt_pool_remaining_v5_equipos';
+const teamsV5RemainingKey = 'shared_prompt_pool_remaining_v5_equipos';
+const teamsRemainingKey = 'shared_prompt_pool_remaining_v6_equipos';
+
+TeamsPromptLayout get teamsPromptLayout => TeamsPromptLayout(ios: usesIosTarget, challengeCount: VersusChallenge.values.length);
+
+String encodeTeamsPending(Iterable<int> ids) => jsonEncode({
+  'versusCount': VersusChallenge.values.length,
+  'remaining': ids.toList()
+});
+
+Future<Set<int>?> readTeamsPending(Future<String?> Function(String key) read) async {
+  final layout = teamsPromptLayout;
+  final current = await read(teamsRemainingKey);
+  try {
+    if (current != null) {
+      final decoded = jsonDecode(current);
+      if (decoded is! Map || decoded['remaining'] is! List || decoded['versusCount'] is! int) return null;
+      final count = decoded['versusCount'] as int;
+      if (count < TeamsPromptLayout.previousChallengeCount) return null;
+      final ids = (decoded['remaining'] as List).whereType<int>();
+      return layout.addNewChallenges(ids, count);
+    }
+    final v5 = await read(teamsV5RemainingKey);
+    if (v5 != null) {
+      final decoded = jsonDecode(v5);
+      if (decoded is! List) return null;
+      return layout.addNewChallenges(decoded.whereType<int>().where((id) => id < layout.v5Length), 34);
+    }
+    final v4 = await read(teamsV4RemainingKey);
+    if (v4 != null) {
+      final decoded = jsonDecode(v4);
+      if (decoded is! List) return null;
+      return layout.addNewChallenges(upgradedTeamsV4Pending(decoded.whereType<int>()), 34);
+    }
+    final legacy = await read('shared_prompt_pool_remaining_v3_equipos');
+    if (legacy == null) return null;
+    final decoded = jsonDecode(legacy);
+    if (decoded is! List) return null;
+    return layout.addNewChallenges(await upgradedTeamsPending(decoded.whereType<int>(), read), 34);
+  } on FormatException {
+    return null;
+  }
+}
 
 const retiredIosTruthIndex = 175;
 
@@ -44,20 +90,14 @@ Set<int> upgradedTeamsV4Pending(Iterable<int> ids) => {
 bool isRetiredPromptIndex(String poolKey, int storedIndex) => _retiredPromptIndices(poolKey).contains(storedIndex);
 
 int? promptIndexFromStorage(String poolKey, int index) {
-  if (poolKey == PromptPoolKeys.equipos && index >= teamsNewGameStart) {
-    if (index < teamsPreviousLength) return index + teamsNewGameCount;
-    if (index < teamsPreviousLength + teamsNewGameCount) return teamsNewGameStart + index - teamsPreviousLength;
-  }
+  if (poolKey == PromptPoolKeys.equipos) return teamsPromptLayout.indexForStorage(index);
   final retired = _retiredPromptIndices(poolKey);
   if (retired.contains(index)) return null;
   return index - retired.where((id) => id < index).length;
 }
 
 int promptIndexForStorage(String poolKey, int index) {
-  if (poolKey == PromptPoolKeys.equipos && index >= teamsNewGameStart && index < teamsPreviousLength + teamsNewGameCount) {
-    if (index < teamsNewGameStart + teamsNewGameCount) return teamsPreviousLength + index - teamsNewGameStart;
-    return index - teamsNewGameCount;
-  }
+  if (poolKey == PromptPoolKeys.equipos) return teamsPromptLayout.storageForIndex(index);
   var stored = index;
   for (final retired in _retiredPromptIndices(poolKey)) {
     if (stored >= retired) stored++;

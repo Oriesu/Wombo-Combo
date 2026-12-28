@@ -17,7 +17,7 @@ The current Android, iOS and Web projects use the modern Flutter toolchain; the 
 
 ## Game modes
 
-Wombo Combo includes the board game, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3, 2, 1...!, Team Challenges, Horse Race, Roulette, Impostor and Versus. Versus offers 34 challenges, including 18 interactive games available directly from the Minigames gallery. The interactive catalog includes Four in a Row, three-piece tic-tac-toe, Brisca, Secret Sum and Barrier Race. iOS opens the Normal board and offers Roulette for fun or with points from the shared reward balance. Android, Android Legacy and Web also offer the With alcohol board and Shots roulette. See [Game modes and rules](docs/game-modes.md).
+Wombo Combo includes the board game, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3, 2, 1...!, Team Challenges, Horse Race, Roulette, Impostor and Versus. Versus offers 35 challenges, including 19 interactive games available directly from the Minigames gallery. The interactive catalog includes Four in a Row, three-piece tic-tac-toe, Brisca, Secret Sum, Barrier Race and Cumulative Stopwatch. iOS opens the Normal board and offers Roulette for fun or with points from the shared reward balance. Android, Android Legacy and Web also offer the With alcohol board and Shots roulette. See [Game modes and rules](docs/game-modes.md).
 
 ## Progression and native services
 

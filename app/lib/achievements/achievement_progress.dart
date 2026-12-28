@@ -18,8 +18,10 @@ const originalGalleryGames = <String>{
 const expandedLegacyGalleryGames = <String>{
   ...originalGalleryGames, 'connectFour', 'slidingTicTacToe', 'brisca', 'secretSum'
 };
+const barrierLegacyGalleryGames = <String>{...expandedLegacyGalleryGames, 'barrierRace'};
 const galleryCatalogMigrationKey = 'achievement_gallery_catalog_migrated_v1';
 const galleryBarrierMigrationKey = 'achievement_gallery_catalog_migrated_v2';
+const galleryTimerMigrationKey = 'achievement_gallery_catalog_migrated_v3';
 
 Future<bool> preserveGalleryCompletion(SharedPreferences prefs) async {
   final saved = prefs.getBool(legacyGalleryKey);
@@ -27,14 +29,19 @@ Future<bool> preserveGalleryCompletion(SharedPreferences prefs) async {
   final played = prefs.getStringList(galleryGamesKey)?.toSet() ?? <String>{};
   final migrated = prefs.getBool(galleryCatalogMigrationKey) == true;
   final barrierMigrated = prefs.getBool(galleryBarrierMigrationKey) == true;
+  final timerMigrated = prefs.getBool(galleryTimerMigrationKey) == true;
   final earned = (saved == null && played.containsAll(originalGalleryGames)) ||
       ((!migrated || !barrierMigrated) && played.containsAll(expandedLegacyGalleryGames)) ||
+      (!timerMigrated && played.containsAll(barrierLegacyGalleryGames)) ||
       (galleryAchievementGames.isNotEmpty && played.containsAll(galleryAchievementGames));
   if (!migrated && !await prefs.setBool(galleryCatalogMigrationKey, true)) {
     throw StateError('Could not save gallery catalog migration');
   }
   if (!barrierMigrated && !await prefs.setBool(galleryBarrierMigrationKey, true)) {
     throw StateError('Could not save gallery barrier migration');
+  }
+  if (!timerMigrated && !await prefs.setBool(galleryTimerMigrationKey, true)) {
+    throw StateError('Could not save gallery timer migration');
   }
   if (saved != earned && !await prefs.setBool(legacyGalleryKey, earned)) {
     throw StateError('Could not save gallery achievement migration');
@@ -132,7 +139,7 @@ Map<String, int> achievementPoolLengths() => <String, int>{
   AchievementPoolKeys.terribleDecisions: GameData.preferencias.length,
   AchievementPoolKeys.truths: GameData.verdades.length,
   AchievementPoolKeys.dares: GameData.retos.length,
-  AchievementPoolKeys.teams: GameData.equipos.length,
+  AchievementPoolKeys.teams: GameData.equiposLength,
   if (includesDrinkingPrompts) AchievementPoolKeys.drinkingPhrases: GameData.beber.length,
   AchievementPoolKeys.impostorPairs: GameData.impostorComunes?.length ?? 0,
   AchievementPoolKeys.neverHaveIEver: GameData.yoNuncaFrases.length

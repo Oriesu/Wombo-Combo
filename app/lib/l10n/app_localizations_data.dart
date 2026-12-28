@@ -3175,6 +3175,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextOddsEvensInfo": "اختر فرديًا أو زوجيًا، ثم يظهر كل منهما من 0 إلى 5 أصابع في نفس الوقت. قم بإضافتها للعثور على الفائز.",
     "versusTextParanormalStoryDuel": "قصص خوارق",
     "versusTextParanormalStoryDuelInfo": "يشارك كل لاعب أغرب قصته الخارقة أو الغامضة. تصوت المجموعة للقصة الأكثر إثارة للإعجاب.",
+    "versusTextCumulativeTimer": "ساعة إيقاف تراكمية",
+    "versusTextCumulativeTimerInfo":
+      "تناوبا على استخدام ساعة إيقاف واحدة مخفية. أوقفاها قبل أن يتجاوز مجموع الوقت خمس ثوانٍ، ثم مررا الهاتف واستأنفا نفس الساعة في الدور التالي. ي"
+      "خسر أول من يتجاوز خمس ثوانٍ.",
+    "versusTextCumulativeTimerRunning": "الوقت الإجمالي مخفي. أوقف ساعة الإيقاف قبل أن تتجاوز خمس ثوانٍ.",
     "versusTextPerfectTimer": "ساعة توقيت مثالية",
     "versusTextPerfectTimerInfo":
       "على كل لاعب أن يوقف سرًا ساعة إيقاف مخفية عند وقت أقرب ما يكون إلى 5٫000 ثوانٍ. مرّروا الهاتف بعد كل دور. يفوز من يقترب أكثر من الوقت المطلوب"
@@ -9518,6 +9523,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "Duel d'històries paranormals",
     "versusTextParanormalStoryDuelInfo":
       "Cadascú explica la seva experiència paranormal o història misteriosa més sorprenent. El grup tria la millor.",
+    "versusTextCumulativeTimer": "Cronòmetre acumulatiu",
+    "versusTextCumulativeTimerInfo":
+      "Feu servir per torns un mateix cronòmetre ocult. Atureu-lo abans de superar els cinc segons en total, passeu-vos el mòbil i repreneu el matei"
+      "x cronòmetre en el torn següent. Perd qui superi primer els cinc segons.",
+    "versusTextCumulativeTimerRunning": "El temps total està ocult. Atura el cronòmetre abans de passar dels cinc segons.",
     "versusTextPerfectTimer": "Cronòmetre perfecte",
     "versusTextPerfectTimerInfo":
       "Cada jugador ha d’aturar en secret un cronòmetre ocult tan a prop com pugui de 5,000 segons. Passeu-vos el mòbil entre torns. Guanya qui més "
@@ -12669,6 +12679,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "Paranormale Geschichten",
     "versusTextParanormalStoryDuelInfo":
       "Beide erzählen ihre ungewöhnlichste paranormale oder geheimnisvolle Geschichte. Die Gruppe wählt die beeindruckendste.",
+    "versusTextCumulativeTimer": "Kumulative Stoppuhr",
+    "versusTextCumulativeTimerInfo":
+      "Benutzt abwechselnd dieselbe verdeckte Stoppuhr. Haltet sie an, bevor insgesamt fünf Sekunden überschritten sind, gebt das Handy weiter und l"
+      "asst dieselbe Stoppuhr im nächsten Zug weiterlaufen. Wer zuerst fünf Sekunden überschreitet, verliert.",
+    "versusTextCumulativeTimerRunning": "Die Gesamtzeit ist verborgen. Stoppe die Stoppuhr, bevor du fünf Sekunden überschreitest.",
     "versusTextPerfectTimer": "Perfekte Stoppuhr",
     "versusTextPerfectTimerInfo":
       "Jeder Spieler muss heimlich eine verdeckte Stoppuhr so nah wie möglich bei 5,000 Sekunden anhalten. Gebt das Handy nach jedem Zug weiter. Wer"
@@ -16411,6 +16426,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "Paranormal stories",
     "versusTextParanormalStoryDuelInfo":
       "Each player shares their strangest paranormal or mysterious story. The group votes for the most impressive story.",
+    "versusTextCumulativeTimer": "Cumulative stopwatch",
+    "versusTextCumulativeTimerInfo":
+      "Take turns using one hidden stopwatch. Stop before the total exceeds five seconds, pass the phone and resume the same timer on the next turn."
+      " The first player to go over five seconds loses.",
+    "versusTextCumulativeTimerRunning": "The total is hidden. Stop before you go over five seconds.",
     "versusTextPerfectTimer": "Perfect stopwatch",
     "versusTextPerfectTimerInfo":
       "Each player must secretly stop a hidden stopwatch as close to 5.000 seconds as possible. Pass the phone between turns. The closest wins.",
@@ -16931,6 +16951,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "Duelo de historias paranormales",
     "versusTextParanormalStoryDuelInfo":
       "Cada jugador cuenta su experiencia paranormal o historia misteriosa más impactante. El grupo elige la mejor.",
+    "versusTextCumulativeTimer": "Cronómetro acumulativo",
+    "versusTextCumulativeTimerInfo":
+      "Usad por turnos un mismo cronómetro oculto. Detenedlo antes de superar los cinco segundos en total, pasaos el móvil y reanudad el mismo cronó"
+      "metro en el siguiente turno. Pierde quien se pase de cinco segundos primero.",
+    "versusTextCumulativeTimerRunning": "El tiempo total está oculto. Detén el cronómetro antes de pasarte de cinco segundos.",
     "versusTextPerfectTimer": "Cronómetro perfecto",
     "versusTextPerfectTimerInfo":
       "Cada jugador debe detener en secreto un cronómetro oculto lo más cerca posible de 5,000 segundos. Pasad el móvil entre turnos. Gana quien más"
@@ -21122,6 +21147,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextOddsEvensInfo": "Choisissez pair ou impair, puis montrez de 0 à 5 doigts chacun. Additionnez-les.",
     "versusTextParanormalStoryDuel": "Histoires paranormales",
     "versusTextParanormalStoryDuelInfo": "Chacun raconte son histoire la plus mystérieuse ou paranormale. Le groupe choisit la plus impressionnante.",
+    "versusTextCumulativeTimer": "Chronomètre cumulatif",
+    "versusTextCumulativeTimerInfo":
+      "Utilisez à tour de rôle un même chronomètre masqué. Arrêtez-le avant de dépasser cinq secondes au total, passez le téléphone et reprenez le m"
+      "ême chronomètre au tour suivant. Le premier à dépasser cinq secondes perd.",
+    "versusTextCumulativeTimerRunning": "Le temps total est masqué. Arrête le chronomètre avant de dépasser cinq secondes.",
     "versusTextPerfectTimer": "Chronomètre parfait",
     "versusTextPerfectTimerInfo":
       "Chaque joueur doit arrêter en secret un chronomètre masqué le plus près possible de 5,000 secondes. Passez-vous le téléphone entre les tours."
@@ -23698,6 +23728,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "असाधारण कहानियाँ",
     "versusTextParanormalStoryDuelInfo":
       "प्रत्येक खिलाड़ी अपनी सबसे अजीब असाधारण या रहस्यमय कहानी साझा करता है। समूह सबसे प्रभावशाली कहानी के लिए वोट करता है।",
+    "versusTextCumulativeTimer": "संचयी स्टॉपवॉच",
+    "versusTextCumulativeTimerInfo":
+      "बारी-बारी से एक ही छिपी हुई स्टॉपवॉच का इस्तेमाल करें। कुल समय पाँच सेकंड से अधिक होने से पहले उसे रोकें, फ़ोन दूसरे खिलाड़ी को दें और अगली ब"
+      "ारी में उसी स्टॉपवॉच को फिर शुरू करें। जो पहले पाँच सेकंड पार करता है, वह हार जाता है।",
+    "versusTextCumulativeTimerRunning": "कुल समय छिपा हुआ है। पाँच सेकंड पार करने से पहले स्टॉपवॉच रोकें।",
     "versusTextPerfectTimer": "उत्तम स्टॉपवॉच",
     "versusTextPerfectTimerInfo":
       "हर खिलाड़ी को छिपी हुई स्टॉपवॉच गुप्त रूप से 5.000 सेकंड के जितना करीब हो सके रोकनी है। हर बारी के बाद फ़ोन अगले खिलाड़ी को दें। लक्ष्य के सब"
@@ -26300,6 +26335,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "Cerita paranormal",
     "versusTextParanormalStoryDuelInfo":
       "Setiap pemain membagikan kisah paranormal atau misterius mereka yang paling aneh. Kelompok tersebut memilih cerita yang paling mengesankan.",
+    "versusTextCumulativeTimer": "Stopwatch kumulatif",
+    "versusTextCumulativeTimerInfo":
+      "Gunakan satu stopwatch tersembunyi secara bergantian. Hentikan sebelum total waktunya melewati lima detik, serahkan ponsel dan lanjutkan stop"
+      "watch yang sama pada giliran berikutnya. Pemain yang pertama melewati lima detik kalah.",
+    "versusTextCumulativeTimerRunning": "Total waktu disembunyikan. Hentikan stopwatch sebelum melewati lima detik.",
     "versusTextPerfectTimer": "Stopwatch yang sempurna",
     "versusTextPerfectTimerInfo":
       "Setiap pemain harus diam-diam menghentikan stopwatch tersembunyi sedekat mungkin dengan 5,000 detik. Berikan ponsel kepada pemain berikutnya "
@@ -28363,6 +28403,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextOddsEvensInfo": "Scegliete pari o dispari e mostrate da 0 a 5 dita insieme. Sommatele.",
     "versusTextParanormalStoryDuel": "Storie paranormali",
     "versusTextParanormalStoryDuelInfo": "Ognuno racconta la propria storia più misteriosa o paranormale. Il gruppo sceglie quella più sorprendente.",
+    "versusTextCumulativeTimer": "Cronometro cumulativo",
+    "versusTextCumulativeTimerInfo":
+      "Usate a turno lo stesso cronometro nascosto. Fermatelo prima di superare cinque secondi complessivi, passate il telefono e riprendete lo stes"
+      "so cronometro al turno successivo. Perde chi supera per primo i cinque secondi.",
+    "versusTextCumulativeTimerRunning": "Il tempo totale è nascosto. Ferma il cronometro prima di superare cinque secondi.",
     "versusTextPerfectTimer": "Cronometro perfetto",
     "versusTextPerfectTimerInfo":
       "Ogni giocatore deve fermare in segreto un cronometro nascosto il più vicino possibile a 5,000 secondi. Passatevi il telefono tra un turno e l"
@@ -28864,6 +28909,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextOddsEvensInfo": "奇数か偶数かを選び、2人同時に0～5本の指を出そう。指の合計で勝敗が決まります。",
     "versusTextParanormalStoryDuel": "心霊体験対決",
     "versusTextParanormalStoryDuelInfo": "それぞれ、とびきり不思議な体験や心霊体験を語ろう。グループがより印象的だった話に投票します。",
+    "versusTextCumulativeTimer": "累積ストップウォッチ",
+    "versusTextCumulativeTimerInfo": "同じ非表示のストップウォッチを交互に使います。合計が5秒を超える前に止め、スマホを相手に渡し、次のターンで計測を再開します。先に5秒を超えたプレイヤーの負けです。",
+    "versusTextCumulativeTimerRunning": "合計時間は非表示です。5秒を超える前に止めましょう。",
     "versusTextPerfectTimer": "ぴったりストップウォッチ",
     "versusTextPerfectTimerInfo": "各プレイヤーは、表示されないストップウォッチを5.000秒にできるだけ近いところでこっそり止めます。自分の番が終わったらスマホを次の人に渡します。目標の時間に最も近い人の勝ちです。",
     "versusTextPoker": "5枚ドローポーカー",
@@ -35211,6 +35259,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextOddsEvensInfo": "홀수나 짝수를 선택한 후 두 사람이 동시에 손가락을 0~5개 펴세요. 손가락 수를 합쳐 승자를 결정합니다.",
     "versusTextParanormalStoryDuel": "초자연 현상 이야기",
     "versusTextParanormalStoryDuelInfo": "각자 가장 신기한 초자연적 경험이나 미스터리 이야기를 들려주세요. 그룹이 가장 인상적인 이야기를 투표로 뽑습니다.",
+    "versusTextCumulativeTimer": "누적 스톱워치",
+    "versusTextCumulativeTimerInfo": "하나의 숨겨진 스톱워치를 번갈아 사용하세요. 누적 시간이 5초를 넘기 전에 정지하고 휴대폰을 넘긴 뒤 다음 차례에 같은 스톱워치를 다시 시작하세요. 먼저 5초를 넘긴 사람이 패배합니다.",
+    "versusTextCumulativeTimerRunning": "누적 시간은 숨겨져 있습니다. 5초를 넘기 전에 스톱워치를 멈추세요.",
     "versusTextPerfectTimer": "정확한 초시계",
     "versusTextPerfectTimerInfo": "각자 보이지 않는 초시계를 몰래 5.000초에 최대한 가깝게 멈추세요. 차례가 끝나면 휴대폰을 다음 사람에게 넘기세요. 목표 시간에 가장 가까운 사람이 이깁니다.",
     "versusTextPoker": "5장 드로 포커",
@@ -53124,6 +53175,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "Paranormale verhalen",
     "versusTextParanormalStoryDuelInfo":
       "Iedere speler vertelt zijn of haar vreemdste paranormale of mysterieuze verhaal. De groep kiest het indrukwekkendste verhaal.",
+    "versusTextCumulativeTimer": "Cumulatieve stopwatch",
+    "versusTextCumulativeTimerInfo":
+      "Gebruik om beurten dezelfde verborgen stopwatch. Stop hem voordat de totale tijd meer dan vijf seconden bedraagt, geef de telefoon door en la"
+      "at dezelfde stopwatch de volgende beurt verder lopen. Wie als eerste vijf seconden overschrijdt, verliest.",
+    "versusTextCumulativeTimerRunning": "De totale tijd is verborgen. Stop voordat je langer dan vijf seconden hebt geklokt.",
     "versusTextPerfectTimer": "Perfecte stopwatch",
     "versusTextPerfectTimerInfo":
       "Elke speler moet in het geheim een verborgen stopwatch zo dicht mogelijk bij 5,000 seconden stilzetten. Geef de telefoon na elke beurt door. "
@@ -56303,6 +56359,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "Historie paranormalne",
     "versusTextParanormalStoryDuelInfo":
       "Każdy gracz dzieli się swoją najdziwniejszą paranormalną lub tajemniczą historią. Grupa głosuje na najbardziej imponującą historię.",
+    "versusTextCumulativeTimer": "Stoper kumulacyjny",
+    "versusTextCumulativeTimerInfo":
+      "Na zmianę korzystajcie z jednego ukrytego stopera. Zatrzymajcie go, zanim łączny czas przekroczy pięć sekund, przekażcie telefon i wznówcie t"
+      "en sam stoper w kolejnej turze. Przegrywa ten, kto pierwszy przekroczy pięć sekund.",
+    "versusTextCumulativeTimerRunning": "Łączny czas jest ukryty. Zatrzymaj stoper, zanim przekroczysz pięć sekund.",
     "versusTextPerfectTimer": "Idealny stoper",
     "versusTextPerfectTimerInfo":
       "Każdy gracz musi w tajemnicy zatrzymać ukryty stoper jak najbliżej 5,000 sekundy. Po każdej kolejce przekażcie telefon kolejnej osobie. Wygry"
@@ -57346,6 +57407,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextOddsEvensInfo": "Escolham par ou ímpar e mostrem de 0 a 5 dedos ao mesmo tempo. Somem-nos.",
     "versusTextParanormalStoryDuel": "Histórias paranormais",
     "versusTextParanormalStoryDuelInfo": "Cada jogador conta a sua história mais misteriosa ou paranormal. O grupo escolhe a mais impressionante.",
+    "versusTextCumulativeTimer": "Cronómetro acumulativo",
+    "versusTextCumulativeTimerInfo":
+      "Usem por turnos o mesmo cronómetro oculto. Parem-no antes de ultrapassar cinco segundos no total, passem o telemóvel e retomem o mesmo cronóm"
+      "etro na jogada seguinte. Quem ultrapassar primeiro os cinco segundos perde.",
+    "versusTextCumulativeTimerRunning": "O tempo total está oculto. Para o cronómetro antes de ultrapassar cinco segundos.",
     "versusTextPerfectTimer": "Cronómetro perfeito",
     "versusTextPerfectTimerInfo":
       "Cada jogador deve parar em segredo um cronómetro oculto o mais perto possível dos 5,000 segundos. Passem o telemóvel entre jogadas. Ganha que"
@@ -60530,6 +60596,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "Паранормальные истории",
     "versusTextParanormalStoryDuelInfo":
       "Каждый рассказывает свою самую необычную паранормальную или загадочную историю. Компания голосует за наиболее впечатляющую.",
+    "versusTextCumulativeTimer": "Накопительный секундомер",
+    "versusTextCumulativeTimerInfo":
+      "По очереди пользуйтесь одним скрытым секундомером. Остановите его, пока общее время не превысило пять секунд, передайте телефон и продолжите "
+      "отсчёт на следующем ходу. Проигрывает тот, кто первым превысит пять секунд.",
+    "versusTextCumulativeTimerRunning": "Общее время скрыто. Останови секундомер, пока не превысил пять секунд.",
     "versusTextPerfectTimer": "Идеальный секундомер",
     "versusTextPerfectTimerInfo":
       "Каждый игрок должен тайно остановить скрытый секундомер как можно ближе к отметке 5,000 секунды. Передавайте телефон после каждого хода. Побе"
@@ -80025,6 +80096,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Tek veya çift seçeneğini seçin, ardından her birinde aynı anda 0 ila 5 parmak gösterilir. Kazananı bulmak için bunları toplayın.",
     "versusTextParanormalStoryDuel": "Paranormal hikayeler",
     "versusTextParanormalStoryDuelInfo": "Her oyuncu en tuhaf paranormal veya gizemli hikayesini paylaşıyor. Grup en etkileyici hikayeye oy verir.",
+    "versusTextCumulativeTimer": "Birikimli kronometre",
+    "versusTextCumulativeTimerInfo":
+      "Aynı gizli kronometreyi sırayla kullanın. Toplam süre beş saniyeyi geçmeden durdurun, telefonu diğer oyuncuya verin ve sonraki turda aynı kro"
+      "nometreyi devam ettirin. Beş saniyeyi ilk aşan kaybeder.",
+    "versusTextCumulativeTimerRunning": "Toplam süre gizli. Beş saniyeyi aşmadan kronometreyi durdur.",
     "versusTextPerfectTimer": "Mükemmel kronometre",
     "versusTextPerfectTimerInfo":
       "Her oyuncu gizli kronometreyi 5,000 saniyeye olabildiğince yakın bir anda gizlice durdurmalı. Her sıradan sonra telefonu diğer oyuncuya verin"
@@ -83285,6 +83361,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "Паранормальні історії",
     "versusTextParanormalStoryDuelInfo":
       "Кожен гравець ділиться своєю найдивнішою паранормальною або таємничою історією. Група голосує за найбільш вражаючу історію.",
+    "versusTextCumulativeTimer": "Накопичувальний секундомір",
+    "versusTextCumulativeTimerInfo":
+      "По черзі користуйтеся одним прихованим секундоміром. Зупиніть його до того, як загальний час перевищить п’ять секунд, передайте телефон і про"
+      "довжте відлік у наступному ході. Програє той, хто першим перевищить п’ять секунд.",
+    "versusTextCumulativeTimerRunning": "Загальний час приховано. Зупини секундомір, доки не перевищив п’ять секунд.",
     "versusTextPerfectTimer": "Ідеальний секундомір",
     "versusTextPerfectTimerInfo":
       "Кожен гравець має потай зупинити прихований секундомір якомога ближче до позначки 5,000 секунди. Передавайте телефон після кожного ходу. Пере"
@@ -84871,6 +84952,11 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextParanormalStoryDuel": "Những câu chuyện huyền bí",
     "versusTextParanormalStoryDuelInfo":
       "Mỗi người chơi chia sẻ câu chuyện huyền bí hoặc bí ẩn kỳ lạ nhất của họ. Nhóm bình chọn câu chuyện ấn tượng nhất.",
+    "versusTextCumulativeTimer": "Đồng hồ bấm giờ tích lũy",
+    "versusTextCumulativeTimerInfo":
+      "Hai người luân phiên dùng chung một đồng hồ bấm giờ được ẩn. Dừng trước khi tổng thời gian vượt quá năm giây, chuyền điện thoại rồi tiếp tục "
+      "đồng hồ đó ở lượt kế tiếp. Ai vượt quá năm giây trước sẽ thua.",
+    "versusTextCumulativeTimerRunning": "Tổng thời gian được giấu. Dừng đồng hồ trước khi vượt quá năm giây.",
     "versusTextPerfectTimer": "Đồng hồ bấm giờ hoàn hảo",
     "versusTextPerfectTimerInfo":
       "Mỗi người chơi phải bí mật dừng đồng hồ bấm giờ bị ẩn ở thời điểm gần 5,000 giây nhất có thể. Chuyền điện thoại cho người tiếp theo sau mỗi l"
@@ -89589,6 +89675,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextOddsEvensInfo": "先选择单数或双数，再同时伸出 0 至 5 根手指。将手指数相加，判定胜负。",
     "versusTextParanormalStoryDuel": "灵异故事对决",
     "versusTextParanormalStoryDuelInfo": "双方各讲一个最奇怪的灵异或神秘故事。其他人投票选出最精彩的故事。",
+    "versusTextCumulativeTimer": "累积秒表",
+    "versusTextCumulativeTimerInfo": "轮流使用同一个隐藏的秒表。在累计时间超过5秒之前停表，把手机交给对方，下一个回合继续计时。先超过5秒的玩家输。",
+    "versusTextCumulativeTimerRunning": "累计时间已隐藏。请在超过5秒之前停表。",
     "versusTextPerfectTimer": "精准秒表",
     "versusTextPerfectTimerInfo": "每位玩家都要悄悄停下隐藏的秒表，尽量接近 5.000 秒。每回合结束后把手机交给下一位。最接近目标时间的人获胜。",
     "versusTextPoker": "五张换牌扑克",

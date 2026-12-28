@@ -85,7 +85,7 @@ GAMES = {
 GROUPS = {
     "classic": (["rockPaper", "oddsEvens", "ticTacToe", "diceDuel", "connectFour", "slidingTicTacToe", "secretSum", "barrierRace"], "icons/ui_grid_on.webp"),
     "cards": (["poker", "higherLower", "cardMatch", "blackjack", "brisca"], "icons/ui_style.webp"),
-    "reaction": (["pong", "tapRace", "trafficLight", "perfectTimer", "precision"], "icons/ui_traffic.webp"),
+    "reaction": (["pong", "tapRace", "trafficLight", "perfectTimer", "cumulativeTimer", "precision"], "icons/ui_traffic.webp"),
     "observation": (["memory", "wanted"], "icons/ui_center_focus_strong.webp"),
     "physical": (["thumbWar", "armWrestle", "squatDuel", "pushUpDuel", "flexibilityDuel", "floorRaceDuel"], "icons/ui_gps_fixed.webp"),
     "social": (["staring", "highFive", "jokeDuel", "paranormalStoryDuel", "objectFlirtDuel"], "icons/ui_extension.webp"),

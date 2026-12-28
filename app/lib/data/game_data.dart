@@ -6,6 +6,7 @@ import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 import '../common/drinking_prompts.dart';
 import '../common/app_assets.dart';
 import '../l10n/locale_routes.dart';
+import '../screens/versus/versus_challenge.dart';
 
 class GameData {
   static Map<String, List<String>>? _data;
@@ -27,6 +28,8 @@ class GameData {
   static List<String> get verdades => _list('verdades');
   static List<String> get retos => _list('retos');
   static List<String> get equipos => _list('equipos');
+  static String get equiposVersus => _list('equiposVersus').single;
+  static int get equiposLength => equipos.length + VersusChallenge.values.length;
   static List<String> get beber => includesDrinkingPrompts ? _list('beber') : const <String>[];
   static List<String> get yoNuncaFrases => _list('yoNuncaFrases');
   static List<String>? get impostorComunes => _data?['impostorComunes'];
@@ -133,16 +136,15 @@ class GameData {
       if (value.any((item) => item is! String)) {
         throw FormatException('La clave "$key" contiene valores que no son texto.');
       }
-      final entries = value.cast<String>().toList(growable: true);
-      if (key == 'equipos') {
-        final markers = entries.where((entry) => entry.contains('****')).length;
-        if (markers == 27 || markers == 29 || markers == 33) {
-          final last = entries.lastIndexWhere((entry) => entry.contains('****'));
-          entries.insertAll(last + 1, List.filled(34 - markers, entries[last]));
-        }
-      }
-      result[key] = List<String>.unmodifiable(entries);
+      result[key] = List<String>.unmodifiable(value.cast<String>());
     }
+
+    final versusTemplate = normalized['equiposVersus'];
+    if (versusTemplate is! String || '****'.allMatches(versusTemplate).length != 1 ||
+        result['equipos']!.any((entry) => entry.contains('****'))) {
+      throw const FormatException('Invalid Teams Versus template');
+    }
+    result['equiposVersus'] = List<String>.unmodifiable([versusTemplate]);
 
     // Locales without reviewed Impostor translations use the English catalog.
     const impostorKeys = <String>['impostorComunes', 'impostorSimilares'];

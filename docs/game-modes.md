@@ -35,7 +35,7 @@ With alcohol shows a localized penalty alongside geek questions. Normal presents
 
 ## Team Challenges and Roulette
 
-Team Challenges divides the roster into two teams. Rounds use group challenges or representative duels. Each stored catalog has 33 representative duel templates; the runtime expands them to 34 in the same game order. The iOS animal-charades relay uses three animals per team and repeats with new words to decide a tie. Some low-resource catalogs contain provisional wording and need fluent-speaker review. See [Game localization](game-localization.md).
+Team Challenges divides the roster into two teams. Rounds use group challenges or representative duels. Each stored catalog has one representative duel template. The pending pool expands it once per registered Versus challenge and preserves the existing round identities and final relay. The Start button appears for all Versus challenges, including physical challenges, so the teams can read their rules. The iOS animal-charades relay uses three animals per team and repeats with new words to decide a tie. Some low-resource catalogs contain provisional wording and need fluent-speaker review. See [Game localization](game-localization.md).
 
 Roulette's For fun option uses points without changing the reward balance. The points-betting option uses the shared reward balance, requires a positive balance to enter, and allows players to pass their turn. Both variants use chips worth 1, 5, 25 and 100. Bets in points-betting mode cannot exceed the available shared balance. Shots uses the drink-themed mode on the platforms that offer it. Roulette also supports play without a registered group.
 
@@ -47,7 +47,7 @@ Civilians each receive one common word, infiltrators a related word linked to an
 
 ## Versus
 
-Versus offers 34 challenges. The 18 interactive games are also available directly from the Minigames gallery. The other 16 are played by the participants with instructions on screen.
+Versus offers 35 challenges. The 19 interactive games are also available directly from the Minigames gallery. The other 16 are played by the participants with instructions on screen.
 
 | Interactive | External |
 | --- | --- |
@@ -69,6 +69,7 @@ Versus offers 34 challenges. The 18 interactive games are also available directl
 | Brisca | Floor race duel |
 | Secret sum | |
 | Barrier Race | |
+| Cumulative stopwatch | |
 
 Classic tic-tac-toe, three-piece tic-tac-toe and Four in a Row use the same face-down tile surface and border tokens as Memory, while retaining their X/O marks and rules. Four in a row uses a seven-column, six-row board. Drop a piece into a column to connect four horizontally, vertically or diagonally. In three-piece tic-tac-toe, each player places three pieces, then has five turns to move one of their pieces to any empty square. Three in a line wins immediately. A full board in Four in a row or eight turns per player in three-piece tic-tac-toe ends in a draw if neither player has won.
 
@@ -76,15 +77,15 @@ Brisca deals three cards per player from the event-appropriate Spanish deck. The
 
 Wanted draws the target and decoys for both players from the five starting avatars and any avatars already acquired when the round starts.
 
-In Perfect Timer, players take turns stopping a hidden stopwatch in secret as close to five seconds as possible. They pass the phone between turns, and the player closest to the target wins. In High five, both players hold out their hands. Each has three attempts to touch the other player’s hand before it is pulled away. They switch roles after each attempt.
+In Perfect Timer, players take turns stopping a hidden stopwatch in secret as close to five seconds as possible. They pass the phone between turns, and the player closest to the target wins. In Cumulative stopwatch, both players alternate with one hidden cumulative five-second stopwatch. The clock stops during handoff and resumes without resetting; the first player whose turn takes the total beyond five seconds loses. In High five, both players hold out their hands. Each has three attempts to touch the other player’s hand before it is pulled away. They switch roles after each attempt.
 
-The direct minigames gallery (games/games_screen.dart) opens interactive games using generic localized player names without drawing from the random Versus pool. Eight games have dedicated monochrome SVG icons rendered at the same size and theme color as the remaining WebP icons: Secret Sum, Blackjack, Four in a Row, Card Match, Five-card Poker, RetroPong, Sliding Tic-tac-toe and Barrier Race. Verify navigation and progress separately. External challenges depend on participants; respect consent and physical limitations.
+The direct minigames gallery (games/games_screen.dart) opens interactive games using generic localized player names without drawing from the random Versus pool. Ten games have dedicated monochrome SVG icons rendered at the same size and theme color as the remaining WebP icons: Secret Sum, Blackjack, Four in a Row, Card Match, Five-card Poker, RetroPong, Sliding Tic-tac-toe, Barrier Race, Perfect Timer and Cumulative stopwatch. Perfect Timer uses two overlapping tilted stopwatches; Cumulative stopwatch uses one. Verify navigation and progress separately. External challenges depend on participants; respect consent and physical limitations.
 
 The barrier race engine implements a 9×9 board with each player starting in the middle of an opposite edge. On each turn, a player moves orthogonally or places one of their ten two-edge barriers. Barriers cannot overlap or cross, and both players must retain a path to their goal edge. Adjacent opponents may be jumped; if the straight jump is blocked, an available perpendicular jump is allowed. The first player to reach the opposite edge wins. Barrier Race is available in the gallery, random Versus, Teams and board duels.
 
 Precision has no round countdown: each player has three attempts and the round ends after all six attempts. Each attempt earns up to 100 points.
 
-Pong updates its board painter independently of the score and game frame. Wanted updates moving targets without rebuilding the complete screen, and Precision isolates marker motion from the score and controls. Card Match schedules its clock at second boundaries while preserving the separately timed card reveals and score checks. Tap Race updates the affected player's counter and the timer independently until the result is determined. Its button content scales down to fit constrained space while preserving the full interactive button and its semantic label. Shared widget tests cover Pong and Precision frame isolation, Tap Race counter isolation and narrow-screen layout with larger text. These implementations retain the existing game rules and reduced-motion behavior; profile actual frame times, memory usage and interaction on each target.
+Pong updates its board painter independently of the score and game frame. Serves are angled, and rebounds vary with the impact position on the paddle rather than following nearly vertical trajectories. Wanted updates moving targets without rebuilding the complete screen, and Precision isolates marker motion from the score and controls. Card Match schedules its clock at second boundaries while preserving the separately timed card reveals and score checks. Tap Race updates the affected player's counter and the timer independently until the result is determined. Its button content scales down to fit constrained space while preserving the full interactive button and its semantic label. Shared widget tests cover Pong and Precision frame isolation, Tap Race counter isolation and narrow-screen layout with larger text. These implementations retain the existing game rules and reduced-motion behavior; profile actual frame times, memory usage and interaction on each target.
 
 Wombo Combo's board uses state selection and a separate animated moving marker. Board icons, fixed-size square avatars, Horse Race cards, Card Match cards and the moving Wanted icons request decode sizes rounded up to reusable physical-pixel buckets for their display size, without changing source assets, themed asset resolution or card proportions. Actual memory and image quality should be checked on the target device.
 

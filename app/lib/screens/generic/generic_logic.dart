@@ -7,8 +7,8 @@ import '../../common/screen_components.dart';
 
 import '../../top_bar/audio/app_audio_controller.dart';
 import '../../data/prompt_pool_repository.dart';
+import '../../data/prompt_pool_indices.dart';
 import '../versus/versus_challenge.dart';
-import '../versus/versus_text.dart';
 
 typedef PromptSource = List<String> Function();
 
@@ -224,21 +224,14 @@ class PromptGameLogic {
     return template == null || selection == null ? '' : PromptUtils.renderSelection(template, selection);
   }
 
-  List<({String text, bool isPlayer})>? playerPromptParts(VersusText text) {
+  List<({String text, bool isPlayer})>? playerPromptParts() {
     final template = _currentTemplate;
     final selection = _currentSelection;
     if (template == null || selection == null || selection.playerBindings.isEmpty) return null;
-    final challenge = currentVersusChallenge;
-    return PromptUtils.renderSelectionParts(challenge == null ? template : template.replaceFirst('****', challenge.title(text)), selection);
+    return PromptUtils.renderSelectionParts(template, selection);
   }
 
   VersusChallenge? get currentVersusChallenge => _currentSelection?.versusChallenge;
-
-  String renderCurrentContent(VersusText text) {
-    final content = currentContent;
-    final challenge = currentVersusChallenge;
-    return challenge == null ? content : content.replaceFirst('****', challenge.title(text));
-  }
 
   bool get showContent => _showContent;
   bool get restoredState => _restoredState;
@@ -297,16 +290,8 @@ class PromptGameLogic {
 
       if (contentIndex == null) return false;
 
-      // The Teams prompts containing **** are identical. Their ordinal
-      // among placeholder prompts, not their absolute index, defines the game.
-      final selectedText = source[contentIndex];
-      final challengeOrdinal = resolveTeamVersus && selectedText.contains('****')
-          ? source.take(contentIndex).where((entry) => entry.contains('****')).length
-          : -1;
-      final versusChallenge = challengeOrdinal < 0 ||
-              challengeOrdinal >= VersusChallenge.values.length
-          ? null
-          : VersusChallenge.values[challengeOrdinal];
+      final challengeOrdinal = resolveTeamVersus ? teamsPromptLayout.challengeOrdinal(contentIndex) : null;
+      final versusChallenge = challengeOrdinal == null ? null : VersusChallenge.values[challengeOrdinal];
 
       _currentSourceKey = sourceKey;
       _processPlaceholders = processPlaceholders;

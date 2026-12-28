@@ -6,12 +6,13 @@ import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/screens/games/games_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_brisca_screen.dart';
+import 'package:wombo_combo_test_target/screens/versus/games/versus_cumulative_timer_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_line_games_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_secret_sum_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/versus_screen.dart';
 
 void main() {
-  testWidgets('the gallery opens all four new playable Versus routes', (tester) async {
+  testWidgets('the gallery opens expanded playable Versus routes', (tester) async {
     SharedPreferences.setMockInitialValues({});
     await tester.runAsync(() => GameData.ensureLoaded(const Locale('en')));
     await tester.pumpWidget(MaterialApp(
@@ -22,7 +23,8 @@ void main() {
       ('Four in a row', VersusChallenge.connectFour, VersusLineGamesScreen),
       ('Sliding tic-tac-toe', VersusChallenge.slidingTicTacToe, VersusLineGamesScreen),
       ('Brisca', VersusChallenge.brisca, VersusBriscaScreen),
-      ('Secret sum', VersusChallenge.secretSum, VersusSecretSumScreen)
+      ('Secret sum', VersusChallenge.secretSum, VersusSecretSumScreen),
+      ('Cumulative stopwatch', VersusChallenge.cumulativeTimer, VersusCumulativeTimerScreen)
     ]) {
       final card = find.text(title);
       await tester.ensureVisible(card);

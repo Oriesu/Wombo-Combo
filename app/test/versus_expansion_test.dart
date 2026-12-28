@@ -16,26 +16,27 @@ import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('the five appended Teams slots preserve previous prompt and Versus IDs', () {
+  test('appended Teams slots preserve previous prompt and Versus IDs', () {
     const pool = PromptPoolKeys.equipos;
-    expect(VersusChallenge.values.skip(29).map((game) => game.name), ['connectFour', 'slidingTicTacToe', 'brisca', 'secretSum', 'barrierRace']);
+    expect(VersusChallenge.values.skip(29).map((game) => game.name), ['connectFour', 'slidingTicTacToe', 'brisca', 'secretSum', 'barrierRace', 'cumulativeTimer']);
     expect(VersusChallenge.values.where((game) => game.onPhone).length, achievementTargets[AchievementKeys.minigameExplorer]);
     for (var id = 0; id < teamsPreviousLength + 5; id++) {
       final index = promptIndexFromStorage(pool, id)!;
       expect(promptIndexForStorage(pool, index), id);
-      if (id < teamsPreviousLength) expect(index, id < teamsNewGameStart ? id : id + 5);
-      else expect(index, teamsNewGameStart + id - teamsPreviousLength);
+      final oldIndex = id < teamsPreviousLength ? (id < teamsNewGameStart ? id : id + 5) : teamsNewGameStart + id - teamsPreviousLength;
+      final extra = oldIndex >= teamsPromptLayout.versusStart + 34 ? teamsPromptLayout.extraCount : 0;
+      expect(index, oldIndex + extra);
     }
   });
 
   test('upgrading a saved Teams cycle keeps the finale and adds all five appended games once', () async {
     final pending = await upgradedTeamsPending([0, teamsPreviousLength - 1, 0, -1], (_) async => '1');
     expect(pending.map((id) => promptIndexFromStorage(PromptPoolKeys.equipos, id)).toSet(), {
-      0, teamsPreviousLength + 4, for (var i = 0; i < 5; i++) teamsNewGameStart + i
+      0, teamsPromptLayout.length - 1, for (var i = 0; i < 5; i++) teamsNewGameStart + i
     });
   });
 
-  test('only pre-expansion gallery completions survive the change to 18', () async {
+  test('only pre-expansion gallery completions survive the change to 19', () async {
     final old = CloudProgress(lists: {galleryGamesKey: originalGalleryGames}).toJson()..remove('gallerySize');
     expect(CloudProgress.fromJson(old).legacyGalleryComplete, isTrue);
     final current = CloudProgress(lists: {galleryGamesKey: originalGalleryGames});
@@ -54,7 +55,7 @@ void main() {
     expect(upgradedTeamsV4Pending(old), {...old, teamsPreviousLength + 4});
   });
 
-  test('completed 17-game galleries remain completed but new galleries require 18', () async {
+  test('completed 17-game galleries remain completed but new galleries require every game', () async {
     SharedPreferences.setMockInitialValues({
       galleryCatalogMigrationKey: true, legacyGalleryKey: false, galleryGamesKey: expandedLegacyGalleryGames.toList()
     });
@@ -62,6 +63,23 @@ void main() {
     SharedPreferences.setMockInitialValues({
       galleryCatalogMigrationKey: true, galleryBarrierMigrationKey: true,
       legacyGalleryKey: false, galleryGamesKey: expandedLegacyGalleryGames.toList()
+    });
+    expect(await preserveGalleryCompletion(await SharedPreferences.getInstance()), isFalse);
+  });
+
+  test('completed 18-game galleries remain completed but new galleries require the shared stopwatch', () async {
+    final current = CloudProgress(lists: {galleryGamesKey: barrierLegacyGalleryGames});
+    final old = current.toJson()..['gallerySize'] = barrierLegacyGalleryGames.length;
+    expect(CloudProgress.fromJson(old).legacyGalleryComplete, isTrue);
+    expect(CloudProgress.fromJson(current.toJson()).legacyGalleryComplete, isFalse);
+    SharedPreferences.setMockInitialValues({
+      galleryCatalogMigrationKey: true, galleryBarrierMigrationKey: true,
+      legacyGalleryKey: false, galleryGamesKey: barrierLegacyGalleryGames.toList()
+    });
+    expect(await preserveGalleryCompletion(await SharedPreferences.getInstance()), isTrue);
+    SharedPreferences.setMockInitialValues({
+      galleryCatalogMigrationKey: true, galleryBarrierMigrationKey: true, galleryTimerMigrationKey: true,
+      legacyGalleryKey: false, galleryGamesKey: barrierLegacyGalleryGames.toList()
     });
     expect(await preserveGalleryCompletion(await SharedPreferences.getInstance()), isFalse);
   });

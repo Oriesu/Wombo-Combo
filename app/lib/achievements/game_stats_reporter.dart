@@ -54,7 +54,7 @@ abstract final class GameStatsReporter {
     'poker': 'cards', 'higherLower': 'cards', 'cardMatch': 'cards',
     'blackjack': 'cards', 'brisca': 'cards',
     'pong': 'reaction', 'tapRace': 'reaction', 'trafficLight': 'reaction',
-    'perfectTimer': 'reaction', 'precision': 'reaction',
+    'perfectTimer': 'reaction', 'cumulativeTimer': 'reaction', 'precision': 'reaction',
     'memory': 'observation', 'wanted': 'observation',
     'thumbWar': 'physical', 'armWrestle': 'physical', 'squatDuel': 'physical',
     'pushUpDuel': 'physical', 'flexibilityDuel': 'physical', 'floorRaceDuel': 'physical',

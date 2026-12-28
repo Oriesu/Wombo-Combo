@@ -805,19 +805,16 @@ class AchievementService extends ChangeNotifier {
       return _decodePoolIndices(poolKey, raw, length);
     }
 
-    final teams = poolKey == AchievementPoolKeys.teams;
-    final current = teams ? await AchievementBackend.readPool(_prefs!, teamsRemainingKey) : null;
-    final v4 = teams && current == null ? await AchievementBackend.readPool(_prefs!, teamsV4RemainingKey) : null;
-    final remainingRaw = current ?? v4 ?? await AchievementBackend.readPool(_prefs!, '$remainingPrefix$poolKey');
-    if (remainingRaw == null || (!usesWebGameLayout && remainingRaw.isEmpty)) return <int>{};
-
-    final remaining = v4 != null
-        ? upgradedTeamsV4Pending(decodeAchievementIndexSet(v4, teamsPreviousLength + teamsNewGameCount - 1))
-            .map((id) => promptIndexFromStorage(poolKey, id)!).toSet()
-        : teams && current == null
-        ? (await upgradedTeamsPending(decodeAchievementIndexSet(remainingRaw, teamsPreviousLength), (key) => AchievementBackend.readPool(_prefs!, key)))
-            .map((id) => promptIndexFromStorage(poolKey, id)!).toSet()
-        : _decodePoolIndices(poolKey, remainingRaw, length);
+    final Set<int> remaining;
+    if (poolKey == AchievementPoolKeys.teams) {
+      final stored = await readTeamsPending((key) => AchievementBackend.readPool(_prefs!, key));
+      if (stored == null) return <int>{};
+      remaining = stored.map((id) => promptIndexFromStorage(poolKey, id)).whereType<int>().toSet();
+    } else {
+      final remainingRaw = await AchievementBackend.readPool(_prefs!, '$remainingPrefix$poolKey');
+      if (remainingRaw == null || (!usesWebGameLayout && remainingRaw.isEmpty)) return <int>{};
+      remaining = _decodePoolIndices(poolKey, remainingRaw, length);
+    }
     final discovered = <int>{
       for (var index = 0; index < length; index++)
         if (!remaining.contains(index)) index

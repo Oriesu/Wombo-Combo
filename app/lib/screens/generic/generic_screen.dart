@@ -16,6 +16,7 @@ import '../../top_bar/audio/app_audio_controller.dart';
 import '../../top_bar/appearance/app_drinking_rules_controller.dart';
 import '../../data/game_data.dart';
 import '../../data/prompt_pool_repository.dart';
+import '../../data/prompt_pool_indices.dart';
 import '../../achievements/achievement_catalog.dart';
 import '../../achievements/achievement_service.dart';
 import '../../l10n/l10n.dart';
@@ -58,6 +59,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
   static const String _darePool = 'dare';
 
   late PromptGameLogic logic;
+  List<String> _teamsPrompts = const [];
   bool _waitingToStartTimer = false;
   bool _statisticsGroupRecorded = false;
 
@@ -113,6 +115,15 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     }
   }
 
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (_isTeams) {
+      final text = VersusText.of(context);
+      _teamsPrompts = teamsPromptLayout.expand(GameData.equipos, GameData.equiposVersus, VersusChallenge.values.map((game) => game.title(text)));
+    }
+  }
+
   void _onDrinkingRulesChanged() {
     if (mounted) setState(() {});
   }
@@ -133,7 +144,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
       case SimplePromptGame.oneTwoThree:
         return GameData.challenges123;
       case SimplePromptGame.equipos:
-        return GameData.equipos;
+        return _teamsPrompts;
       case SimplePromptGame.verdadReto:
         return const [];
     }
@@ -187,7 +198,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
 
   VersusChallenge? get _activeTeamVersusChallenge => _isTeams && logic.showContent ? logic.currentVersusChallenge : null;
 
-  String _displayPrompt() => logic.renderCurrentContent(VersusText.of(context));
+  String _displayPrompt() => logic.currentContent;
 
   Future<void> _launchTeamVersus(VersusChallenge challenge) async {
     // Keep team-vs-team behavior even without registered member names.
@@ -608,7 +619,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     final contentWidth = metrics.contentWidth;
     final maxPromptHeight = metrics.maxPromptHeight;
     final teamChallenge = _activeTeamVersusChallenge;
-    final promptParts = logic.playerPromptParts(VersusText.of(context));
+    final promptParts = logic.playerPromptParts();
     final promptStyle = (Theme.of(context).textTheme.bodyMedium ?? const TextStyle()).copyWith(
       inherit: false,
       decoration: TextDecoration.none,
@@ -643,7 +654,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                 Text.rich(
                   PlayerName.promptSpan(context, promptParts, logic.players, metrics.promptFontSize, style: promptStyle),
                   style: promptStyle, textAlign: TextAlign.center, softWrap: true),
-              if (teamChallenge != null && teamChallenge.onPhone) ...[
+              if (teamChallenge != null) ...[
                 SizedBox(height: maxPromptHeight * 0.055),
                 ElevatedButton(
                   onPressed: () {

@@ -6,6 +6,7 @@ import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../versus_game_frame.dart';
 import '../versus_text.dart';
+import 'versus_pong_physics.dart';
 
 /// Portrait Pong: each player controls a wide paddle from one end of the phone.
 /// Keeping the paddle ownership per pointer permits simultaneous two-finger play.
@@ -58,6 +59,7 @@ class _VersusPongScreenState extends State<VersusPongScreen> {
 
   void _start() {
     if (_started) return;
+    _serve(1);
     setState(() => _started = true);
     _timer = Timer.periodic(const Duration(milliseconds: 16), (_) => _tick());
   }
@@ -66,8 +68,15 @@ class _VersusPongScreenState extends State<VersusPongScreen> {
     _ticks = 0; // Each scored point restarts the speed progression.
     _ballX = 0.5;
     _ballY = 0.5;
-    _vx = (_random.nextDouble() - 0.5) * 0.009;
-    _vy = 0.010 * verticalDirection;
+    final velocity = pongServe(_random, verticalDirection);
+    _vx = velocity.vx;
+    _vy = velocity.vy;
+  }
+
+  void _rebound(double paddle) {
+    final velocity = pongRebound((vx: _vx, vy: _vy), _ballX - paddle);
+    _vx = velocity.vx;
+    _vy = velocity.vy;
   }
 
   void _tick() {
@@ -89,18 +98,14 @@ class _VersusPongScreenState extends State<VersusPongScreen> {
     }
 
     if (_ballY <= 0.06 && _vy < 0 &&
-        (_ballX - _top).abs() <= 0.18 * 0.66) {
+        (_ballX - _top).abs() <= pongPaddleHalfWidth) {
       _ballY = 0.06;
-      _vy = math.min(_vy.abs() * 1.018, 0.014);
-      _vx = (_vx + (_ballX - _top) * 0.013)
-          .clamp(-0.009, 0.009).toDouble();
+      _rebound(_top);
     }
     if (_ballY >= 0.94 && _vy > 0 &&
-        (_ballX - _bottom).abs() <= 0.18 * 0.66) {
+        (_ballX - _bottom).abs() <= pongPaddleHalfWidth) {
       _ballY = 0.94;
-      _vy = -math.min(_vy.abs() * 1.018, 0.014);
-      _vx = (_vx + (_ballX - _bottom) * 0.013)
-          .clamp(-0.009, 0.009).toDouble();
+      _rebound(_bottom);
     }
 
     if (_ballY < 0) {

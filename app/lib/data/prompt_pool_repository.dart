@@ -82,28 +82,29 @@ class PromptPoolRepository {
       return normalized;
     }
 
-    var raw = await PlatformWidgetStore.getString(storageKey(poolKey));
-    final legacyTeams = raw == null && poolKey == PromptPoolKeys.equipos;
-    if (legacyTeams) raw = await PlatformWidgetStore.getString(teamsV4RemainingKey);
-    final v4Teams = legacyTeams && raw != null;
-    if (legacyTeams && !v4Teams) raw = await PlatformWidgetStore.getString('$storagePrefix$poolKey');
     List<int>? remaining;
-    if (raw != null) {
-      final Object? decoded;
-      try {
-        decoded = jsonDecode(raw);
-      } on FormatException {
-        return _startNewPool(poolKey, length);
+    if (poolKey == PromptPoolKeys.equipos) {
+      final stored = await readTeamsPending(PlatformWidgetStore.getString);
+      if (stored != null) {
+        remaining = stored.map((id) => promptIndexFromStorage(poolKey, id)).whereType<int>()
+          .where((index) => index >= 0 && index < length).toList();
       }
-      if (decoded is List) {
-        final stored = v4Teams ? upgradedTeamsV4Pending(decoded.whereType<int>()) : legacyTeams
-            ? await upgradedTeamsPending(decoded.whereType<int>(), PlatformWidgetStore.getString)
-            : decoded.whereType<int>().toSet();
-        remaining = stored.map((id) => promptIndexFromStorage(poolKey, id)).whereType<int>().where((i) => i >= 0 && i < length).toList();
+    } else {
+      final raw = await PlatformWidgetStore.getString(storageKey(poolKey));
+      if (raw != null) {
+        try {
+          final decoded = jsonDecode(raw);
+          if (decoded is List) {
+            remaining = decoded.whereType<int>().toSet().map((id) => promptIndexFromStorage(poolKey, id)).whereType<int>()
+              .where((index) => index >= 0 && index < length).toList();
+          }
+        } on FormatException {
+          return _startNewPool(poolKey, length);
+        }
       }
     }
     if (remaining == null) return _startNewPool(poolKey, length);
-    if (legacyTeams) await _persist(poolKey, remaining);
+    if (poolKey == PromptPoolKeys.equipos) await _persist(poolKey, remaining);
     _remainingCache[poolKey] = remaining;
     return remaining;
   }
@@ -121,6 +122,6 @@ class PromptPoolRepository {
 
   Future<void> _persist(String poolKey, List<int> remaining) async {
     final stored = remaining.map((index) => promptIndexForStorage(poolKey, index)).toList();
-    await PlatformWidgetStore.setString(storageKey(poolKey), jsonEncode(stored));
+    await PlatformWidgetStore.setString(storageKey(poolKey), poolKey == PromptPoolKeys.equipos ? encodeTeamsPending(stored) : jsonEncode(stored));
   }
 }

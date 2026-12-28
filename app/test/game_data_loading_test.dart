@@ -11,6 +11,8 @@ import 'package:wombo_combo_test_target/achievements/achievement_progress.dart';
 import 'package:wombo_combo_test_target/screens/impostor/impostor_words.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_indices.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_keys.dart';
+import 'package:wombo_combo_test_target/screens/versus/versus_challenge.dart';
+import 'package:wombo_combo_test_target/screens/versus/versus_text.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
 import 'package:wombo_combo_test_target/screens/wombo_combo/wombo_combo_logic.dart';
 
@@ -56,7 +58,19 @@ void main() {
     await GameData.loadForLocale(locale);
     expect(GameData.beber.length, usesIosTarget ? 0 : 88);
     expect(GameData.rules.length, usesIosTarget ? 0 : 33);
-    expect(GameData.equipos.where((entry) => entry.contains('****')).length, 34);
+    expect(GameData.equipos.where((entry) => entry.contains('****')), isEmpty);
+    expect(GameData.equipos.length, usesIosTarget ? 81 : 96);
+    expect(GameData.equiposVersus, contains('****'));
+    final text = VersusText(AppLocalizations(locale));
+    final generated = teamsPromptLayout.expand(GameData.equipos, GameData.equiposVersus,
+      VersusChallenge.values.map((game) => game.title(text)));
+    expect(generated.length, GameData.equiposLength);
+    expect(achievementPoolLengths()[PromptPoolKeys.equipos], generated.length);
+    expect(generated.last, GameData.equipos.last);
+    expect(generated.where((entry) => entry.contains('****')), isEmpty);
+    for (final challenge in VersusChallenge.values) {
+      expect(generated[teamsPromptLayout.versusStart + challenge.index], GameData.equiposVersus.replaceFirst('****', challenge.title(text)));
+    }
 
     final logic = WomboComboLogic(players: ['A', 'B'], l10n: AppLocalizations(locale));
     addTearDown(logic.dispose);
