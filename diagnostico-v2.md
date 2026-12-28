@@ -1,29 +1,48 @@
-# Diagnóstico V2 — contraste con herramientas externas
+# Diagnóstico V2 — semántica e interferencias
 
-Informe vivo junto a [diagnostico-v2.json](diagnostico-v2.json), [criterios.md](criterios.md) y [revisar.md](revisar.md). No se evalúa naturalidad ni tono juvenil en esta revisión.
+Prueba nueva sobre [audit-tr, 939ff76](https://github.com/Oriesu/Wombo-Combo/commit/939ff76396a5ce45edaa60b503398c636fcf3a58). **No se corrige ningún catálogo.** Fon, Kpelle y Tamasheq quedan aparcados (102, 784 y 213 direcciones pendientes, respectivamente). No se evalúan naturalidad, tono juvenil ni divergencias de referencias culturales justificadas. Índices base cero.
 
-| Bloque | Pendientes examinadas | Correcciones integradas | Pendientes restantes |
-|---|---:|---:|---:|
-| Kpelle | 797 | 13 | 784 |
-| Tamasheq | 219 | 6 | 213 |
-| Fon | 116 | 14 | 102 |
-| **Total** | **1.132** | **33** | **1.099** |
+Se cribaron **246 bloques, 492 JSON y 1.313.394 entradas** (1.018.194 narrativas y 295.200 etiquetas de Impostor). La matriz con los textos y direcciones exactas está en [diagnostico-v2.json](diagnostico-v2.json), dentro de `prueba_actual`.
 
-## Herramientas utilizadas y contrastadas
+## Desviaciones de mecánica y semánticas confirmadas
 
-- **[mBART francés–Fon](https://huggingface.co/NazifToure/mbart-fr-fon-opus)** (MIT, revisión 31bb2d128e68713d68a2dcad3c74b3155a175be6): peso local de 2,44 GB, utilizado con los dos prefijos tokenizer posibles (fr_XX y en_XX) en las 59 frases distintas pendientes, 118 generaciones. Los controles fallaron: frases con grafía corrupta, acciones y lugares cambiados, unidades de bebida fuera de sentido. No se integra salida del modelo.
-- **[Aletheia Gemma 3 0.8B Q8](https://huggingface.co/Aletheia-ng/gemma-3-0.8b-translate-Q8)** ejecutado localmente con llama.cpp (Translation models by Aletheia AI; condiciones del modelo Gemma). Se generaron las 143 frases distintas de Tamasheq y las 59 de Fon, más cinco controles por idioma. Tamasheq repite palabras o transforma rondas en años, confunde actos y cantidad; en Fon varias frases básicas sí son interpretables, pero otras intervenciones omiten partes o cambian conceptos. No se usa directamente como traducción definitiva.
-- **Kpelle:** Transformer bilingüe pequeño, dos capas encoder/decoder, entrenado y probado localmente sobre los datos Apache 2.0 de [IARG revisión 514f888](https://huggingface.co/datasets/IARG-UF/English-Kpelle-Corpus/tree/514f8882134e7a7145f8c5da129ae50dddd17d1e), provenientes de la revisión fijada utilizada en la cuarta ronda. 2.953 fuentes únicas, 2.713 de entrenamiento y 240 reservadas; chrF contra referencia de prueba 6,13/100. Se generaron 495 frases distintas, pero el modelo produce secuencias vacías o repetidas y no demuestra fidelidad suficiente. Es un corpus liberiano xpe según el [artículo original](https://aclanthology.org/2025.africanlp-1.8.pdf), no evidencia independiente de Guinea gkp. Los cierres se sustentan en léxico contextual de [Konoshenko](https://llacan.cnrs.fr/PDF/Mandenkan62/62konoshenko.pdf), con corpus como complemento.
-- **[Google Translate pivote francés–Fon](https://translate.google.com/?sl=fr&tl=fon&op=translate)**: 59 frases distintas, revisadas en francés antes de generar alternativas y retrotraducidas. Siete reformulaciones finales se retrotradujeron de nuevo y se contrastaron con locuciones y términos documentados: relación amorosa a distancia, discoteca, atraco imaginario, campaña antivacunas, oficina gubernamental, hospital psiquiátrico y elección política. Fuentes: [FFR](https://opus.nlpl.eu/datasets/FFR/v2?pair=fon%26fr), [FonAssist (corpus revisado por humanos)](https://huggingface.co/datasets/Joahnne/fonassist-corpus) y diccionario Fongbe–Francés. Las otras hipótesis no se integran sin corroboración.
+| Bloque(s) | Posición | Desviación | Direcciones |
+|---|---|---|---:|
+| tpi_PG, kri_SL, lg_UG, ss_SZ_ZA | iOS retos[223] | Solo se pide quitarse una prenda si hace frío. Falta quitarse dos cuando hace calor. | 4 |
+| tpi_PG, kri_SL, lg_UG, ss_SZ_ZA | iOS retos[240] | Solo queda lanzar la moneda; falta besar al jugador de enfrente si sale cara. | 4 |
+| es_BO_EC_PE, es_BZ_CR_GT_HN_NI_SV | non_ios retos[73] | Se añade beber tres tragos como alternativa a dar un pico al jugador de más edad, sin respaldo de ES ni EN. | 2 |
+| tk_Arab_AF, tk_Latn_TM | non_ios retos[141] | Se añade beber tres tragos como alternativa al mensaje en el grupo familiar, inexistente en ambos orígenes. | 2 |
+| kok, tig | iOS retos[27] | Ingrediente de algo que deberás comer o beber se restringe a la siguiente bebida (copia exacta del reto non_ios[34]). | 2 |
+| as | iOS verdades[116], non_ios[118] | Se pierde que estás en la cama y oyes a alguien robando dentro de casa; queda oír entrar a un ladrón. | 2 |
+| **Total** | | **14 mecánicas + 2 semánticas** | **16** |
 
-En Tamasheq se contrastaron tijeras/piedra/papel, mensajes y rondas, segundos como préstamo atestiguado y advertencia según [Prasse A–L](https://arf.bnz.temporary.site/website_fd00ba6e/wp-content/uploads/2026/02/dictionary_A-L.pdf), [M–Z](https://arf.bnz.temporary.site/website_fd00ba6e/wp-content/uploads/2026/02/dictionary_M-Z.pdf) y [Sudlow](https://arf.bnz.temporary.site/website_fd00ba6e/wp-content/uploads/2026/02/the-tamasheq-of-north-east-burkina-faso-notes-on-grammar-and-syntax-including-a-key-vocabulary-2-rev-ed-9783896459190-3896459198_compress.pdf). Para validación específica maliense, [Heath](https://sites.lsa.umich.edu/jheath/fieldwork-and-documentation/berber/) documentó Tamashek en Tombuctú, Gao y Menaka; no se toma ttq como validación automática de taq.
+Las ocho omisiones de iOS se demuestran también contrastando la otra plataforma: ambas condiciones están formuladas en non_ios[252]/[270]; el texto iOS termina literalmente antes de la segunda cláusula. Las cuatro penalizaciones adicionales se confirmaron con patrones de penalizaciones, las dos referencias y la carta correspondiente de iOS.
 
-La revisión cuarta ya había evaluado MADLAD-400, Google EN–Fon y alineación léxica de NLTK IBM1 para Kpelle. Su resultado permanece en el [informe anterior](https://github.com/Oriesu/Wombo-Combo/commit/b0e62907282080735e4a215b93ae06287eb59433). Los modelos especializados trad-fon y Aura-MT requieren autorización de acceso; no se han usado. El criterio de cierre sigue siendo evidencia contextual y lingüística independiente, no una puntuación o retrotraducción aislada.
+### Sospechas semánticas concretas
 
-## Criterio y verificación
+- **hy non_ios retos[282]**: la definición del burpee omite la flexión que sí indican otras tres cartas armenias. Hay variantes con y sin flexión; revisar coherencia de la mecánica antes de dictaminar.
+- **tig non_ios preferencias[149]**: parece quedar la frecuencia diaria, sin el alcance explícito de toda la vida; necesita contraste con tigre, no se considera confirmado.
+- **ts iOS retos[232]/non_ios[262]**: taparse los ojos se expresa de igual manera que mantenerlos cerrados, con posible pérdida de la obligación de cubrirlos físicamente.
+- **dje, man_Nkoo_GM_GN y man_Latn_GN_GM**: diez colisiones por plataforma entre cartas de besar y liarse. Son matices semánticos potenciales; el mismo verbo puede abarcar ambos sentidos. No son diez traducciones confirmadas erróneas.
+- Se mantienen aparte las seis colisiones casi redundantes de origen en Nuosu y kazajo (disfraz/sexo), documentadas anteriormente.
 
-Se conserva la adaptación cultural válida si respeta intención y mecánica. No se clasifican préstamos asentados como errores, ni se alteran cantidades no monetarias, actores, negaciones, condiciones o marcadores. Las 1.099 direcciones pendientes conservan sus motivos específicos; no hay nuevos archivos de diagnóstico.
+### Método y límites
 
-Verificados 498 JSON, 249 bloques y 1.329.411 cadenas, forma, cifras, marcadores, saltos y paridad de cartas idénticas. Impostor y las claves de huevo permanecen intactos; siguen pendientes las cuatro sustituciones exactas del mapa al llevar los catálogos a main. Las 175 incidencias específicas originales continúan cerradas. No se ha modificado main.
+Comparación estructural y semántica con las dos referencias, indicadores de cantidad y orden de cifras, coincidencia de plataforma, detección de frases truncadas, comparación de cartas repetidas conservando marcas combinantes, y muestra estratificada nueva con [multilingual-e5-small ONNX int8](https://huggingface.co/Xenova/multilingual-e5-small): 112 enunciados distintos por bloque (27.697 textos y 41.082 direcciones al considerar ambas plataformas, deduplicando cuando coinciden). Se usaron 2.253 referencias sin referencias culturales explícitas para contrastar cada similitud; se priorizaron 388 candidatos mediante desviación relativa al bloque y a la carta. Los candidatos vectoriales no son errores por sí solos. Las cifras se normalizaron y se separaron equivalencias válidas (palabras, magnitudes, sintaxis); no se imputa un cambio por solo aparecer un número diferente. Se comprobaron los 147.600 pares de Impostor sin duplicados estructurales, entradas vacías ni marcadores discordantes.
 
-Catálogos actuales: [b6c1e94](https://github.com/Oriesu/Wombo-Combo/commit/b6c1e94e37fea1b1667cf220e3a1c678719b3cb7). Revisión anterior: [b0e6290](https://github.com/Oriesu/Wombo-Combo/commit/b0e62907282080735e4a215b93ae06287eb59433).
+## Code-switching / traducciones parciales
+
+| Clasificación | Direcciones |
+|---|---:|
+| Confirmadas (95 narrativas y 112 etiquetas de Impostor) | **207** |
+| Sospechas prioritarias (sintagmas, cláusulas y transliteraciones por contrastar) | **1.717** |
+| Indicios léxicos secundarios (sobre todo coincidencias de etiquetas aisladas con la fuente) | **8.032** |
+
+Las 207 confirmadas corresponden a **197 en zgh** y **10 en bm_Latn_ML**. Los indicios restantes **no son errores probados**: hay que distinguir préstamos asentados de términos no traducidos. No se marca naturalidad, ni marcas, títulos y préstamos internacionales claros.
+
+- `zgh` (amazigh estándar, Tifinagh): **432 de 600 etiquetas** por plataforma están íntegramente en alfabeto latino; no todas son erróneas. Hay sintagmas enteros en francés como *mot de passe*, *appareil photo* y *batterie électrique*, además de términos como *manteau* con equivalente estandarizado [documentado](https://awalamazigh.com/word/akbbud). 498 narrativas iOS y 545 non_ios contienen caracteres latinos, incluidos préstamos y nombres válidos.
+- `bm_Latn_ML` (bambara latino): *mot de passe*, *machine à laver*, *pomme de terre* y *œufs brouillés* permanecen en francés y cuentan con contraste en la variante N'Ko o en [Bamadaba](https://www.mali-pense.net/bm/lexicon/d.htm).
+- Las mayores concentraciones de sospechas prioritarias tras zgh son swb, lua, lu, sg, ln, bm_Latn_ML y man_Latn_GN_GM. Las coincidencias masivas de etiquetas con el francés o el inglés en bloques de contacto lingüístico no bastan para declarar todas ellas erróneas.
+- En la inspección de caracteres no latinos se descartaron marcas combinantes, signos japoneses y el título de una canción china en Nuosu. No se confirmó contaminación nueva por otra escritura no latina. Las cuatro direcciones descartadas ilustrativas se conservan en el JSON, no en pendientes.
+
+El examen es un cribado integral de los archivos y un contraste semántico muestral con investigación de anomalías, no certificación nativa de cada entrada. No se añaden archivos de informe; se actualizan estos dos. Los catálogos y main permanecen intactos. [Informe anterior y matriz aparcada](https://github.com/Oriesu/Wombo-Combo/blob/939ff76396a5ce45edaa60b503398c636fcf3a58/diagnostico-v2.md).
