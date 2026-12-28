@@ -12,7 +12,7 @@ The generic `vmw` and `thl` ARBs bind to `makhuwa` and shared `tharu` catalogs, 
 
 The statistics dashboard uses 16 named `gameStats_*` labels in the canonical ARBs rather than a separate indexed Dart translation table. The dashboard and the For Fun roulette label have translations across the supported UI locale catalogs, with regional inheritance where appropriate. The Shots label is localized in the non-iOS supplements only. The generated Dart maps follow the same locale fallback rules. Shared Flutter tests compare effective statistics and roulette labels against the canonical catalogs for every supported UI locale on all four targets; this verifies lookup consistency, not linguistic quality.
 
-The minigame gallery heading and its top-bar tooltip share the same ARB label. Regional variants inherit the heading from their parent language when the wording matches.
+The minigame gallery heading and its top-bar tooltip share the same ARB label. Regional variants inherit the heading from their parent language when the wording matches. The Barrier Race and Cumulative Stopwatch instructions and controls, and the Rules button for external Versus challenges, have nonempty entries in all 171 generic ARBs and in all 17 script-specific block overrides. Regional blocks inherit these strings when their script and terminology are shared. Full key coverage and script checks do not certify every low-resource translation as native-quality; the low-resource and transliterated variants still warrant speaker review.
 
 Game prompts and Impostor vocabulary use separate JSON catalogs; see [Game localization](game-localization.md).
 

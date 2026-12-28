@@ -552,6 +552,7 @@
   "versusTextWantedFind": "Trouvez",
   "versusTextWantedInfo": "Trouvez les 3 exemplaires de la cible parmi 35 images mobiles dans votre zone. Le premier à trouver les 3 gagne. Après 20 secondes, le meilleur score l'emporte ; égalité si les scores sont identiques.",
   "versusTextWins": "gagne !",
+  "versusTextRules": "Règles",
   "volumeTooltip": "Volume",
   "wait": "Attends...",
   "webLoadGamesFailed": "Impossible de charger les jeux. Vérifiez votre connexion.",

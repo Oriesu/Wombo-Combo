@@ -664,7 +664,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                   style: GameActionButton.actionStyle(context, minimumSize: const Size(120, 48),
                     side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none),
                   child: Text(
-                    VersusText.of(context).value('start'),
+                    VersusText.of(context).value(teamChallenge.onPhone ? 'start' : 'rules'),
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       fontSize: metrics.instructionFontSize,

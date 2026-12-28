@@ -134,17 +134,9 @@ class LocaleRouteReviewTests(unittest.TestCase):
                 with self.subTest(language=language, folder=folder.name):
                     localized = json.loads((folder / f'app_{language}.arb').read_text())
                     self.assertEqual(localized['@@locale'].replace('-', '_'), language)
-                    # Recently introduced minigames deliberately use the English
-                    # fallback until their labels are translated for each locale.
-                    fallback_keys = {
-                        "versusTextBarrierRace", "versusTextBarrierRaceInfo", "versusTextBarrierMove",
-                        "versusTextBarrierHorizontal", "versusTextBarrierVertical", "versusTextBarrierRemaining",
-                        "versusTextCumulativeTimer", "versusTextCumulativeTimerInfo", "versusTextCumulativeTimerRunning"
-                    }
-                    self.assertEqual(set(localized) - set(english), set())
-                    self.assertLessEqual(set(english) - set(localized), fallback_keys)
+                    self.assertEqual(set(localized), set(english))
                     for key, source in english.items():
-                        if key == '@@locale' or key not in localized:
+                        if key == '@@locale':
                             continue
                         if key.startswith('@'):
                             self.assertEqual(localized[key], source)

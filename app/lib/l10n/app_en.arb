@@ -568,6 +568,7 @@
   "versusTextWantedFind": "Find",
   "versusTextWantedInfo": "Find the 3 matching icons among 35 moving images in your own field. First to find all 3 wins. After 20 seconds, the higher score wins; equal scores are a draw.",
   "versusTextWins": "wins!",
+  "versusTextRules": "Rules",
   "volumeTooltip": "Volume",
   "wait": "Wait...",
   "webLoadGamesFailed": "Could not load games. Check your connection.",

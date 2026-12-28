@@ -552,6 +552,7 @@
   "versusTextWantedFind": "찾기",
   "versusTextWantedInfo": "자신의 구역에서 움직이는 이미지 35개 중 지정된 아이콘 3개를 찾으세요. 먼저 모두 찾는 사람이 승리합니다. 20초가 지나면 점수가 높은 사람이 승리하며, 같으면 무승부입니다.",
   "versusTextWins": "승리!",
+  "versusTextRules": "규칙",
   "volumeTooltip": "볼륨",
   "wait": "잠시만요...",
   "webLoadGamesFailed": "게임을 로드할 수 없습니다. 연결을 확인하세요.",

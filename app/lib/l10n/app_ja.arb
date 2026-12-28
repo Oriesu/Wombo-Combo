@@ -552,6 +552,7 @@
   "versusTextWantedFind": "探すもの",
   "versusTextWantedInfo": "自分のエリアで動く35枚の画像から、指定された3種類のアイコンを探そう。先にすべて見つけた人の勝ち。20秒経過時点では得点の高い人が勝ち、同点なら引き分け。",
   "versusTextWins": "の勝ち！",
+  "versusTextRules": "ルール",
   "volumeTooltip": "ボリューム",
   "wait": "待って…",
   "webLoadGamesFailed": "ゲームをロードできませんでした。接続を確認してください。",

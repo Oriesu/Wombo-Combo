@@ -24,6 +24,24 @@ void main() {
     await service.recordImpostorWins({'Luis': 'civilian'});
     snapshot = await service.readLocalProgress();
     expect(snapshot.steps[AchievementKeys.impostorRoleMaster], 3);
+
+    const explorer = AchievementEntry(AchievementKeys.minigameExplorer);
+    expect(galleryAchievementGames, contains('cumulativeTimer'));
+    expect(explorer.target, 19);
+    for (final game in galleryAchievementGames.where((game) => game != 'cumulativeTimer')) {
+      await service.recordGalleryMinigame(game);
+    }
+    snapshot = await service.readLocalProgress();
+    expect(snapshot.steps[AchievementKeys.minigameExplorer], 18);
+    expect(explorer.isComplete(snapshot), isFalse);
+
+    await service.recordGalleryMinigame('cumulativeTimer');
+    await service.recordGalleryMinigame('cumulativeTimer');
+    snapshot = await service.readLocalProgress();
+    expect(snapshot.steps[AchievementKeys.minigameExplorer], 19);
+    expect(explorer.isComplete(snapshot), isTrue);
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getStringList(galleryGamesKey)!.where((game) => game == 'cumulativeTimer'), hasLength(1));
   });
 
   test('earned catalog completions survive later larger catalogs without claiming rewards', () async {

@@ -445,5 +445,15 @@
   "gameStats_versusMatches": "गेम्स वर्सस मोड पारां",
   "gameStats_trackingNotice": "हिन अपडेट खां पोइ नवां काउंटर रिकार्ड कया व्या आहिनि",
   "gameStats_spins": "स्पिन",
-  "rouletteModeForFun": "मज़े लाइ"
+  "rouletteModeForFun": "मज़े लाइ",
+  "versusTextBarrierRace": "रुकावटुनि जी डौड़",
+  "versusTextBarrierRaceInfo": "9×9 तख़्ते जे साम्हूं वारे किनारे जे कंहिं बि खाने ताईं पहिरियां पंहुचो। पंहिंजी वारीअ में हिकु ख़ानो आडो या उभो हलो, या ॿनि खाननि जी डीघाईअ वारीअ पंहिंजीअ डह रुकावटुनि मां हिक रुकावट खाननि जे विच रखो। रुकावटूं हिक ॿीअ मथां न अचनि, हिक ॿीअ खे न काटिनि या कंहिं रांदीगर जा सभ रस्ता बंद न करिनि। पासे वारे विरोधीअ मथां टपो; जेकर सिधी छलांग बंद हुजे त ख़ाली पासे टपो।",
+  "versusTextBarrierMove": "हलो",
+  "versusTextBarrierHorizontal": "आडी रुकावट",
+  "versusTextBarrierVertical": "उभी रुकावट",
+  "versusTextBarrierRemaining": "बाक़ी रुकावटूं",
+  "versusTextCumulativeTimer": "गॼु थींदड़ वक़्त जी स्टॉपवॉच",
+  "versusTextCumulativeTimerInfo": "वारी वारी हिक ई लिकल स्टॉपवॉच इस्तेमाल कयो। कुल वक़्त पंज सेकंडनि खां वधण खां पहिरियां रोको, फोन ॾियो ऐं अॻली वारीअ में साॻी स्टॉपवॉच जारी रखो। जेको पहिरियां पंज सेकंडनि खां वधे सो हाराईंदो।",
+  "versusTextCumulativeTimerRunning": "कुल वक़्त लिकल आहे। पंज सेकंडनि खां वधण खां पहिरियां रोको।",
+  "versusTextRules": "क़ाइदा"
 }

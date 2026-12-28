@@ -526,5 +526,15 @@
   "@rouletteGreen": {
     "description": "Color verde de la ruleta"
   },
-  "versusTextBriscaShowHand": "檢視我的手牌"
+  "versusTextBriscaShowHand": "檢視我的手牌",
+  "versusTextBarrierRace": "障礙競速",
+  "versusTextBarrierRaceInfo": "率先到達 9×9 棋盤對邊的任意一格。每個回合可橫向或縱向移動一格，或放置十道長度為兩格的障礙之一。障礙不能重疊、交叉，也不能封死任何玩家的全部路線。對手相鄰時可以跳過；若直跳被阻擋，可跳到空閒側格。",
+  "versusTextBarrierMove": "移動",
+  "versusTextBarrierHorizontal": "橫向障礙",
+  "versusTextBarrierVertical": "縱向障礙",
+  "versusTextBarrierRemaining": "剩餘障礙",
+  "versusTextCumulativeTimer": "累積秒錶",
+  "versusTextCumulativeTimerInfo": "輪流使用同一個隱藏的秒錶。在累計時間超過5秒之前停表，把手機交給對方，下一個回合繼續計時。先超過5秒的玩家輸。",
+  "versusTextCumulativeTimerRunning": "累計時間已隱藏。請在超過5秒之前停表。",
+  "versusTextRules": "規則"
 }

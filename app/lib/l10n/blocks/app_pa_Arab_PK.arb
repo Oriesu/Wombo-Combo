@@ -539,5 +539,15 @@
   },
   "@rouletteGreen": {
     "description": "Color verde de la ruleta"
-  }
+  },
+  "versusTextBarrierRace": "رکاوٹاں دی دوڑ",
+  "versusTextBarrierRaceInfo": "9×9 بورڈ دے الٹ کنارے دے کسے وی خانے تائیں پہلاں پہنچو۔ اپنی واری وچ ہک خانہ افقی یا عمودی چلو یا اپنی دس دو خانے لمیاں رکاوٹاں وچوں ہک خانیاں دے وچکار لاؤ۔ رکاوٹاں ہک دوجی دے اتے نہیں آ سکدیاں، ہک دوجی نوں کاٹ نہیں سکدیاں تے کسے کھڈاری دے سارے راستے بند نہیں کر سکدیاں۔ نال والے مخالف اتوں چھال مارو؛ جے سدھی چھال رک گئی اے تاں خالی پاسے چھال مارو۔",
+  "versusTextBarrierMove": "چلو",
+  "versusTextBarrierHorizontal": "افقی رکاوٹ",
+  "versusTextBarrierVertical": "عمودی رکاوٹ",
+  "versusTextBarrierRemaining": "باقی رکاوٹاں",
+  "versusTextCumulativeTimer": "جمع ہون والے سمے دی سٹاپ واچ",
+  "versusTextCumulativeTimerInfo": "واری واری اکو لکی ہوئی سٹاپ واچ ورتو۔ کل سما پنج سیکنڈ توں ودھن توں پہلاں روکو، فون اگے دیو تے اگلی واری اوسے سٹاپ واچ نوں جاری رکھو۔ جیہڑا پہلاں پنج سیکنڈ پار کرے گا اوہ ہارے گا۔",
+  "versusTextCumulativeTimerRunning": "کل سما لکیا ہویا اے۔ پنج سیکنڈ پار کرن توں پہلاں روکو۔",
+  "versusTextRules": "اصول"
 }

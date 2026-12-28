@@ -552,6 +552,7 @@
   "versusTextWantedFind": "寻找",
   "versusTextWantedInfo": "在自己的区域中，从 35 张移动的图片里找出 3 个指定图标。先全部找出者获胜。20 秒后，得分较高者获胜；相同则为平局。",
   "versusTextWins": "获胜！",
+  "versusTextRules": "规则",
   "volumeTooltip": "体积",
   "wait": "请稍候……",
   "webLoadGamesFailed": "无法加载游戏。检查您的连接。",

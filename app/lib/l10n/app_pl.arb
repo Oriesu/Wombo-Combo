@@ -552,6 +552,7 @@
   "versusTextWantedFind": "Znajdź",
   "versusTextWantedInfo": "Znajdź 3 pasujące ikony wśród 35 ruchomych obrazów w swoim własnym polu. Pierwszy, który znajdzie wszystkie 3 zwycięstwa. Po 20 sekundach wygrywa wyższy wynik; równe wyniki to remis.",
   "versusTextWins": "wygrywa!",
+  "versusTextRules": "Zasady",
   "volumeTooltip": "Objętość",
   "wait": "Czekaj...",
   "webLoadGamesFailed": "Nie udało się załadować gier. Sprawdź swoje połączenie.",

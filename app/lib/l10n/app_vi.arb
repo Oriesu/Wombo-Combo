@@ -552,6 +552,7 @@
   "versusTextWantedFind": "Tìm",
   "versusTextWantedInfo": "Tìm 3 biểu tượng phù hợp trong số 35 hình ảnh chuyển động trong lĩnh vực của riêng bạn. Đầu tiên tìm được cả 3 chiến thắng. Sau 20 giây, số điểm cao hơn sẽ thắng; điểm bằng nhau là một trận hòa.",
   "versusTextWins": "thắng!",
+  "versusTextRules": "Luật chơi",
   "volumeTooltip": "khối lượng",
   "wait": "Chờ...",
   "webLoadGamesFailed": "Không thể tải trò chơi. Kiểm tra kết nối của bạn.",

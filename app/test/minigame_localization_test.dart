@@ -23,8 +23,22 @@ void main() {
       'brisca', 'briscaInfo', 'briscaTrump', 'briscaShowHand', 'briscaNextTrick', 'secretSum', 'secretSumInfo',
       'secretNumber', 'totalGuess', 'confirmChoice', 'barrierRace', 'barrierRaceInfo',
       'barrierMove', 'barrierHorizontal', 'barrierVertical', 'barrierRemaining',
-      'cumulativeTimer', 'cumulativeTimerInfo', 'cumulativeTimerRunning'
+      'cumulativeTimer', 'cumulativeTimerInfo', 'cumulativeTimerRunning', 'rules'
     ];
+    const requiredLocalized = [
+      'barrierRace', 'barrierRaceInfo', 'barrierMove', 'barrierHorizontal', 'barrierVertical',
+      'barrierRemaining', 'cumulativeTimer', 'cumulativeTimerInfo', 'cumulativeTimerRunning', 'rules'
+    ];
+    for (final entry in catalogs.entries) {
+      for (final key in requiredLocalized) {
+        expect(entry.value['versusText${key[0].toUpperCase()}${key.substring(1)}'], isA<String>(), reason: '${entry.key}/$key');
+      }
+    }
+    for (final entry in blocks.entries.where((entry) => entry.value.containsKey('versusTextPerfectTimer'))) {
+      for (final key in requiredLocalized) {
+        expect(entry.value['versusText${key[0].toUpperCase()}${key.substring(1)}'], isA<String>(), reason: '${entry.key}/$key');
+      }
+    }
     for (final locale in AppLocalizations.supportedLocales) {
       final text = AppLocalizations(locale);
       final tag = text.gameCatalog;

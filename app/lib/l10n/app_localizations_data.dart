@@ -632,6 +632,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Ku aracal 35 elle gexa misilla fanat tan 3 innah tan asmatitte gey. Naharsih sidoc inkih geyta num yayseh. 20 sekondih lakal inkihik mango po"
       "yinti yayseh; innah yan poyinti innah yan.",
     "versusTextWins": "yayseh!",
+    "versusTextBarrierRace": "Xannibot digir",
+    "versusTextBarrierRaceInfo":
+      "9×9 digir bordih kalah tan loowok gexxa booxa fan naharsi gex. Atu dawrat inki booxa gubal-amol hinnay xica gital gex, hinnay ku tabeena xann"
+      "ibot hinnay namma booxa dheer le inki booxax caddol hay. Xanniboti sittin amol haytam, sittin cakkisam hinnay inki digirta num kulli gita cak"
+      "kisam madudda. Xayih tan qasri numih amol ful; xabu gital fulaanam xannibiteh yanik, anuk tan gital ful.",
+    "versusTextBarrierMove": "Gex",
+    "versusTextBarrierHorizontal": "Xannibot xica gital",
+    "versusTextBarrierVertical": "Xannibot amol-gubal tan",
+    "versusTextBarrierRemaining": "Agat yan xanniboti",
+    "versusTextCumulativeTimer": "Waktih loowo gaaba",
+    "versusTextCumulativeTimerInfo":
+      "Dawrat inki qellise wakti loowo meqe gital xoqoysimta. Wakti gaaba konna sekondiik mannii katay, soolis, telefon acay, kalah dawrat isi wakti"
+      " loowo ayro. Konna sekondiik mannii naharsi gexe num ma yayseh.",
+    "versusTextCumulativeTimerRunning": "Wakti gaaba qellise. Konna sekondiik mannii gexe waqdi soolis.",
+    "versusTextRules": "Qaytooti",
     "volumeTooltip": "Xongol",
     "wait": "Qamad...",
     "webLoadGamesFailed": "Abalte culussam madudinna. Internetih catti wagit.",
@@ -1173,6 +1188,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Mita 3 ikon nyang saban lam 35 gambar geulinyu bak lapangan gata. Ureuëng phon teumè bandum 3 meunang. Lheueh 20 detik, poin paléng manyang m"
       "eunang; poin saban seri.",
     "versusTextWins": "meunang!",
+    "versusTextBarrierRace": "Lumba rintangan",
+    "versusTextBarrierRaceInfo":
+      "Troh phon bak petak nyang toh mantong di bineh seubrang papan 9×9. Bak giliran droeneuh, peugerak saboh petak u sampéng atawa u ateueh-miyub,"
+      " atawa peuduek saboh dari siploh peunahan nyang panyang dua petak di antara petak. Peunahan hana jeuët meutimpang, meulintang sabe keudroe at"
+      "awa tutop mandum jalan ureuëng meu'èn. Lômpat ateueh lawan nyang toe; meunyoe lômpat teupat teutahan, lômpat u sampéng nyang kosông.",
+    "versusTextBarrierMove": "Peugerak",
+    "versusTextBarrierHorizontal": "Peunahan meulintang",
+    "versusTextBarrierVertical": "Peunahan teudong",
+    "versusTextBarrierRemaining": "Peunahan nyang tinggai",
+    "versusTextCumulativeTimer": "Peugitô watee meutamah",
+    "versusTextCumulativeTimerInfo":
+      "Pakè satu peugitô watee teusoem meugantoe giliran. Peupiyôh sigohlom watee mandum leubeh nibak limong detik, bri telepon keu rakan, teurôh pe"
+      "ugitô watee nyang saban bak giliran ukeue. Nyang phon leubeh nibak limong detik talô.",
+    "versusTextCumulativeTimerRunning": "Watee mandum teusoem. Peupiyôh sigohlom leubeh nibak limong detik.",
+    "versusTextRules": "Aturan",
     "volumeTooltip": "Su",
     "wait": "Preh...",
     "webLoadGamesFailed": "Hana jeuet neupeuleumah meu'èn. Peureksa koneksi gata.",
@@ -1689,6 +1719,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Vind die 3 bypassende ikone tussen 35 bewegende beelde in jou eie veld. Eerste om al 3 oorwinnings te vind. Na 20 sekondes wen die hoër telli"
       "ng; gelyke tellings is gelykop.",
     "versusTextWins": "wen!",
+    "versusTextBarrierRace": "Hinderniswedloop",
+    "versusTextBarrierRaceInfo":
+      "Bereik eerste enige blokkie aan die oorkant van die 9×9-bord. Beweeg op jou beurt een blokkie horisontaal of vertikaal, of plaas een van jou "
+      "tien hindernisse van twee blokkies lank tussen blokkies. Hulle mag nie oorvleuel, kruis of al die roetes van enige speler versper nie. Spring"
+      " oor 'n aangrensende teenstander; as die reguit sprong versper is, spring na 'n beskikbare kant.",
+    "versusTextBarrierMove": "Beweeg",
+    "versusTextBarrierHorizontal": "Horisontale hindernis",
+    "versusTextBarrierVertical": "Vertikale hindernis",
+    "versusTextBarrierRemaining": "Hindernisse oor",
+    "versusTextCumulativeTimer": "Oplopende stophorlosie",
+    "versusTextCumulativeTimerInfo":
+      "Gebruik om die beurt dieselfde versteekte stophorlosie. Stop voor die totaal vyf sekondes oorskry, gee die foon aan en hervat die horlosie in"
+      " die volgende beurt. Wie eerste oor vyf sekondes gaan, verloor.",
+    "versusTextCumulativeTimerRunning": "Die totaal is versteek. Stop voordat jy vyf sekondes oorskry.",
+    "versusTextRules": "Reëls",
     "volumeTooltip": "Klanksterkte",
     "wait": "Wag...",
     "webLoadGamesFailed": "Kon nie speletjies laai nie. Gaan jou verbinding na.",
@@ -2212,6 +2257,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Hwehwɛ ahyɛnsode 3 a ɛne no hyia wɔ mfonini ahorow 35 a ɛkɔ so wɔ w’ankasa w’afuw mu no mu. Nea edi kan a wubehu nkonimdi 3 no nyinaa. Wɔ sik"
       "ɔne 20 akyi no, nea ɛkorɔn sen biara no na odi nkonim; nkontabuo a ɛyɛ pɛ yɛ draw.",
     "versusTextWins": "nkonimdi!",
+    "versusTextBarrierRace": "Mmara akwansie mmirikatu",
+    "versusTextBarrierRaceInfo":
+      "Kɔ adaka biara a ɛwɔ pon 9×9 no ano a ɛwɔ ɔfã foforo no kan. Wo bere so, tu adaka baako benkum-ne-nifa anaa soro-ne-fam, anaa fa akwansie du "
+      "a emu baako tenten yɛ adaka abien si adaka ntam. Akwansie no ntumi nkata wɔn ho wɔn ho so, ntwa wɔn ho wɔn ho mu, anaa nsi agodifo biara kwan"
+      " nyinaa. Huruw fa wo ne wo atamfo a ɔbɛn wo no so; sɛ wɔasi ɔkwan tee no a, huruw kɔ ɔfã a hɔ da hɔ.",
+    "versusTextBarrierMove": "Tu",
+    "versusTextBarrierHorizontal": "Akwansie benkum-ne-nifa",
+    "versusTextBarrierVertical": "Akwansie soro-ne-fam",
+    "versusTextBarrierRemaining": "Akwansie a aka",
+    "versusTextCumulativeTimer": "Berekan afiri a ɛka bere bom",
+    "versusTextCumulativeTimerInfo":
+      "Momfa berekan afiri baako a wɔde asie no nni dwuma nnidiso nnidiso. Gyina no ansa na bere nyinaa atra sikɔne anum, fa telefon no ma wo yɔnko "
+      "na toa afiri koro no so wɔ bere a edi hɔ mu. Nea odi kan tra sikɔne anum no na odi nkogu.",
+    "versusTextCumulativeTimerRunning": "Wɔde bere nyinaa asie. Gyina ansa na woatra sikɔne anum.",
+    "versusTextRules": "Mmara",
     "volumeTooltip": "Po no mu",
     "wait": "Twɛn...",
     "webLoadGamesFailed": "Na entumi mfa agodie ahorow nhyɛ mu. Hwɛ wo nkitahodi no.",
@@ -2705,6 +2765,19 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextWantedInfo":
       "በእራስዎ መስክ ውስጥ ካሉ 35 ተንቀሳቃሽ ምስሎች መካከል 3 ተዛማጅ አዶዎችን ያግኙ። በመጀመሪያ ሁሉንም 3 ድሎች ለማግኘት። ከ 20 ሰከንድ በኋላ, ከፍተኛው ውጤት ያሸንፋል; እኩል ውጤቶች አቻ ናቸው።",
     "versusTextWins": "ያሸንፋል!",
+    "versusTextBarrierRace": "የእንቅፋት ውድድር",
+    "versusTextBarrierRaceInfo":
+      "በ9×9 ሰሌዳ ተቃራኒው ጠርዝ ላይ ወዳለ ማንኛውም ካሬ ቀድመህ ድረስ። ተራህ ሲደርስ አንድ ካሬ በአግድም ወይም በቁመት ተንቀሳቀስ፣ ወይም ሁለት ካሬ ርዝመት ካላቸው አሥር መሰናክሎችህ አንዱን በካሬዎች መካከል አስቀምጥ። መ"
+      "ሰናክሎች መደራረብ፣ መሻገር ወይም የማንኛውንም ተጫዋች መንገዶች ሁሉ መዝጋት አይችሉም። በአጠገብህ ያለውን ተፎካካሪ ዝለል፤ ቀጥተኛ ዝላይ ከተዘጋ ወደ ክፍት ጎን ዝለል።",
+    "versusTextBarrierMove": "ተንቀሳቀስ",
+    "versusTextBarrierHorizontal": "አግድም መሰናክል",
+    "versusTextBarrierVertical": "ቁመታዊ መሰናክል",
+    "versusTextBarrierRemaining": "የቀሩ መሰናክሎች",
+    "versusTextCumulativeTimer": "ድምር የጊዜ መለኪያ",
+    "versusTextCumulativeTimerInfo":
+      "አንዱን የተደበቀ የጊዜ መለኪያ በተራ ተጠቀሙ። ጠቅላላ ጊዜው ከአምስት ሰከንድ በላይ ከመሆኑ በፊት አቁም፣ ስልኩን አስተላልፍ፣ በቀጣዩ ተራ ከዚያው ቀጥል። መጀመሪያ አምስት ሰከንድ ያለፈው ይሸነፋል።",
+    "versusTextCumulativeTimerRunning": "ጠቅላላ ጊዜው ተደብቋል። አምስት ሰከንድ ሳያልፍ አቁም።",
+    "versusTextRules": "ሕጎች",
     "volumeTooltip": "ድምጽ",
     "wait": "ቆይ...",
     "webLoadGamesFailed": "ጨዋታዎችን መጫን አልተቻለም። ግንኙነትዎን ያረጋግጡ።",
@@ -3236,6 +3309,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ابحث عن الأيقونات الثلاثة المطابقة من بين 35 صورة متحركة في مجالك. أول من يجد كل الانتصارات الثلاثة. بعد 20 ثانية، تفوز النتيجة الأعلى؛ الدرج"
       "ات المتساوية هي التعادل.",
     "versusTextWins": "يفوز!",
+    "versusTextRules": "القواعد",
     "volumeTooltip": "الحجم",
     "wait": "انتظر...",
     "webLoadGamesFailed": "لا يمكن تحميل الألعاب. تحقق من اتصالك.",
@@ -3775,6 +3849,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "আপোনাৰ নিজৰ ক্ষেত্ৰত 35 টা চলন্ত ছবিৰ মাজত 3টা মিল থকা আইকন বিচাৰি উলিয়াওক। প্ৰথমে 3 টা জয়ৰ সকলোবোৰ বিচাৰি পালে। 20 ছেকেণ্ডৰ পিছত যিজনে বেছ"
       "ি স্ক’ৰ কৰে তেওঁ জয়ী হয়; সমান স্ক’ৰ হ’ল ড্ৰ’।",
     "versusTextWins": "জয়ী হয়!",
+    "versusTextBarrierRace": "বাধাৰ দৌৰ",
+    "versusTextBarrierRaceInfo":
+      "৯×৯ বৰ্ডৰ বিপৰীত কাষৰ যিকোনো ঘৰলৈ প্ৰথমে পোৱা। নিজৰ পালত পথালিকৈ বা থিয়কৈ এটা ঘৰ আগবাঢ়া, অথবা দুটা ঘৰ দীঘল দহটা বাধাৰ এটা ঘৰবোৰৰ মাজত ৰখা। "
+      "বাধাবোৰে ইটোৱে সিটোক ঢাকিব, ছেদ কৰিব বা কোনো খেলুৱৈৰ সকলো বাট বন্ধ কৰিব নোৱাৰে। কাষৰ প্ৰতিদ্বন্দ্বীৰ ওপৰেৰে জঁপিয়াই যোৱা; পোনে জঁপিয়াব নোৱা"
+      "ৰিলে খালী কাষলৈ জঁপিওৱা।",
+    "versusTextBarrierMove": "আগবাঢ়া",
+    "versusTextBarrierHorizontal": "পথালি বাধা",
+    "versusTextBarrierVertical": "থিয় বাধা",
+    "versusTextBarrierRemaining": "বাকী বাধা",
+    "versusTextCumulativeTimer": "জমা সময়ৰ ষ্টপৱাচ",
+    "versusTextCumulativeTimerInfo":
+      "পাল পাতি একেটা লুকোৱা ষ্টপৱাচ ব্যৱহাৰ কৰা। মুঠ সময় পাঁচ ছেকেণ্ড পাৰ হোৱাৰ আগতে ৰখা, ফোনটো আগবঢ়াই দিয়া আৰু পৰৱৰ্তী পালত একেটা ষ্টপৱাচ চলাই "
+      "যোৱা। যিজনে প্ৰথমে পাঁচ ছেকেণ্ড পাৰ কৰে তেওঁ হাৰিব।",
+    "versusTextCumulativeTimerRunning": "মুঠ সময় লুকোৱা আছে। পাঁচ ছেকেণ্ড পাৰ হোৱাৰ আগতে ৰখা।",
+    "versusTextRules": "নিয়ম",
     "volumeTooltip": "ভলিউম",
     "wait": "অপেক্ষা কৰক...",
     "webLoadGamesFailed": "গেম লোড কৰিব পৰা নগ'ল। আপোনাৰ সংযোগ পৰীক্ষা কৰক।",
@@ -4300,6 +4389,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "अपने इलाका मा 35 घूमत तस्वीरन के बीच 3 एक जइसन आइकन खोजा। पहिले तीनों खोजै वाला जीती। 20 सेकंड के बाद ज्यादा पॉइंट वाला जीती; बराबर पॉइंट पर "
       "बराबरी।",
     "versusTextWins": "जीत गवा!",
+    "versusTextBarrierRace": "रुकावट दौड़",
+    "versusTextBarrierRaceInfo":
+      "९×९ के बोर्ड के उलटे किनारे के कउनो खाने मा पहिले पहुँचौ। अपनी बारी मा एक खाना आड़ा या खड़ा चलौ या दुइ खाना लम्बी दस रुकावट मा से एक खनवा के "
+      "बीच रखौ। रुकावट एक-दूसरे पर न चढ़ैं, न काटैं, न कउनो खिलाड़ी के सब राह बन्द करैं। बगल के खिलाड़ी के ऊपर से कूदौ; सीध कूद रुकी होय त खाली बगल "
+      "मा कूदौ।",
+    "versusTextBarrierMove": "चलौ",
+    "versusTextBarrierHorizontal": "आड़ी रुकावट",
+    "versusTextBarrierVertical": "खड़ी रुकावट",
+    "versusTextBarrierRemaining": "बची रुकावट",
+    "versusTextCumulativeTimer": "जुड़त समय वाली घड़ी",
+    "versusTextCumulativeTimerInfo":
+      "बारी-बारी एकै छिपी स्टॉपवॉच इस्तेमाल करौ। कुल समय पाँच सेकंड से बढ़ै से पहिले रोकौ, फोन आगे द्यो अउर अगली बारी मा उही घड़ी चलायौ। जे पहिले पा"
+      "ँच सेकंड पार करी उ हारी।",
+    "versusTextCumulativeTimerRunning": "कुल समय छिपा अहै। पाँच सेकंड पार होय से पहिले रोकौ।",
+    "versusTextRules": "नियम",
     "volumeTooltip": "आवाज",
     "wait": "ठहरा...",
     "webLoadGamesFailed": "गेम लोड नाहीं होइ पाए। इंटरनेट कनेक्शन जाँचा।",
@@ -4813,6 +4917,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Öz sahənizdə 35 hərəkətli şəkil arasından 3 uyğun nişanı tapın. Hər 3 qalibiyyəti ilk tapan. 20 saniyədən sonra daha yüksək xal qazanır; bəra"
       "bər hesablar heç-heçədir.",
     "versusTextWins": "qalib!",
+    "versusTextBarrierRace": "Maneə yarışı",
+    "versusTextBarrierRaceInfo":
+      "9×9 lövhənin qarşı kənarındakı istənilən xanaya birinci çat. Növbəndə üfüqi və ya şaquli istiqamətdə bir xana irəlilə, yaxud on ədəd iki xana"
+      " uzunluğundakı maneələrindən birini xanaların arasına yerləşdir. Maneələr üst-üstə düşə, kəsişə və ya hər hansı oyunçunun bütün yollarını bağ"
+      "laya bilməz. Qonşu xanadakı rəqibin üstündən atlan; düz atlanma bağlıdırsa, boş tərəfə atlan.",
+    "versusTextBarrierMove": "Hərəkət et",
+    "versusTextBarrierHorizontal": "Üfüqi maneə",
+    "versusTextBarrierVertical": "Şaquli maneə",
+    "versusTextBarrierRemaining": "Qalan maneələr",
+    "versusTextCumulativeTimer": "Yığılan saniyəölçən",
+    "versusTextCumulativeTimerInfo":
+      "Növbə ilə eyni gizli saniyəölçəndən istifadə edin. Ümumi vaxt beş saniyəni keçməmiş onu dayandır, telefonu ötür və növbəti gedişdə həmin sani"
+      "yəölçəni davam etdir. Beş saniyəni ilk keçən uduzur.",
+    "versusTextCumulativeTimerRunning": "Ümumi vaxt gizlidir. Beş saniyəni keçməmiş dayandır.",
+    "versusTextRules": "Qaydalar",
     "volumeTooltip": "Həcmi",
     "wait": "Gözlə...",
     "webLoadGamesFailed": "Oyunları yükləmək mümkün olmadı. Bağlantınızı yoxlayın.",
@@ -5347,6 +5466,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "وتی میدان ءِ ۳۵ جُنبانیں عکس ءِ میان ءَ ۳ همرنگیں آئیکنان بدار. اولی هر سه پدا کنوک بردیت. ۲۰ سیکنڈ ءِ رند ءَ گیشیں سکور بردیت؛ برابر سکور بر"
       "ابر اِنت.",
     "versusTextWins": "بردت!",
+    "versusTextBarrierRace": "بندانی دوڑ",
+    "versusTextBarrierRaceInfo":
+      "9×9 تختگ ءِ مقابلیں کنارگ ءِ هر خانه ءَ اول برس۔ وتی وار ءَ یک خانه ءَ په چُند یا جهل و بالا برَو، یا وتی ده دو خانه درازیں بندانی یکے خانهان"
+      "ی میان ءَ بنند۔ بند مئے یکدومی سر ءَ کپ، یکدومی ءَ کٹ کن یا کسے بازیکن ءِ کل راه ءَ بند کن۔ په پهلو ءَ هستیں مقابل ءِ سر ءَ جست بزن؛ اگر راست"
+      "یں جست بند بوته، هالیں پهلو ءَ جست بزن۔",
+    "versusTextBarrierMove": "حرکت بکن",
+    "versusTextBarrierHorizontal": "چُندیں بند",
+    "versusTextBarrierVertical": "استادگیں بند",
+    "versusTextBarrierRemaining": "ماندگیں بند",
+    "versusTextCumulativeTimer": "جمع بوگیں سٹاپ واچ",
+    "versusTextCumulativeTimerInfo":
+      "وار په وار یک هَمان پناه کُرتگیں سٹاپ واچ ءَ کارمرز بکن۔ جمعیں وهدا پنج سیکنڈ ءَ گیش مبیت، پیش ءَ اُشتین، فون ءَ بدئے و دومی وار ءَ هَمان سٹا"
+      "پ واچ ءَ پیش ببر۔ اول پنج سیکنڈ ءَ گیش بوگیں کس تئیل بیت۔",
+    "versusTextCumulativeTimerRunning": "جمعیں وهدا پناه انت۔ پنج سیکنڈ ءَ گیش بوگ ءِ پیش ءَ اُشتین۔",
+    "versusTextRules": "قانون",
     "volumeTooltip": "آواز ءِ اندازه",
     "wait": "پہد بدار...",
     "webLoadGamesFailed": "گیمان لوڈ نہ بوتنت. وتی کنیکشن ءَ بچار.",
@@ -5873,6 +6007,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Fwaya ifishibilo 3 fyalingana ne cilangililo pakati pa fikope 35 ifileenda mu ncende yobe. Uwasanga 3 fyonse intanshi eucimfya. Nga amasekond"
       "i 20 yapwa, uwakwata amapointi ayengi eucimfya; nga yalilingana, mwalingana.",
     "versusTextWins": "acimfya!",
+    "versusTextBarrierRace": "Umulandu wa kupalanya ne fikankamo",
+    "versusTextBarrierRaceInfo":
+      "Shika pa ncende iili yonse ku lubali lumbi ulwa board ya 9×9 intanshi. Pa nshita yobe, enda icifulo cimo ku lubali nangu mu mulu na panshi, n"
+      "angu bika icikankamo cimo pa fikankamo fyobe ikumi ifitali ififulo fibili pakati ka fifulo. Ifikankamo tafilingile ukufimbana, ukupitana nang"
+      "u ukuwisala inshila shonse isha uwaangala uuli onse. Tumpa uwaangala nao uuli mupepi; nga tawingile ukutumpa ukulingile, tumpa ku lubali ulwa"
+      "ba ne ncende.",
+    "versusTextBarrierMove": "Enda",
+    "versusTextBarrierHorizontal": "Icikankamo ca ku lubali",
+    "versusTextBarrierVertical": "Icikankamo ca ku mulu na panshi",
+    "versusTextBarrierRemaining": "Ifikankamo ifyashala",
+    "versusTextCumulativeTimer": "Akapima inshita akasansanya",
+    "versusTextCumulativeTimerInfo":
+      "Pimeni inshita na kapima kamo akafisama pa miku yenu. Kapokolole nga inshita yonse tailacila masekondi yasano, pela foni ku mubiye kabili mwe"
+      "ndelele na kapima kamo pa muku ukakonkapo. Uwatansha ukucila masekondi yasano alilufya.",
+    "versusTextCumulativeTimerRunning": "Inshita yonse yafisama. Iminisha ilyo tailacila masekondi yasano.",
+    "versusTextRules": "Amafunde",
     "volumeTooltip": "Ukukosha kwa lishi",
     "wait": "Linda...",
     "webLoadGamesFailed": "Ubwangalo tabwaingilemo. Monako nga intaneti ilebomba.",
@@ -6396,6 +6546,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Намерете трите съвпадащи икони сред 35 движещи се изображения в своето поле. Първият, който намери и трите, печели. След 20 секунди печели иг"
       "рачът с повече точки; при равен брой има равенство.",
     "versusTextWins": "печели!",
+    "versusTextBarrierRace": "Състезание с прегради",
+    "versusTextBarrierRaceInfo":
+      "Стигни пръв до което и да е поле на отсрещния край на дъската 9×9. На ход се премести с едно поле хоризонтално или вертикално или постави едн"
+      "а от десетте си прегради с дължина две полета между полетата. Преградите не могат да се застъпват, пресичат или да затварят всички пътища на "
+      "играч. Прескочи съседния съперник; ако скокът направо е блокиран, скочи на свободна страна.",
+    "versusTextBarrierMove": "Премести",
+    "versusTextBarrierHorizontal": "Хоризонтална преграда",
+    "versusTextBarrierVertical": "Вертикална преграда",
+    "versusTextBarrierRemaining": "Оставащи прегради",
+    "versusTextCumulativeTimer": "Натрупващ хронометър",
+    "versusTextCumulativeTimerInfo":
+      "Редувайте се с един и същ скрит хронометър. Спрете го, преди общото време да надхвърли пет секунди, предайте телефона и продължете от същото "
+      "време на следващия ход. Който пръв надхвърли пет секунди, губи.",
+    "versusTextCumulativeTimerRunning": "Общото време е скрито. Спри, преди да надхвърлиш пет секунди.",
+    "versusTextRules": "Правила",
     "volumeTooltip": "Сила на звука",
     "wait": "Изчакай...",
     "webLoadGamesFailed": "Игрите не можаха да се заредят. Проверете връзката си.",
@@ -6923,6 +7088,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "अपना इलाका में चलत 35 तस्वीर में से मिलत 3 निशान खोजऽ। तीनो पहिले खोजे वाला जीती। 20 सेकंड के बाद सबसे बेसी अंक वाला जीती; बराबर अंक पर बराबर"
       "ी।",
     "versusTextWins": "जीत गइल!",
+    "versusTextBarrierRace": "रुकावट के दौड़",
+    "versusTextBarrierRaceInfo":
+      "९×९ बोर्ड के उलटा किनारा के कवनो खाना पर पहिले पहुँचीं। अपना बारी में एक खाना आड़ा भा खड़ा चलीं, भा दू खाना लमहर अपना दस रुकावट में से एगो खा"
+      "ना सभ के बीच रखीं। रुकावट एक-दूसरा पर चढ़े, काटे भा कवनो खिलाड़ी के सब बाट बंद ना करे। बगल के विरोधी के ऊपर से कूदीं; सीधा कूद रुकल होखे त खा"
+      "ली बगल में कूदीं।",
+    "versusTextBarrierMove": "चलीं",
+    "versusTextBarrierHorizontal": "आड़ा रुकावट",
+    "versusTextBarrierVertical": "खड़ा रुकावट",
+    "versusTextBarrierRemaining": "बचल रुकावट",
+    "versusTextCumulativeTimer": "जुड़त समय के स्टॉपवॉच",
+    "versusTextCumulativeTimerInfo":
+      "बारी-बारी एके छिपल स्टॉपवॉच के इस्तेमाल करीं। कुल समय पाँच सेकंड पार होखे से पहिले रोकीं, फोन दीं आ अगिला बारी में उहे स्टॉपवॉच चलावत रहीं। ज"
+      "े पहिले पाँच सेकंड पार करी उ हारी।",
+    "versusTextCumulativeTimerRunning": "कुल समय छिपल बा। पाँच सेकंड पार होखे से पहिले रोकीं।",
+    "versusTextRules": "नियम",
     "volumeTooltip": "आवाज",
     "wait": "रुकऽ...",
     "webLoadGamesFailed": "खेल लोड ना हो पावल। इंटरनेट जाँचऽ।",
@@ -7469,6 +7649,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Aw ka yɔrɔ la, ja bolilen 35 cɛ, taamasiyɛn kelenkelen 3 sɔrɔ. Min bɛ 3 bɛɛ sɔrɔ fɔlɔ o bɛ se. Segonde 20 kɔ, min ka point ka ca o bɛ se; ni "
       "pointw bɛ kelen ye, kelenkelen.",
     "versusTextWins": "sera!",
+    "versusTextBarrierRace": "Bariyɛri boli",
+    "versusTextBarrierRaceInfo":
+      "Se fɔlɔ fo 9×9 tablo kɔfɛ dan ka kare o kare. I ka turn na, taa kare kelen ɲa la walima sanfɛ duguma, walima i ka bariyɛri tan, kare fila jan"
+      "ya, kelen bila karew cɛ. Bariyɛriw man kan ka don ɲɔgɔn kan, ka tɛmɛ ɲɔgɔn kan walima ka tulonkɛla dɔ ka sira bɛɛ datugu. I kɛlɛɲɔgɔn min bɛ "
+      "i dafɛ, pan a kun na; ni pan sira tilennen tugu, pan fara fɛn kolon na.",
+    "versusTextBarrierMove": "Taa",
+    "versusTextBarrierHorizontal": "Bariyɛri kadilan",
+    "versusTextBarrierVertical": "Bariyɛri jɔlen",
+    "versusTextBarrierRemaining": "Bariyɛriw minnu tora",
+    "versusTextCumulativeTimer": "Waati jate lajɛlen",
+    "versusTextCumulativeTimerInfo":
+      "Aw bɛ waati jate dogolen kelen baarakɛ aw turn o turn. A dabila sani waati lajɛlen ka tɛmɛ sekondi duuru kan, telefɔni di ɲɔgɔn ma ka tila ka"
+      " waati jate kelen kɛ i nɔfɛ turn na. Min bɛ sekondi duuru tɛmɛ fɔlɔ, o bɛ se ko tɛ.",
+    "versusTextCumulativeTimerRunning": "Waati lajɛlen dogolen don. A dabila sani i ka tɛmɛ sekondi duuru kan.",
+    "versusTextRules": "Sariyaw",
     "volumeTooltip": "Manakan",
     "wait": "Makɔnɔ...",
     "webLoadGamesFailed": "Tulonw dayɛlɛli ma se ka kɛ. Internet lajɛ.",
@@ -7988,6 +8183,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "আপনার নিজের ক্ষেত্রে 35টি চলমান চিত্রের মধ্যে 3টি মিলে যাওয়া আইকন খুঁজুন। প্রথম সব 3 জয় খুঁজে. 20 সেকেন্ড পরে, উচ্চ স্কোর জয়ী হয়; সমান স্"
       "কোর একটি ড্র হয়.",
     "versusTextWins": "জয়ী!",
+    "versusTextBarrierRace": "বাধার দৌড়",
+    "versusTextBarrierRaceInfo":
+      "৯×৯ বোর্ডের বিপরীত প্রান্তের যেকোনো ঘরে সবার আগে পৌঁছাও। নিজের পালায় আড়াআড়ি বা লম্বালম্বি এক ঘর চলো অথবা দশটি দুই ঘর লম্বা বাধার একটি ঘরগু"
+      "লোর মাঝে বসাও। বাধা একে অপরের ওপর পড়তে, ছেদ করতে বা কোনো খেলোয়াড়ের সব পথ বন্ধ করতে পারবে না। পাশের ঘরের প্রতিপক্ষকে টপকে যাও; সোজা লাফের প"
+      "থ বন্ধ হলে খালি পাশে লাফাও।",
+    "versusTextBarrierMove": "চলো",
+    "versusTextBarrierHorizontal": "আড়াআড়ি বাধা",
+    "versusTextBarrierVertical": "লম্বালম্বি বাধা",
+    "versusTextBarrierRemaining": "বাকি বাধা",
+    "versusTextCumulativeTimer": "ক্রমসঞ্চয়ী স্টপওয়াচ",
+    "versusTextCumulativeTimerInfo":
+      "পালা করে একই লুকানো স্টপওয়াচ ব্যবহার করো। মোট সময় পাঁচ সেকেন্ড পার হওয়ার আগে থামাও, ফোনটি দাও এবং পরের পালায় একই স্টপওয়াচ চালু রাখো। যে "
+      "প্রথম পাঁচ সেকেন্ড ছাড়াবে সে হারবে।",
+    "versusTextCumulativeTimerRunning": "মোট সময় লুকানো আছে। পাঁচ সেকেন্ড পার হওয়ার আগে থামাও।",
+    "versusTextRules": "নিয়ম",
     "volumeTooltip": "আয়তন",
     "wait": "অপেক্ষা করো...",
     "webLoadGamesFailed": "গেম লোড করা যায়নি। আপনার সংযোগ পরীক্ষা করুন.",
@@ -8517,6 +8727,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "རང་གི་རྩེད་ས་ནང་གི་འགུལ་བཞིན་པའི་པར་35 ལས་རྟགས་པར་མཉམ་པ་3 འཚོལ། དང་པོར་3 ཀ་རྙེད་མཁན་རྒྱལ། སྐར་ཆ་20 རྗེས་སྐར་མ་མཐོ་ཤོས་རྒྱལ། སྐར་མ་མཉམ་ན་མཉམ་པ"
       "་ཡིན།",
     "versusTextWins": "རྒྱལ་སོང་།",
+    "versusTextBarrierRace": "བཀག་ར་ཡི་རྒྱུག་འགྲན།",
+    "versusTextBarrierRaceInfo":
+      "9×9 རྩེད་པང་གི་ཕར་ཕྱོགས་མཐའ་མའི་གྲུ་བཞི་གང་རུང་ལ་ཐོག་མར་སླེབས། རང་གི་རེས་ལ་འཕྲེད་དམ་གཞུང་དུ་གྲུ་བཞི་གཅིག་སྤོས་ཡང་ན་རང་གི་གྲུ་བཞི་གཉིས་རིང་བའི"
+      "་བཀག་ར་བཅུ་ལས་གཅིག་གྲུ་བཞིའི་བར་དུ་ཞོག བཀག་ར་རྣམས་བརྩེགས་ནས་འཇོག་མི་ཆོག ཕན་ཚུན་བརྒལ་མི་ཆོག རྩེད་མོ་བ་གང་རུང་གི་ལམ་ཚང་མ་བཀག་མི་ཆོག ཉེ་འཁྲིས་ཀྱ"
+      "ི་ཁ་གཏད་པའི་སྟེང་ནས་མཆོངས། ཐད་ཀར་མཆོངས་ས་བཀག་ན་སྟོང་པའི་ཟུར་དུ་མཆོངས།",
+    "versusTextBarrierMove": "སྤོས།",
+    "versusTextBarrierHorizontal": "འཕྲེད་བཀག་ར།",
+    "versusTextBarrierVertical": "གཞུང་བཀག་ར།",
+    "versusTextBarrierRemaining": "ལྷག་མའི་བཀག་ར།",
+    "versusTextCumulativeTimer": "དུས་བསྡོམས་ཡོ་ཆས།",
+    "versusTextCumulativeTimerInfo":
+      "སྦས་པའི་དུས་བཀག་ཡོ་ཆས་གཅིག་རེས་མོས་ཀྱིས་སྤྱོད། ཁྱོན་བསྡོམས་སྐར་ཆ་ལྔ་ལས་མ་བརྒལ་གོང་མཚམས་ཞོག ཁ་པར་སྤྲོད། རེས་རྗེས་མར་དུས་བཀག་ཡོ་ཆས་དེ་མུ་མཐུད་ས"
+      "ྤྱོད། སྐར་ཆ་ལྔ་ལས་ཐོག་མར་བརྒལ་མཁན་ཕམ།",
+    "versusTextCumulativeTimerRunning": "དུས་ཚོད་བསྡོམས་འབོར་སྦས་ཡོད། སྐར་ཆ་ལྔ་ལས་མ་བརྒལ་གོང་མཚམས་ཞོག",
+    "versusTextRules": "སྒྲིག་ལམ།",
     "volumeTooltip": "སྒྲ་ཚད།",
     "wait": "སྒུགས།...",
     "webLoadGamesFailed": "རྩེད་མོ་འགེལ་མ་ཐུབ། དྲ་བར་ལྟོས།",
@@ -9063,6 +9288,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "नोंनि जायगायाव थानाय 35 थांबाय थानाय सावगारिनि गेजेरनिफ्राय एखे बादि आखुथाय मोनथाम नागिरना मोन। गिबियाव मोनथामबो मोनग्राया देरहागोन। 20 सेकेन"
       "्डनि उनाव बांसिन पइन्ट मोनग्राया देरहागोन; समान पइन्टआ समान।",
     "versusTextWins": "देरहाबाय!",
+    "versusTextBarrierRace": "हेंथा दावआव",
+    "versusTextBarrierRaceInfo":
+      "9×9 बर्डनि उल्था सिमनायाव जायखि सिंग्रिखौ सिगां सौहै। नोंनि पालिआव मोनसे सिंग्रि आखायथिं एबा गोजौ गाहाय थां, एबा सिंग्रि मोननै गोलावनि नोंनि "
+      "मोनजि हेंथाफोरनिफ्राय मोनसेखौ सिंग्रिफोरनि गेजेराव दोन। हेंथाफोरा गावनि गोजौ गाव जानाय, दानलायनाय एबा जायखि जाया गेलेग्रानि गासै लामाखौ बन्द "
+      "खालामनो हाया। खाथियाव थानाय बिरुद्ध गेलेग्राखौ बारलां; सोजा बारनायखौ बन्द खालामोब्ला लांदां सेरथिं बार।",
+    "versusTextBarrierMove": "थां",
+    "versusTextBarrierHorizontal": "आखायथिं हेंथा",
+    "versusTextBarrierVertical": "गोजौ गाहाय हेंथा",
+    "versusTextBarrierRemaining": "बाकि हेंथाफोर",
+    "versusTextCumulativeTimer": "जथाय सम सानग्रा",
+    "versusTextCumulativeTimerInfo":
+      "पालि पालि मोनसेखौनो दोनखोमानाय स्टपवाच बाहाय। गासै समा मोनबा सेकेन्डखौ बारनायनि सिगां बन्द खालाम, मबाइल हो आरो उननि पालिआव बे स्टपवाचखौ सोलाय"
+      "ालासै सोलिबाय था। जाय सिगां मोनबा सेकेन्ड बारो बियो हारो।",
+    "versusTextCumulativeTimerRunning": "गासै समखौ दोनखोमानाय। मोनबा सेकेन्ड बारनायनि सिगां बन्द खालाम।",
+    "versusTextRules": "नेमफोर",
     "volumeTooltip": "गारां",
     "wait": "नेथ'...",
     "webLoadGamesFailed": "गेलेमुफोर लाबोनो हायाखै। इन्टारनेट फोनांजाबखौ नायबिजिर।",
@@ -9584,6 +9824,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Troba les 3 còpies de la icona objectiu entre les 35 imatges del teu camp. Guanya qui trobi les 3 primer. Als 20 segons guanya qui en tingui "
       "més; si empaten, hi ha empat.",
     "versusTextWins": "guanya!",
+    "versusTextRules": "Regles",
     "volumeTooltip": "Volum",
     "wait": "Espera...",
     "webLoadGamesFailed": "No s'han pogut carregar els jocs. Comproveu la vostra connexió.",
@@ -10109,6 +10350,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Pangitaa ang 3 ka managsamang icon taliwala sa 35 ka naglihok nga hulagway sa imong kaugalingong bahin. Ang unang makakaplag sa tanang 3 ang "
       "modaog. Human sa 20 segundos, ang may pinakadaghang nakaplagan ang modaog; kon parehas ang puntos, tabla.",
     "versusTextWins": "ang nakadaog!",
+    "versusTextBarrierRace": "Lumba sa mga babag",
+    "versusTextBarrierRaceInfo":
+      "Pag-una ug abot sa bisan unsang kahon sa pikas kilid sa 9×9 nga tabla. Sa imong turno, lihok ug usa ka kahon pahigda o patindog, o ibutang an"
+      "g usa sa napulo nimo ka babag nga duha ka kahon ang gitas-on tali sa mga kahon. Ang mga babag dili mahimong magtinapaw, magkrus o magbabag sa"
+      " tanang agianan sa bisan kinsang magdudula. Lukso sa tupad nga kontra; kon nababagan ang diretso nga lukso, lukso sa libre nga kilid.",
+    "versusTextBarrierMove": "Lihok",
+    "versusTextBarrierHorizontal": "Pahigda nga babag",
+    "versusTextBarrierVertical": "Patindog nga babag",
+    "versusTextBarrierRemaining": "Nabiling mga babag",
+    "versusTextCumulativeTimer": "Natigom nga oras sa stopwatch",
+    "versusTextCumulativeTimerInfo":
+      "Gamit mo nga magpulipuli sa usa ka tinagong stopwatch. Hunonga kini sa dili pa molapas sa lima ka segundo ang kinatibuk-ang oras, ipasa ang t"
+      "elepono ug ipadayon ang samang stopwatch sa sunod nga turno. Pildi ang unang molapas sa lima ka segundo.",
+    "versusTextCumulativeTimerRunning": "Gitago ang kinatibuk-ang oras. Hunonga sa dili pa molapas sa lima ka segundo.",
+    "versusTextRules": "Mga lagda",
     "volumeTooltip": "Kakusog sa tingog",
     "wait": "Huwat...",
     "webLoadGamesFailed": "Wala ma-load ang mga dula. Susiha ang imong koneksiyon.",
@@ -10641,6 +10897,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "٣ هێمای هاوتا لە نێوان ٣٥ وێنەی جووڵاو لە مەیدانی خۆت بدۆزەوە. یەکەمی کە هەموو ٣ دەدۆزێتەوە دەباتەوە. دوای ٢٠ چرکە، خاڵی بەرزتر دەباتەوە؛ خاڵ"
       "ی یەکسان یەکسانە.",
     "versusTextWins": "بردیەوە!",
+    "versusTextBarrierRace": "پێشبڕکێی بەربەست",
+    "versusTextBarrierRaceInfo":
+      "یەکەم کەس بە کە هەر خانەیەک لە لێواری بەرامبەری تەختەی ٩×٩ دەگات. لە نۆرەی خۆتدا یەک خانە ئاسۆیی یان ستوونی بجوڵێ یان یەکێک لە دە بەربەستە دو"
+      "و خانە درێژەکەت لەنێوان خانەکان دابنێ. بەربەستەکان نابێت سەریەک بکەون، یەک ببڕن یان هەموو ڕێگاکانی هیچ یاریزانێک دابخەن. بەسەر ڕکابەری خانەی "
+      "تەنیشتدا باز بدە؛ ئەگەر بازی ڕاست گیراوە، بۆ لایەکی بەتاڵ باز بدە.",
+    "versusTextBarrierMove": "جوڵان",
+    "versusTextBarrierHorizontal": "بەربەستی ئاسۆیی",
+    "versusTextBarrierVertical": "بەربەستی ستوونی",
+    "versusTextBarrierRemaining": "بەربەستی ماوە",
+    "versusTextCumulativeTimer": "کاتژمێری کۆبووەوە",
+    "versusTextCumulativeTimerInfo":
+      "بە نۆرە هەمان کاتژمێری شاراوە بەکاربهێنن. پێش ئەوەی کۆی کات لە پێنج چرکە زیاتر بێت ڕایبگرە، تەلەفۆنەکە بدە و لە نۆرەی دواتردا هەمان کاتژمێر ب"
+      "ەردەوام بکە. یەکەم کەس کە پێنج چرکە تێدەپەڕێنێت دەدۆڕێت.",
+    "versusTextCumulativeTimerRunning": "کۆی کات شاراوەیە. پێش تێپەڕینی پێنج چرکە ڕایبگرە.",
+    "versusTextRules": "یاساکان",
     "volumeTooltip": "دەنگ",
     "wait": "چاوەڕێ بکە...",
     "webLoadGamesFailed": "نەتوانرا یارییەکان بار بکرێن. پەیوەندیت بپشکنە.",
@@ -11175,6 +11446,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Trouv sa 3 ikon ki parey parmi 35 portre ki pe bouze dan ou prop landrwa. Premye ki trouv tou le 3 i gannyen. Apre 20 segonn, sa ki annan pli"
       "s pwen i gannyen; menm pwen, i egalite.",
     "versusTextWins": "in gannyen!",
+    "versusTextBarrierRace": "Kours baryer",
+    "versusTextBarrierRaceInfo":
+      "Ariv premye lo nenport kare lo lot bor tablo 9×9. Ler i ou tour, bouz en kare orizontalman oubyen vertikalman, oubyen met enn ou dis baryer k"
+      "i de kare longer ant bann kare. Baryer pa kapab met enn lo lot, krwaze oubyen blok tou semen okenn zwer. Sot par lao ou adverser ki dan kare "
+      "akote; si sot drwat i bloke, sot lo en kote lib.",
+    "versusTextBarrierMove": "Bouz",
+    "versusTextBarrierHorizontal": "Baryer orizontal",
+    "versusTextBarrierVertical": "Baryer vertikal",
+    "versusTextBarrierRemaining": "Baryer i reste",
+    "versusTextCumulativeTimer": "Kronomet kimilativ",
+    "versusTextCumulativeTimerInfo":
+      "Servi menm kronomet kasyet sakenn son tour. Aret li avan ki letan total i depas senk segonn, pas telefonn e kontinyen menm kronomet lo prosen"
+      " tour. Premye ki depas senk segonn i perdi.",
+    "versusTextCumulativeTimerRunning": "Letan total i kasyet. Aret avan depas senk segonn.",
+    "versusTextRules": "Lareg",
     "volumeTooltip": "Volim",
     "wait": "Espere...",
     "webLoadGamesFailed": "Pa'n kapab sarz bann zwe. Verifye ou koneksyon.",
@@ -11692,6 +11978,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Najděte 3 odpovídající ikony mezi 35 pohyblivými obrázky ve svém vlastním poli. Nejprve najděte všechny 3 výhry. Po 20 sekundách vyhrává vyšš"
       "í skóre; stejné skóre je remíza.",
     "versusTextWins": "vyhrává!",
+    "versusTextBarrierRace": "Závod s překážkami",
+    "versusTextBarrierRaceInfo":
+      "Dostaň se jako první na libovolné pole na protějším okraji desky 9×9. Ve svém tahu se posuň o jedno pole vodorovně či svisle, nebo mezi pole "
+      "umísti jednu ze svých deseti překážek dlouhých dvě pole. Překážky se nesmí překrývat, křížit ani zablokovat všechny cesty některému hráči. Př"
+      "eskoč sousedního soupeře; je-li přímý skok zablokován, můžeš skočit na volnou stranu.",
+    "versusTextBarrierMove": "Pohyb",
+    "versusTextBarrierHorizontal": "Vodorovná překážka",
+    "versusTextBarrierVertical": "Svislá překážka",
+    "versusTextBarrierRemaining": "Zbývající překážky",
+    "versusTextCumulativeTimer": "Sčítací stopky",
+    "versusTextCumulativeTimerInfo":
+      "Střídejte se u jedněch skrytých stopek. Zastav je, než celkový čas překročí pět sekund, předej telefon a v dalším tahu pokračuj se stejným ča"
+      "sem. Kdo jako první překročí pět sekund, prohrává.",
+    "versusTextCumulativeTimerRunning": "Celkový čas je skrytý. Zastav, než překročíš pět sekund.",
+    "versusTextRules": "Pravidla",
     "volumeTooltip": "Hlasitost",
     "wait": "Počkej...",
     "webLoadGamesFailed": "Hry nelze načíst. Zkontrolujte připojení.",
@@ -12214,6 +12515,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Find de 3 matchende ikoner blandt 35 levende billeder i dit eget felt. Først til at finde alle 3 sejre. Efter 20 sekunder vinder den højeste "
       "score; lige score er uafgjort.",
     "versusTextWins": "vinder!",
+    "versusTextBarrierRace": "Forhindringsløb",
+    "versusTextBarrierRaceInfo":
+      "Nå først et vilkårligt felt på den modsatte kant af brættet på 9×9 felter. Flyt ét felt vandret eller lodret på din tur, eller placer en af d"
+      "ine ti barrierer på to felters længde mellem felterne. Barrierer må ikke overlappe, krydse eller blokere alle ruter for en spiller. Hop over "
+      "en modstander på et nabofelt; hvis springet lige frem er blokeret, kan du hoppe til en ledig side.",
+    "versusTextBarrierMove": "Flyt",
+    "versusTextBarrierHorizontal": "Vandret barriere",
+    "versusTextBarrierVertical": "Lodret barriere",
+    "versusTextBarrierRemaining": "Barrierer tilbage",
+    "versusTextCumulativeTimer": "Akkumuleret stopur",
+    "versusTextCumulativeTimerInfo":
+      "Brug det samme skjulte stopur på skift. Stop det, inden den samlede tid overstiger fem sekunder, giv telefonen videre, og fortsæt det samme s"
+      "topur på næste tur. Den første, der går over fem sekunder, taber.",
+    "versusTextCumulativeTimerRunning": "Den samlede tid er skjult. Stop, inden du går over fem sekunder.",
+    "versusTextRules": "Regler",
     "volumeTooltip": "Volumen",
     "wait": "Vent...",
     "webLoadGamesFailed": "Kunne ikke indlæse spil. Tjek din forbindelse.",
@@ -12741,6 +13057,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Finde die 3 Zielbilder unter 35 bewegten Bildern in deinem Feld. Wer zuerst alle 3 findet, gewinnt. Nach 20 Sekunden gewinnt die höhere Punkt"
       "zahl; bei Gleichstand ist es unentschieden.",
     "versusTextWins": "gewinnt!",
+    "versusTextRules": "Regeln",
     "volumeTooltip": "Lautstärke",
     "wait": "Warte...",
     "webLoadGamesFailed": "Spiele konnten nicht geladen werden. Überprüfen Sie Ihre Verbindung.",
@@ -13287,6 +13604,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Bi 35 kaŋ ga dira ni boŋ nango ra, bii 3 kaŋ ga saba ceeci. Boro kaŋ du i 3 kulu jina ga hin. Segondi 20 banda boro kaŋ hinna ga bisa kulu ga"
       " hin; da i hinna ga saba, sabama.",
     "versusTextWins": "hin!",
+    "versusTextBarrierRace": "Tangam kaŋ ga dii fonda",
+    "versusTextBarrierRaceInfo":
+      "Too jin jin kare fo kul 9×9 tabulu faaray banda do. Ni ciyaŋ cee ra, koy kare fo care banda wala beene-ganda, wala daŋ ni fonda tugari way ka"
+      "ŋ goo ni se, kaŋ jinayyan karo hinka kuuku, affoo karey game ra. Tugarey si hin ka care boŋ goray, ka care dumbu wala ka ciyaako foo fondo ku"
+      "l daabu. Sar care ciyaako kaŋ goo ni jine boŋ; nda fondo timmante daabandi, sar faaray feerante do.",
+    "versusTextBarrierMove": "Koy",
+    "versusTextBarrierHorizontal": "Care banda tugari",
+    "versusTextBarrierVertical": "Beene-ganda tugari",
+    "versusTextBarrierRemaining": "Tugarey kaŋ cindi",
+    "versusTextCumulativeTimer": "Waati kabu margante",
+    "versusTextCumulativeTimerInfo":
+      "Araŋ ma waati kabu-kašin tugante folloku goy ciyaŋ cee-fo-cee. A kay jina waati kul ma bisa segondi guu, foonu no care se, waati kabu din ma "
+      "koy jine cee kaŋ ga kaa ra. Boro kaŋ ga segondi guu bisa jin no ga jaŋ.",
+    "versusTextCumulativeTimerRunning": "Waati kul tugandi. A kay jina ni ma bisa segondi guu.",
+    "versusTextRules": "Lordey",
     "volumeTooltip": "Jinde beeray",
     "wait": "Batu...",
     "webLoadGamesFailed": "I mana hin ka ciyaŋey feeri. Ni internet guna.",
@@ -13817,6 +14149,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "अपने मैदान च 35 चलदियां तस्वीरें चा 3 मेल खाने आह्लियां तस्वीरां खोजो। सारे 3 पैह्ले खोजने आह्ला जित्तदा ऐ। 20 सकिंट मगरा मते अंक जित्तदे न; "
       "बराबर अंक पर बराबरी।",
     "versusTextWins": "जित्ती गेआ!",
+    "versusTextBarrierRace": "रुकावटें दी दौड़",
+    "versusTextBarrierRaceInfo":
+      "9×9 बोर्ड दे उल्टे किनारे दे किसे बी खाने च पैह्‌लें पुज्जो। अपनी बारी च इक खाना आड़ा जां खड़ा चलो जां दो खाने लम्बी दस रुकावटें चा इक खाने द"
+      "े बिच रक्खो। रुकावटां इक-दुए उप्पर नेईं औन, काटन जां किसे खिलाड़ी दे सारे रस्ते बंद नेईं करन। कन्नै दे विरोधी दे उप्परा टप्पो; जेकर सिद्दा टप"
+      "्प बंद ऐ तां खाली पासे टप्पो।",
+    "versusTextBarrierMove": "चलो",
+    "versusTextBarrierHorizontal": "आड़ी रुकावट",
+    "versusTextBarrierVertical": "खड़ी रुकावट",
+    "versusTextBarrierRemaining": "बचियां रुकावटां",
+    "versusTextCumulativeTimer": "जुड़दे समें दी स्टॉपवॉच",
+    "versusTextCumulativeTimerInfo":
+      "बारी-बारी इक गै छुपाई दी स्टॉपवॉच बरतो। कुल समां पंज सेकंडें शा बद्ध होने शा पैह्‌लें रोको, फोन देओ ते अगली बारी च उस्सै घड़ी गी चलाओ। जेह्ड़"
+      "ा पैह्‌लें पंज सेकंडें शा बद्ध जाह्ग ओह् हारग।",
+    "versusTextCumulativeTimerRunning": "कुल समां छुपे दा ऐ। पंज सेकंडें शा बद्ध होने शा पैह्‌लें रोको।",
+    "versusTextRules": "नियम",
     "volumeTooltip": "अवाज",
     "wait": "बलगा करो...",
     "webLoadGamesFailed": "खेढां लोड नेईं होई सकियां। अपना कनेक्शन जांचो।",
@@ -14363,6 +14710,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "އަމިއްލަ ސްކްރީނުގައި ހަރަކާތްކުރާ 35 ތަޞްވީރުގެ ތެރެއިން އެއްގޮތް 3 އައިކޮން ހޯދާ. ފުރަތަމަ 3 ފެނުނު މީހާ މޮޅުވާނެ. 20 ސިކުންތުގެ ފަހުން އެނ"
       "ްމެ ގިނަ ޕޮއިންޓް މޮޅުވާނެ؛ ހަމަހަމަ ނަމަ ހަމަހަމަ.",
     "versusTextWins": "މޮޅުވެއްޖެ!",
+    "versusTextBarrierRace": "ހުރަސްފާރުގެ ރޭސް",
+    "versusTextBarrierRaceInfo":
+      "9×9 ބޯޑުގެ އެއްކޮޅާ ދިމާ އަނެއްކޮޅުގެ ކޮންމެ ކޮށްޓަކަށްވެސް އިސްވެ ދޭ. ތިބާގެ ޓާނުގައި ކަނާތުން ނުވަތަ ދިގަށް އެއް ކޮށްޓެއް ހަރަކާތްކުރޭ، ނުވ"
+      "ަތަ ދެ ކޮށްޓުގެ ދިގުމިން ލިބިފައިވާ ދިހަ ހުރަސްފާރުން އެއް ކޮށްޓުތަކާ ދެމެދު ބަހައްޓާ. ފާރުތައް އެއްއެއްޗަށް ލުމާއި ދެފާރު އެކުކުރުމާއި ކޮންމ"
+      "ެ ކުޅޭމީހެއްގެ ހުރިހާ މަގު ލެއްޕުން ނުކުރެވޭ. ކައިރީގެ އަދުއްވާ މަތީން ފުމޭ؛ ސީދާ ފުމެވޭ މަގު ލައްޕާފައި ވިއްޔާ ހުސް ކޮޅަކަށް ފުމޭ.",
+    "versusTextBarrierMove": "ހަރަކާތްކުރޭ",
+    "versusTextBarrierHorizontal": "ކަނާތުގެ ހުރަސްފާރު",
+    "versusTextBarrierVertical": "ދިގު ހުރަސްފާރު",
+    "versusTextBarrierRemaining": "ބާކީ ހުރަސްފާރު",
+    "versusTextCumulativeTimer": "ވަގުތު ޖުމްލަކުރާ ޓައިމަރު",
+    "versusTextCumulativeTimerInfo":
+      "ޓާނުން ޓާނަށް އެއް ފޮރުވާފައިވާ ޓައިމަރު ބޭނުންކުރޭ. ޖުމްލަ ވަގުތު ފަސް ސިކުންތުން ގިނަވުމުގެ ކުރިން ހުއްޓާލާ، ފޯނު އަނެކާއަށް ދޭ، ދެން ޓާނުގ"
+      "ައި އެ ޓައިމަރުގެ ވަގުތު އިތުރުކުރޭ. ފަސް ސިކުންތު ފުރަތަމަ ފާއިތު ކުރާމީހާ ބަލިވާނެ.",
+    "versusTextCumulativeTimerRunning": "ޖުމްލަ ވަގުތު ފޮރުވާފައި. ފަސް ސިކުންތު ފާއިތުވުމުގެ ކުރިން ހުއްޓާލާ.",
+    "versusTextRules": "ރޫލުތައް",
     "volumeTooltip": "އަޑު",
     "wait": "މަޑުކޮށްލާ...",
     "webLoadGamesFailed": "ކުޅިވަރުތައް ލޯޑުނުވި. އިންޓަނެޓް ގުޅުން ބަލާ.",
@@ -14894,6 +15256,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ཁྱོད་རའི་ས་སྒོ་ནང་ སྤོ་བཤུད་འབད་མི་གཟུགས་བརྙན་35 གི་བར་ན་ མཐུན་སྒྲིག་འབད་མི་ངོས་དཔར་3 འཚོལ། དང་པ་ རྒྱལ་ཁ་ 3 ཆ་མཉམ་འཚོལ་དགོ། སྐར་ཆ་ 20 གི་ཤུལ་"
       "ལས་ སྐུགས་མཐོ་ཤོས་ཐོབ་མི་འདི་གིས་ རྒྱལ་ཁ་ཐོབ་ཨིན། སྐུགས་འདྲ་མཉམ་འདི་ འདྲ་མཉམ་ཨིན།",
     "versusTextWins": "རྒྱལ་ཁ་ཐོབ།",
+    "versusTextBarrierRace": "བཀག་ཆའི་རྒྱུག་འགྲན།",
+    "versusTextBarrierRaceInfo":
+      "9×9 རྩེད་ས་གི་ཕར་ཁའི་སྒྲོམ་གང་རུང་ལུ་ཧེ་མ་ལྷོད། རང་གི་སྐོར་ལུ་ཐད་ཀར་ཡར་མར་སྒྲོམ་གཅིག་སྤོ་ ཡང་ན་ སྒྲོམ་གཉིས་རིང་བཀག་ཆ་བཅུ་ལས་གཅིག་སྒྲོམ་གྱི་བར"
+      "་ན་བཀོ། བཀག་ཆ་ཚུ་གུ་གུ་བརྩེགས་ནི་ གཅིག་གིས་གཅིག་བཅད་ནི་ རྩེད་འགྲན་པ་ག་རང་གི་ལམ་ཆ་མཉམ་བཀག་ནི་མི་ཆོག། སྦོ་ལོགས་ཀྱི་འགྲན་ཟླ་གི་གུ་ལས་མཆོངས། ཐད་ཀ"
+      "ར་མཆོངས་ས་བཀག་སྟེ་ཡོད་པ་ཅིན་སྟོངམ་ཡོད་པའི་ཟུར་ཁ་མཆོངས།",
+    "versusTextBarrierMove": "སྤོ།",
+    "versusTextBarrierHorizontal": "ཐད་ཀར་བཀག་ཆ།",
+    "versusTextBarrierVertical": "ཡར་མར་བཀག་ཆ།",
+    "versusTextBarrierRemaining": "ལྷག་ལུས་བཀག་ཆ།",
+    "versusTextCumulativeTimer": "དུས་ཚོད་བསྡོམ་འབད་མི་ཆས།",
+    "versusTextCumulativeTimerInfo":
+      "སྦ་བཞག་མི་དུས་ཚོད་འཇལ་ཆས་གཅིག་སྐོར་རྒྱབ་སྦེ་ལག་ལེན་འཐབ། བསྡོམ་དུས་ཚོད་སྐར་ཆ་ལྔ་ལས་མ་ལྷག་གོང་བཀག་སྟེ་ཁ་པར་སྤྲོད། ཤུལ་མའི་སྐོར་ནང་འཇལ་ཆས་དེ་འཕྲ"
+      "ོ་མཐུད་སྤྱོད། སྐར་ཆ་ལྔ་ལས་ཧེ་མ་ལྷག་མི་འདི་ཕམ།",
+    "versusTextCumulativeTimerRunning": "བསྡོམ་དུས་ཚོད་སྦ་བཞག་ནུག། སྐར་ཆ་ལྔ་ལས་མ་ལྷག་གོང་བཀག།",
+    "versusTextRules": "ལམ་ལུགས།",
     "volumeTooltip": "སྐད་ཤུགས།",
     "wait": "བསྒུག...",
     "webLoadGamesFailed": "རྩེདམོ་ཚུ་མངོན་གསལ་འབད་མ་ཚུགས། ཁྱོད་ཀྱི་མཐུད་ལམ་ཞིབ་དཔྱད་འབད།",
@@ -15431,6 +15808,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Di nɔnɔmetata etɔ̃ siwo sɔ le nɔnɔmetata 35 siwo le ʋuʋum dome le wò teƒe. Ame gbãtɔ si ake ɖe etɔ̃ dzi aɖu dzi. Le sɛkɔnd 20 megbe la, ame s"
       "i ƒe xexlẽdzesi gã wu aɖu dzi; ne wosɔ la, miasɔ.",
     "versusTextWins": "ɖu dzi!",
+    "versusTextBarrierRace": "Mɔxexe ƒe ʋiʋli",
+    "versusTextBarrierRaceInfo":
+      "Ɖo wɔwɔƒe aɖeke le ƒoƒodze ƒe 9×9 ƒe vovɔ liƒo gbã. Le wò ɖoɖo me, ʋu wɔwɔƒe ɖeka le ɖoɖo alo ɖeɖe me, alo da mɔxexe ɖeka le wò mɔxexe ewo si"
+      "wo didi nye wɔwɔƒe eve dome ɖe wɔwɔƒeawo dome. Mɔxexeawo mate ɖe wo nɔewo dzi, matso wo nɔewo me alo maxe mɔwo katã na fefewɔla aɖeke o. Dzo "
+      "to wò futɔ aɖe si le axaɖeɖeƒe la dzi; ne mɔ si nàdzo to ɖoɖo la xe, dzo yi axa si ʋa.",
+    "versusTextBarrierMove": "Ʋu",
+    "versusTextBarrierHorizontal": "Ɖoɖo mɔxexe",
+    "versusTextBarrierVertical": "Ɖeɖe mɔxexe",
+    "versusTextBarrierRemaining": "Mɔxexe siwo susɔ",
+    "versusTextCumulativeTimer": "Ɣeyiɣixlẽmɔ̃ si ƒo ɣeyiɣi nu",
+    "versusTextCumulativeTimerInfo":
+      "Minɔ ɣeyiɣixlẽmɔ̃ ɖeka si woɣla zazã le ɖoɖo nu. Tɔe hafi ɣeyiɣi blibo la natsɔ wu sɛkɔnd atɔ̃, tsɔ kaƒomɔ̃ la na ame bubu eye miayi edzi azã"
+      " mɔ̃ ma tututu le ɖoɖo si gbɔna me. Ame si atsɔ wu sɛkɔnd atɔ̃ gbã la aɖu vi.",
+    "versusTextCumulativeTimerRunning": "Woɣla ɣeyiɣi blibo la. Tɔ hafi nàtsɔ wu sɛkɔnd atɔ̃.",
+    "versusTextRules": "Sewo",
     "volumeTooltip": "Gbeɖiɖi",
     "wait": "Lala...",
     "webLoadGamesFailed": "Míete ŋu tsɔ fefewawo ɖe tem o. Kpɔ internet ɖoɖo la me.",
@@ -15958,6 +16350,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Βρείτε τα 3 εικονίδια που ταιριάζουν ανάμεσα σε 35 κινούμενες εικόνες στο δικό σας πεδίο. Πρώτος να βρει και τις 3 νίκες. Μετά από 20 δευτερό"
       "λεπτα, το υψηλότερο σκορ κερδίζει. ισοπαλία.",
     "versusTextWins": "κερδίζει!",
+    "versusTextBarrierRace": "Αγώνας με εμπόδια",
+    "versusTextBarrierRaceInfo":
+      "Φτάσε πρώτος σε οποιοδήποτε τετράγωνο στην απέναντι άκρη του ταμπλό 9×9. Στη σειρά σου μετακινήσου ένα τετράγωνο οριζόντια ή κάθετα ή τοποθέτ"
+      "ησε ένα από τα δέκα εμπόδιά σου μήκους δύο τετραγώνων ανάμεσά τους. Τα εμπόδια δεν επιτρέπεται να επικαλύπτονται, να διασταυρώνονται ή να απο"
+      "κλείουν όλες τις διαδρομές ενός παίκτη. Πήδηξε πάνω από γειτονικό αντίπαλο· αν το ευθύ άλμα εμποδίζεται, πήδηξε σε ελεύθερη πλευρά.",
+    "versusTextBarrierMove": "Μετακίνηση",
+    "versusTextBarrierHorizontal": "Οριζόντιο εμπόδιο",
+    "versusTextBarrierVertical": "Κάθετο εμπόδιο",
+    "versusTextBarrierRemaining": "Εμπόδια που απομένουν",
+    "versusTextCumulativeTimer": "Σωρευτικό χρονόμετρο",
+    "versusTextCumulativeTimerInfo":
+      "Χρησιμοποιήστε εναλλάξ ένα κοινό κρυφό χρονόμετρο. Σταμάτησέ το πριν ο συνολικός χρόνος ξεπεράσει τα πέντε δευτερόλεπτα, δώσε το τηλέφωνο και"
+      " συνέχισε το ίδιο χρονόμετρο στην επόμενη σειρά. Χάνει όποιος ξεπεράσει πρώτος τα πέντε δευτερόλεπτα.",
+    "versusTextCumulativeTimerRunning": "Ο συνολικός χρόνος παραμένει κρυφός. Σταμάτα πριν ξεπεράσεις τα πέντε δευτερόλεπτα.",
+    "versusTextRules": "Κανόνες",
     "volumeTooltip": "Όγκος",
     "wait": "Περίμενε...",
     "webLoadGamesFailed": "Δεν ήταν δυνατή η φόρτωση των παιχνιδιών. Ελέγξτε τη σύνδεσή σας.",
@@ -16486,6 +16893,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Find the 3 matching icons among 35 moving images in your own field. First to find all 3 wins. After 20 seconds, the higher score wins; equal "
       "scores are a draw.",
     "versusTextWins": "wins!",
+    "versusTextRules": "Rules",
     "volumeTooltip": "Volume",
     "wait": "Wait...",
     "webLoadGamesFailed": "Could not load games. Check your connection.",
@@ -17013,6 +17421,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Busca las 3 copias del icono objetivo entre las 35 imágenes de tu zona. Gana quien encuentre las 3 primero. Al pasar 20 segundos gana quien t"
       "enga más aciertos; con los mismos puntos, hay empate.",
     "versusTextWins": "¡gana!",
+    "versusTextRules": "Reglas",
     "volumeTooltip": "Volumen",
     "wait": "Espera...",
     "webLoadGamesFailed": "No se pudieron cargar los juegos. Comprueba tu conexión.",
@@ -17527,6 +17936,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Leidke oma väljal 35 liikuva pildi hulgast kolm sobivat ikooni. Esimene, kes leiab kõik 3 võitu. 20 sekundi pärast võidab kõrgem tulemus; võr"
       "dsed punktisummad on viik.",
     "versusTextWins": "võidab!",
+    "versusTextBarrierRace": "Tõkkejooks",
+    "versusTextBarrierRaceInfo":
+      "Jõua esimesena 9×9 mängulaua vastasserva mis tahes ruudule. Oma käigul liigu ühe ruudu võrra horisontaalselt või vertikaalselt või aseta üks "
+      "kümnest kahe ruudu pikkusest tõkkest ruutude vahele. Tõkked ei tohi kattuda, ristuda ega sulgeda kummagi mängija kõiki teid. Hüppa üle kõrval"
+      "ruudul asuva vastase; kui otsehüpe on tõkestatud, hüppa vabale küljele.",
+    "versusTextBarrierMove": "Liigu",
+    "versusTextBarrierHorizontal": "Horisontaalne tõke",
+    "versusTextBarrierVertical": "Vertikaalne tõke",
+    "versusTextBarrierRemaining": "Tõkkeid alles",
+    "versusTextCumulativeTimer": "Kogunev stopper",
+    "versusTextCumulativeTimerInfo":
+      "Kasutage kordamööda sama varjatud stopperit. Peata see enne, kui koguaeg ületab viit sekundit, anna telefon edasi ja jätka järgmisel käigul s"
+      "ama stopperiga. Esimesena viie sekundi piiri ületanu kaotab.",
+    "versusTextCumulativeTimerRunning": "Koguaeg on varjatud. Peata stopper enne viie sekundi ületamist.",
+    "versusTextRules": "Reeglid",
     "volumeTooltip": "Helitugevus",
     "wait": "Oota...",
     "webLoadGamesFailed": "Mänge ei saanud laadida. Kontrollige ühendust.",
@@ -18042,6 +18466,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "3 نماد منطبق را از بین 35 تصویر متحرک در زمینه خود پیدا کنید. اول برای پیدا کردن هر 3 برد. پس از 20 ثانیه، امتیاز بالاتر برنده می شود. نمرات "
       "مساوی مساوی است.",
     "versusTextWins": "برنده می شود",
+    "versusTextBarrierRace": "مسابقهٔ موانع",
+    "versusTextBarrierRaceInfo":
+      "زودتر از حریف به یکی از خانه‌های لبهٔ مقابل صفحهٔ ۹×۹ برس. در نوبت خود یک خانه افقی یا عمودی حرکت کن یا یکی از ده مانع دوخانه‌ای‌ات را بین خا"
+      "نه‌ها قرار بده. موانع نباید روی هم بیفتند، همدیگر را قطع کنند یا همهٔ راه‌های هیچ بازیکنی را ببندند. از روی حریف مجاور بپر؛ اگر پرش مستقیم مس"
+      "دود بود، به یکی از طرف‌های آزاد بپر.",
+    "versusTextBarrierMove": "حرکت",
+    "versusTextBarrierHorizontal": "مانع افقی",
+    "versusTextBarrierVertical": "مانع عمودی",
+    "versusTextBarrierRemaining": "موانع باقی‌مانده",
+    "versusTextCumulativeTimer": "کرنومتر تجمعی",
+    "versusTextCumulativeTimerInfo":
+      "به‌نوبت از یک کرنومتر پنهان مشترک استفاده کنید. پیش از اینکه مجموع زمان از پنج ثانیه بگذرد، آن را متوقف کن، گوشی را بده و در نوبت بعد همان کر"
+      "نومتر را ادامه بده. هرکس زودتر از پنج ثانیه بگذرد، می‌بازد.",
+    "versusTextCumulativeTimerRunning": "مجموع زمان پنهان است. پیش از عبور از پنج ثانیه متوقفش کن.",
+    "versusTextRules": "قوانین",
     "volumeTooltip": "حجم",
     "wait": "صبر کن...",
     "webLoadGamesFailed": "بازی ها بارگیری نشد. اتصال خود را بررسی کنید.",
@@ -18575,6 +19014,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Yiytu natal tati nannduɗi hakkunde natal 35 wonɗi dirtude e nokku maa. Mo yiyti ɗi tati adan jaalata. Caggal sekondi 20, mo jogii ɓurɗi heewd"
       "e jaalata; so poti, potiji.",
     "versusTextWins": "jaalii!",
+    "versusTextBarrierRace": "Doggol kaɗirɗe",
+    "versusTextBarrierRaceInfo":
+      "Yetto yeeso nokku gooto e geɗal ɓurɗal heen e daŋal 9×9. E laawol maa, dirtu nokku gooto e les-kammu walla e seraaji, walla waɗ kaɗirgal goot"
+      "al e ɗe sappo maa juutɗe nokkuuji ɗiɗi hakkunde nokkuuji. Kaɗirɗe ɗe waawaa ɗooftondiral, taƴondiral walla uddude laabi kala fijooɗo fof. Diw"
+      " dow goɗɗo e nokku ɓadiiɗo; so diwgol feewngol haɗaa, diw to sera meeɗo.",
+    "versusTextBarrierMove": "Dirtu",
+    "versusTextBarrierHorizontal": "Kaɗirgal seraaji",
+    "versusTextBarrierVertical": "Kaɗirgal les-kammu",
+    "versusTextBarrierRemaining": "Kaɗirɗe keddiiɗe",
+    "versusTextCumulativeTimer": "Limtirgal mooftugol sahaa",
+    "versusTextCumulativeTimerInfo":
+      "Kuutoron limtirgal sahaa suuɗiingal gootal e laabi. Dartinu ngal hade sahaa fof ɓurtude sekondiiji joyi, jonnu telefon, caggal ɗum jokku limt"
+      "irgal ngal e laawol garowol. Mo ɓuri sekondiiji joyi tawo, jaayii.",
+    "versusTextCumulativeTimerRunning": "Sahaa fof suuɗaa. Dartinu hade ɓurtude sekondiiji joyi.",
+    "versusTextRules": "Laabi",
     "volumeTooltip": "Daande",
     "wait": "Sabbo...",
     "webLoadGamesFailed": "Waawaali loowde fijirɗe. Ƴeewto jokkol internet.",
@@ -19092,6 +19546,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Löydä 3 vastaavaa kuvaketta 35 liikkuvan kuvan joukosta omalta kentältäsi. Ensimmäisenä löytää kaikki 3 voittoa. 20 sekunnin kuluttua korkeam"
       "pi pistemäärä voittaa; yhtäläiset pisteet ovat tasapeli.",
     "versusTextWins": "voittaa!",
+    "versusTextBarrierRace": "Estejuoksu",
+    "versusTextBarrierRaceInfo":
+      "Saavuta ensimmäisenä mikä tahansa ruutu 9×9-laudan vastakkaisella reunalla. Vuorollasi siirry yksi ruutu vaaka- tai pystysuunnassa tai aseta "
+      "yksi kymmenestä kahden ruudun pituisesta esteestä ruutujen väliin. Esteet eivät saa mennä päällekkäin, risteytyä tai sulkea kummankaan pelaaj"
+      "an kaikkia reittejä. Hyppää viereisen vastustajan yli; jos suora hyppy on estetty, voit hypätä vapaalle sivulle.",
+    "versusTextBarrierMove": "Liiku",
+    "versusTextBarrierHorizontal": "Vaakasuora este",
+    "versusTextBarrierVertical": "Pystysuora este",
+    "versusTextBarrierRemaining": "Esteitä jäljellä",
+    "versusTextCumulativeTimer": "Kertyvä sekuntikello",
+    "versusTextCumulativeTimerInfo":
+      "Käyttäkää vuorotellen samaa piilotettua sekuntikelloa. Pysäytä se ennen kuin kokonaisaika ylittää viisi sekuntia, anna puhelin eteenpäin ja j"
+      "atka samalla kellolla seuraavalla vuorolla. Ensimmäinen viisi sekuntia ylittävä häviää.",
+    "versusTextCumulativeTimerRunning": "Kokonaisaika on piilossa. Pysäytä ennen viiden sekunnin ylitystä.",
+    "versusTextRules": "Säännöt",
     "volumeTooltip": "Äänenvoimakkuus",
     "wait": "Odota...",
     "webLoadGamesFailed": "Pelejä ei voitu ladata. Tarkista yhteys.",
@@ -19624,6 +20093,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Hanapin ang 3 magkaparehong simbolo sa 35 gumagalaw na larawan sa sarili mong bahagi ng screen. Ang unang makahanap ng tatlo ang panalo. Pagk"
       "alipas ng 20 segundo, ang may mas mataas na puntos ang panalo; kung pareho, tabla.",
     "versusTextWins": "panalo!",
+    "versusTextBarrierRace": "Karera ng mga harang",
+    "versusTextBarrierRaceInfo":
+      "Maunang makarating sa alinmang kahon sa kabilang gilid ng 9×9 na tabla. Sa iyong tira, gumalaw ng isang kahon nang pahalang o patayo, o magla"
+      "gay ng isa sa sampung harang mong may habang dalawang kahon sa pagitan ng mga kahon. Hindi maaaring magpatong, magsalubong o magsara ng lahat"
+      " ng daan ng sinumang manlalaro ang mga harang. Tumalon sa ibabaw ng katabing kalaban; kung nakaharang ang tuwid na talon, tumalon sa bakanten"
+      "g gilid.",
+    "versusTextBarrierMove": "Gumalaw",
+    "versusTextBarrierHorizontal": "Pahalang na harang",
+    "versusTextBarrierVertical": "Patayong harang",
+    "versusTextBarrierRemaining": "Natitirang harang",
+    "versusTextCumulativeTimer": "Naipong oras na stopwatch",
+    "versusTextCumulativeTimerInfo":
+      "Magpalitan sa paggamit ng iisang nakatagong stopwatch. Ihinto bago lumampas sa limang segundo ang kabuuang oras, ipasa ang telepono at ipagpa"
+      "tuloy ang parehong stopwatch sa susunod na tira. Talo ang unang lumampas sa limang segundo.",
+    "versusTextCumulativeTimerRunning": "Nakatago ang kabuuang oras. Ihinto bago lumampas sa limang segundo.",
+    "versusTextRules": "Mga tuntunin",
     "volumeTooltip": "Lakas ng tunog",
     "wait": "Sandali...",
     "webLoadGamesFailed": "Hindi ma-load ang mga laro. Suriin ang iyong koneksyon.",
@@ -20142,6 +20627,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Finn tær 3 samsvarandi ikonirnar millum 35 rørandi myndir á tínum egna øki. Fyrst at finna allar 3 sigurin. Eftir 20 sekund vinnur tann hægri"
       " stigatalið; jøvn stig eru javnleikur.",
     "versusTextWins": "sigur!",
+    "versusTextBarrierRace": "Fornáðarforðingar",
+    "versusTextBarrierRaceInfo":
+      "Komi fyrst á einhvønn punt á mótsatta kantinum á 9×9 borðinum. Flyt ein punt vatnrætt ella loddrætt, tá ið tú eigur tørn, ella set eina av tí"
+      "ggju forðingunum, sum eru tveir puntar langar, millum puntarnar. Forðingarnar mugu ikki skarast, krossast ella steingja allar leiðir hjá nøkr"
+      "um spælara. Leyp upp um mótspælaran á grannapunti; er beina leiðin stongd, leyp til eina fría síðu.",
+    "versusTextBarrierMove": "Flyt",
+    "versusTextBarrierHorizontal": "Vatnrøtt forðing",
+    "versusTextBarrierVertical": "Loddrøtt forðing",
+    "versusTextBarrierRemaining": "Forðingar eftir",
+    "versusTextCumulativeTimer": "Savnaður steðgiklokka",
+    "versusTextCumulativeTimerInfo":
+      "Brúkið somu fjaldar steðgiklokku hvør eftir annan. Steðga, áðrenn samlaða tíðin fer upp um fimm sekund, lat telefonina víðari og halt fram vi"
+      "ð somu klokku í næsta tørni. Tann fyrsti, ið fer upp um fimm sekund, tapir.",
+    "versusTextCumulativeTimerRunning": "Samlaða tíðin er fjald. Steðga, áðrenn tú fert upp um fimm sekund.",
+    "versusTextRules": "Reglur",
     "volumeTooltip": "Bind",
     "wait": "Bíða...",
     "webLoadGamesFailed": "Kundi ikki heinta spøl. Kanna títt samband.",
@@ -20684,6 +21184,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Mɔ fɔtó atɔ̀n e sɔgbe ɖò fɔtó 35 e ɖò zɔ̀nzɔ̀ mɛ lɛ tɛntin ɖò xwé towe. Mɛ e mɔ yé atɔ̀n bǐ títɔ́ ɔ́ na ɖù. Segɔ̀n 20 godo, mɛ e ɖò agun gègé"
       " hú ɔ́ na ɖù; ne yé sɔgbe ɔ́, yé sɔgbe.",
     "versusTextWins": "ɖù!",
+    "versusTextBarrierRace": "Ahun mɔ̀n xɔ́xɔ́ tɔn",
+    "versusTextBarrierRaceInfo":
+      "Mɛ e jɛ té ɖé jí ɖò kpa ɖevo tɔn xɔ́ xɔ́ 9×9 ɔ́ nukɔn ɔ́ na ɖù. To hwenu towe tɔn mɛ, zé dé do té ɖokpó ɖò kataká alo anyi, alo ze ɖokpó sɔ̀ "
+      "ɖe mɔ̀n xɔ́xɔ́ wǔ towe lɛ wu, e glo té we ɖevo lɛ dome. Mɔ̀n xɔ́xɔ́ lɛ ma nɔ ɖe ɖokpó do ɖokpó jí, ma nɔ gloxó, ma nɔ su ali lɛ bǐ na ayihúnt"
+      "ɔ́ ɖokpó ǎ. Gò do ayihúntɔ́ e ɖò kpɔ̀ towe jí; mɔ̀n e ɖò nukɔn ɔ́ su, gò do kpɔ̀ e hun ɔ́ jí.",
+    "versusTextBarrierMove": "Zé",
+    "versusTextBarrierHorizontal": "Kataká mɔ̀n xɔ́xɔ́",
+    "versusTextBarrierVertical": "Anyi mɔ̀n xɔ́xɔ́",
+    "versusTextBarrierRemaining": "Mɔ̀n xɔ́xɔ́ e susɔ",
+    "versusTextCumulativeTimer": "Hwenu xexlẽ e nɔ sɔ́mɛ",
+    "versusTextCumulativeTimerInfo":
+      "Mi zan hwenu xexlẽ ɣlagla ɖokpó ɔ́ ɖokpó godo ɖokpó. Tɔn ɛn ma jɛ́ segɔ̀n atɔ́ɔ́n hú ǎ, ze tɛ́lɛ́fɔ́nù na amɛ ɖevo ɔ́, bo zán hwenu xexlẽ ɔ́ "
+      "ɖokpó ɔ́ wáyǐ to hwenu ɖevo mɛ. Mɛ e jɛ́ segɔ̀n atɔ́ɔ́n hú nukɔn ɖu ǎ.",
+    "versusTextCumulativeTimerRunning": "Hwenu bǐ ɣlagla. Tɔn ɛn ma jɛ́ segɔ̀n atɔ́ɔ́n hú ǎ.",
+    "versusTextRules": "Sɛ́ lɛ",
     "volumeTooltip": "Xó tɔn huhlɔn",
     "wait": "Nɔ anyi...",
     "webLoadGamesFailed": "Mi ma sɔ nu mɔ ayihún lɛ ǎ. Kpɔ́n intɛrnɛti towe tɔn gbɔn ɔ́.",
@@ -21210,6 +21725,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Trouvez les 3 exemplaires de la cible parmi 35 images mobiles dans votre zone. Le premier à trouver les 3 gagne. Après 20 secondes, le meille"
       "ur score l'emporte ; égalité si les scores sont identiques.",
     "versusTextWins": "gagne !",
+    "versusTextRules": "Règles",
     "volumeTooltip": "Volume",
     "wait": "Attends...",
     "webLoadGamesFailed": "Impossible de charger les jeux. Vérifiez votre connexion.",
@@ -21725,6 +22241,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Eheka 3 icono peteĩchagua 35 ta'anga oku'éva apytépe nde rendápe. Pe ojuhúva peteĩha mbohapyve ogana. Ohasa rire 20 segundo, pe hetave punto "
       "oguerekóva ogana; peteĩcháramo, empate.",
     "versusTextWins": "¡ogana!",
+    "versusTextBarrierRace": "Ñani pa'ã rehegua",
+    "versusTextBarrierRaceInfo":
+      "Eguahẽ raẽ peteĩ casilla jepe tablero 9×9 rembe'y ambuépe. Nde turno-pe eñemomýi peteĩ casilla horizontal térã vertical, térã emoĩ peteĩ nde "
+      "diez pa'ã ipukúva mokõi casilla apytépe. Umi pa'ã ndaikatúi ojo'ári, ojuasa térã omboty opaite tape peteĩ jugador-pe. Epo ne ñembosarái irũ o"
+      "ĩva nde ykére ári; pe po recto ojejokóramo, epo peteĩ lado nandi gotyo.",
+    "versusTextBarrierMove": "Eñemomýi",
+    "versusTextBarrierHorizontal": "Pa'ã horizontal",
+    "versusTextBarrierVertical": "Pa'ã vertical",
+    "versusTextBarrierRemaining": "Pa'ã hembýva",
+    "versusTextCumulativeTimer": "Cronómetro ombyatýva aravo",
+    "versusTextCumulativeTimerInfo":
+      "Peiporu peteĩ cronómetro oñeñomíva, peteĩteĩ iturno-pe. Emombyta pe aravo total ohasa mboyve po segundo, embohasa celular ha econtinua pe cro"
+      "nómetro peteĩchagua turno oúvape. Pe ohasáva raẽ po segundo operde.",
+    "versusTextCumulativeTimerRunning": "Pe aravo total oñeñomi. Emombyta rehasa mboyve po segundo.",
+    "versusTextRules": "Reglakuéra",
     "volumeTooltip": "Tyapu",
     "wait": "Eha'arõ...",
     "webLoadGamesFailed": "Ndaikatúi ojekarga ñembosarái. Ehecha nde conexión.",
@@ -22236,6 +22767,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "તમારા પોતાના ક્ષેત્રમાં 35 મૂવિંગ ઈમેજોમાંથી 3 મેળ ખાતા ચિહ્નો શોધો. તમામ 3 જીત શોધવા માટે પ્રથમ. 20 સેકન્ડ પછી, ઉચ્ચ સ્કોર જીતે છે; સમાન સ્ક"
       "ોર એ ડ્રો છે.",
     "versusTextWins": "જીતે છે!",
+    "versusTextBarrierRace": "અવરોધોની દોડ",
+    "versusTextBarrierRaceInfo":
+      "૯×૯ બોર્ડની સામેની ધારના કોઈપણ ખાનામાં પહેલા પહોંચો. તમારા વારે એક ખાનું આડું અથવા ઊભું ચાલો અથવા બે ખાનાની લંબાઈવાળા તમારા દસ અવરોધોમાંથી એક"
+      " ખાનાઓ વચ્ચે મૂકો. અવરોધો એકબીજા પર આવી શકતા નથી, એકબીજાને કાપી શકતા નથી કે કોઈ ખેલાડીના બધા રસ્તા બંધ કરી શકતા નથી. બાજુમાં રહેલા પ્રતિસ્પર્"
+      "ધી ઉપરથી કૂદો; સીધી કૂદ બંધ હોય તો ખાલી બાજુ કૂદો.",
+    "versusTextBarrierMove": "ચાલો",
+    "versusTextBarrierHorizontal": "આડો અવરોધ",
+    "versusTextBarrierVertical": "ઊભો અવરોધ",
+    "versusTextBarrierRemaining": "બાકી અવરોધો",
+    "versusTextCumulativeTimer": "સંચયી સ્ટોપવૉચ",
+    "versusTextCumulativeTimerInfo":
+      "વારાફરતી એક જ છુપાયેલી સ્ટોપવૉચ વાપરો. કુલ સમય પાંચ સેકન્ડથી વધુ થાય તે પહેલાં બંધ કરો, ફોન આગળ આપો અને આગલા વારે એ જ સ્ટોપવૉચ ચાલુ કરો. જે પ"
+      "હેલા પાંચ સેકન્ડથી વધારે જાય તે હારે.",
+    "versusTextCumulativeTimerRunning": "કુલ સમય છુપાયેલો છે. પાંચ સેકન્ડ વટાવતા પહેલાં રોકો.",
+    "versusTextRules": "નિયમો",
     "volumeTooltip": "વોલ્યુમ",
     "wait": "રાહ જુઓ...",
     "webLoadGamesFailed": "રમતો લોડ કરી શકાઈ નથી. તમારું કનેક્શન તપાસો.",
@@ -22756,6 +23302,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Nemo gumaka guda 3 masu daidaitawa tsakanin hotuna masu motsi 35 a cikin filin ku. Na farko don nemo duk nasara 3. Bayan daƙiƙa 20, ƙimar maf"
       "i girma ta ci nasara; daidai maki ne zane.",
     "versusTextWins": "nasara!",
+    "versusTextBarrierRace": "Gasar shinge",
+    "versusTextBarrierRaceInfo":
+      "Ka fara isa kowane fili a gefen ɗaya na allon 9×9 da ke kishiyar ka. A lokacinka, matsa fili ɗaya a kwance ko a tsaye, ko sanya ɗaya daga cik"
+      "in shinge goma masu tsayin fili biyu tsakanin filaye. Kada shingayen su hau juna, su ketare juna ko su toshe dukkan hanyoyin wani ɗan wasa. T"
+      "sallake abokin hamayya da ke kusa; idan an toshe tsalle kai tsaye, tsallaka zuwa gefen da yake a buɗe.",
+    "versusTextBarrierMove": "Matsa",
+    "versusTextBarrierHorizontal": "Shinge a kwance",
+    "versusTextBarrierVertical": "Shinge a tsaye",
+    "versusTextBarrierRemaining": "Sauran shingaye",
+    "versusTextCumulativeTimer": "Agogon tara lokaci",
+    "versusTextCumulativeTimerInfo":
+      "Ku yi amfani da agogon ɓoyayyen lokaci guda ɗaya a bi da bi. Ka dakatar kafin jimillar lokaci ta wuce sakan biyar, ka miƙa wayar, sannan a ci"
+      " gaba da agogon a zagaye na gaba. Wanda ya fara wuce sakan biyar ya sha kashi.",
+    "versusTextCumulativeTimerRunning": "An ɓoye jimillar lokacin. Ka dakatar kafin ka wuce sakan biyar.",
+    "versusTextRules": "Ka'idoji",
     "volumeTooltip": "Ƙarar",
     "wait": "Jira...",
     "webLoadGamesFailed": "An kasa loda wasanni. Duba haɗin ku.",
@@ -23252,6 +23813,20 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextWantedInfo":
       "מצא את 3 הסמלים התואמים בין 35 תמונות נעות בשדה שלך. ראשון למצוא את כל 3 הזכיות. לאחר 20 שניות, הציון הגבוה מנצח; ציונים שווים הם תיקו.",
     "versusTextWins": "מנצח!",
+    "versusTextBarrierRace": "מרוץ מחסומים",
+    "versusTextBarrierRaceInfo":
+      "הגע ראשון למשבצת כלשהי בקצה הנגדי של לוח 9×9. בתורך זוז משבצת אחת אופקית או אנכית, או הצב אחד מעשרת המחסומים שלך באורך שתי משבצות בין המשבצות"
+      ". אסור למחסומים לחפוף, לחצות זה את זה או לחסום את כל הדרכים של שחקן כלשהו. קפוץ מעל יריב צמוד; אם הקפיצה הישירה חסומה, קפוץ לצד פנוי.",
+    "versusTextBarrierMove": "זוז",
+    "versusTextBarrierHorizontal": "מחסום אופקי",
+    "versusTextBarrierVertical": "מחסום אנכי",
+    "versusTextBarrierRemaining": "מחסומים שנותרו",
+    "versusTextCumulativeTimer": "סטופר מצטבר",
+    "versusTextCumulativeTimerInfo":
+      "השתמשו בתורות באותו סטופר מוסתר. עצרו לפני שהזמן הכולל עובר חמש שניות, העבירו את הטלפון והמשיכו באותו סטופר בתור הבא. הראשון שיעבור חמש שניות"
+      " יפסיד.",
+    "versusTextCumulativeTimerRunning": "הזמן הכולל מוסתר. עצור לפני שתעבור חמש שניות.",
+    "versusTextRules": "כללים",
     "volumeTooltip": "נפח",
     "wait": "חכה...",
     "webLoadGamesFailed": "לא ניתן לטעון משחקים. בדוק את החיבור שלך.",
@@ -23792,6 +24367,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "अपने क्षेत्र में 35 चलती-फिरती छवियों में से 3 मेल खाने वाले चिह्न ढूंढें। सभी 3 जीत खोजने वाले पहले व्यक्ति। 20 सेकंड के बाद, उच्च स्कोर जीत"
       " जाता है; बराबर स्कोर ड्रा है.",
     "versusTextWins": "जीतता है!",
+    "versusTextRules": "नियम",
     "volumeTooltip": "आयतन",
     "wait": "रुको...",
     "webLoadGamesFailed": "गेम लोड नहीं हो सके. अपना कनेक्शन जांचें.",
@@ -24305,6 +24881,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Pronađite 3 odgovarajuće ikone među 35 pokretnih slika u svom polju. Prvi pronaći sve 3 pobjede. Nakon 20 sekundi, pobjeđuje onaj s većim rez"
       "ultatom; jednaki rezultati su neriješeni.",
     "versusTextWins": "pobjeđuje!",
+    "versusTextBarrierRace": "Utrka s preprekama",
+    "versusTextBarrierRaceInfo":
+      "Prvi stigni na bilo koje polje na suprotnom rubu ploče 9×9. Na svom potezu pomakni se jedno polje vodoravno ili okomito ili između polja post"
+      "avi jednu od svojih deset prepreka duljine dva polja. Prepreke se ne smiju preklapati, križati ni zatvoriti sve putove bilo kojem igraču. Pre"
+      "skoči susjednog protivnika; ako je izravni skok blokiran, skoči na slobodnu stranu.",
+    "versusTextBarrierMove": "Pomakni",
+    "versusTextBarrierHorizontal": "Vodoravna prepreka",
+    "versusTextBarrierVertical": "Okomita prepreka",
+    "versusTextBarrierRemaining": "Preostale prepreke",
+    "versusTextCumulativeTimer": "Zbirna štoperica",
+    "versusTextCumulativeTimerInfo":
+      "Naizmjence koristite istu skrivenu štopericu. Zaustavi je prije nego što ukupno vrijeme prijeđe pet sekundi, predaj telefon i nastavi istu št"
+      "opericu u sljedećem potezu. Gubi prvi koji prijeđe pet sekundi.",
+    "versusTextCumulativeTimerRunning": "Ukupno vrijeme je skriveno. Zaustavi prije nego što prijeđeš pet sekundi.",
+    "versusTextRules": "Pravila",
     "volumeTooltip": "Volumen",
     "wait": "Čekaj...",
     "webLoadGamesFailed": "Nije moguće učitati igre. Provjerite vezu.",
@@ -24818,6 +25409,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Jwenn 3 ikon matche yo nan mitan 35 imaj k ap deplase nan pwòp jaden ou. Premye jwenn tout 3 viktwa. Apre 20 segonn, nòt ki pi wo a genyen; n"
       "òt egal se yon tiraj.",
     "versusTextWins": "genyen!",
+    "versusTextBarrierRace": "Kous ak baryè",
+    "versusTextBarrierRaceInfo":
+      "Rive an premye sou nenpòt kare nan bò opoze tablo 9×9 la. Lè se tou pa w, deplase yon kare orizontalman oswa vètikalman, oubyen mete youn nan"
+      " dis baryè w yo ki gen longè de kare ant kare yo. Baryè yo pa ka sipèpoze, kwaze oswa fèmen tout chemen okenn jwè. Sote anlè advèsè ki sou ka"
+      "re akote w la; si so dwat la bloke, sote sou yon bò ki lib.",
+    "versusTextBarrierMove": "Deplase",
+    "versusTextBarrierHorizontal": "Baryè orizontal",
+    "versusTextBarrierVertical": "Baryè vètikal",
+    "versusTextBarrierRemaining": "Baryè ki rete",
+    "versusTextCumulativeTimer": "Kwonometè akimilatif",
+    "versusTextCumulativeTimerInfo":
+      "Sèvi youn apre lòt ak menm kwonometè kache a. Kanpe l anvan tan total la depase senk segonn, pase telefòn nan epi kontinye menm kwonometè a n"
+      "an pwochen tou a. Premye moun ki depase senk segonn nan pèdi.",
+    "versusTextCumulativeTimerRunning": "Tan total la kache. Kanpe l anvan ou depase senk segonn.",
+    "versusTextRules": "Règ",
     "volumeTooltip": "Volim",
     "wait": "Tann...",
     "webLoadGamesFailed": "Pa t 'kapab chaje jwèt yo. Tcheke koneksyon ou.",
@@ -25341,6 +25947,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Keresse meg a 3 egyező ikont a 35 mozgókép között a saját mezőjében. Először találja meg mind a 3 győzelmet. 20 másodperc elteltével a magasa"
       "bb pontszám nyer; egyenlő pontszám döntetlen.",
     "versusTextWins": "nyer!",
+    "versusTextBarrierRace": "Akadályverseny",
+    "versusTextBarrierRaceInfo":
+      "Érj elsőként a 9×9-es tábla szemközti szélének bármelyik mezőjére. A körödben lépj egy mezőt vízszintesen vagy függőlegesen, vagy helyezz két"
+      " mező hosszúságú akadályt a mezők közé a tíz akadályod egyikéből. Az akadályok nem fedhetik vagy keresztezhetik egymást, és egyik játékos min"
+      "den útját sem zárhatják el. Ugord át a szomszédos ellenfelet; ha az egyenes ugrás akadályba ütközik, ugorhatsz egy szabad oldalra.",
+    "versusTextBarrierMove": "Lépés",
+    "versusTextBarrierHorizontal": "Vízszintes akadály",
+    "versusTextBarrierVertical": "Függőleges akadály",
+    "versusTextBarrierRemaining": "Maradék akadályok",
+    "versusTextCumulativeTimer": "Halmozódó stopperóra",
+    "versusTextCumulativeTimerInfo":
+      "Felváltva használjátok ugyanazt a rejtett stoppert. Állítsd le, mielőtt az összidő meghaladja az öt másodpercet, add tovább a telefont, és fo"
+      "lytasd ugyanonnan a következő körben. Aki először túllépi az öt másodpercet, veszít.",
+    "versusTextCumulativeTimerRunning": "Az összidő rejtve van. Állítsd le, mielőtt túlléped az öt másodpercet.",
+    "versusTextRules": "Szabályok",
     "volumeTooltip": "kötet",
     "wait": "Várj...",
     "webLoadGamesFailed": "Nem sikerült betölteni a játékokat. Ellenőrizze a kapcsolatot.",
@@ -25862,6 +26483,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Գտեք 3 համապատասխան պատկերակները ձեր սեփական դաշտում գտնվող 35 շարժվող պատկերների մեջ: Առաջինը գտնել բոլոր 3 հաղթանակները: 20 վայրկյանից հետո"
       " հաղթում է ավելի բարձր միավորը. հավասար միավորները ոչ-ոքի են:",
     "versusTextWins": "հաղթում է",
+    "versusTextBarrierRace": "Արգելապատնեշներով մրցավազք",
+    "versusTextBarrierRaceInfo":
+      "Առաջինը հասիր 9×9 տախտակի հակառակ եզրի ցանկացած վանդակին։ Քո հերթին մեկ վանդակ շարժվիր հորիզոնական կամ ուղղահայաց, կամ վանդակների միջև դիր տա"
+      "սը երկու վանդակ երկարությամբ արգելապատնեշներից մեկը։ Արգելապատնեշները չեն կարող համընկնել, հատվել կամ փակել որևէ խաղացողի բոլոր ճանապարհները։"
+      " Թռիր հարակից մրցակցի վրայով․ եթե ուղիղ թռիչքն արգելափակված է, թռիր ազատ կողմը։",
+    "versusTextBarrierMove": "Շարժվել",
+    "versusTextBarrierHorizontal": "Հորիզոնական արգելապատնեշ",
+    "versusTextBarrierVertical": "Ուղղահայաց արգելապատնեշ",
+    "versusTextBarrierRemaining": "Մնացած արգելապատնեշներ",
+    "versusTextCumulativeTimer": "Կուտակային վայրկյանաչափ",
+    "versusTextCumulativeTimerInfo":
+      "Հերթով օգտագործեք նույն թաքցված վայրկյանաչափը։ Կանգնեցրու այն մինչև ընդհանուր ժամանակը գերազանցի հինգ վայրկյանը, փոխանցիր հեռախոսը և հաջորդ հ"
+      "երթին շարունակիր նույն վայրկյանաչափը։ Առաջինը հինգ վայրկյանը գերազանցողը պարտվում է։",
+    "versusTextCumulativeTimerRunning": "Ընդհանուր ժամանակը թաքնված է։ Կանգնեցրու մինչև հինգ վայրկյանը գերազանցելը։",
+    "versusTextRules": "Կանոններ",
     "volumeTooltip": "Ծավալը",
     "wait": "Սպասիր...",
     "webLoadGamesFailed": "Չհաջողվեց բեռնել խաղերը: Ստուգեք ձեր կապը:",
@@ -26399,6 +27035,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Temukan 3 ikon yang cocok di antara 35 gambar bergerak di bidang Anda sendiri. Pertama yang menemukan ketiga kemenangan. Setelah 20 detik, sk"
       "or yang lebih tinggi menang; skor yang sama adalah seri.",
     "versusTextWins": "menang!",
+    "versusTextRules": "Aturan",
     "volumeTooltip": "Volume",
     "wait": "Tunggu...",
     "webLoadGamesFailed": "Tidak dapat memuat game. Periksa koneksi Anda.",
@@ -26919,6 +27556,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Chọta akara ngosi 3 dakọtara n'etiti onyonyo 35 na-akpụ akpụ n'ubi nke gị. Mbụ ịchọta mmeri atọ niile. Mgbe 20 sekọnd, akara dị elu na-enweta"
       " mmeri; nha nhata bụ eserese.",
     "versusTextWins": "merie!",
+    "versusTextBarrierRace": "Ọsọ ihe mgbochi",
+    "versusTextBarrierRaceInfo":
+      "Buru ụzọ ruo n'igbe ọ bụla dị n'akụkụ nke ọzọ nke bọọdụ 9×9. N'oge nke gị, gaa otu igbe n'akụkụ ma ọ bụ elu na ala, ma ọ bụ tinye otu n'ime i"
+      "he mgbochi iri gị dị ogologo igbe abụọ n'etiti igbe. Ihe mgbochi agaghị adọkwasị ibe ha, gafee ibe ha ma ọ bụ mechie ụzọ niile onye egwuregwu"
+      " ọ bụla. Mafee onye iro dị n'igbe dị nso; ọ bụrụ na ụzọ kwụ ọtọ emechiri, gafe n'akụkụ nwere ohere.",
+    "versusTextBarrierMove": "Gaa",
+    "versusTextBarrierHorizontal": "Ihe mgbochi n'akụkụ",
+    "versusTextBarrierVertical": "Ihe mgbochi kwụ ọtọ",
+    "versusTextBarrierRemaining": "Ihe mgbochi fọdụrụ",
+    "versusTextCumulativeTimer": "Elekere na-agbakọta oge",
+    "versusTextCumulativeTimerInfo":
+      "Jiri otu elekere oge e zoro ezo n'otu n'otu. Kwụsị ya tupu oge niile agafe sekọnd ise, nye onye ọzọ ekwentị ma gaa n'ihu n'otu elekere ahụ na"
+      " ntụgharị ọzọ. Onye mbụ gafere sekọnd ise ga-ada.",
+    "versusTextCumulativeTimerRunning": "E zoro oge niile ezo. Kwụsị tupu ị gafee sekọnd ise.",
+    "versusTextRules": "Iwu",
     "volumeTooltip": "Olu",
     "wait": "Chere...",
     "webLoadGamesFailed": "Enweghị ike ibunye egwuregwu. Lelee njikọ gị.",
@@ -27425,6 +28077,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextWantedFind": "ꎹꈹ",
     "versusTextWantedInfo": "ꊨꏦꃅꄷꇬꄉ，35ꂷꁰꒌꇬꄉ3ꂷꄐꏤꌠꋌꌊꄉ，ꂴꈀꅐꈧꌠꌌꌊꈁꑽ。20ꂷꆏ，คะแนꎷꀊꂥꌠꌌꌊꈁꑽ；ꐯꌟꌠꆏ，ꐮꆽꀕ。",
     "versusTextWins": "ꊋꀐ！",
+    "versusTextBarrierRace": "ꈚꄃꈩꀜ",
+    "versusTextBarrierRaceInfo":
+      "9×9ꌤꃅꇬꄉꇀꂷꀊꋨꇐꂷꌠꇬꑟꌠꀊꋨꀉꁁꑟꌠꊋ。ꆏꀱꇬ，ꇀꃼꇀꑳꀋꉬꆏꄊꉱꏯꂷꋍꂷꄷꊐ，ꀋꉬꆏꆏꌠꈚꄃ10ꂷ，ꈚꄃꋍꂷꆏꑍꂷꃅꋍꂷꌠꑍꂷꇐꇬꄉꆏꋍꂷꄉꌐ。ꈚꄃꀋꆏꋍꂷꋍꂷꌋꆀꋍꂷꋍꂷꇬꄉ，ꀋꆏꋒꄉ，ꈩꀜꊿꋍꂷꋍꂷꌠꈚꉬꇮꃅꀋꆏꄻ。ꆏꌐꑌꌠꈩꀜꊿꇁꈨꇬꐂ；ꆏꇀꃅꐂꀋꉆꆏꇀꃼꇀꑳꇬꄉ"
+      "ꂷꀋꐥꌠꇬꐂꉆ。",
+    "versusTextBarrierMove": "ꄷꊐ",
+    "versusTextBarrierHorizontal": "ꇀꃼꇀꑳꈚꄃ",
+    "versusTextBarrierVertical": "ꄊꉱꏯꈚꄃ",
+    "versusTextBarrierRemaining": "ꈚꄃꌐꌠ",
+    "versusTextCumulativeTimer": "ꄮꈉꏓꌗꌠ",
+    "versusTextCumulativeTimerInfo": "ꄮꈉꂁꄉꌠꋍꂷꀱꋍꈭꐨꌐꈭꃅ。ꄮꈉꏓꌗꌠ5ꄮꑟꌠꇬꀋꆏꃅ，ꇇꌭꏮꊿꀊꏀꂷꁵ，ꀱꌦꇬꄮꈉꋍꂷꌗꄻꄉꑟ。ꄮꈉ5ꎖꀋꁧꌠꀉꁁꑟꊿꆹꀋꊋꀐ。",
+    "versusTextCumulativeTimerRunning": "ꄮꈉꏓꌗꌠꂁꄉꀐ。5ꎖꀋꁧꌠꇬꀋꆏꃅ。",
+    "versusTextRules": "ꏦꃤ",
     "volumeTooltip": "ꃚꈯꄿ",
     "wait": "ꆏꀉꄂꇁꉚꄉ……",
     "webLoadGamesFailed": "ꈩꅍꄻꀋꄐ。ꅽꄆꅇꈴꅍꉜꄉ。",
@@ -27940,6 +28604,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Finndu 3 samsvarandi tákn á meðal 35 hreyfanlegra mynda á þínu eigin sviði. Fyrstur til að finna alla 3 vinningana. Eftir 20 sekúndur vinnur "
       "hærra stigið; jöfn skor eru jafntefli.",
     "versusTextWins": "vinnur!",
+    "versusTextBarrierRace": "Hindrunarhlaup",
+    "versusTextBarrierRaceInfo":
+      "Komstu fyrst á einhvern reit við gagnstæðan enda 9×9 borðsins. Í þinni umferð skaltu færa þig einn reit lárétt eða lóðrétt eða setja eina af "
+      "tíu hindrunum, tveggja reita langa, milli reita. Hindranir mega ekki skarast, krossast eða loka öllum leiðum leikmanns. Hoppaðu yfir aðliggja"
+      "ndi mótherja; ef beint stökk er lokað má hoppa til lausrar hliðar.",
+    "versusTextBarrierMove": "Færa",
+    "versusTextBarrierHorizontal": "Lárétt hindrun",
+    "versusTextBarrierVertical": "Lóðrétt hindrun",
+    "versusTextBarrierRemaining": "Hindranir eftir",
+    "versusTextCumulativeTimer": "Uppsöfnuð skeiðklukka",
+    "versusTextCumulativeTimerInfo":
+      "Skiptist á að nota sömu földu skeiðklukkuna. Stöðvaðu hana áður en heildartíminn fer yfir fimm sekúndur, réttu símann áfram og haltu áfram me"
+      "ð sömu klukku í næstu umferð. Sá sem fer fyrst yfir fimm sekúndur tapar.",
+    "versusTextCumulativeTimerRunning": "Heildartíminn er falinn. Stöðvaðu áður en fimm sekúndur eru liðnar.",
+    "versusTextRules": "Reglur",
     "volumeTooltip": "Bindi",
     "wait": "Bíddu...",
     "webLoadGamesFailed": "Gat ekki hlaðið leikjum. Athugaðu tenginguna þína.",
@@ -28465,6 +29144,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Trova le 3 copie del simbolo bersaglio tra 35 immagini in movimento nella tua zona. Vince chi trova per primo tutte e 3. Dopo 20 secondi vinc"
       "e chi ha più punti; a parità è pareggio.",
     "versusTextWins": "vince!",
+    "versusTextRules": "Regole",
     "volumeTooltip": "Volume",
     "wait": "Aspetta...",
     "webLoadGamesFailed": "Impossibile caricare i giochi. Controlla la tua connessione.",
@@ -28958,6 +29638,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextWantedFind": "探すもの",
     "versusTextWantedInfo": "自分のエリアで動く35枚の画像から、指定された3種類のアイコンを探そう。先にすべて見つけた人の勝ち。20秒経過時点では得点の高い人が勝ち、同点なら引き分け。",
     "versusTextWins": "の勝ち！",
+    "versusTextRules": "ルール",
     "volumeTooltip": "ボリューム",
     "wait": "待って…",
     "webLoadGamesFailed": "ゲームをロードできませんでした。接続を確認してください。",
@@ -29473,6 +30154,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Golekana 3 gambar ikon sing padha karo target ing antarane 35 gambar sing obah ing areamu. Sing dhisik nemu telune menang. Sawise 20 detik, s"
       "ing skore paling dhuwur menang; yen padha, seri.",
     "versusTextWins": "menang!",
+    "versusTextBarrierRace": "Lomba alangan",
+    "versusTextBarrierRaceInfo":
+      "Tekan dhisik ing petak apa wae ing pinggir seberang papan 9×9. Nalika giliranmu, obaha siji petak mendatar utawa vertikal utawa pasang siji s"
+      "aka sepuluh alangan dawa rong petak ing antarane petak. Alangan ora kena tumpang-tindih, nyilang, utawa nutup kabeh dalan pemain. Mlumpata ng"
+      "liwati lawan ing petak jejer; yen lompatan lurus kaalang-alang, mlumpata ing sisih sing kosong.",
+    "versusTextBarrierMove": "Obah",
+    "versusTextBarrierHorizontal": "Alangan mendatar",
+    "versusTextBarrierVertical": "Alangan vertikal",
+    "versusTextBarrierRemaining": "Alangan sing isih ana",
+    "versusTextCumulativeTimer": "Stopwatch akumulatif",
+    "versusTextCumulativeTimerInfo":
+      "Gunakna stopwatch sing didhelikake iku kanthi gentenan. Mandhega sadurunge total wektu ngluwihi limang detik, pasrahna telpon, lan terusna st"
+      "opwatch sing padha nalika giliran sabanjure. Sing dhisik ngluwihi limang detik kalah.",
+    "versusTextCumulativeTimerRunning": "Total wektu didhelikake. Mandhega sadurunge ngluwihi limang detik.",
+    "versusTextRules": "Aturan",
     "volumeTooltip": "Volume",
     "wait": "Enteni...",
     "webLoadGamesFailed": "Dolanan ora bisa dimuat. Priksa sambunganmu.",
@@ -29993,6 +30689,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "იპოვეთ 3 შესაბამისი ხატი თქვენს ველში 35 მოძრავ სურათს შორის. პირველმა იპოვა სამივე გამარჯვება. 20 წამის შემდეგ იმარჯვებს უმაღლესი ქულა; თანა"
       "ბარი ქულები ფრეა.",
     "versusTextWins": "იგებს!",
+    "versusTextBarrierRace": "ბარიერების რბოლა",
+    "versusTextBarrierRaceInfo":
+      "პირველმა მიაღწიე 9×9 დაფის მოპირდაპირე კიდის ნებისმიერ უჯრას. შენს სვლაზე ერთი უჯრით გადაადგილდი ჰორიზონტალურად ან ვერტიკალურად, ან უჯრებს შო"
+      "რის მოათავსე ათი ორუჯრიანი ბარიერიდან ერთი. ბარიერები არ უნდა გადაფარავდეს ან კვეთდეს ერთმანეთს და არც ერთი მოთამაშის ყველა გზა არ უნდა ჩაკეტ"
+      "ოს. გადაახტი გვერდით მდგომ მოწინააღმდეგეს; თუ პირდაპირი ნახტომი დაბლოკილია, გადახტი თავისუფალ გვერდზე.",
+    "versusTextBarrierMove": "გადაადგილება",
+    "versusTextBarrierHorizontal": "ჰორიზონტალური ბარიერი",
+    "versusTextBarrierVertical": "ვერტიკალური ბარიერი",
+    "versusTextBarrierRemaining": "დარჩენილი ბარიერები",
+    "versusTextCumulativeTimer": "დაგროვებითი წამზომი",
+    "versusTextCumulativeTimerInfo":
+      "მორიგეობით გამოიყენეთ ერთი დამალული წამზომი. გააჩერე სანამ ჯამური დრო ხუთ წამს გადააჭარბებს, გადაეცი ტელეფონი და შემდეგ სვლაზე გააგრძელე იგივ"
+      "ე წამზომი. პირველი, ვინც ხუთ წამს გადააჭარბებს, წააგებს.",
+    "versusTextCumulativeTimerRunning": "ჯამური დრო დამალულია. გააჩერე ხუთი წამის გადაჭარბებამდე.",
+    "versusTextRules": "წესები",
     "volumeTooltip": "მოცულობა",
     "wait": "მოიცადე...",
     "webLoadGamesFailed": "თამაშების ჩატვირთვა ვერ მოხერხდა. შეამოწმეთ თქვენი კავშირი.",
@@ -30535,6 +31246,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Óz maydanıńdaǵı 35 jıljıp turǵan súwret arasındaǵı 3 birdey belgini tap. Birinshi bolıp úshewin tapqan jeńedi. 20 sekundtan keyin eń kóp upay"
       " alǵan jeńedi; upaylar teń bolsa, teń nátiyje.",
     "versusTextWins": "jeńdi!",
+    "versusTextBarrierRace": "Tosıqlar jarısı",
+    "versusTextBarrierRaceInfo":
+      "9×9 taqtanıń qarama-qarsı shetindegi qálegen kletkaǵa birinshi jet. Gezeginde gorizontal yamasa vertikal bir kletka júr, yamasa eki kletka uz"
+      "ınlıǵındaǵı on tosıǵıńnıń birewin kletkalar arasına qoy. Tosıqlar bir-biriniń ústine túsiwi, kesilisiwi yamasa oyınshınıń barlıq jolların jab"
+      "ıwı múmkin emes. Qasındaǵı qarsılas ústinen sekir; tuwrı sekiriw tosılǵan bolsa, bos tárepke sekir.",
+    "versusTextBarrierMove": "Júr",
+    "versusTextBarrierHorizontal": "Gorizontal tosıq",
+    "versusTextBarrierVertical": "Vertikal tosıq",
+    "versusTextBarrierRemaining": "Qalǵan tosıqlar",
+    "versusTextCumulativeTimer": "Jıynalıwshı sekundomer",
+    "versusTextCumulativeTimerInfo":
+      "Bir jasırın sekundomerdi gezek penen paydalanıń. Ulıwma waqıt bes sekundtan aspay turıp toqtat, telefondı ber hám keyingi gezekte sol sekundo"
+      "merdi dawam ettir. Bes sekundtan birinshi asqan utıladı.",
+    "versusTextCumulativeTimerRunning": "Ulıwma waqıt jasırın. Bes sekundtan aspay turıp toqtat.",
+    "versusTextRules": "Qaǵıydalar",
     "volumeTooltip": "Ses biyikligi",
     "wait": "Kút...",
     "webLoadGamesFailed": "Oyınlardı júklew múmkin bolmadı. Baylanısıńdı tekser.",
@@ -31078,6 +31804,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Af-d 3 n tugniwin yemcaban gar 35 n tugniwin yettḥerriken deg wannar-ik. Win i ten-yufan d amezwaru akk 3 ad yerbeḥ. Deffir 20 n tasinin, win"
       " yesɛan ugar n wagazen ad yerbeḥ; ma mṣadan d tagdazalt.",
     "versusTextWins": "yerbeḥ!",
+    "versusTextBarrierRace": "Tamenzut s yiswiḥlen",
+    "versusTextBarrierRaceInfo":
+      "Aweḍ d amezwaru ɣer yal taxxamt deg yiri nniḍen n tfelwit 9×9. Deg nnuba-k, ḥerrk taxxamt yiwet s tehri neɣ s teɣzi, neɣ sers yiwen seg mraw "
+      "yiswiḥlen n snat n texxamin gar texxamin. Iswiḥlen ur ilaq ara ad mḍallen, ad mgalen gar-asen neɣ ad qqnen akk iberdan n umurar. Neggez ɣef u"
+      "mnadi yellan tama-k; ma yella uneqqez usrid yeḥbes, neggez ɣer tama tilemt.",
+    "versusTextBarrierMove": "Ḥerrk",
+    "versusTextBarrierHorizontal": "Aswiḥel s tehri",
+    "versusTextBarrierVertical": "Aswiḥel s teɣzi",
+    "versusTextBarrierRemaining": "Iswiḥlen i d-yeqqimen",
+    "versusTextCumulativeTimer": "Amḍan n wakud yessemlalayen",
+    "versusTextCumulativeTimerInfo":
+      "Sqedcet yiwen n umḍan n wakud uffir s nnuba. Ḥbes-it uqbel ad iɛeddi wakud amatu semmus n tasinin, ɛeddi tilifun, kemmel s umḍan-nni deg nnub"
+      "a i d-iteddun. Win ara iɛeddin d amezwaru semmus n tasinin ad iḍeɛ.",
+    "versusTextCumulativeTimerRunning": "Akud amatu uffir. Ḥbes uqbel ad tɛeddiḍ semmus n tasinin.",
+    "versusTextRules": "Ilugan",
     "volumeTooltip": "Ẓẓet n ṣṣut",
     "wait": "Rǧu…",
     "webLoadGamesFailed": "Ur nezmir ara ad nali uraren. Wali tuqqna-k.",
@@ -31632,6 +32373,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Na shara kaw na nawng ai sumla 35 kaw na bung ai sumla masum hpe tam mu u. Shawng masum yawng tam mu ai wa awng na. Sekon 20 hpang e point gr"
       "au law ai wa awng na; point bung yang bung na.",
     "versusTextWins": "awng sai!",
+    "versusTextBarrierRace": "Ginsup shingteng rawt ai",
+    "versusTextBarrierRaceInfo":
+      "9×9 ginsup pra shara hkrat de shara langai de shawng du u. Nang lang kaw shara langai de nhtan n rai npu-nhtoi de shawn u, shing n rai nang a"
+      " shingteng shi kaw shara lahkawng tsaw ai shingteng langai shara ni lapran kaw tawn u. Shingteng ni hpe rau jahku, rau kadawn, shing n rai gi"
+      "nsup ai wa langai a lam yawng pat n ya. Hkanu ai ginsup nga ai wa hpe dang lu u; lam dingman pat ai yang shinggan shara hpa n nga ai de dang "
+      "u.",
+    "versusTextBarrierMove": "Shawn u",
+    "versusTextBarrierHorizontal": "Nhtan shingteng",
+    "versusTextBarrierVertical": "Npu-nhtoi shingteng",
+    "versusTextBarrierRemaining": "Shingteng matut nga ai",
+    "versusTextCumulativeTimer": "Aten bung ai hti arai",
+    "versusTextCumulativeTimerInfo":
+      "Aten hti ai arai langai makoi da ai hpe lang shagu rau jai lang mu. Aten yawng sekon manga hta grau hkra n du shi yang hkring u, phone jaw u,"
+      " hpang lang kaw aten hti ai arai shat ai hpe matut u. Shawng sekon manga grau mat ai wa sum na.",
+    "versusTextCumulativeTimerRunning": "Aten yawng makoi da ai. Sekon manga hta grau hkra n du shi yang hkring u.",
+    "versusTextRules": "Tara ni",
     "volumeTooltip": "Nsen kaba ai",
     "wait": "Nga u…",
     "webLoadGamesFailed": "Ginsup ni la n lu ai. Matut ai lam hpe yu u.",
@@ -32164,6 +32921,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Atxa kes 3 ikoni igual entri 35 imajen ki sta mexe na bu kanpu. Primeru ki atxa tudu três ta ganha. Dipôs di 20 sigundu, pontu más altu ta ga"
       "nha; pontu igual é inpati.",
     "versusTextWins": "ganha!",
+    "versusTextBarrierRace": "Kareda di barera",
+    "versusTextBarrierRaceInfo":
+      "Txiga primeru na kalker kuadradu di bera di otu ladu di tabuleru 9×9. Na bu vez, anda un kuadradu na orizontal ô vertikal, ô poi un di bu dez"
+      " barera di dos kuadradu di kumprimentu entri kuadradu. Barera ka podi fika riba di otu, kruza ô fecha tudu kaminhu di ninhun jogador. Salta r"
+      "iba di adversáriu ki sta na bu ladu; si saltu dretu sta blokiadu, salta pa ladu livri.",
+    "versusTextBarrierMove": "Anda",
+    "versusTextBarrierHorizontal": "Barera orizontal",
+    "versusTextBarrierVertical": "Barera vertikal",
+    "versusTextBarrierRemaining": "Barera ki resta",
+    "versusTextCumulativeTimer": "Kronómetru kumulativu",
+    "versusTextCumulativeTimerInfo":
+      "Usa mesmu kronómetru skundidu, kada un na si vez. Para el antis ki tenpu total pasa sinku sigundu, passa telemóvel y kontinua mesmu kronómetr"
+      "u na prósimu vez. Ken ki pasa sinku sigundu primeru, perdi.",
+    "versusTextCumulativeTimerRunning": "Tenpu total sta skundidu. Para antis di pasa sinku sigundu.",
+    "versusTextRules": "Régra",
     "volumeTooltip": "Volume",
     "wait": "Spera...",
     "webLoadGamesFailed": "Ka konsigi karrega jogu. Konfiri bu konéson.",
@@ -32720,6 +33492,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Mona bifwanisu 3 ya kufwanana kati na bifwanisu 35 yina ke tambuka na kisika na nge. Muntu ya ntete ya kumona yonso 3 ke nunga. Na nima ya ba"
       "segonde 20, muntu yina kele ti bapoint mingi ke nunga; kana bapoint kele mosi, egalité.",
     "versusTextWins": "me nunga!",
+    "versusTextBarrierRace": "Lusansu ya bibaku",
+    "versusTextBarrierRaceInfo":
+      "Kuma ntete na kisika yina yonso na nsuka ya lweka ya nkaka ya etando ya 9×9. Na tour na nge, tambula kare mosi na lweka to na zulu-nsi, to tu"
+      "la kimosi kati na bibaku na nge kumi ya nda ya kare zole na kati ya bakare. Bibaku lenda vukana ve, zengana ve to kanga banzila yonso ya munt"
+      "u ya nsaka ve. Tumpuka na zulu ya mbeni yina kele pene; kana nzila ya ntumpulu ya mbala mosi me kanga, tumpuka na lweka yina kele ya mpamba.",
+    "versusTextBarrierMove": "Tambula",
+    "versusTextBarrierHorizontal": "Kibaku ya lweka",
+    "versusTextBarrierVertical": "Kibaku ya zulu-nsi",
+    "versusTextBarrierRemaining": "Bibaku me bikala",
+    "versusTextCumulativeTimer": "Kutanga ntangu ya kusangisa",
+    "versusTextCumulativeTimerInfo":
+      "Sadila chronomètre mosi ya kinsweki na batour. Yambula yo ntete ntangu yonso kuluta basegonde tanu, pesa telefone mpe landa kaka chronomètre "
+      "yina na tour yina ke landa. Yina ta luta basegonde tanu ntete ta nunga ve.",
+    "versusTextCumulativeTimerRunning": "Ngunga yonso kele ya kinsweki. Yambula na ntwala ya kuluta basegonde tanu.",
+    "versusTextRules": "Bansiku",
     "volumeTooltip": "Ndinga",
     "wait": "Vingila…",
     "webLoadGamesFailed": "Betu me kuka ve na kubaka bansaka. Tala connexion na nge.",
@@ -33237,6 +34024,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Өз өрісіңіздегі 35 қозғалмалы кескіннің ішінен сәйкес келетін 3 белгішені табыңыз. Алдымен барлық 3 жеңісті табыңыз. 20 секундтан кейін жоғар"
       "ы ұпай жеңеді; тең ұпай - тең ойын.",
     "versusTextWins": "жеңеді!",
+    "versusTextBarrierRace": "Кедергілер жарысы",
+    "versusTextBarrierRaceInfo":
+      "9×9 тақтаның қарама-қарсы шетіне кез келген ұяшыққа бірінші болып жет. Өз кезегіңде көлденең не тігінен бір ұяшыққа жылжы немесе ұяшықтардың "
+      "арасына екі ұяшық ұзындығындағы он кедергінің бірін қой. Кедергілер қабаттаспайды, қиылыспайды және ойыншының барлық жолын бөгей алмайды. Көр"
+      "шілес қарсыластың үстінен секір; тура секіруге кедергі болса, бос бүйірге секір.",
+    "versusTextBarrierMove": "Жылжу",
+    "versusTextBarrierHorizontal": "Көлденең кедергі",
+    "versusTextBarrierVertical": "Тік кедергі",
+    "versusTextBarrierRemaining": "Қалған кедергілер",
+    "versusTextCumulativeTimer": "Жинақтаушы секундомер",
+    "versusTextCumulativeTimerInfo":
+      "Бір жасырын секундомерді кезекпен пайдаланыңдар. Жалпы уақыт бес секундтан асқанша тоқтат, телефонды бер де келесі кезекте сол секундомерді ж"
+      "алғастыр. Бес секундтан бірінші асқан ойыншы жеңіледі.",
+    "versusTextCumulativeTimerRunning": "Жалпы уақыт жасырын. Бес секундтан асырмай тоқтат.",
+    "versusTextRules": "Ережелер",
     "volumeTooltip": "Көлемі",
     "wait": "Күт...",
     "webLoadGamesFailed": "Ойындар жүктелмеді. Байланысты тексеріңіз.",
@@ -33775,6 +34577,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Nammineq suliassaqarfimmi assit ingerlaartut 35-it akornanni ikonit 3-t naleqquttut nassaarikkit. Siullermik 3-t tamarmik ajugaaffigisaat nas"
       "saariniarlugit. sekundit qaangiuppata angusaq annerpaaq ajugaasarpoq; naligiimmik score-t tassaapput eqimattaq.",
     "versusTextWins": "ajugaavoq!",
+    "versusTextBarrierRace": "Assiaqutit unammissut",
+    "versusTextBarrierRaceInfo":
+      "9×9-inik initalimmi killingata illuatungaani inissaq sunaluunnit siulliulluni anguguk. Piffissanngoruit inissaq ataaseq sanimut imaluunniit q"
+      "ummut/ammut nuutsiuk, imaluunniit assiaqutivit qulit marluk inissaasa takissusillit ilaat inissat akornanni inissiguk. Assiaqutit qalleraassa"
+      "nngillat, imminnut ikaassanngillat, imaluunniit pinnguaqataasut ilaata aqqutai tamaasa matullugit. Unammisup sanianiittup qulaatigut pissigit"
+      "; toqqaannartumik pissinneq akornuserneqarpat sanimut inummut inoqanngitsumut pissigit.",
+    "versusTextBarrierMove": "Nuutseruk",
+    "versusTextBarrierHorizontal": "Assiaqut sanimut",
+    "versusTextBarrierVertical": "Assiaqut qummut/ammut",
+    "versusTextBarrierRemaining": "Assiaqutit sinneruttut",
+    "versusTextCumulativeTimer": "Piffissamik katersuisoq",
+    "versusTextCumulativeTimerInfo":
+      "Stopuri takuneqarsinnaanngitsoq ataaseq paarlakaallusi atorsiuk. Piffissaq katillugu sekundit tallimat sinnerlugit ingerlannginnerani unitsig"
+      "uk, telefoni tunniuguk, tullianilu stopuri taanna ingerlaqqiguk. Siulliulluni sekundit tallimat sinnerlugit ingerlatoortoq ajorsarpoq.",
+    "versusTextCumulativeTimerRunning": "Piffissaq katillugu takuneqarsinnaanngilaq. Sekundit tallimat qaangerlugit ingerlannginnerani unitsiguk.",
+    "versusTextRules": "Malittarisassat",
     "volumeTooltip": "Nipip sakkortussusia",
     "wait": "Utaqqigit...",
     "webLoadGamesFailed": "Spillit ikkussinnaanngilai. Attaveqarnerit misissukkit.",
@@ -34289,6 +35107,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ស្វែងរករូបតំណាងដែលត្រូវគ្នាចំនួន 3 ក្នុងចំណោមរូបភាពផ្លាស់ទី 35 នៅក្នុងវាលផ្ទាល់ខ្លួនរបស់អ្នក។ ទីមួយដើម្បីស្វែងរកការឈ្នះទាំង 3 ។ បន្ទាប់ពី 20 "
       "វិនាទីពិន្ទុខ្ពស់ឈ្នះ; ពិន្ទុស្មើគ្នាគឺស្មើ។",
     "versusTextWins": "ឈ្នះ!",
+    "versusTextBarrierRace": "ប្រណាំងឧបសគ្គ",
+    "versusTextBarrierRaceInfo":
+      "ទៅដល់ក្រឡាណាមួយនៅគែមម្ខាងទៀតនៃក្តារ 9×9 មុនគេ។ ពេលដល់វេនអ្នក ផ្លាស់ទីមួយក្រឡាផ្ដេកឬបញ្ឈរ ឬដាក់របាំងមួយក្នុងចំណោមដប់ដែលមានប្រវែងពីរក្រឡារវាងក្"
+      "រឡា។ របាំងមិនអាចត្រួតគ្នា កាត់គ្នា ឬបិទផ្លូវទាំងអស់របស់អ្នកលេងណាម្នាក់បានទេ។ លោតរំលងគូប្រជែងនៅក្រឡាជាប់គ្នា បើផ្លូវលោតត្រង់ត្រូវបានបិទ អាចលោត"
+      "ទៅចំហៀងដែលទំនេរ។",
+    "versusTextBarrierMove": "ផ្លាស់ទី",
+    "versusTextBarrierHorizontal": "របាំងផ្ដេក",
+    "versusTextBarrierVertical": "របាំងបញ្ឈរ",
+    "versusTextBarrierRemaining": "របាំងនៅសល់",
+    "versusTextCumulativeTimer": "នាឡិកាចាប់ពេលសន្សំ",
+    "versusTextCumulativeTimerInfo":
+      "ប្រើនាឡិកាចាប់ពេលលាក់តែមួយឆ្លាស់វេនគ្នា។ បញ្ឈប់មុនពេលសរុបលើសប្រាំវិនាទី ប្រគល់ទូរស័ព្ទ ហើយបន្តនាឡិកាដដែលនៅវេនបន្ទាប់។ អ្នកដែលលើសប្រាំវិនាទីមុ"
+      "នគេចាញ់។",
+    "versusTextCumulativeTimerRunning": "ពេលសរុបត្រូវបានលាក់។ បញ្ឈប់មុនពេលលើសប្រាំវិនាទី។",
+    "versusTextRules": "ច្បាប់",
     "volumeTooltip": "កម្រិតសំឡេង",
     "wait": "រង់ចាំ...",
     "webLoadGamesFailed": "មិនអាចផ្ទុកហ្គេមបានទេ។ ពិនិត្យការតភ្ជាប់របស់អ្នក។",
@@ -34812,6 +35645,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ನಿಮ್ಮ ಸ್ವಂತ ಕ್ಷೇತ್ರದಲ್ಲಿ 35 ಚಲಿಸುವ ಚಿತ್ರಗಳಲ್ಲಿ 3 ಹೊಂದಾಣಿಕೆಯ ಐಕಾನ್‌ಗಳನ್ನು ಹುಡುಕಿ. ಎಲ್ಲಾ 3 ಗೆಲುವುಗಳನ್ನು ಹುಡುಕಲು ಮೊದಲು. 20 ಸೆಕೆಂಡುಗಳ ನಂತರ, ಹೆಚ್ಚ"
       "ಿನ ಸ್ಕೋರ್ ಗೆಲ್ಲುತ್ತದೆ; ಸಮಾನ ಅಂಕಗಳು ಡ್ರಾ ಆಗಿವೆ.",
     "versusTextWins": "ಗೆಲ್ಲುತ್ತಾನೆ!",
+    "versusTextBarrierRace": "ಅಡೆತಡೆಗಳ ಓಟ",
+    "versusTextBarrierRaceInfo":
+      "9×9 ಫಲಕದ ಎದುರು ತುದಿಯ ಯಾವುದೇ ಚೌಕವನ್ನು ಮೊದಲು ತಲುಪಿ. ನಿಮ್ಮ ಸರದಿಯಲ್ಲಿ ಒಂದು ಚೌಕ ಅಡ್ಡಕ್ಕೆ ಅಥವಾ ಲಂಬವಾಗಿ ಚಲಿಸಿ ಅಥವಾ ಎರಡು ಚೌಕಗಳ ಉದ್ದದ ನಿಮ್ಮ ಹತ್ತು ಅಡೆತ"
+      "ಡೆಗಳಲ್ಲಿ ಒಂದನ್ನು ಚೌಕಗಳ ಮಧ್ಯೆ ಇಡಿ. ಅಡೆತಡೆಗಳು ಒಂದರ ಮೇಲೆ ಒಂದು ಬೀಳಬಾರದು, ಅಡ್ಡಹಾಯಬಾರದು ಅಥವಾ ಯಾವುದೇ ಆಟಗಾರನ ಎಲ್ಲ ದಾರಿಗಳನ್ನು ಮುಚ್ಚಬಾರದು. ಪಕ್ಕದ ಎದುರಾಳ"
+      "ಿಯ ಮೇಲೆ ಹಾರಿ; ನೇರ ಹಾರಾಟ ತಡೆದಿದ್ದರೆ ಖಾಲಿ ಬದಿಗೆ ಹಾರಿ.",
+    "versusTextBarrierMove": "ಚಲಿಸಿ",
+    "versusTextBarrierHorizontal": "ಅಡ್ಡ ಅಡೆತಡೆ",
+    "versusTextBarrierVertical": "ಲಂಬ ಅಡೆತಡೆ",
+    "versusTextBarrierRemaining": "ಉಳಿದ ಅಡೆತಡೆಗಳು",
+    "versusTextCumulativeTimer": "ಸಂಚಯಿತ ಸ್ಟಾಪ್‌ವಾಚ್",
+    "versusTextCumulativeTimerInfo":
+      "ಸರದಿಯಲ್ಲಿ ಒಂದೇ ಮರೆಮಾಡಿದ ಸ್ಟಾಪ್‌ವಾಚ್ ಬಳಸಿ. ಒಟ್ಟು ಸಮಯ ಐದು ಸೆಕೆಂಡುಗಳನ್ನು ಮೀರುವ ಮೊದಲು ನಿಲ್ಲಿಸಿ, ಫೋನನ್ನು ಮುಂದಿನವರಿಗೆ ಕೊಡಿ ಮತ್ತು ಮುಂದಿನ ಸರದಿಯಲ್ಲಿ ಅ"
+      "ದೇ ಸ್ಟಾಪ್‌ವಾಚ್ ಮುಂದುವರಿಸಿ. ಮೊದಲು ಐದು ಸೆಕೆಂಡು ಮೀರಿದವರು ಸೋಲುತ್ತಾರೆ.",
+    "versusTextCumulativeTimerRunning": "ಒಟ್ಟು ಸಮಯ ಮರೆಮಾಡಲಾಗಿದೆ. ಐದು ಸೆಕೆಂಡು ಮೀರುವ ಮೊದಲು ನಿಲ್ಲಿಸಿ.",
+    "versusTextRules": "ನಿಯಮಗಳು",
     "volumeTooltip": "ಸಂಪುಟ",
     "wait": "ಕಾಯಿರಿ...",
     "webLoadGamesFailed": "ಆಟಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ.",
@@ -35308,6 +36156,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextWantedFind": "찾기",
     "versusTextWantedInfo": "자신의 구역에서 움직이는 이미지 35개 중 지정된 아이콘 3개를 찾으세요. 먼저 모두 찾는 사람이 승리합니다. 20초가 지나면 점수가 높은 사람이 승리하며, 같으면 무승부입니다.",
     "versusTextWins": "승리!",
+    "versusTextRules": "규칙",
     "volumeTooltip": "볼륨",
     "wait": "잠시만요...",
     "webLoadGamesFailed": "게임을 로드할 수 없습니다. 연결을 확인하세요.",
@@ -35820,6 +36669,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "तुमच्या स्वताच्या क्षेत्रांतल्या 35 हालपी प्रतिमां मदीं 3 जुळपी चिन्नां सोदून काडात. पयली सगळे 3 जैत सोदून काडपाक. 20 सेकंदां उपरांत चड गूण ज"
       "िखता; समान गूण म्हळ्यार बरोबरी.",
     "versusTextWins": "जिखता!",
+    "versusTextBarrierRace": "आडखळींची सत",
+    "versusTextBarrierRaceInfo":
+      "9×9 पाटीच्या सामक्या कडेरच्या खंयच्याय चौकटींत पयलीं पाव. आपल्या पाळयेर एक चौकट आडवी वा उबी सरकय, वा दोन चौकटी लांब आशिल्ल्या आपल्या धा आडखळी"
+      "ंतली एक चौकटींमदीं दवर. आडखळी एकामेकांचेर पडूंक, एकामेकांक कापूंक वा खंयच्याय खेळगड्याचे सगळे मार्ग बंद करूंक शकनात. शेजारच्या प्रतिस्पर्ध्या"
+      "चेर उडी मार; सरळ उडीक आडखळ आसल्यार रिकाम्या वटेन उडी मार.",
+    "versusTextBarrierMove": "सरकय",
+    "versusTextBarrierHorizontal": "आडवी आडखळ",
+    "versusTextBarrierVertical": "उबी आडखळ",
+    "versusTextBarrierRemaining": "उरिल्ल्यो आडखळी",
+    "versusTextCumulativeTimer": "एकूण वेळ मेजपी स्टॉपवॉच",
+    "versusTextCumulativeTimerInfo":
+      "पाळयेन एकूच लिपयल्लें स्टॉपवॉच वापरात. एकूण वेळ पांच सेकंदां परस चड जावच्या पयलीं थांबय, फोन फुडल्या खेळगड्याक दी आनी फुडल्या पाळयेर तेंच स्ट"
+      "ॉपवॉच चालू कर. पयलीं पांच सेकंदां परस चड वचपी हारता.",
+    "versusTextCumulativeTimerRunning": "एकूण वेळ लिपयल्या. पांच सेकंदां परस चड जावच्या पयलीं थांबय.",
+    "versusTextRules": "नेम",
     "volumeTooltip": "खंड",
     "wait": "रावात...",
     "webLoadGamesFailed": "खेळ लोड करूंक शकले नात. तुमचें जोडणी तपासात.",
@@ -36346,6 +37210,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "E pɛi zu kpolo 35 ɓe a ɓu a ma kpolo sawa ɓe a boloŋ ɲa. Nuu ɓe a sawa kɛlee ɲa file a baraa lee. Segon 20 pulu su, nuu ɓe a point ɓuri a bar"
       "aa lee; point a tɔnɔ, kɛta.",
     "versusTextWins": "baraa lee!",
+    "versusTextBarrierRace": "Kpáale kpɛŋâŋ kílê",
+    "versusTextBarrierRaceInfo":
+      "Pɛlɛ-nuu ɓe a pa nɔ pɛrɛ 9×9 ɓe pɛi a láakei kɔɔ a yɛi fɔlɔ a baraa lee. I tɛi ma, túmuŋ pɛi tɔnɔ la gban zu loo pila zu, loo i kpáale kpɛŋâŋ"
+      " 10 aa, pɛi pale kɔɔ kpólóoŋ, tɔnɔ láa pɛi aa láa ma. Kpáale kpɛŋâŋ aa lɔn nɔɔ nɔɔ ma, tégɛŋ nɔɔ, loo kpáale aa kele pɛlɛ-nuu tɔnɔ yɛi kpúlu"
+      " kɛ. Téɠêŋ pɛlɛ-nuu ɓe a i máa yɛi; ɓe pɛi wɛi kpúlu ta, téɠêŋ pɛi a láa zeye ma.",
+    "versusTextBarrierMove": "Túmuŋ",
+    "versusTextBarrierHorizontal": "Kpáale kpɛŋâŋ gban zu",
+    "versusTextBarrierVertical": "Kpáale kpɛŋâŋ pila zu",
+    "versusTextBarrierRemaining": "Kpáale kpɛŋâŋ aa ɓe lɛɛ",
+    "versusTextCumulativeTimer": "Kúu lonoŋ ɓe a kɛ kpúŋ",
+    "versusTextCumulativeTimerInfo":
+      "Kúu lonoŋ ɓe a kóla loo tɔnɔ kɛ tɛi-tɛi. Pulu nɔ kúu kpúŋ segon 5 gbɛɛ, telefɔn tee tɛi-tɛi, kúu lonoŋ ɓe a kɛ nɔ tɛi ɓe la. Nuu ɓe a kúu kpú"
+      "ŋ segon 5 ɓuri fɔlɔ a hwɛ̌ɠɛ.",
+    "versusTextCumulativeTimerRunning": "Kúu kpúŋ loo ta. Pulu nɔ segon 5 gbɛɛ.",
+    "versusTextRules": "Maa-woo-ŋai",
     "volumeTooltip": "Woo kɛtɛ",
     "wait": "Noo…",
     "webLoadGamesFailed": "Pɛlɛi-ŋai la fe pɛli. E connexion ɲa.",
@@ -36859,6 +37738,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Fɛn di 3 pikcha dɛn we mach bitwin di 35 pikcha we de muv na yu yon say. Udat fɛn ɔl di 3 fas go win. Afta 20 sɛkɔn, udat gɛt mɔ pɔynt go win"
       "; if di pɔynt dɛn ikwal, nɔbɔdi win.",
     "versusTextWins": "win!",
+    "versusTextBarrierRace": "Di res wit baria",
+    "versusTextBarrierRaceInfo":
+      "Dɔn rich ɛni bɔks pan di ɔda ɛj fɔ di 9×9 bɔd fos. Na yu tɔn, muv wan bɔks go wan sayd ɔ ɔp/dɔŋ, ɔ put wan pan yu tɛn baria dɛn we lɔŋ tu bɔk"
+      "s bitwin bɔks dɛn. Baria dɛn nɔ fɔ le pan ɔda wan, krɔs ɔda wan ɔ blɔk ɔl di rod dɛn fɔ ɛni playa. Jɔmp ova di ɔda playa we de nia yu; if di "
+      "stret jɔmp blɔk, jɔmp go wan fri sayd.",
+    "versusTextBarrierMove": "Muv",
+    "versusTextBarrierHorizontal": "Baria pan sayd",
+    "versusTextBarrierVertical": "Baria we tinap",
+    "versusTextBarrierRemaining": "Baria dɛn we lɛf",
+    "versusTextCumulativeTimer": "Stopwoch we de ad tɛm",
+    "versusTextCumulativeTimerInfo":
+      "Una yuz di sem ayd stopwoch wan afta ɔda. Stop am bifo di total tɛm pas fayv sɛkɔnd, gi di fɔn to di ɔda wan ɛn kɔntinyu di sem stopwoch na d"
+      "i nɛks tɔn. Di fos wan we pas fayv sɛkɔnd lɔs.",
+    "versusTextCumulativeTimerRunning": "Di total tɛm ayd. Stop am bifo yu pas fayv sɛkɔnd.",
+    "versusTextRules": "Rul dɛn",
     "volumeTooltip": "Sawnd",
     "wait": "Wet...",
     "webLoadGamesFailed": "Wi nɔ ebul fɔ lɔd di gem dɛn. Chɛk yu kɔnɛkshɔn.",
@@ -37385,6 +38279,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "پَنٕنِس میدانَس مَنٛز 35 چَلان تصویرن مَنٛزٕ مِلان 3 نشان ژارِو۔ یُس گۄڈٕ سارِے 3 لَبِ سُہ جیتِ۔ 20 سیکنٛڈو پتہٕ زیادٕ پوٚینٛٹ وول جیتِ؛ براب"
       "ر پوٚینٛٹ برابر۔",
     "versusTextWins": "جیتان!",
+    "versusTextBarrierRace": "رُکاوَٹن ہُنٛد مقابلہٕ",
+    "versusTextBarrierRaceInfo":
+      "۹×۹ بورڈٕ کِس مقابل کَنارَس پٮٹھ کانٛہِ تِہ خانَس تام گۅڈٕ وات۔ پنٛنِ وارِ پٮٹھ اَکھ خانہٕ افقی یا عمودی طرفۍ چَل یا پنٛنٮن دَہ دۅن خانن لمبَ"
+      "ن رُکاوٹَن مَنٛز اَکھ خانن منٛزَس تھاو۔ رُکاوٹہٕ ہٮکن نہٕ اَکھ اَکِس پٮٹھ تھاوِتھ، کانٛٹِتھ یا کانٛہِ تِہ کھِلاڑی سٕنٛد تمام رَچھ بند کٔرِتھ۔"
+      " نٮبرِس خانَس مَنٛز مخالفَس پٮٹھ چھلانٛگ مار؛ سیدھی چھلانٛگ بند آسہِ تیلہِ خٲلی طرفۍ چھلانٛگ مار۔",
+    "versusTextBarrierMove": "چَل",
+    "versusTextBarrierHorizontal": "افقی رُکاوٹ",
+    "versusTextBarrierVertical": "عمودی رُکاوٹ",
+    "versusTextBarrierRemaining": "باقی رُکاوٹہٕ",
+    "versusTextCumulativeTimer": "جمع سپدان وقتُک سٹاپ واچ",
+    "versusTextCumulativeTimerInfo":
+      "وارٕ وارٕ اَکھٕے چھُپٲومٕژ سٹاپ واچ استعمال کٔرِو۔ کُل وقت پانژ سیکنٛڈن کھوتہٕ زیادٕ گژھنہٕ برونٛہہ رُکٲو، فۅن دِو تہٕ اگلی وارِ پٮٹھ سۅے سٹا"
+      "پ واچ جاری تھاو۔ یُس گۅڈٕ پانژ سیکنٛڈن کھوتہٕ زیادٕ کرِ سُہ ہارِ۔",
+    "versusTextCumulativeTimerRunning": "کُل وقت چھُ چھُپٲوِتھ۔ پانژ سیکنٛڈن کھوتہٕ زیادٕ گژھنہٕ برونٛہہ رُکٲو۔",
+    "versusTextRules": "اصول",
     "volumeTooltip": "آوازٕچ مقدار",
     "wait": "اَنتظار...",
     "webLoadGamesFailed": "گِنٛدُن لوڈ گٔو نہٕ۔ پنُن انٹرنیٹ رابطہٕ وُچھ۔",
@@ -37924,6 +38833,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "3 îkonên wekhev di nav 35 wêneyên di hereketê de li qada xwe bibîne. Yê her 3 pêşî dibîne bi ser dikeve. Piştî 20 çirkeyan, xalên herî bilind"
       " bi ser dikevin; heman xal wekhevî ye.",
     "versusTextWins": "bi ser dikeve!",
+    "versusTextBarrierRace": "Pêşbaziya astengan",
+    "versusTextBarrierRaceInfo":
+      "Pêşî bigihîje her qadeke li kêleka hember a tabloya 9×9. Di dora xwe de qadekê ber bi asoyî an jor-jêr ve here, an jî yek ji deh astengên xwe"
+      " yên bi dirêjahiya du qadan di navbera qadan de deynê. Asteng nikarin li ser hev bikevin, hev bibirin an hemû rêyên lîstikvanekî bigirin. Ji "
+      "ser dijberê li qada cîran baz bide; heke bazdana rasterast girtî be, li aliyê vala here.",
+    "versusTextBarrierMove": "Bizive",
+    "versusTextBarrierHorizontal": "Astenga asoyî",
+    "versusTextBarrierVertical": "Astenga stûnî",
+    "versusTextBarrierRemaining": "Astengên mayî",
+    "versusTextCumulativeTimer": "Dema komkirî",
+    "versusTextCumulativeTimerInfo":
+      "Bidor heman dempîva veşartî bi kar bînin. Berî ku dema giştî ji pênc çirkeyan derbas bibe bisekinîne, telefonê bide û di dora din de heman de"
+      "mpîvê bidomîne. Yê ku pêşî ji pênc çirkeyan derbas dibe winda dike.",
+    "versusTextCumulativeTimerRunning": "Dema giştî veşartî ye. Berî ku ji pênc çirkeyan derbas bibî bisekinîne.",
+    "versusTextRules": "Rêzik",
     "volumeTooltip": "Astê deng",
     "wait": "Bisêkine...",
     "webLoadGamesFailed": "Lîstik nehatin barkirin. Girêdana xwe binêre.",
@@ -38442,6 +39366,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Өзүңүздүн талааңыздагы 35 кыймылдуу сүрөттүн ичинен 3 дал келген иконканы табыңыз. Биринчи 3 утушту тең табат. 20 секунддан кийин, жогору бал"
       "л утуп алат; бирдей упайлар тең чыгуу болуп саналат.",
     "versusTextWins": "утат!",
+    "versusTextBarrierRace": "Тоскоолдуктар жарышы",
+    "versusTextBarrierRaceInfo":
+      "9×9 тактанын каршы четиндеги каалаган уячага биринчи жет. Кезегиңде туурасынан же тигинен бир уяча жыл, же эки уяча узундуктагы он тоскоолдуг"
+      "уңдун бирин уячалардын арасына кой. Тоскоолдуктар кабатталбашы, кесилишпеши жана оюнчунун бардык жолдорун тоспошу керек. Жанаша турган атаанд"
+      "аштын үстүнөн секир; түз секирүү тосулса, бош капталга секир.",
+    "versusTextBarrierMove": "Жыл",
+    "versusTextBarrierHorizontal": "Туурасынан тоскоолдук",
+    "versusTextBarrierVertical": "Тигинен тоскоолдук",
+    "versusTextBarrierRemaining": "Калган тоскоолдуктар",
+    "versusTextCumulativeTimer": "Топтолуучу секундомер",
+    "versusTextCumulativeTimerInfo":
+      "Бир эле жашыруун секундомерди кезектешип колдонгула. Жалпы убакыт беш секунддан ашканга чейин токтот, телефонду бер жана кийинки кезекте ошол"
+      " эле секундомерди улант. Беш секунддан биринчи ашкан оюнчу утулат.",
+    "versusTextCumulativeTimerRunning": "Жалпы убакыт жашыруун. Беш секунддан ашырбай токтот.",
+    "versusTextRules": "Эрежелер",
     "volumeTooltip": "Көлөм",
     "wait": "Күт...",
     "webLoadGamesFailed": "Оюндар жүктөлгөн жок. Байланышыңызды текшериңиз.",
@@ -38983,6 +39922,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Fann déi 3 passende Symboler tëscht 35 beweegleche Biller an dengem Spillfeld. Wien als éischt all 3 fënnt gewënnt. No 20 Sekonne gewënnt déi"
       " héchst Punktzuel; gläich Punkte bedeite gläich.",
     "versusTextWins": "gewënnt!",
+    "versusTextBarrierRace": "Hindernislaaf",
+    "versusTextBarrierRaceInfo":
+      "Erreech als éischten iergend e Feld um géigeniwwerleiende Bordrand vum 9×9-Spillbriet. Wann s du un der Rei bass, réck ee Feld horizontal ode"
+      "r vertikal, oder setz eng vun dengen zéng zwou Felder laange Barrièren tëscht d'Felder. D'Barrièrë solle sech net iwwerlappen, kräizen oder a"
+      "ll d'Weeër vun engem Spiller blockéieren. Sprang iwwer e Géigner um Nopeschfeld; wann de riichte Sprong blockéiert ass, sprang op eng fräi Sä"
+      "it.",
+    "versusTextBarrierMove": "Réck",
+    "versusTextBarrierHorizontal": "Horizontal Barrière",
+    "versusTextBarrierVertical": "Vertikal Barrière",
+    "versusTextBarrierRemaining": "Reschtlech Barrièren",
+    "versusTextCumulativeTimer": "Kumulativ Stoppauer",
+    "versusTextCumulativeTimerInfo":
+      "Benotzt ofwiesselnd déi selwecht verstoppt Stoppauer. Stoppt se éier d'Gesamtzäit fënnef Sekonnen iwwerschreit, gitt den Telefon virun a fuer"
+      "t an der nächster Ronn mat där selwechter Stoppauer weider. Wien als éischten iwwer fënnef Sekonne geet, verléiert.",
+    "versusTextCumulativeTimerRunning": "D'Gesamtzäit ass verstoppt. Stopp éier s du fënnef Sekonnen iwwerschreits.",
+    "versusTextRules": "Reegelen",
     "volumeTooltip": "Volume",
     "wait": "Waard...",
     "webLoadGamesFailed": "D'Spiller konnten net geluede ginn. Kontrolléier deng Verbindung.",
@@ -39505,6 +40460,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Noonya obubonero 3 obufaanagana mu bifaananyi 35 ebitambula mu kisaawe kyo. Asooka okuzuula obusatu bwonna awangula. Bwe wayitawo sikonda 20,"
       " asinga obubonero awangula; bwe byenkana, kunkana.",
     "versusTextWins": "awangudde!",
+    "versusTextBarrierRace": "Empaka z'ebiziyiza",
+    "versusTextBarrierRaceInfo":
+      "Tuuka okusooka ku kabokisi konna ku nkomerero ey'ekitundu ekirala eky'olubaawo lwa 9×9. Ku mulundi gwo, tambula akabokisi kamu mu bukiika oba"
+      " mu buwanvu, oba teeka ekimu ku biziyiza byo ekkumi ebiwanvu obubokisi bubiri wakati w'obubokisi. Ebiziyiza tebikkirizibwa kwekwana, kusalaga"
+      "na oba okuziba amakubo gonna ag'omuzannyi yenna. Buukira ku muvuubuka akuli okumpi; bw'oba tosobola kubuuka butereevu, buukira ku ludda oluli"
+      " olwereere.",
+    "versusTextBarrierMove": "Tambula",
+    "versusTextBarrierHorizontal": "Ekiziyiza eky'obukiika",
+    "versusTextBarrierVertical": "Ekiziyiza eky'obuwanvu",
+    "versusTextBarrierRemaining": "Ebiziyiza ebisigadde",
+    "versusTextCumulativeTimer": "Akabazi k'ekiseera akagatta ebiseera",
+    "versusTextCumulativeTimerInfo":
+      "Mukozese akabazi k'ekiseera kamu akakwekereddwa nga mukyusakyusa. Kayimirize nga ekiseera kyonna tekinnayita sikonda ttaano, wa munno essimu "
+      "era mweyongere n'akabazi ke kamu ku mulundi oguddako. Asooka okuyisa sikonda ttaano awangulwa.",
+    "versusTextCumulativeTimerRunning": "Ekiseera kyonna kikwekeddwa. Kayimirize nga tonnayita sikonda ttaano.",
+    "versusTextRules": "Amateeka",
     "volumeTooltip": "Eddoboozi",
     "wait": "Linda...",
     "webLoadGamesFailed": "Tetwasobodde kuleeta mizannyo. Kebera omukutu gwo.",
@@ -40046,6 +41017,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Luká bilembo 3 oyo ekokani kati na bilili 35 oyo ezali kotambola na etando na yo. Moto azwi nyonso 3 liboso alongi. Nsima ya basegonde 20, mo"
       "tángo monene elongi; motángo ekokani, égalité.",
     "versusTextWins": "alongi!",
+    "versusTextBarrierRace": "Mbangu ya bipekiseli",
+    "versusTextBarrierRaceInfo":
+      "Kómá liboso na kare nyonso ya nsuka ya ngámbo mosusu ya etando ya 9×9. Na ngala na yo, kende kare moko na ngámbo to likoló/nse, to tyá moko y"
+      "a bipekiseli na yo zomi ya molai ya kare mibale kati ya kare. Bipekiseli ekoki kotandama likoló ya mosusu te, kokatana te to kokanga banzela "
+      "nyonso ya mosani moko te. Pumbwa likoló ya monguna oyo azali pembeni; soki kopumbwa be ezali na epekiseli, pumbwa na mopanzi ya pamba.",
+    "versusTextBarrierMove": "Kende",
+    "versusTextBarrierHorizontal": "Epekiseli ya ngámbo",
+    "versusTextBarrierVertical": "Epekiseli ya likoló na nse",
+    "versusTextBarrierRemaining": "Bipekiseli oyo etikali",
+    "versusTextCumulativeTimer": "Chronomètre ya ntango esangisami",
+    "versusTextCumulativeTimerInfo":
+      "Bósalela chronomètre moko ebombami na ngala na ngala. Tika yango liboso ntango nyonso eleka basegonde mitano, pesá telefone na moninga mpe bó"
+      "koba kaka chronomètre wana na ngala elandi. Oyo akoleka basegonde mitano liboso akobunga.",
+    "versusTextCumulativeTimerRunning": "Ntango nyonso ebombami. Tika yango liboso oleka basegonde mitano.",
+    "versusTextRules": "Mibeko",
     "volumeTooltip": "Volume",
     "wait": "Zelá...",
     "webLoadGamesFailed": "Tokokaki kofungola masano te. Talá connexion na yo.",
@@ -40552,6 +41538,19 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ຊອກຫາ 3 ໄອຄອນທີ່ກົງກັນລະຫວ່າງ 35 ຮູບເຄື່ອນທີ່ໃນພາກສະຫນາມຂອງທ່ານເອງ. ທໍາອິດເພື່ອຊອກຫາທັງຫມົດ 3 ຊະນະ. ຫຼັງຈາກ 20 ວິນາທີ, ຄະແນນສູງກວ່າຊະນະ; ຄະແນ"
       "ນເທົ່າກັນແມ່ນການສະເໝີກັນ.",
     "versusTextWins": "ຊະນະ!",
+    "versusTextBarrierRace": "ແຂ່ງຂັນຂ້າມສິ່ງກີດຂວາງ",
+    "versusTextBarrierRaceInfo":
+      "ໄປເຖິງຊ່ອງໃດກໍໄດ້ທີ່ຂອບກະດານ 9×9 ອີກຝັ່ງກ່ອນ. ເມື່ອຮອດຕາເຈົ້າ ໃຫ້ຍ້າຍໜຶ່ງຊ່ອງຕາມແນວນອນຫຼືແນວຕັ້ງ ຫຼືວາງສິ່ງກີດຂວາງໜຶ່ງໃນສິບອັນທີ່ຍາວສອງຊ່ອງລະ"
+      "ຫວ່າງຊ່ອງ. ຫ້າມວາງທັບກັນ, ຕັດກັນ ຫຼືປິດທຸກທາງຂອງຜູ້ຫຼິ້ນຄົນໃດຄົນໜຶ່ງ. ໂດດຂ້າມຄູ່ແຂ່ງທີ່ຢູ່ຕິດກັນ; ຖ້າທາງໂດດຊື່ຖືກປິດ ໃຫ້ໂດດໄປທາງຂ້າງທີ່ວ່າງ.",
+    "versusTextBarrierMove": "ຍ້າຍ",
+    "versusTextBarrierHorizontal": "ສິ່ງກີດຂວາງແນວນອນ",
+    "versusTextBarrierVertical": "ສິ່ງກີດຂວາງແນວຕັ້ງ",
+    "versusTextBarrierRemaining": "ສິ່ງກີດຂວາງທີ່ເຫຼືອ",
+    "versusTextCumulativeTimer": "ໂມງຈັບເວລາສະສົມ",
+    "versusTextCumulativeTimerInfo":
+      "ປ່ຽນກັນໃຊ້ໂມງຈັບເວລາເຊື່ອງອັນດຽວ. ຢຸດກ່ອນເວລາລວມເກີນຫ້າວິນາທີ, ສົ່ງໂທລະສັບໃຫ້ກັນ ແລະສືບຕໍ່ໂມງເດີມໃນຮອບຕໍ່ໄປ. ຜູ້ທີ່ເກີນຫ້າວິນາທີກ່ອນແມ່ນແພ້.",
+    "versusTextCumulativeTimerRunning": "ເວລາລວມຖືກເຊື່ອງ. ຢຸດກ່ອນເກີນຫ້າວິນາທີ.",
+    "versusTextRules": "ກົດກາ",
     "volumeTooltip": "ປະລິມານ",
     "wait": "ລໍຖ້າ...",
     "webLoadGamesFailed": "ບໍ່ສາມາດໂຫຼດເກມໄດ້. ກວດເບິ່ງການເຊື່ອມຕໍ່ຂອງທ່ານ.",
@@ -41073,6 +42072,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Raskite 3 atitinkančias piktogramas tarp 35 judančių vaizdų savo lauke. Pirmas rasti visas 3 pergales. Po 20 sekundžių laimi didesnis balas; "
       "vienodi balai yra lygiosios.",
     "versusTextWins": "laimi!",
+    "versusTextBarrierRace": "Kliūčių lenktynės",
+    "versusTextBarrierRaceInfo":
+      "Pirmas pasiek bet kurį langelį priešingame 9×9 lentos krašte. Savo ėjimo metu pasislink per vieną langelį horizontaliai ar vertikaliai arba t"
+      "arp langelių pastatyk vieną iš dešimties dviejų langelių ilgio kliūčių. Kliūtys negali persidengti, susikirsti ar užblokuoti visų kurio nors "
+      "žaidėjo kelių. Peršok greta esantį varžovą, o jei tiesus šuolis užblokuotas, šok į laisvą šoną.",
+    "versusTextBarrierMove": "Judėti",
+    "versusTextBarrierHorizontal": "Horizontali kliūtis",
+    "versusTextBarrierVertical": "Vertikali kliūtis",
+    "versusTextBarrierRemaining": "Liko kliūčių",
+    "versusTextCumulativeTimer": "Kaupiamasis chronometras",
+    "versusTextCumulativeTimerInfo":
+      "Paeiliui naudokite tą patį paslėptą chronometrą. Sustabdyk jį, kol bendra trukmė neviršijo penkių sekundžių, perduok telefoną ir kitame ėjime"
+      " tęsk tą patį chronometrą. Pirmas viršijęs penkias sekundes pralaimi.",
+    "versusTextCumulativeTimerRunning": "Bendras laikas paslėptas. Sustabdyk prieš viršydamas penkias sekundes.",
+    "versusTextRules": "Taisyklės",
     "volumeTooltip": "Apimtis",
     "wait": "Palauk...",
     "webLoadGamesFailed": "Nepavyko įkelti žaidimų. Patikrinkite ryšį.",
@@ -41623,6 +42637,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Peta bilembwa 3 bikokene mu bililingi 35 byendakana mu kifuko kyobe. Uno upeta monso 3 wa kumpala ukonsha. Panyuma pa segonde 20, motángo mut"
       "ampe ukonsha; bipimo bikokene i kukokana.",
     "versusTextWins": "wakonsha!",
+    "versusTextBarrierRace": "Lwilo lwa bikanka",
+    "versusTextBarrierRaceInfo":
+      "Fika ku kisuku kyo-kyonso ku nsuka ya lubadi lukwabo lwa tablo ya 9×9 kumpala. Mu tour yobe, enda kisuku kimo ku lubadi to muulu-nshi, to tul"
+      "a kikanka kimo kya bikanka byobe dikumi bya bulampe bwa bisuku bibidi mu bukata bwa bisuku. Bikanka byafwaninwepo kufikidika bya bikwabo, kwi"
+      "kumbikanya to kukanga njila yonso ya mushani umo. Tumpa pa mushani udi pabwipi; shi njila ya kutumpa koloke ikangwe, tumpa ku lubadi lwa pamb"
+      "a.",
+    "versusTextBarrierMove": "Enda",
+    "versusTextBarrierHorizontal": "Kikanka kya lubadi",
+    "versusTextBarrierVertical": "Kikanka kya muulu-nshi",
+    "versusTextBarrierRemaining": "Bikanka byashele",
+    "versusTextCumulativeTimer": "Chronomètre ya kuta bumo kitatyi",
+    "versusTextCumulativeTimerInfo":
+      "Ingidijai chronomètre umo ufisamwe mu tour ne tour. Umishe kitatyi kyonsoke kikyadi kutabuka segonde itano, pa telefone, ne mu tour ikalonda "
+      "twikale na chronomètre umo. Ubwatabuka segonde itano kumpala ujimija.",
+    "versusTextCumulativeTimerRunning": "Kitatyi kyonsoke kifisamwe. Umishe kikyadi kutabuka segonde itano.",
+    "versusTextRules": "Mikao",
     "volumeTooltip": "Kipimo kya diwi",
     "wait": "Tengela...",
     "webLoadGamesFailed": "Mikando kayifungukilepo. Tala connexion obe.",
@@ -42175,6 +43205,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Sokola ikone 3 ifuanangane pankatshi pa bimuenekelu 35 bidi bienda mu muaba webe. Wa kumpala usokola yonso 3 udi ushimuna. Pa secondes 20, mu"
       "balu wa point wa muulu udi ushimuna; mubalu umue udi mubalu umue.",
     "versusTextWins": "ushimuna!",
+    "versusTextBarrierRace": "Mutapu wa bikankami",
+    "versusTextBarrierRaceInfo":
+      "Fika kumpala ku muaba yonso ku nsuka ya lubadi lukwabu lwa tablo wa 9×9. Pa musangu webe, ya ku muaba umue wa bulele anyi wa muulu ne muinshi"
+      ", anyi teeka tshikankami tshimue tshia bikankami biebe dikumi bile tshilemu tshia miaba ibidi pankatshi pa miaba. Bikankami kabiena bimueneka"
+      "ngana, bikengangana anyi bikanga njila yonso ya munayi umue to. Tumpa pa munayi udi pabuepi; bua kutumpa koloke kukankama, tumpa ku lubadi lu"
+      "a tshianana.",
+    "versusTextBarrierMove": "Ya",
+    "versusTextBarrierHorizontal": "Tshikankami tshia bulele",
+    "versusTextBarrierVertical": "Tshikankami tshia muulu ne muinshi",
+    "versusTextBarrierRemaining": "Bikankami bishala",
+    "versusTextCumulativeTimer": "Chronomètre wa dionso dia dîba",
+    "versusTextCumulativeTimerInfo":
+      "Peshangana chronomètre umue musokame mu musangu ne musangu. Umanyina kumpala kua dîba dionso kupita segonde itanu, pesha telefone, kayi wa ku"
+      "enza musangu ukalonda ne chronomètre umue. Udi upita segonde itanu kumpala udi ujimija.",
+    "versusTextCumulativeTimerRunning": "Dîba dionso disokame. Umanyina kumpala kua kupita segonde itanu.",
+    "versusTextRules": "Mikenji",
     "volumeTooltip": "Dîyi",
     "wait": "Linda...",
     "webLoadGamesFailed": "Bisakana kabiena mua kupatuka to. Tangila connexion webe.",
@@ -42693,6 +43739,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Atrodiet 3 atbilstošās ikonas starp 35 kustīgiem attēliem savā laukā. Pirmais, kurš atrada visas 3 uzvaras. Pēc 20 sekundēm uzvar lielāks rez"
       "ultāts; vienādi rezultāti ir neizšķirts.",
     "versusTextWins": "uzvar!",
+    "versusTextBarrierRace": "Šķēršļu sacensības",
+    "versusTextBarrierRaceInfo":
+      "Pirmais sasniedz jebkuru laukumiņu pretējā 9×9 laukuma malā. Savā gājienā pārvietojies par vienu laukumiņu horizontāli vai vertikāli vai novi"
+      "eto starp laukumiņiem vienu no desmit divus laukumiņus garajiem šķēršļiem. Šķēršļi nedrīkst pārklāties, krustoties vai bloķēt visus kāda spēl"
+      "ētāja ceļus. Pārlec pāri blakus esošam pretiniekam; ja taisnais lēciens bloķēts, lec uz brīvo pusi.",
+    "versusTextBarrierMove": "Pārvietoties",
+    "versusTextBarrierHorizontal": "Horizontāls šķērslis",
+    "versusTextBarrierVertical": "Vertikāls šķērslis",
+    "versusTextBarrierRemaining": "Atlikušie šķēršļi",
+    "versusTextCumulativeTimer": "Uzkrājošs hronometrs",
+    "versusTextCumulativeTimerInfo":
+      "Pamīšus izmantojiet vienu un to pašu slēpto hronometru. Apturi to, pirms kopējais laiks pārsniedz piecas sekundes, nodod tālruni un nākamajā "
+      "kārtā turpini ar to pašu hronometru. Zaudē tas, kurš pirmais pārsniedz piecas sekundes.",
+    "versusTextCumulativeTimerRunning": "Kopējais laiks ir slēpts. Apturi, pirms pārsniedz piecas sekundes.",
+    "versusTextRules": "Noteikumi",
     "volumeTooltip": "Apjoms",
     "wait": "Pagaidi...",
     "webLoadGamesFailed": "Nevarēja ielādēt spēles. Pārbaudiet savienojumu.",
@@ -43217,6 +44278,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "अपन इलाका में 35 घूम रहल तस्वीर के बीच 3 एक जइसन आइकन खोजऽ। पहिले तीनो खोजे वाला जीततइ। 20 सेकंड के बाद जादे पॉइंट वाला जीततइ; बराबर पॉइंट पर"
       " बराबरी।",
     "versusTextWins": "जीत गेल!",
+    "versusTextBarrierRace": "रोकावट के दौड़",
+    "versusTextBarrierRaceInfo":
+      "९×९ बोर्ड के उलटा किनारा के कोय खाना पर पहिले पहुँचऽ। अपन बारी में एक खाना आड़ा चाहे खड़ा चलऽ, चाहे दू खाना लम्बा दस रोकावट में से एगो खाना स"
+      "भ के बीच रखऽ। रोकावट एक-दूसरा पर न चढ़े, न काटे, न कोय खिलाड़ी के सब राह बन्द करे। बगल के विरोधी के ऊपर से कूदऽ; सीधा कूद रुकल हे त खाली बगल "
+      "में कूदऽ।",
+    "versusTextBarrierMove": "चलऽ",
+    "versusTextBarrierHorizontal": "आड़ा रोकावट",
+    "versusTextBarrierVertical": "खड़ा रोकावट",
+    "versusTextBarrierRemaining": "बचल रोकावट",
+    "versusTextCumulativeTimer": "जमा समय के स्टॉपवॉच",
+    "versusTextCumulativeTimerInfo":
+      "पाली-पाली एके छिपल स्टॉपवॉच इस्तेमाल करऽ। कुल समय पाँच सेकंड पार होवे से पहिले रोकऽ, फोन दे दऽ आ अगिला बारी में उहे घड़ी चलावऽ। जे पहिले पाँच"
+      " सेकंड पार करतइ ऊ हारतइ।",
+    "versusTextCumulativeTimerRunning": "कुल समय छिपल हे। पाँच सेकंड पार होवे से पहिले रोकऽ।",
+    "versusTextRules": "नियम",
     "volumeTooltip": "आवाज",
     "wait": "ठहरऽ...",
     "webLoadGamesFailed": "गेम लोड नइ हो सकल। इंटरनेट कनेक्शन जाँचऽ।",
@@ -43739,6 +44815,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextWantedInfo":
       "अपन इलाका मे 35 घूमैत तस्वीरक बीच 3 एक सन आइकन खोजू। पहिने तीनो खोजयवला जीतत। 20 सेकंडक बाद बेसी पॉइंटवला जीतत; बराबर पॉइंट पर बराबरी।",
     "versusTextWins": "जीति गेल!",
+    "versusTextBarrierRace": "अवरोधक दौड़",
+    "versusTextBarrierRaceInfo":
+      "९×९ बोर्डक विपरीत किनारक कोनो खानामे पहिने पहुँचू। अपन बारीमे एक खाना आड़ि वा ठाढ़ चलू, अथवा दू खाना लम्बा दस अवरोधमे सँ एक खानाक बीच राखू। अ"
+      "वरोध एक-दोसर पर नहि चढ़त, नहि काटत वा कोनो खेलाड़ीक सभ बाट बन्द नहि करत। बगलमे ठाढ़ विरोधीकेँ नाँघि जाउ; सीधा कूद बाधित हो तँ खाली बगलमे कूदू"
+      "।",
+    "versusTextBarrierMove": "चलू",
+    "versusTextBarrierHorizontal": "आड़ि अवरोध",
+    "versusTextBarrierVertical": "ठाढ़ अवरोध",
+    "versusTextBarrierRemaining": "बाँकी अवरोध",
+    "versusTextCumulativeTimer": "संचित समयक स्टॉपवॉच",
+    "versusTextCumulativeTimerInfo":
+      "बारी-बारी एके नुकाएल स्टॉपवॉचक प्रयोग करू। कुल समय पाँच सेकंड पार होएबासँ पहिने रोकू, फोन दिअ आ अगिला बारीमे ओही स्टॉपवॉचकेँ जारी राखू। जे पह"
+      "िने पाँच सेकंड पार करत, से हारत।",
+    "versusTextCumulativeTimerRunning": "कुल समय नुकाएल अछि। पाँच सेकंड पार होएबासँ पहिने रोकू।",
+    "versusTextRules": "नियम",
     "volumeTooltip": "आवाज",
     "wait": "ठहरू...",
     "webLoadGamesFailed": "गेम लोड नहि भऽ सकल। इंटरनेट कनेक्शन जाँचू।",
@@ -44284,6 +45375,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Jaa saba minnu be daañoo la ñini jaa 35 minnu be taama la i la yoro la. Moo folo min ye saba bee soto be no. Sekondi 20 koma, moo min la poin"
       "di ka ca be no; ni poindilu be kiliŋ ti, jate kiliŋ.",
     "versusTextWins": "nota!",
+    "versusTextBarrierRace": "Bariye boloo",
+    "versusTextBarrierRaceInfo":
+      "Sii folo 9×9 tabulo kaasi wotoo wula la kaasi o kaasi to. I turn na, taa kaasi kiliŋ ñaa la wo le saŋo-dula la, nte bariye taŋ min dula be ka"
+      "asi fila la, bariye doo la kaasi lu cema. Bariye lu kana taa ñoŋ kan, kana ñoŋ tige, kana tulonkeelaa moolu ka siraa bee tuŋ. I kɛlɛñoo min b"
+      "e i dula la, paŋ a kuŋ kan; ni paŋ siraa tilinta tuŋ ta, paŋ waati dulaa la.",
+    "versusTextBarrierMove": "Taa",
+    "versusTextBarrierHorizontal": "Bariye ñaa la",
+    "versusTextBarrierVertical": "Bariye saŋo-dula la",
+    "versusTextBarrierRemaining": "Bariye lu min tora",
+    "versusTextCumulativeTimer": "Waato jate laje",
+    "versusTextCumulativeTimerInfo":
+      "Aw ka waato jate sutura kiliŋ ne baara ke i turn lu la. A tinna sani waato juntuni ka teme sekondi luulu kan, telefono di ñoŋ ma, waato jate "
+      "kiliŋ ne taa i turn kendoo la. Moo min ka teme sekondi luulu kan folo, wo le be seŋ.",
+    "versusTextCumulativeTimerRunning": "Waato juntuni sutura ta. A tinna sani i ka teme sekondi luulu kan.",
+    "versusTextRules": "Kantoo lu",
     "volumeTooltip": "Kumoo fankaa",
     "wait": "Makoo…",
     "webLoadGamesFailed": "Tuloŋlu ma se ka wuli. I la internet bataa je.",
@@ -44812,6 +45918,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Trouv 3 ikon idantik parmi 35 zimaz ki pe bouze dan to prop lespas. Premie ki trouv toule 3 gagne. Apre 20 segonn, pli ot skor gagne; mem sko"
       "r vedir egalite.",
     "versusTextWins": "gagne!",
+    "versusTextBarrierRace": "Kours baryer",
+    "versusTextBarrierRaceInfo":
+      "Ariv premie lor enn kare lor lot bor plato 9×9. Kan to tour, deplas enn kare orizontalman ouswa vertikalman, ouswa poz enn parmi to dis barye"
+      "r ki fer de kare long ant bann kare. Baryer pa kapav anpile, kwaze ouswa ferm tou sime enn zwe. Sot par lao adverser ki zis akote; si sot drw"
+      "at bloke, sot dan enn kote lib.",
+    "versusTextBarrierMove": "Deplas",
+    "versusTextBarrierHorizontal": "Baryer orizontal",
+    "versusTextBarrierVertical": "Baryer vertikal",
+    "versusTextBarrierRemaining": "Baryer ki reste",
+    "versusTextCumulativeTimer": "Kronomet kimilatif",
+    "versusTextCumulativeTimerInfo":
+      "Servi mem kronomet kasiet sakenn so tour. Aret li avan ki letan total depas sink segonn, pas telefonn ek kontign mem kronomet prosenn tour. P"
+      "remie ki depas sink segonn perdi.",
+    "versusTextCumulativeTimerRunning": "Letan total kasiet. Aret avan depas sink segonn.",
+    "versusTextRules": "Reg",
     "volumeTooltip": "Volim",
     "wait": "Atann...",
     "webLoadGamesFailed": "Pa finn kapav sarz bann zwe. Verifie to koneksion.",
@@ -45368,6 +46489,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Tadiavo ireo kisary 3 mitovy ao anatin’ireo sary 35 mihetsika eo amin’ny faritrao. Izay mahita azy 3 voalohany no mandresy. Rehefa afaka 20 s"
       "egondra, izay manana isa betsaka indrindra no mandresy; raha mitovy dia sahala.",
     "versusTextWins": "no nandresy!",
+    "versusTextBarrierRace": "Hazakazaka misy sakana",
+    "versusTextBarrierRaceInfo":
+      "Tongava voalohany amin'ny efamira rehetra amin'ny sisiny mifanandrify amin'ny takelaka 9×9. Rehefa anjaranao dia mandrosoa efamira iray mitsi"
+      "valana na mitsangana, na mametraha sakana iray amin'ireo folo mirefy efamira roa eo anelanelan'ny efamira. Tsy mahazo mifampitaingina, mifamp"
+      "ita na manidy ny lalana rehetra ho an'ny mpilalao iray ny sakana. Mitsambikina eo ambonin'ny mpifanandrina eo akaiky; raha voasakana ny fitsa"
+      "mbikinana mahitsy dia mitsambikina amin'ny lafiny malalaka.",
+    "versusTextBarrierMove": "Mandrosoa",
+    "versusTextBarrierHorizontal": "Sakana mitsivalana",
+    "versusTextBarrierVertical": "Sakana mitsangana",
+    "versusTextBarrierRemaining": "Sakana sisa",
+    "versusTextCumulativeTimer": "Famantaranandro manangona fotoana",
+    "versusTextCumulativeTimerInfo":
+      "Mampiasà famantaranandro fandrefesana fotoana iray miafina mifandimby. Atsaharo alohan'ny hihoaran'ny fotoana manontolo ny dimy segondra, ato"
+      "lory ny finday ary tohizo ilay famantaranandro amin'ny anjara manaraka. Izay mihoatra ny dimy segondra voalohany no resy.",
+    "versusTextCumulativeTimerRunning": "Miafina ny fotoana manontolo. Atsaharo alohan'ny hihoarany ny dimy segondra.",
+    "versusTextRules": "Fitsipika",
     "volumeTooltip": "Hamafin’ny feo",
     "wait": "Andraso…",
     "webLoadGamesFailed": "Tsy afaka nampiditra ny lalao. Jereo ny fifandraisanao.",
@@ -45884,6 +47021,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Најдете ги 3-те соодветни икони меѓу 35 подвижни слики во вашето поле. Прв да ги пронајде сите 3 победи. По 20 секунди, повисокиот резултат п"
       "обедува; еднакви резултати се нерешени.",
     "versusTextWins": "победи!",
+    "versusTextBarrierRace": "Трка со пречки",
+    "versusTextBarrierRaceInfo":
+      "Стигни прв до кое било поле на спротивниот раб од таблата 9×9. На својот потег движи се едно поле хоризонтално или вертикално или постави едн"
+      "а од десетте пречки долги две полиња меѓу полињата. Пречките не смеат да се преклопуваат, вкрстуваат или да ги блокираат сите патишта на кој "
+      "било играч. Прескокни го соседниот противник; ако правиот скок е блокиран, скокни на слободна страна.",
+    "versusTextBarrierMove": "Движи се",
+    "versusTextBarrierHorizontal": "Хоризонтална пречка",
+    "versusTextBarrierVertical": "Вертикална пречка",
+    "versusTextBarrierRemaining": "Преостанати пречки",
+    "versusTextCumulativeTimer": "Збирна стоперица",
+    "versusTextCumulativeTimerInfo":
+      "Користете ја наизменично истата скриена стоперица. Запри ја пред вкупното време да надмине пет секунди, предај го телефонот и продолжи ја ист"
+      "ата стоперица на следниот потег. Првиот што ќе надмине пет секунди губи.",
+    "versusTextCumulativeTimerRunning": "Вкупното време е скриено. Запри пред да надминеш пет секунди.",
+    "versusTextRules": "Правила",
     "volumeTooltip": "Волумен",
     "wait": "Почекај...",
     "webLoadGamesFailed": "Не може да се вчитаат игрите. Проверете ја вашата врска.",
@@ -46411,6 +47563,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "നിങ്ങളുടെ സ്വന്തം ഫീൽഡിൽ ചലിക്കുന്ന 35 ചിത്രങ്ങളിൽ 3 പൊരുത്തപ്പെടുന്ന ഐക്കണുകൾ കണ്ടെത്തുക. ആദ്യം 3 വിജയങ്ങളും കണ്ടെത്തി. 20 സെക്കൻഡിനുശേഷം, ഉ"
       "യർന്ന സ്കോർ വിജയിക്കുന്നു; തുല്യ സ്കോറുകൾ സമനിലയാണ്.",
     "versusTextWins": "വിജയിക്കുന്നു!",
+    "versusTextBarrierRace": "തടസ്സങ്ങളുടെ ഓട്ടം",
+    "versusTextBarrierRaceInfo":
+      "9×9 ബോർഡിന്റെ എതിർ അറ്റത്തുള്ള ഏതെങ്കിലും കളത്തിലേക്ക് ആദ്യം എത്തുക. സ്വന്തം ഊഴത്തിൽ തിരശ്ചീനമായോ ലംബമായോ ഒരു കളം നീങ്ങുക, അല്ലെങ്കിൽ രണ്ട് ക"
+      "ളം നീളമുള്ള നിങ്ങളുടെ പത്ത് തടസ്സങ്ങളിൽ ഒന്ന് കളങ്ങൾക്കിടയിൽ വയ്ക്കുക. തടസ്സങ്ങൾ ഒന്നിനുമേൽ ഒന്ന് വരാനോ കുറുകെ മുറിക്കാനോ ഒരു കളിക്കാരന്റെ എല"
+      "്ലാ വഴികളും അടയ്ക്കാനോ പാടില്ല. തൊട്ടടുത്ത എതിരാളിയെ ചാടിക്കടക്കുക; നേരെയുള്ള ചാട്ടം തടസ്സപ്പെട്ടാൽ ഒഴിഞ്ഞ വശത്തേക്ക് ചാടാം.",
+    "versusTextBarrierMove": "നീങ്ങുക",
+    "versusTextBarrierHorizontal": "തിരശ്ചീന തടസ്സം",
+    "versusTextBarrierVertical": "ലംബ തടസ്സം",
+    "versusTextBarrierRemaining": "ബാക്കിയുള്ള തടസ്സങ്ങൾ",
+    "versusTextCumulativeTimer": "സഞ്ചിത സ്റ്റോപ്പ്‌വാച്ച്",
+    "versusTextCumulativeTimerInfo":
+      "ഒരേ മറച്ചുവെച്ച സ്റ്റോപ്പ്‌വാച്ച് ഊഴമനുസരിച്ച് ഉപയോഗിക്കുക. ആകെ സമയം അഞ്ച് സെക്കൻഡ് കടക്കുന്നതിനു മുമ്പ് നിർത്തുക, ഫോൺ കൈമാറുക, അടുത്ത ഊഴത്തി"
+      "ൽ അതേ സ്റ്റോപ്പ്‌വാച്ച് തുടരുക. ആദ്യം അഞ്ച് സെക്കൻഡ് കടക്കുന്നയാൾ തോൽക്കും.",
+    "versusTextCumulativeTimerRunning": "ആകെ സമയം മറച്ചിരിക്കുന്നു. അഞ്ച് സെക്കൻഡ് കടക്കുന്നതിനു മുമ്പ് നിർത്തുക.",
+    "versusTextRules": "നിയമങ്ങൾ",
     "volumeTooltip": "വോളിയം",
     "wait": "കാത്തിരിക്കൂ...",
     "webLoadGamesFailed": "ഗെയിമുകൾ ലോഡ് ചെയ്യാനായില്ല. നിങ്ങളുടെ കണക്ഷൻ പരിശോധിക്കുക.",
@@ -46928,6 +48095,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Өөрийн талбарт байгаа 35 хөдөлгөөнт зургийн дунд тохирох 3 дүрсийг олоорой. Эхлээд бүх 3 ялалтыг олох болно. 20 секундын дараа илүү өндөр оно"
       "о авсан нь ялна; тэнцүү оноо тэнцэнэ.",
     "versusTextWins": "ялсан!",
+    "versusTextBarrierRace": "Саадтай уралдаан",
+    "versusTextBarrierRaceInfo":
+      "9×9 самбарын эсрэг талын захын аль нэг нүдэнд түрүүлж хүр. Өөрийн ээлжинд нэг нүд хэвтээ эсвэл босоо чиглэлд нүү, эсвэл хоёр нүдний урттай ар"
+      "ван саадынхаа нэгийг нүднүүдийн хооронд тавь. Саадууд давхардах, огтлолцох, эсвэл аль нэг тоглогчийн бүх замыг хааж болохгүй. Зэргэлдээ өрсөл"
+      "дөгчийн дээгүүр үсэр; шууд үсрэх зам хаалттай бол чөлөөтэй хажуу тийш үсэр.",
+    "versusTextBarrierMove": "Нүүх",
+    "versusTextBarrierHorizontal": "Хэвтээ саад",
+    "versusTextBarrierVertical": "Босоо саад",
+    "versusTextBarrierRemaining": "Үлдсэн саад",
+    "versusTextCumulativeTimer": "Хуримтлагдах секундомер",
+    "versusTextCumulativeTimerInfo":
+      "Нэг далд секундомерыг ээлжлэн ашигла. Нийт хугацаа таван секундээс хэтрэхээс өмнө зогсоож, утсаа дамжуулан дараагийн ээлжинд мөн тэр секундом"
+      "ерыг үргэлжлүүл. Таван секундийг түрүүлж хэтрүүлсэн нь хожигдоно.",
+    "versusTextCumulativeTimerRunning": "Нийт хугацаа далд байна. Таван секундээс хэтрэхээс өмнө зогсоо.",
+    "versusTextRules": "Дүрэм",
     "volumeTooltip": "Эзлэхүүн",
     "wait": "Хүлээгээрэй...",
     "webLoadGamesFailed": "Тоглоомыг ачаалж чадсангүй. Холболтоо шалгана уу.",
@@ -47462,6 +48644,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "নহাক্কী মফমদা চৎলিবা লাই ৩৫গী মনুংদা মান্নবা লাই ৩ থিরো। ৩মক অহানবা ফংখিবা মী মায় পাক্কনি। সেকেন্দ ২০ মতুংদা পোইন্ত হেনবা মী মায় পাক্কনি; প"
       "োইন্ত মান্নরবদি মান্নগনি।",
     "versusTextWins": "মাইপাক্লে!",
+    "versusTextBarrierRace": "থিংজিনবা চাংদম্নবা",
+    "versusTextBarrierRaceInfo":
+      "৯×৯ বোর্দ অদুগী মান্নদবা মায়কৈগী খ্বাইদগী মপানগী মফম অমত্তদা অহানবা থুংউ। নহাক্কী তরক্কী মতমদা মতেক অমা পরেং নত্রগা ৱাংনা চৎলো, নত্রগা মতেক "
+      "অনী চাংদবা থিংজিনবা দশগী অমা মতেকশিংগী মরক্তা থম্মু। থিংজিনবশিং অমা অমগী মথক্তা থম্বা, ক্রস তৌবা, নত্রগা খেলোয়াড় অমত্তগী লম্বী পুম্নমক থিংব"
+      "া য়াদে। মনাক্কী কাংবু নত্রগা খেলোয়াড় অদু থোক্না চৎলো; চুম্না থোকপা য়াদ্রবদি অহাংবা মায়কৈদা থোকউ।",
+    "versusTextBarrierMove": "চৎলো",
+    "versusTextBarrierHorizontal": "পরেংগী থিংজিনবা",
+    "versusTextBarrierVertical": "ৱাংনা থিংজিনবা",
+    "versusTextBarrierRemaining": "লৈরিবা থিংজিনবশিং",
+    "versusTextCumulativeTimer": "তিন্নবা মতমগী ঘড়ি",
+    "versusTextCumulativeTimerInfo":
+      "তরক্কী তরক্কী উৎতবা ঘড়ি অমা মতম খরদা শীজিন্নরো। অপুনবা মতম সেকেন্দ মঙা হেনদ্রিঙৈদা লেপ্লু, ফোন পীরো অমসুং মতুংগী তরক্কী অদুমক ঘড়ি হৌগৎলো। অ"
+      "হানবা সেকেন্দ মঙা হেনবা মী মায় পামহনগনি।",
+    "versusTextCumulativeTimerRunning": "অপুনবা মতম উৎতদে। সেকেন্দ মঙা হেনদ্রিঙৈদা লেপ্লু।",
+    "versusTextRules": "নিয়মশিং",
     "volumeTooltip": "মখোন ময়াং",
     "wait": "ঙাইরো...",
     "webLoadGamesFailed": "গেমশিং হাংদোকপা ঙমদে। ইন্তরনেত য়েংশিনউ।",
@@ -47985,6 +49182,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ဂၠာဲဆဵုဗီုတုပ် ၃ မ အကြာဗီုမဂေတ်မံၚ် ၃၅ မ ပ္ဍဲဒၞာဲဇကု။ ညးဆဵု ၃ မကၠာအိုတ် အံၚ်ဇၞး။ ကြဴနူ ၂၀ စက္ကန် ညးဂွံစၟတ်ဂၠိုၚ်အိုတ် အံၚ်ဇၞး။ လၟိဟ်စၟတ်တုပ်မ"
       "္ဂး တုပ်ညးသ္ကံ။",
     "versusTextWins": "အံၚ်ဇၞး!",
+    "versusTextBarrierRace": "ပၠန်ပြိုင်ဒၟံၚ်ကၟာတ်",
+    "versusTextBarrierRaceInfo":
+      "စိုပ်ဒၞါဲမွဲမွဲ ပ္ဍဲလ္တူဓလီု 9×9 လ္ပာ်တေံ ကိုပ်ကၠာ။ အလန်ဇကုဂှ် ပြံၚ်မွဲဒၞါဲ ဒေါၚ် မ္ဂး သၠုၚ်သဝ် မ္ဂး စွံကၟာတ်မွဲ မနွံဂမၠိုၚ်စှ် မဂၠိၚ်ဒၞါဲၜါ "
+      "ပ္ဍဲအကြာဒၞါဲဂမၠိုၚ်။ ကၟာတ်ဂမၠိုၚ် ဟွံဂွံစွံတပ်ညးသ္ကံ၊ ဟွံဂွံဂၠောဲညးသ္ကံ၊ ဟွံဂွံကၟာတ်ဂၠံၚ်အလုံအိုတ် ညးဝေၚ်မွဲ။ ကၠောံညးဝေၚ်သ္အာၚ်မနွံဇရေၚ်၊ ယဝ်"
+      "ဂၠံၚ်ကၠောံတိုက်ရိုက် ကၟာတ်မံၚ်မ္ဂး ကၠောံအာလ္ပာ်သၟးမွဲ။",
+    "versusTextBarrierMove": "ပြံၚ်",
+    "versusTextBarrierHorizontal": "ကၟာတ်ဒေါၚ်",
+    "versusTextBarrierVertical": "ကၟာတ်သၠုၚ်သဝ်",
+    "versusTextBarrierRemaining": "ကၟာတ်မသှ်ေ",
+    "versusTextCumulativeTimer": "ရာအခိၚ်စုၚ်ကောံ",
+    "versusTextCumulativeTimerInfo":
+      "သုၚ်စောဲရာအခိၚ်မသ္ၚိတ်လဝ်မွဲ အလန်တုဲအလန်။ ဒေါံကိုပ်ကၠာအခိၚ်အလုံအိုတ်ဟွံကၠေံမသုန်စက္ကန်ဏီ၊ ကဵုဖုၚ်ညးသ္ကံတုဲ အလန်ဂတဂှ် ဆက်ရာအခိၚ်ဂှ်။ ညးအခိၚ်ကၠ"
+      "ေံမသုန်စက္ကန်ကိုပ်ကၠာ ကျ။",
+    "versusTextCumulativeTimerRunning": "အခိၚ်အလုံအိုတ် သ္ၚိတ်လဝ်။ ဒေါံကိုပ်ကၠာကၠေံမသုန်စက္ကန်ဏီ။",
+    "versusTextRules": "သၞောဝ်",
     "volumeTooltip": "ရမျှာၚ်",
     "wait": "မၚ်...",
     "webLoadGamesFailed": "ပ္တိုန်ပေါဲဝေၚ်ဟွံမာန်။ ဗဵုတၚ်ဗက်ဆက်အေန်တာနေတ်ဗှေ်။",
@@ -48520,6 +49732,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Bao yẽesga a tãab sẽn wẽnd taab yã ne yẽesg sẽn gilgd 35 fo zĩigã pʋgẽ. Ned sẽn deng n yã a tãab fãa tõogda. Sekõnd 20 poore ned sẽn tar põẽ "
       "wʋsg yɩɩda tõogda; b sã n wẽnd taaba, yaa taab wõndre.",
     "versusTextWins": "tõogame!",
+    "versusTextBarrierRace": "Sãnga võosgã",
+    "versusTextBarrierRaceInfo":
+      "Tao n ta zĩig fãa sẽn be zĩndg 9×9 ninsaal wa yɩɩr a to. Fo loɛɛgã wã, kẽ zĩig a yembr yʋʋrẽ wall zugẽ tẽngrẽ, wall ning sãnga a yembr fo sãn"
+      "ga pɩɩgã sẽn tar zĩig a yiibã tẽngre. Sãnga pa tõe n piin taaba, gũb taaba wall n gãneg reemda fãa sore fãa ye. Zo taab n tẽng n yɩla reemda;"
+      " sãagr sẽn gãneg sore tɩrga, zo sore sẽn yaa yaal.",
+    "versusTextBarrierMove": "Kẽ",
+    "versusTextBarrierHorizontal": "Sãnga yʋʋrẽ",
+    "versusTextBarrierVertical": "Sãnga zugẽ-tẽngrẽ",
+    "versusTextBarrierRemaining": "Sãnga sẽn ket",
+    "versusTextCumulativeTimer": "Sõdg-wakat sẽn tàabda",
+    "versusTextCumulativeTimerInfo":
+      "Woto-woto n sõdg-wakat a yembr sẽn solgã. Bas wakat fãa sã n ka yɩɩd sekõnd a nu, kõ telefonã taaba n paas sõdg-wakat-kãngã loɛɛgã sẽn pʋgẽ. "
+      "Ned sẽn tao n yɩɩd sekõnd a nu wã toola.",
+    "versusTextCumulativeTimerRunning": "Wakat fãa solgda. Bas n ka yɩɩd sekõnd a nu ye.",
+    "versusTextRules": "Tôod",
     "volumeTooltip": "Koeeg pãnga",
     "wait": "Gũu…",
     "webLoadGamesFailed": "B pʋ tõog n paam reemã ye. Ges internetã.",
@@ -49035,6 +50262,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "तुमच्या स्वतःच्या फील्डमधील 35 हलत्या प्रतिमांमधील 3 जुळणारे चिन्ह शोधा. सर्व 3 विजय शोधण्यासाठी प्रथम. 20 सेकंदांनंतर, उच्च स्कोअर जिंकतो; स"
       "मान गुण अनिर्णित आहेत.",
     "versusTextWins": "जिंकतो",
+    "versusTextBarrierRace": "अडथळ्यांची शर्यत",
+    "versusTextBarrierRaceInfo":
+      "९×९ फलकाच्या विरुद्ध टोकावरील कोणत्याही चौकटीत आधी पोहोचा. आपल्या पाळीत एक चौकट आडवी किंवा उभी चला किंवा दोन चौकटी लांबीच्या दहा अडथळ्यांपैकी"
+      " एक चौकटींच्या मध्ये ठेवा. अडथळे एकमेकांवर येऊ नयेत, एकमेकांना छेदू नयेत किंवा कोणत्याही खेळाडूचे सर्व मार्ग अडवू नयेत. शेजारील प्रतिस्पर्ध्य"
+      "ावरून उडी मारा; सरळ उडी अडली तर मोकळ्या बाजूला उडी मारा.",
+    "versusTextBarrierMove": "चला",
+    "versusTextBarrierHorizontal": "आडवा अडथळा",
+    "versusTextBarrierVertical": "उभा अडथळा",
+    "versusTextBarrierRemaining": "उरलेले अडथळे",
+    "versusTextCumulativeTimer": "संचयी स्टॉपवॉच",
+    "versusTextCumulativeTimerInfo":
+      "आळीपाळीने एकच लपवलेले स्टॉपवॉच वापरा. एकूण वेळ पाच सेकंदांपेक्षा जास्त होण्यापूर्वी ते थांबवा, फोन पुढे द्या आणि पुढच्या पाळीत तेच स्टॉपवॉच प"
+      "ुन्हा सुरू करा. जो आधी पाच सेकंद ओलांडेल तो हरेल.",
+    "versusTextCumulativeTimerRunning": "एकूण वेळ लपवलेली आहे. पाच सेकंद ओलांडण्यापूर्वी थांबवा.",
+    "versusTextRules": "नियम",
     "volumeTooltip": "खंड",
     "wait": "थांबा...",
     "webLoadGamesFailed": "गेम लोड करू शकलो नाही. तुमचे कनेक्शन तपासा.",
@@ -49557,6 +50799,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Cari 3 ikon yang sepadan antara 35 imej bergerak dalam medan anda sendiri. Pertama untuk mencari semua 3 kemenangan. Selepas 20 saat, skor ya"
       "ng lebih tinggi menang; markah yang sama adalah seri.",
     "versusTextWins": "menang!",
+    "versusTextBarrierRace": "Perlumbaan halangan",
+    "versusTextBarrierRaceInfo":
+      "Sampai dahulu di mana-mana petak pada tepi bertentangan papan 9×9. Pada giliran anda, gerak satu petak secara mendatar atau menegak, atau let"
+      "akkan satu daripada sepuluh penghalang sepanjang dua petak di antara petak. Penghalang tidak boleh bertindih, bersilang atau menutup semua la"
+      "luan mana-mana pemain. Lompat melepasi lawan di petak sebelah; jika lompat lurus terhalang, lompat ke sisi yang lapang.",
+    "versusTextBarrierMove": "Gerak",
+    "versusTextBarrierHorizontal": "Penghalang mendatar",
+    "versusTextBarrierVertical": "Penghalang menegak",
+    "versusTextBarrierRemaining": "Penghalang berbaki",
+    "versusTextCumulativeTimer": "Jam randik kumulatif",
+    "versusTextCumulativeTimerInfo":
+      "Gunakan satu jam randik tersembunyi secara bergilir. Hentikan sebelum jumlah masa melebihi lima saat, serahkan telefon dan sambung jam randik"
+      " yang sama pada giliran seterusnya. Yang pertama melebihi lima saat kalah.",
+    "versusTextCumulativeTimerRunning": "Jumlah masa disembunyikan. Hentikan sebelum melebihi lima saat.",
+    "versusTextRules": "Peraturan",
     "volumeTooltip": "Kelantangan",
     "wait": "Tunggu...",
     "webLoadGamesFailed": "Tidak dapat memuatkan permainan. Semak sambungan anda.",
@@ -50077,6 +51334,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Sib it-3 ikoni li jaqblu fost 35 immaġini li jiċċaqalqu fil-qasam tiegħek. L-ewwel biex issib it-3 rebħiet kollha. Wara 20 sekonda, l-ogħla p"
       "unteġġ jirbaħ; punteġġi ndaqs huma draw.",
     "versusTextWins": "jirbaħ!",
+    "versusTextBarrierRace": "Tiġrija bl-ostakli",
+    "versusTextBarrierRaceInfo":
+      "Kun l-ewwel li tasal f'xi kaxxa fit-tarf oppost tal-bord 9×9. Meta jkun imissek, imxi kaxxa waħda orizzontalment jew vertikalment, jew poġġi "
+      "wieħed mill-għaxar ostakli tiegħek twal żewġ kaxxi bejn il-kaxxi. L-ostakli ma jistgħux jirkbu fuq xulxin, jaqsmu lil xulxin jew jagħlqu l-mo"
+      "għdijiet kollha ta' xi plejer. Aqbeż lill-avversarju fil-kaxxa ta' maġenbek; jekk il-qabża dritta tkun imblukkata, aqbeż fuq naħa ħielsa.",
+    "versusTextBarrierMove": "Imxi",
+    "versusTextBarrierHorizontal": "Ostaklu orizzontali",
+    "versusTextBarrierVertical": "Ostaklu vertikali",
+    "versusTextBarrierRemaining": "Ostakli li fadal",
+    "versusTextCumulativeTimer": "Stopwatch kumulattiv",
+    "versusTextCumulativeTimerInfo":
+      "Użaw l-istess stopwatch moħbi wieħed wara l-ieħor. Waqqfu qabel il-ħin totali jaqbeż ħames sekondi, għaddu t-telefon u komplu l-istess stopwa"
+      "tch fid-dawra li jmiss. Jitlef l-ewwel wieħed li jaqbeż il-ħames sekondi.",
+    "versusTextCumulativeTimerRunning": "Il-ħin totali huwa moħbi. Waqqfu qabel jaqbeż ħames sekondi.",
+    "versusTextRules": "Regoli",
     "volumeTooltip": "Volum",
     "wait": "Stenna...",
     "webLoadGamesFailed": "Ma setgħetx tagħbija logħob. Iċċekkja l-konnessjoni tiegħek.",
@@ -50604,6 +51876,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "သင့်ကိုယ်ပိုင်အကွက်ရှိ ရွေ့လျားနေသောရုပ်ပုံ 35 ပုံတို့တွင် ကိုက်ညီသောအိုင်ကွန် 3 ခုကို ရှာပါ။ ပထမဆုံး နိုင်ပွဲ (3)ပွဲစလုံးကို ရှာတွေ့ဖို့ပါ။ "
       "စက္ကန့် 20 ပြီးနောက်၊ ပိုမြင့်သောရမှတ်သည် အနိုင်ရသည်။ တန်းတူရမှတ်များသည် သရေဖြစ်သည်။",
     "versusTextWins": "အနိုင်ရသည်!",
+    "versusTextBarrierRace": "အတားအဆီးပြိုင်ပွဲ",
+    "versusTextBarrierRaceInfo":
+      "၉×၉ ကွက်ဘုတ်၏ တစ်ဖက်အစွန်းရှိ မည်သည့်အကွက်ကိုမဆို အရင်ရောက်ပါ။ ကိုယ့်အလှည့်တွင် အလျားလိုက် သို့မဟုတ် ဒေါင်လိုက် တစ်ကွက်ရွှေ့ပါ၊ သို့မဟုတ် နှစ"
+      "်ကွက်ရှည်သော အတားအဆီး ဆယ်ခုထဲမှ တစ်ခုကို အကွက်များကြား ထားပါ။ အတားအဆီးများ ထပ်ခြင်း၊ ဖြတ်ခြင်း သို့မဟုတ် ကစားသမားတစ်ဦး၏ လမ်းအားလုံး ပိတ်ခြင်း"
+      " မပြုရ။ ဘေးချင်းကပ် ပြိုင်ဘက်ကို ကျော်ခုန်ပါ။ တည့်တည့်ခုန်၍မရပါက လွတ်နေသော ဘေးဘက်သို့ ခုန်နိုင်သည်။",
+    "versusTextBarrierMove": "ရွှေ့ပါ",
+    "versusTextBarrierHorizontal": "အလျားလိုက် အတားအဆီး",
+    "versusTextBarrierVertical": "ဒေါင်လိုက် အတားအဆီး",
+    "versusTextBarrierRemaining": "ကျန်သော အတားအဆီးများ",
+    "versusTextCumulativeTimer": "စုစုပေါင်း အချိန်မှတ်စက်",
+    "versusTextCumulativeTimerInfo":
+      "တူညီသော ဖျောက်ထားသည့် အချိန်မှတ်စက်တစ်ခုကို အလှည့်ကျသုံးပါ။ စုစုပေါင်းအချိန် ငါးစက္ကန့်မကျော်မီ ရပ်ပါ၊ ဖုန်းလွှဲပေးပြီး နောက်အလှည့်တွင် ထိုအခ"
+      "ျိန်မှတ်စက်ကို ဆက်သုံးပါ။ ငါးစက္ကန့်ကို အရင်ကျော်သူ ရှုံးမည်။",
+    "versusTextCumulativeTimerRunning": "စုစုပေါင်းအချိန်ကို ဖျောက်ထားသည်။ ငါးစက္ကန့်မကျော်မီ ရပ်ပါ။",
+    "versusTextRules": "စည်းမျဉ်းများ",
     "volumeTooltip": "အတွဲ",
     "wait": "စောင့်ပါ...",
     "webLoadGamesFailed": "ဂိမ်းများကို ဖွင့်၍မရပါ။ သင်၏ချိတ်ဆက်မှုကိုစစ်ဆေးပါ။",
@@ -51119,6 +52406,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Finn de tre riktige symbolene blant 35 bilder som beveger seg på ditt eget felt. Den første som finner alle tre, vinner. Etter 20 sekunder vi"
       "nner den med flest poeng; ved lik poengsum blir det uavgjort.",
     "versusTextWins": "vinner!",
+    "versusTextBarrierRace": "Hinderløp",
+    "versusTextBarrierRaceInfo":
+      "Nå først en valgfri rute på motsatt kant av 9×9-brettet. På din tur beveger du deg én rute vannrett eller loddrett, eller plasserer ett av ti"
+      " hindre på to ruters lengde mellom rutene. Hindrene kan ikke overlappe, krysse eller blokkere alle veier for en av spillerne. Hopp over en mo"
+      "tstander i naboruten; hvis hoppet rett fram er sperret, kan du hoppe til en ledig side.",
+    "versusTextBarrierMove": "Flytt",
+    "versusTextBarrierHorizontal": "Vannrett hinder",
+    "versusTextBarrierVertical": "Loddrett hinder",
+    "versusTextBarrierRemaining": "Hindre igjen",
+    "versusTextCumulativeTimer": "Akkumulerende stoppeklokke",
+    "versusTextCumulativeTimerInfo":
+      "Bruk den samme skjulte stoppeklokken etter tur. Stopp den før totaltiden overstiger fem sekunder, gi telefonen videre og fortsett samme stopp"
+      "eklokke på neste tur. Den første som går over fem sekunder, taper.",
+    "versusTextCumulativeTimerRunning": "Totaltiden er skjult. Stopp før du går over fem sekunder.",
+    "versusTextRules": "Regler",
     "volumeTooltip": "Volum",
     "wait": "Vent...",
     "webLoadGamesFailed": "Kunne ikke laste inn spill. Sjekk tilkoblingen din.",
@@ -51666,6 +52968,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Tsvakai mifananidzo mitatu yakafanana pakati pemifananidzo 35 inofamba munzvimbo yenyu. Wokutanga kuwana yose mitatu unokunda. Kana masekondi"
       " 20 apera ane zvibodzwa zvakawanda unokunda; kana zvakaenzana munoenzana.",
     "versusTextWins": "wakunda!",
+    "versusTextBarrierRace": "Mujaho wezvipingamupinyi",
+    "versusTextBarrierRaceInfo":
+      "Tanga waguma pane chikwere chipi zvacho kumucheto wakatarisana webhodhi re9×9. Pamupinda wako, famba chikwere chimwe chakachinjikira kana cha"
+      "kadzika, kana isa chimwe chezvipingamupinyi zvako gumi zvine urefu hwechikwere zviiri pakati pezvikwere. Zvipingamupinyi azvitenderwi kufukid"
+      "zana, kuyambukana kana kudzivirira njira dzese dzemutambi. Svetukira pamusoro pemupikisi uri padhuze; kudai kusvetuka kwakananga kuchipingwa,"
+      " svetukira kurutii rwakashama.",
+    "versusTextBarrierMove": "Famba",
+    "versusTextBarrierHorizontal": "Chipingamupinyi chakachinjikira",
+    "versusTextBarrierVertical": "Chipingamupinyi chakadzika",
+    "versusTextBarrierRemaining": "Zvipingamupinyi zvasara",
+    "versusTextCumulativeTimer": "Chiverengo chenguva inoungana",
+    "versusTextCumulativeTimerInfo":
+      "Chinjanai kushandisa chiverengo chenguva chimwe chakafishika. Chimisa nguva yese isati yadarika masekondi mashanu, pasa foni, muenderere mber"
+      "i nechiverengo chimwecho pamupinda unotevera. Anotanga kudarika masekondi mashanu unokundwa.",
+    "versusTextCumulativeTimerRunning": "Nguva yese yakafishika. Chimisa usati wadarika masekondi mashanu.",
+    "versusTextRules": "Mirairo",
     "volumeTooltip": "Kukura kweizwi",
     "wait": "Garira…",
     "webLoadGamesFailed": "Mitambo aizikwanisa kubudiswa. Ona kubatana kwako neindaneti.",
@@ -52180,6 +53498,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "तपाईंको आफ्नै फिल्डमा 35 गतिशील छविहरू बीच 3 मिल्दो आइकनहरू फेला पार्नुहोस्। सबै 3 जीतहरू फेला पार्न पहिलो। 20 सेकेन्ड पछि, उच्च स्कोर जित्छ;"
       " बराबरी अंक ड्र हो।",
     "versusTextWins": "जित्छ!",
+    "versusTextBarrierRace": "अवरोध दौड",
+    "versusTextBarrierRaceInfo":
+      "९×९ बोर्डको विपरीत किनाराको जुनसुकै कोठामा पहिले पुग। आफ्नो पालोमा तेर्सो वा ठाडो एक कोठा सर्नु वा दुई कोठा लामो आफ्ना दस अवरोधमध्ये एउटा कोठ"
+      "ाहरूको बीचमा राख। अवरोधहरू एकअर्कामाथि पर्न, काटिन वा कुनै खेलाडीका सबै बाटो बन्द गर्न मिल्दैन। छेउको प्रतिद्वन्द्वीलाई नाघ; सीधा फड्को छेकिए"
+      "को भए खाली छेउमा फड्क।",
+    "versusTextBarrierMove": "सर",
+    "versusTextBarrierHorizontal": "तेर्सो अवरोध",
+    "versusTextBarrierVertical": "ठाडो अवरोध",
+    "versusTextBarrierRemaining": "बाँकी अवरोध",
+    "versusTextCumulativeTimer": "जम्मा समयको स्टपवाच",
+    "versusTextCumulativeTimerInfo":
+      "पालैपालो एउटै लुकाइएको स्टपवाच प्रयोग गर। कुल समय पाँच सेकेन्ड नाघ्नुअघि रोक, फोन अर्को खेलाडीलाई देऊ र अर्को पालोमा त्यही स्टपवाच चलाऊ। जसले"
+      " पहिले पाँच सेकेन्ड नाघ्छ ऊ हार्छ।",
+    "versusTextCumulativeTimerRunning": "कुल समय लुकाइएको छ। पाँच सेकेन्ड नाघ्नुअघि रोक।",
+    "versusTextRules": "नियमहरू",
     "volumeTooltip": "भोल्युम",
     "wait": "पर्ख...",
     "webLoadGamesFailed": "खेलहरू लोड गर्न सकिएन। आफ्नो जडान जाँच गर्नुहोस्।",
@@ -52707,6 +54040,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "थःगु थाय् 35 गू चलय् जूगु चित्र मध्ये मिलःगु 3 गू आइकन माल। दकले न्हापां स्वगू हे लुइंकेम्हं जित याइ। 20 सेकेन्ड लिपा दकले अप्वः अङ्क जित; बर"
       "ाबर अङ्क जूसां बराबर।",
     "versusTextWins": "जित याना!",
+    "versusTextBarrierRace": "अवरोध दुगु दनेगु",
+    "versusTextBarrierRaceInfo":
+      "९×९ बोर्डया विपरीत किनाराय् थःगु कोठाय् दकलय् न्हापं थेंकू। थःगु पालाय् छखु कोठा आडा वा ठाडो च्वने वा न्यखु कोठा लामा थःगु जि अवरोध मध्य छगु "
+      "कोठा नापं कोठाया दथुइ तय। अवरोध छगु छगु ख्वय् मदय्‌, छेद मदय्‌ वा छुं कासामिया सकल लँ दुने बन्द मा याय्। नापं च्वंगु विपक्षी थेंगुनं लंकू; सि"
+      "धा लंकू बन्द खःसा खाली पक्खें लंकू।",
+    "versusTextBarrierMove": "च्वने",
+    "versusTextBarrierHorizontal": "आडा अवरोध",
+    "versusTextBarrierVertical": "ठाडो अवरोध",
+    "versusTextBarrierRemaining": "बाँकी अवरोध",
+    "versusTextCumulativeTimer": "जम्मा इलय् स्टपवाच",
+    "versusTextCumulativeTimerInfo":
+      "पालें पालें छगु सुलाःगु स्टपवाच छ्यले। जम्मा इलय् न्यागू सेकेन्ड ध्यंका मजुइ थकं रोकय् या, फोन बिउ व लिपा पालाय् उही स्टपवाच चालू या। सु न्हा"
+      "पं न्यागू सेकेन्ड ध्यंकाः व हारय् जुइ।",
+    "versusTextCumulativeTimerRunning": "जम्मा इलय् सुलाः। न्यागू सेकेन्ड ध्यंका मजुइ थकं रोकय् या।",
+    "versusTextRules": "नियम",
     "volumeTooltip": "सःया मात्रा",
     "wait": "न्याः...",
     "webLoadGamesFailed": "कासा लोड याये मफु। छिगु जडान स्व।",
@@ -53238,6 +54586,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Zoek de 3 bijpassende pictogrammen tussen 35 bewegende afbeeldingen in je eigen speelveld. Wie als eerste alle 3 vindt, wint. Na 20 seconden "
       "wint de hoogste score; bij gelijke stand is het gelijkspel.",
     "versusTextWins": "wint!",
+    "versusTextRules": "Regels",
     "volumeTooltip": "Volume",
     "wait": "Wacht...",
     "webLoadGamesFailed": "Kan games niet laden. Controleer uw verbinding.",
@@ -53787,6 +55136,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Pezani zithunzi 3 zofanana pakati pa zithunzi 35 zoyenda m'dera lanu. Woyamba kupeza zonse zitatu apambana. Pambuyo pa masekondi 20, wosewera"
       " ali ndi mapointi ambiri apambana; mapointi akafanana, mumafanana.",
     "versusTextWins": "wapambana!",
+    "versusTextBarrierRace": "Mpikisano wa zopinga",
+    "versusTextBarrierRaceInfo":
+      "Fika woyamba pa bokosi lililonse m'mphepete lina la bolodi la 9×9. Pa nthawi yako, yenda bokosi limodzi m'lifupi kapena m'litali, kapena ikan"
+      "i chimodzi mwa zopinga zako khumi za utali wa mabokosi awiri pakati pa mabokosi. Zopinga zisaphimbane, zisadutsane kapena kutseka njira zonse"
+      " za wosewera aliyense. Lumpha mdani amene ali pafupi; ngati kudumpha molunjika kwatsekedwa, lumpha kumbali yotseguka.",
+    "versusTextBarrierMove": "Yenda",
+    "versusTextBarrierHorizontal": "Chopinga cha m'lifupi",
+    "versusTextBarrierVertical": "Chopinga cha m'litali",
+    "versusTextBarrierRemaining": "Zopinga zotsala",
+    "versusTextCumulativeTimer": "Wotchi yosonkhanitsa nthawi",
+    "versusTextCumulativeTimerInfo":
+      "Muzisinthana kugwiritsa ntchito wotchi imodzi yobisika yoyezera nthawi. Imitsani nthawi yonse isadutse masekondi asanu, perekani foni, ndipo "
+      "pitirizani ndi wotchi yomweyo pa ulendo wotsatira. Woyamba kudutsa masekondi asanu walephera.",
+    "versusTextCumulativeTimerRunning": "Nthawi yonse yabisidwa. Imitsani musanadutse masekondi asanu.",
+    "versusTextRules": "Malamulo",
     "volumeTooltip": "Mulingo wa mawu",
     "wait": "Dikirani…",
     "webLoadGamesFailed": "Sizinathe kutsegula masewera. Onani kulumikizana kwanu.",
@@ -54341,6 +55705,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Fakkiiwwan socho'an 35 naannoo kee keessaa fakkiiwwan wal fakkaatan 3 barbaadi. Namni jalqaba sadan hunda argate mo'ata. Sekondii 20 booda qa"
       "bxiin ol'aanaan mo'ata; qabxiin walqixa taanaan walqixa xumurama.",
     "versusTextWins": "mo'ate!",
+    "versusTextBarrierRace": "Dorgommii gufuuwwanii",
+    "versusTextBarrierRaceInfo":
+      "Mana kamiyyuu qarqara faallaa gabatee 9×9 irratti argamu dura ga'i. Dabaree keetti mana tokko dalgee ykn ol-gadi socho'i, yookaan gufuuwwan k"
+      "ee kudhan kan dheerinni isaanii mana lama keessaa tokko manneen gidduutti kaa'i. Gufuuwwan wal irra taa'uu, wal qaxxaamuruu ykn karaa taphata"
+      "a tokko hundaa cufuu hin danda'an. Morkataa si bira jiru irra utaali; yoo kallattiin fuulduraa cufame gara cina banaa jiru utaali.",
+    "versusTextBarrierMove": "Socho'i",
+    "versusTextBarrierHorizontal": "Gufuu dalgee",
+    "versusTextBarrierVertical": "Gufuu dhaabbataa",
+    "versusTextBarrierRemaining": "Gufuuwwan hafan",
+    "versusTextCumulativeTimer": "Sa'aatii yeroo walitti qabu",
+    "versusTextCumulativeTimerInfo":
+      "Isaan lachuu sa'aatii yeroo dhokataa tokko dabareen fayyadamaa. Yeroon waliigalaa sekondii shan osoo hin caalin dhaabi, bilbila dabarsi, daba"
+      "ree itti aanutti sa'aatii kana itti fufi. Kan dura sekondii shan caalu ni mo'ama.",
+    "versusTextCumulativeTimerRunning": "Yeroon waliigalaa dhokateera. Sekondii shan osoo hin caalin dhaabi.",
+    "versusTextRules": "Seerota",
     "volumeTooltip": "Cimina sagalee",
     "wait": "Eegi…",
     "webLoadGamesFailed": "Taphoota fe'uun hin danda'amne. Qunnamtii kee ilaali.",
@@ -54856,6 +56235,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ନିଜ କ୍ଷେତ୍ରରେ 35 ଚଳପ୍ରଚଳ ପ୍ରତିଛବି ମଧ୍ୟରେ 3 ଟି ମେଳ ଖାଉଥିବା ଆଇକନ୍ ଖୋଜ | ପ୍ରଥମେ ସମସ୍ତ 3 ଟି ବିଜୟ ଖୋଜିବା | 20 ସେକେଣ୍ଡ ପରେ, ଉଚ୍ଚ ସ୍କୋର ଜିତେ; ସମାନ ସ"
       "୍କୋର ହେଉଛି ଏକ ଡ୍ର |",
     "versusTextWins": "ଜିତେ!",
+    "versusTextBarrierRace": "ବାଧା ଦୌଡ଼",
+    "versusTextBarrierRaceInfo":
+      "୯×୯ ବୋର୍ଡର ବିପରୀତ ଧାରର ଯେକୌଣସି ଘରେ ପ୍ରଥମେ ପହଞ୍ଚ। ନିଜ ପାଳିରେ ଆଡ଼କୁ କିମ୍ବା ଠିଆ ଦିଗରେ ଗୋଟିଏ ଘର ଯାଅ ଅଥବା ଦୁଇ ଘର ଲମ୍ବା ଦଶଟି ବାଧାରୁ ଗୋଟିଏ ଘରମାନଙ୍କ "
+      "ମଧ୍ୟରେ ରଖ। ବାଧାଗୁଡ଼ିକ ପରସ୍ପର ଉପରେ ପଡ଼ିପାରିବ ନାହିଁ, ପରସ୍ପରକୁ କାଟିପାରିବ ନାହିଁ କିମ୍ବା କୌଣସି ଖେଳାଳିଙ୍କ ସବୁ ରାସ୍ତା ବନ୍ଦ କରିପାରିବ ନାହିଁ। ପାଖର ପ୍ରତି"
+      "ଦ୍ୱନ୍ଦ୍ୱୀ ଉପରେ ଡେଇଁ ଯାଅ; ସିଧା ଡେଇଁ ନ ହେଲେ ଖାଲି ପାର୍ଶ୍ୱକୁ ଡେଇଁ ଯାଅ।",
+    "versusTextBarrierMove": "ଚାଲ",
+    "versusTextBarrierHorizontal": "ଆଡ଼ ବାଧା",
+    "versusTextBarrierVertical": "ଠିଆ ବାଧା",
+    "versusTextBarrierRemaining": "ବାକି ବାଧା",
+    "versusTextCumulativeTimer": "ସଞ୍ଚୟୀ ଷ୍ଟପ୍‌ୱାଚ୍",
+    "versusTextCumulativeTimerInfo":
+      "ପାଳି କରି ଗୋଟିଏ ଲୁଚାଇଥିବା ଷ୍ଟପ୍‌ୱାଚ୍ ବ୍ୟବହାର କର। ମୋଟ ସମୟ ପାଞ୍ଚ ସେକେଣ୍ଡ ଅତିକ୍ରମ କରିବା ପୂର୍ବରୁ ଅଟକାଅ, ଫୋନ୍ ଦିଅ ଏବଂ ପର ପାଳିରେ ସେହି ଷ୍ଟପ୍‌ୱାଚ୍ ଚାଲ"
+      "ୁ ରଖ। ଯିଏ ପ୍ରଥମେ ପାଞ୍ଚ ସେକେଣ୍ଡ ଟପିବ ସେ ହାରିବ।",
+    "versusTextCumulativeTimerRunning": "ମୋଟ ସମୟ ଲୁଚାଯାଇଛି। ପାଞ୍ଚ ସେକେଣ୍ଡ ଟପିବା ପୂର୍ବରୁ ଅଟକାଅ।",
+    "versusTextRules": "ନିୟମ",
     "volumeTooltip": "ଭଲ୍ୟୁମ୍",
     "wait": "ଅପେକ୍ଷା କରନ୍ତୁ...",
     "webLoadGamesFailed": "ଖେଳଗୁଡିକ ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ | ଆପଣଙ୍କର ସଂଯୋଗ ଯାଞ୍ଚ କରନ୍ତୁ |",
@@ -55369,6 +56763,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ਆਪਣੇ ਖੁਦ ਦੇ ਖੇਤਰ ਵਿੱਚ 35 ਮੂਵਿੰਗ ਚਿੱਤਰਾਂ ਵਿੱਚੋਂ 3 ਮੇਲ ਖਾਂਦੇ ਆਈਕਨਾਂ ਨੂੰ ਲੱਭੋ। ਸਾਰੀਆਂ 3 ਜਿੱਤਾਂ ਨੂੰ ਲੱਭਣ ਲਈ ਪਹਿਲਾਂ। 20 ਸਕਿੰਟਾਂ ਬਾਅਦ, ਉੱਚ ਸਕੋਰ ਜਿੱ"
       "ਤਦਾ ਹੈ; ਬਰਾਬਰ ਸਕੋਰ ਡਰਾਅ ਹਨ।",
     "versusTextWins": "ਜਿੱਤਦਾ ਹੈ!",
+    "versusTextBarrierRace": "ਰੁਕਾਵਟਾਂ ਦੀ ਦੌੜ",
+    "versusTextBarrierRaceInfo":
+      "9×9 ਬੋਰਡ ਦੇ ਉਲਟ ਕਿਨਾਰੇ ਦੇ ਕਿਸੇ ਵੀ ਖਾਨੇ ਤੱਕ ਪਹਿਲਾਂ ਪਹੁੰਚੋ। ਆਪਣੀ ਵਾਰੀ ਵਿੱਚ ਇੱਕ ਖਾਨਾ ਖਿਤਿਜੀ ਜਾਂ ਲੰਬਕਾਰੀ ਚੱਲੋ ਜਾਂ ਆਪਣੀਆਂ ਦਸ ਦੋ-ਖਾਨੇ ਲੰਬੀਆਂ ਰੁਕਾਵਟ"
+      "ਾਂ ਵਿੱਚੋਂ ਇੱਕ ਖਾਨਿਆਂ ਵਿਚਕਾਰ ਲਗਾਓ। ਰੁਕਾਵਟਾਂ ਇੱਕ ਦੂਜੇ ਉੱਤੇ ਨਹੀਂ ਆ ਸਕਦੀਆਂ, ਕੱਟ ਨਹੀਂ ਸਕਦੀਆਂ ਜਾਂ ਕਿਸੇ ਖਿਡਾਰੀ ਦੇ ਸਾਰੇ ਰਾਹ ਬੰਦ ਨਹੀਂ ਕਰ ਸਕਦੀਆਂ। ਨਾਲ ਲ"
+      "ੱਗਦੇ ਵਿਰੋਧੀ ਉੱਤੋਂ ਛਾਲ ਮਾਰੋ; ਸਿੱਧੀ ਛਾਲ ਰੁਕੀ ਹੋਵੇ ਤਾਂ ਖਾਲੀ ਪਾਸੇ ਛਾਲ ਮਾਰੋ।",
+    "versusTextBarrierMove": "ਚੱਲੋ",
+    "versusTextBarrierHorizontal": "ਖਿਤਿਜੀ ਰੁਕਾਵਟ",
+    "versusTextBarrierVertical": "ਲੰਬਕਾਰੀ ਰੁਕਾਵਟ",
+    "versusTextBarrierRemaining": "ਬਾਕੀ ਰੁਕਾਵਟਾਂ",
+    "versusTextCumulativeTimer": "ਜਮ੍ਹਾਂ ਸਮੇਂ ਦੀ ਸਟੌਪਵਾਚ",
+    "versusTextCumulativeTimerInfo":
+      "ਵਾਰੀ-ਵਾਰੀ ਇੱਕੋ ਲੁਕੀ ਸਟੌਪਵਾਚ ਵਰਤੋ। ਕੁੱਲ ਸਮਾਂ ਪੰਜ ਸਕਿੰਟ ਤੋਂ ਵੱਧ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਰੋਕੋ, ਫੋਨ ਅੱਗੇ ਦਿਓ ਅਤੇ ਅਗਲੀ ਵਾਰੀ ਉਸੇ ਸਟੌਪਵਾਚ ਨੂੰ ਜਾਰੀ ਰੱਖੋ। ਜੋ ਪ"
+      "ਹਿਲਾਂ ਪੰਜ ਸਕਿੰਟ ਪਾਰ ਕਰੇਗਾ ਉਹ ਹਾਰੇਗਾ।",
+    "versusTextCumulativeTimerRunning": "ਕੁੱਲ ਸਮਾਂ ਲੁਕਿਆ ਹੈ। ਪੰਜ ਸਕਿੰਟ ਪਾਰ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਰੋਕੋ।",
+    "versusTextRules": "ਨਿਯਮ",
     "volumeTooltip": "ਵਾਲੀਅਮ",
     "wait": "ਰੁਕੋ...",
     "webLoadGamesFailed": "ਗੇਮਾਂ ਨੂੰ ਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਆਪਣੇ ਕਨੈਕਸ਼ਨ ਦੀ ਜਾਂਚ ਕਰੋ।",
@@ -55885,6 +57294,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Find the 3 pictures wey match among the 35 moving pictures for your own side. Who first find all 3 win. After 20 seconds, who get more points"
       " win. If points equal, na draw.",
     "versusTextWins": "don win!",
+    "versusTextBarrierRace": "Barrier race",
+    "versusTextBarrierRaceInfo":
+      "Reach any square for the opposite edge of the 9×9 board first. For your turn, move one square sideways or up or down, or put one of your ten "
+      "two-square-long barriers between squares. Barriers no fit overlap, cross or block all the routes of any player. Jump over opponent wey dey th"
+      "e next square; if straight jump no free, jump go one free side.",
+    "versusTextBarrierMove": "Move",
+    "versusTextBarrierHorizontal": "Barrier wey lie sideways",
+    "versusTextBarrierVertical": "Barrier wey stand up",
+    "versusTextBarrierRemaining": "Barriers wey remain",
+    "versusTextCumulativeTimer": "Stopwatch wey dey add time",
+    "versusTextCumulativeTimerInfo":
+      "Una go use the same hidden stopwatch turn by turn. Stop am before total time pass five seconds, pass the phone and continue the same stopwatc"
+      "h for the next turn. The first person wey pass five seconds lose.",
+    "versusTextCumulativeTimerRunning": "Dem hide the total time. Stop am before you pass five seconds.",
+    "versusTextRules": "Rules",
     "volumeTooltip": "Sound level",
     "wait": "Wait small...",
     "webLoadGamesFailed": "E no fit load di games. Check your network.",
@@ -56424,6 +57848,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Znajdź 3 pasujące ikony wśród 35 ruchomych obrazów w swoim własnym polu. Pierwszy, który znajdzie wszystkie 3 zwycięstwa. Po 20 sekundach wyg"
       "rywa wyższy wynik; równe wyniki to remis.",
     "versusTextWins": "wygrywa!",
+    "versusTextRules": "Zasady",
     "volumeTooltip": "Objętość",
     "wait": "Czekaj...",
     "webLoadGamesFailed": "Nie udało się załadować gier. Sprawdź swoje połączenie.",
@@ -56947,6 +58372,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "په خپل ساحه کې د 35 خوځنده عکسونو په مینځ کې 3 سمون لرونکي عکسونه ومومئ. لومړی د ټولو 3 بریا موندلو لپاره. د 20 ثانیو وروسته، لوړې نمرې وګټي؛"
       " مساوي نمرې یو مساوي دي.",
     "versusTextWins": "وګټي!",
+    "versusTextBarrierRace": "د خنډونو سیالي",
+    "versusTextBarrierRaceInfo":
+      "د ۹×۹ تختې مخالفې څنډې هرې خانې ته لومړی ورسېږه. په خپل وار کې یو خانه افقي یا عمودي وخوځه، یا له لسو دوه خانې اوږدو خنډونو څخه یو د خانو تر "
+      "منځ کېږده. خنډونه یو پر بل نه شي راتلای، یو بل نه شي پرې کولای او د هېڅ لوبغاړي ټولې لارې نه شي بندولای. له څنګ ته ولاړ سیال څخه ټوپ کړه؛ که "
+      "نېغ ټوپ بند وي، خالي څنګ ته ټوپ کړه.",
+    "versusTextBarrierMove": "حرکت وکړه",
+    "versusTextBarrierHorizontal": "افقي خنډ",
+    "versusTextBarrierVertical": "عمودي خنډ",
+    "versusTextBarrierRemaining": "پاتې خنډونه",
+    "versusTextCumulativeTimer": "جمع کېدونکی سټاپ واچ",
+    "versusTextCumulativeTimerInfo":
+      "په وار سره یو پټ سټاپ واچ وکاروئ. د ټول وخت له پنځو ثانیو اوښتو مخکې یې ودروه، تلیفون ورکړه او په بل وار هماغه ساعت روان کړه. څوک چې لومړی له"
+      " پنځو ثانیو واوړي، بایلي.",
+    "versusTextCumulativeTimerRunning": "ټول وخت پټ دی. له پنځو ثانیو اوښتو مخکې یې ودروه.",
+    "versusTextRules": "اصول",
     "volumeTooltip": "حجم",
     "wait": "صبر وکړه...",
     "webLoadGamesFailed": "لوبې نشي پورته کولی. خپل پیوستون چیک کړئ.",
@@ -57469,6 +58909,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Encontra as 3 cópias do ícone-alvo entre 35 imagens em movimento na tua zona. O primeiro a encontrar as 3 vence. Após 20 segundos, ganha quem"
       " tiver mais pontos; se forem iguais, há empate.",
     "versusTextWins": "vence!",
+    "versusTextRules": "Regras",
     "volumeTooltip": "Volume",
     "wait": "Espera...",
     "webLoadGamesFailed": "Não foi possível carregar os jogos. Verifique sua conexão.",
@@ -57991,6 +59432,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "आपरे मैदान री 35 चलती तस्वीरां मांय सूं मिलती 3 निसाणी ढूंढो। पैलां तीनूं नै ढूंढण आळो जीतै। 20 सेकंड पाछै ज्यादा अंक आळो जीतै; बराबर अंक होव"
       "ै तो बराबरी।",
     "versusTextWins": "जीत गयो!",
+    "versusTextBarrierRace": "रुकावटां री दौड़",
+    "versusTextBarrierRaceInfo":
+      "९×९ पट्टे री साम्हली धार रै किणी भी खाने मां पेलां पहुंचो। आपरी बारी मां एक खानो आड़ो या ऊभो चलो, या दो खाना लाम्बी दस रुकावटां में सूं एक खा"
+      "नां रै बीच राखो। रुकावटां एक-दूजी माथै नी आवै, ना काटै, ना किणी खिलाड़ी रा सगळा रस्ता बंद करै। पास रै विरोधी माथै सूं कूदो; सीधी कूद रोकी होय"
+      " तो खाली बाजू कूदो।",
+    "versusTextBarrierMove": "चलो",
+    "versusTextBarrierHorizontal": "आड़ी रुकावट",
+    "versusTextBarrierVertical": "ऊभी रुकावट",
+    "versusTextBarrierRemaining": "बाकी रुकावटां",
+    "versusTextCumulativeTimer": "जुड़तो समय री स्टॉपवॉच",
+    "versusTextCumulativeTimerInfo":
+      "बारी-बारी एक ई लुकाई स्टॉपवॉच बरतो। कुल समय पांच सेकंड सूं वधै सूं पेलां रोको, फोन देवो अर आगली बारी मां उण ई घड़ी नै चालू राखो। जिण पेलां पा"
+      "ंच सेकंड पार करिया उण हार।",
+    "versusTextCumulativeTimerRunning": "कुल समय लुकायो है। पांच सेकंड पार करबा सूं पेलां रोको।",
+    "versusTextRules": "नियम",
     "volumeTooltip": "आवाज",
     "wait": "थमो...",
     "webLoadGamesFailed": "खेल लोड कोनी हो सक्या। कनेक्शन जांचो।",
@@ -58530,6 +59986,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Nizor zagar 35 lorede sábí or mazé 3 ekdila icára tuaí bar goró. Foóila beggún tinán faíye de kéloya zitté. 20 sekén or fore bicí ottú bicí p"
       "oint or kéloya zitté; point soman óile soman.",
     "versusTextWins": "zitté!",
+    "versusTextBarrierRace": "Bara or race",
+    "versusTextBarrierRaceInfo":
+      "9×9 board or óinno pas or zekunu gor ot age foóusso. Tuñár gas ot ek gor cidá ba uore-nise zo, noóile gor duí zura lomba tuñár dós bara ókkol"
+      " ottú ek góror maza lagao. Bara ókkol ekor uore ek, ekore kádí, ba zekunu kéloyar beggun rasta bon gorí nofare. Foñat or kéloyar uore lammá d"
+      "eó; cidá lammá bon óile háli pas ot lammá deó.",
+    "versusTextBarrierMove": "Zo",
+    "versusTextBarrierHorizontal": "Cidá pas or bara",
+    "versusTextBarrierVertical": "Uore-nise or bara",
+    "versusTextBarrierRemaining": "Baki bara ókkol",
+    "versusTextCumulativeTimer": "Zoma ot or stopwatch",
+    "versusTextCumulativeTimerInfo":
+      "Harek gas ot eki lukai raikké stopwatch estemal goró. Zoma ot fas sekén ottú biçi noóibar age támao, fon deó, ar agor gas ot eki stopwatch so"
+      "lao. Zi age fas sekén ottú biçi zai íba haraibo.",
+    "versusTextCumulativeTimerRunning": "Zoma ot lukai raikké. Fas sekén ottú biçi noóibar age támao.",
+    "versusTextRules": "Kaida",
     "volumeTooltip": "Awas",
     "wait": "Entézar goró...",
     "webLoadGamesFailed": "Kélaa ókkol aní no fare. Nizor internet connection saá.",
@@ -59063,6 +60534,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Af 3 n tiṣuwar ittcaban jar 35 n tiṣuwar itḥerriken di ljih nnec. Wenni d amezwaru yufan kraḍ ad irbeḥ. Deffir 20 n isguren, wenni ɣares kteṛ"
       " ad irbeḥ; ma qadden ad tqaddem.",
     "versusTextWins": "irbeḥ!",
+    "versusTextBarrierRace": "Taiɣuri n yiḥbasen",
+    "versusTextBarrierRaceInfo":
+      "Aweḍ d amezwaru ɣer kuř tixxamt zi řjiht nniḍen n tablero 9×9. Di nnuba nnc, ḥerrk tixxamt ict s řɛerḍ neɣ ɣer wadda neɣ asawen, neɣ sers ijj"
+      "en zi mraw n yiḥbasen nnc n tnayin n tixxamin jar tixxamin. Iḥbasen war zmiren ad msekknen neɣ ad mneɣen neɣ ad ḥebsen marra iberdan n umurar"
+      ". Ngez s ufella n umnaɣ yellan ɣer tama nnc; ma iḥbes uneqqez srid, ngez ɣer tama taxawit.",
+    "versusTextBarrierMove": "Ḥerrk",
+    "versusTextBarrierHorizontal": "Aḥbas s řɛerḍ",
+    "versusTextBarrierVertical": "Aḥbas asawen-wadda",
+    "versusTextBarrierRemaining": "Iḥbasen iqqimen",
+    "versusTextCumulativeTimer": "Řḥisab n řweqt ittemlel",
+    "versusTextCumulativeTimerInfo":
+      "Smersm ijjen n řḥisab n řweqt yeffren s nnuba. Ḥbes-it qbeř ma iɛedda řweqt kamel semmus n tasinin, fkem téléphone, kemmel s řḥisab-nni di nn"
+      "uba i d-yusan. Wenni iɛeddan semmus n tasinin d amezwaru ad iḍeɛ.",
+    "versusTextCumulativeTimerRunning": "Řweqt kamel yeffren. Ḥbes qbeř ma tɛeddad semmus n tasinin.",
+    "versusTextRules": "Řqawanin",
     "volumeTooltip": "Ṣṣut",
     "wait": "Ɛes...",
     "webLoadGamesFailed": "War nezmir ca ad nessali urarat. Ẓer l'internet nnec.",
@@ -59590,6 +61076,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Rondera amashusho 3 asa n'icishakishwa mu mashusho 35 ariko aragenda mu gice cawe. Uwuyaronse yose 3 ubwa mbere aratsinda. Inyuma y'amasegond"
       "a 20, uwufise amanota menshi aratsinda; amanota angana asigura ko banganye.",
     "versusTextWins": "aratsinda!",
+    "versusTextBarrierRace": "Isiganwa ry'intambamyi",
+    "versusTextBarrierRaceInfo":
+      "Banza ushike ku kazu ako ari ko kose ku ruhande ruhushanye rw'ikibaho ca 9×9. Igihe cawe kigeze, imuka akazu kamwe utambitse canke uhagaritse"
+      ", canke shira imwe mu ntambamyi cumi z'uburebure bw'utuzu tubiri hagati y'utuzu. Intambamyi ntizishobora kurengana, kwambukiranya canke kwuga"
+      "ra inzira zose z'umukinyi. Simbuka uwo muhanganye ari hafi; iyo inzira igororotse yugaye, simbukira ku ruhande rutugaye.",
+    "versusTextBarrierMove": "Imuka",
+    "versusTextBarrierHorizontal": "Intambamyi itambitse",
+    "versusTextBarrierVertical": "Intambamyi ihagaritse",
+    "versusTextBarrierRemaining": "Intambamyi zisigaye",
+    "versusTextCumulativeTimer": "Isaha ibara igihe cose",
+    "versusTextCumulativeTimerInfo":
+      "Musimburane mukoresha isaha imwe ihishijwe ipima igihe. Ihagarike imbere y'uko igihe cose kirenga amasegonda atanu, uhe uwundi telefone maze "
+      "mubandanye gukoresha ya saha igihe gikurikira. Uwa mbere urengeje amasegonda atanu aratsindwa.",
+    "versusTextCumulativeTimerRunning": "Igihe cose kirahishijwe. Hagarika imbere yo kurenza amasegonda atanu.",
+    "versusTextRules": "Amategeko",
     "volumeTooltip": "Ijwi",
     "wait": "Rindira...",
     "webLoadGamesFailed": "Ntivyashobotse kuzana imikino. Suzuma ihuzwa ryawe na interineti.",
@@ -60112,6 +61613,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Găsiți cele 3 pictograme care se potrivesc dintre cele 35 de imagini în mișcare în propriul câmp. Primul care a găsit toate cele 3 victorii. "
       "După 20 de secunde, scorul mai mare câștigă; scoruri egale sunt egale.",
     "versusTextWins": "învinge!",
+    "versusTextBarrierRace": "Cursa cu obstacole",
+    "versusTextBarrierRaceInfo":
+      "Ajungi primul pe orice căsuță de pe marginea opusă a tablei de 9×9. La rândul tău, mută-te o căsuță orizontal sau vertical ori așază unul din"
+      "tre cele zece obstacole lungi de două căsuțe între căsuțe. Obstacolele nu se pot suprapune, intersecta sau bloca toate căile unui jucător. Sa"
+      "ri peste adversarul aflat alături; dacă saltul drept este blocat, sari într-o parte liberă.",
+    "versusTextBarrierMove": "Mută",
+    "versusTextBarrierHorizontal": "Obstacol orizontal",
+    "versusTextBarrierVertical": "Obstacol vertical",
+    "versusTextBarrierRemaining": "Obstacole rămase",
+    "versusTextCumulativeTimer": "Cronometru cumulativ",
+    "versusTextCumulativeTimerInfo":
+      "Folosiți pe rând același cronometru ascuns. Oprește-l înainte ca timpul total să depășească cinci secunde, dă telefonul mai departe și contin"
+      "uă același cronometru la următorul tur. Primul care depășește cinci secunde pierde.",
+    "versusTextCumulativeTimerRunning": "Timpul total este ascuns. Oprește înainte de a depăși cinci secunde.",
+    "versusTextRules": "Reguli",
     "volumeTooltip": "Volumul",
     "wait": "Așteaptă...",
     "webLoadGamesFailed": "Jocurile nu au putut fi încărcate. Verificați-vă conexiunea.",
@@ -60660,6 +62176,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Найдите 3 заданных значка среди 35 движущихся изображений на своём поле. Первый, кто найдёт все три, побеждает. Через 20 секунд выигрывает то"
       "т, у кого больше очков; при равенстве — ничья.",
     "versusTextWins": "побеждает!",
+    "versusTextRules": "Правила",
     "volumeTooltip": "Объем",
     "wait": "Подожди...",
     "webLoadGamesFailed": "Не удалось загрузить игры. Проверьте свое соединение.",
@@ -61194,6 +62711,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Shakisha amashusho 3 ahuye mumashusho 35 yimuka mumurima wawe. Banza ushake intsinzi zose uko ari 3. Nyuma yamasegonda 20, amanota yo hejuru "
       "aratsinda; amanota angana ni kunganya.",
     "versusTextWins": "yatsinze!",
+    "versusTextBarrierRace": "Isiganwa ry'inzitizi",
+    "versusTextBarrierRaceInfo":
+      "Banza ugere ku kazu ako ari ko kose ku ruhande runyuranye rw'ikibaho cya 9×9. Igihe cyawe, wimuke akazu kamwe utambitse cyangwa uhagaritse, c"
+      "yangwa ushyire imwe mu nzitizi icumi z'uburebure bw'utuzu tubiri hagati y'utuzu. Inzitizi ntizishobora kurengana, kwambukiranya cyangwa gufun"
+      "ga inzira zose z'umukinnyi. Simbuka uwo muhanganye uri mu kazu kegeranye; iyo inzira igororotse ifunze, simbukira ku ruhande rufunguye.",
+    "versusTextBarrierMove": "Imuka",
+    "versusTextBarrierHorizontal": "Inzitizi itambitse",
+    "versusTextBarrierVertical": "Inzitizi ihagaritse",
+    "versusTextBarrierRemaining": "Inzitizi zisigaye",
+    "versusTextCumulativeTimer": "Isaha ibara igihe cyose",
+    "versusTextCumulativeTimerInfo":
+      "Musimburane mukoresha isaha imwe ihishe ipima igihe. Yihagarike mbere y'uko igihe cyose kirenga amasegonda atanu, uhe undi telefone maze muko"
+      "meze gukoresha ya saha ku nshuro ikurikira. Uwa mbere urengeje amasegonda atanu aratsindwa.",
+    "versusTextCumulativeTimerRunning": "Igihe cyose kirahishe. Hagarika mbere yo kurenza amasegonda atanu.",
+    "versusTextRules": "Amategeko",
     "volumeTooltip": "Umubumbe",
     "wait": "Tegereza...",
     "webLoadGamesFailed": "Ntushobora gupakira imikino. Reba aho uhurira.",
@@ -61730,6 +63262,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ᱟᱢᱟᱜ ᱢᱟᱭᱫᱟᱱ ᱨᱮ 35 ᱥᱟᱦᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱛᱟᱞᱟ ᱢᱮᱞ 3 ᱪᱤᱱᱦᱟᱹ ᱥᱟᱸᱫᱟᱱ ᱢᱮ᱾ ᱯᱩᱭᱞᱩ ᱯᱮᱭᱟᱹ ᱧᱟᱢ ᱦᱚᱲ ᱡᱤᱛᱠᱟᱹᱨᱚᱜᱼᱟ᱾ 20 ᱥᱮᱠᱮᱱᱰ ᱛᱟᱭᱚᱢ ᱵᱟᱲᱛᱤ ᱯᱚᱭᱮᱱᱴ ᱦᱚᱲ ᱡᱤᱛᱠᱟᱹᱨᱚᱜᱼᱟ; ᱥᱚ"
       "ᱢᱟᱱ ᱯᱚᱭᱮᱱᱴ ᱥᱚᱢᱟᱱ ᱡᱚ᱾",
     "versusTextWins": "ᱡᱤᱛᱠᱟᱹᱨ ᱮᱱᱟ!",
+    "versusTextBarrierRace": "ᱟᱹᱴ ᱥᱟᱢᱟᱝ ᱫᱟᱹᱲ",
+    "versusTextBarrierRaceInfo":
+      "9×9 ᱵᱚᱨᱰ ᱨᱮᱱᱟᱜ ᱩᱞᱴᱟᱹ ᱫᱷᱟᱨᱮ ᱠᱷᱚᱯ ᱨᱮ ᱟᱭᱢᱟ ᱞᱟᱦᱟ ᱢᱮ᱾ ᱟᱢᱟᱜ ᱯᱟᱞᱟ ᱨᱮ ᱢᱤᱫ ᱠᱷᱚᱯ ᱩᱱᱩᱵ ᱥᱮ ᱞᱟᱛᱟᱨ ᱥᱟᱰᱮ ᱢᱮ, ᱥᱮ ᱟᱢᱟᱜ ᱜᱮᱞ ᱵᱟᱨ ᱠᱷᱚᱯ ᱞᱟᱢᱵᱟ ᱟᱹᱴ ᱠᱚ ᱠᱷᱚᱱ ᱢᱤᱫ ᱠᱷᱚᱯ"
+      " ᱠᱚ ᱛᱟᱞᱟ ᱨᱮ ᱫᱚᱦᱚ ᱢᱮ᱾ ᱟᱹᱴ ᱠᱚ ᱛᱤᱝ ᱟᱠᱚ ᱢᱮᱱᱛᱮ ᱵᱟᱝ, ᱢᱤᱫ ᱢᱤᱫ ᱠᱟᱴᱟᱣ ᱵᱟᱝ, ᱥᱮ ᱠᱷᱮᱞᱚᱰᱤᱭᱟᱹ ᱨᱮᱱ ᱡᱚᱛᱚ ᱦᱚᱨ ᱵᱚᱸᱫ ᱵᱟᱝ᱾ ᱥᱩᱨ ᱦᱚᱲ ᱪᱮᱛᱟᱱ ᱨᱮ ᱞᱟᱹᱜᱤᱭ ᱢᱮ; ᱥᱚᱡᱽ ᱦᱚᱨ ᱵ"
+      "ᱚᱸᱫ ᱞᱮᱱᱠᱷᱟᱱ ᱮᱠᱮᱱ ᱯᱟᱥᱮ ᱞᱟᱹᱜᱤᱭ ᱢᱮ᱾",
+    "versusTextBarrierMove": "ᱞᱟᱦᱟ ᱢᱮ",
+    "versusTextBarrierHorizontal": "ᱩᱱᱩᱵ ᱟᱹᱴ",
+    "versusTextBarrierVertical": "ᱞᱟᱛᱟᱨ ᱟᱹᱴ",
+    "versusTextBarrierRemaining": "ᱵᱟᱹᱠᱤ ᱟᱹᱴ",
+    "versusTextCumulativeTimer": "ᱚᱠᱛᱚ ᱡᱟᱣᱨᱟ ᱥᱴᱚᱯᱣᱟᱪ",
+    "versusTextCumulativeTimerInfo":
+      "ᱢᱤᱫ ᱩᱠᱩ ᱥᱴᱚᱯᱣᱟᱪ ᱯᱟᱞᱟ ᱨᱮ ᱪᱟᱹᱞᱩᱭ ᱢᱮ᱾ ᱡᱚᱛᱚ ᱚᱠᱛᱚ ᱢᱚᱬᱮ ᱥᱮᱠᱮᱱᱰ ᱯᱟᱨᱚᱢ ᱞᱟᱦᱟ ᱛᱷᱤᱨ ᱢᱮ, ᱯᱷᱚᱱ ᱮᱢ ᱢᱮ ᱟᱨ ᱮᱱᱟᱜ ᱯᱟᱞᱟ ᱨᱮ ᱮᱱ ᱥᱴᱚᱯᱣᱟᱪ ᱞᱟᱦᱟᱜ ᱢᱮ᱾ ᱛᱟᱞᱟ ᱢᱚᱬᱮ ᱥᱮᱠᱮᱱᱰ"
+      " ᱯᱟᱨᱚᱢ ᱦᱚᱲ ᱦᱟᱨᱟᱣᱼᱟ᱾",
+    "versusTextCumulativeTimerRunning": "ᱡᱚᱛᱚ ᱚᱠᱛᱚ ᱩᱠᱩ ᱠᱟᱱᱟ᱾ ᱢᱚᱬᱮ ᱥᱮᱠᱮᱱᱰ ᱯᱟᱨᱚᱢ ᱞᱟᱦᱟ ᱛᱷᱤᱨ ᱢᱮ᱾",
+    "versusTextRules": "ᱱᱤᱭᱚᱢ",
     "volumeTooltip": "ᱥᱟᱲᱮ",
     "wait": "ᱛᱟᱸᱜᱤ ᱢᱮ...",
     "webLoadGamesFailed": "ᱠᱷᱮᱞᱚᱰ ᱞᱚᱰ ᱵᱟᱝ ᱦᱩᱭ ᱞᱮᱱᱟ᱾ ᱡᱚᱲᱟᱣ ᱧᱮᱞ ᱢᱮ᱾",
@@ -62240,6 +63787,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "پنھنجي فيلڊ ۾ 35 ھلندڙ تصويرن مان 3 ملندڙ آئڪن کي ڳولھيو. سڀ کان پهريان سڀ 3 فتحون ڳولڻ لاء. 20 سيڪنڊن کان پوء، اعلي سکور جيت؛ برابر اسڪور ڊر"
       "ا آهن.",
     "versusTextWins": "کٽي!",
+    "versusTextBarrierRace": "رڪاوٽن جي ڊوڙ",
+    "versusTextBarrierRaceInfo":
+      "9×9 تختي جي سامهون واري ڪناري جي ڪنهن به خاني تائين پهرين پهچو. پنهنجي واري ۾ هڪ خانو افقي يا عمودي هلو يا ٻن خانن جي ڊيگهه واري پنهنجي ڏهن ر"
+      "ڪاوٽن مان هڪ خانن جي وچ ۾ رکو. رڪاوٽون هڪ ٻئي مٿان نه اچن، نه هڪ ٻئي کي ڪٽين ۽ نه ڪنهن رانديگر جا سڀ رستا بند ڪن. ڀر واري مخالف مٿان ٽپو ڏيو؛"
+      " جيڪڏهن سڌو ٽپو بند هجي ته خالي پاسي ٽپو ڏيو.",
+    "versusTextBarrierMove": "هلو",
+    "versusTextBarrierHorizontal": "افقي رڪاوٽ",
+    "versusTextBarrierVertical": "عمودي رڪاوٽ",
+    "versusTextBarrierRemaining": "باقي رڪاوٽون",
+    "versusTextCumulativeTimer": "گڏ ٿيندڙ اسٽاپ واچ",
+    "versusTextCumulativeTimerInfo":
+      "واري واري سان هڪ ئي لڪل اسٽاپ واچ استعمال ڪريو. ڪل وقت پنج سيڪنڊن کان وڌڻ کان اڳ روڪيو، فون ڏيو ۽ ايندڙ واري ساڳي اسٽاپ واچ جاري رکو. جيڪو په"
+      "رين پنج سيڪنڊن کان وڌي ٿو سو هارائي ٿو.",
+    "versusTextCumulativeTimerRunning": "ڪل وقت لڪل آهي. پنج سيڪنڊن کان وڌڻ کان اڳ روڪيو.",
+    "versusTextRules": "قاعدا",
     "volumeTooltip": "حجم",
     "wait": "انتظار ڪريو...",
     "webLoadGamesFailed": "رانديون لوڊ نه ٿي سگھيون. پنھنجي ڪنيڪشن چيڪ ڪريو.",
@@ -62782,6 +64344,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Gávnna 3 seammalágan ikona 35 lihkadeaddji gova gaskkas iežat guovllus. Vuosttaš gii gávdná buot 3 vuoitá. 20 sekunda maŋŋel stuorimus čuoggá"
       "t vuoitit; seamma čuoggát leat dásseárvu.",
     "versusTextWins": "vuoittii!",
+    "versusTextBarrierRace": "Hehttehallangilvu",
+    "versusTextBarrierRaceInfo":
+      "Joavdda vuosttažin 9×9 speallanbrehta nuppi geaži vaikko man ruvttu. Iežat vuorus lihkat ovtta ruvttu laktás dahje ceaggut, dahje bija ovtta "
+      "iežat logi guovtti ruvttu guhkkosaš hehttehusa ruvttuid gaskii. Hehttehusat eai oaččo leat badjelálaga, rasttildit dahje giddet buot speallii"
+      "d geainnuid. Njuike bálddas leahkki vuostálas spealli badjel; jos njuiket njuolga lea gildojuvvon, njuike guorus beallái.",
+    "versusTextBarrierMove": "Lihkat",
+    "versusTextBarrierHorizontal": "Laktás hehttehus",
+    "versusTextBarrierVertical": "Ceaggut hehttehus",
+    "versusTextBarrierRemaining": "Hehttehusat báhcán",
+    "versusTextCumulativeTimer": "Čoahkkanaddá áigemihttu",
+    "versusTextCumulativeTimerInfo":
+      "Geavahehket vuoruid mielde seamma čihkkojuvvon áigemihtu. Bisánit ovdal go ollislaš áigi manná vihtta sekundda badjel, atte telefovnna nuppi "
+      "ja joatkke seamma áigemihtu boahtte vuorus. Dat guhte vuosttažin manná vihtta sekundda badjel, massá.",
+    "versusTextCumulativeTimerRunning": "Ollislaš áigi lea čihkkojuvvon. Bisánit ovdal go manat vihtta sekundda badjel.",
+    "versusTextRules": "Njuolggadusat",
     "volumeTooltip": "Jietnadássi",
     "wait": "Vuordde...",
     "webLoadGamesFailed": "Spealuid ii sáhttán viežžat. Dárkkis fierpmádat oktavuođa.",
@@ -63327,6 +64904,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Gi aimage ota so afana na popo ti aimage 35 so atambela na ndo ti mo. Zo so agi ota kwe kozo agagne. Na peko ti seconde 20, zo so ayeke na po"
       "int mingi agagne; tongana ala lingbi, ala lingbi.",
     "versusTextWins": "agagne!",
+    "versusTextBarrierRace": "Gara ti akanga",
+    "versusTextBarrierRaceInfo":
+      "Si kozoni na case oko so mo ye na lango nde ti tablo 9×9. Na tour ti mo, goe na case oko na lege ti mbage wala na lege ti ndo na se, wala zia"
+      " kanga oko na popo ti akanga ti mo baleoko so ayeke na yongoro ti case use. Akanga alingbi pepe zia oko na likolo ti nde, kanga tere na popo "
+      "wala kanga alege kue ti zo oko ti jeu. Dambiro na likolo ti zo ti jeu so ayeke nduru; tongana lege ti dambiro so ayeke droit akanga, dambiro "
+      "na mbage so ayeke polele.",
+    "versusTextBarrierMove": "Goe",
+    "versusTextBarrierHorizontal": "Kanga ti mbage",
+    "versusTextBarrierVertical": "Kanga ti ndo na se",
+    "versusTextBarrierRemaining": "Akanga so angba",
+    "versusTextCumulativeTimer": "Chronomètre ti mbungbi ti ngonga",
+    "versusTextCumulativeTimerInfo":
+      "Salango kua na chronomètre oko so i honde, na tour ti zo oko oko. Lungula ni kozoni na ngonga kue so ahon seconde oku, mu telefone na zo nde,"
+      " ngâ kôa na chronomètre oko na tour so ayeke ga. Zo so ahon seconde oku kozoni apika jeu.",
+    "versusTextCumulativeTimerRunning": "Ngonga kue i honde ni. Lungula ni kozoni mo hon seconde oku.",
+    "versusTextRules": "Arègle",
     "volumeTooltip": "Go ti go",
     "wait": "Ku…",
     "webLoadGamesFailed": "I lingbi charge ajeux pepe. Ba connexion ti mo.",
@@ -63854,6 +65447,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ⴰⴼ 3 ⵜⵉⵚⵓⵡⴰⵔ ⵉⵛⴱⴰⵏ ⵖ 35 ⵜⵉⵚⵓⵡⴰⵔ ⵉⵎⵎⵓⵙⵙⵓⵏⵉⵏ ⵖ ⵍⵊⵉⵀ ⵏⵏⴽ. ⵡⵉⵏ ⵢⵓⴼⴰⵏ ⴽⵔⴰⴹ ⴷ ⴰⵎⵣⵡⴰⵔⵓ ⵔⴰⴷ ⵉⵔⴱⵃ. ⴷⴼⴼⵉⵔ 20 ⵜⴰⵙⵉⵏⵉⵏ, ⵡⵉⵏ ⵖⵓⵔ ⵓⴳⴰⵔ ⵔⴰⴷ ⵉⵔⴱⵃ; ⵉⵖ ⵇⴰⴷⴷⵏ, "
       "ⵜⵇⴰⴷⴷⴰⵎ.",
     "versusTextWins": "ⵉⵔⴱⵃ!",
+    "versusTextBarrierRace": "ⵜⴰⵣⵍⴰ ⵏ ⵉⵃⴱⴰⵙⵏ",
+    "versusTextBarrierRaceInfo":
+      "ⴰⵡⵉ ⵔⵔⵉⵃ ⵇⴱⵍ ⵡⵉⵢⵢⴰⴷ ⵙ ⴽⵔⴰ ⵏ ⵜⵉⵅⵅⴰⵎⵜ ⵖ ⵜⴰⵎⴰ ⵏⵏⵉⴹⵏ ⵏ ⵜⴼⴻⵍⵡⵉⵜ 9×9. ⵖ ⵏⵏⵓⴱⵜ ⵏⵏⴽ, ⴷⴷⵓ ⵢⴰⵜ ⵜⵉⵅⵅⴰⵎⵜ ⵙ ⵍⵄⵔⴹ ⵏⵉⵖ ⵙ ⵓⴼⵍⵍⴰ-ⴷⴰⵡ, ⵏⵉⵖ ⵙⵔⵙ ⵢⴰⵏ ⵙⴳ ⵎⵔⴰⵡ ⵏ ⵢⵉ"
+      "ⵃⴱⴰⵙⵏ ⵏⵏⴽ ⵏ ⵙⵏⴰⵜ ⵏ ⵜⵉⵅⵅⴰⵎⵉⵏ ⵖ ⴳⴰⵔ ⵜⵉⵅⵅⴰⵎⵉⵏ. ⵓⵔ ⵣⵎⵉⵔⵏ ⵉⵃⴱⴰⵙⵏ ⴰⴷ ⵎⴹⴰⵍⵏ, ⴰⴷ ⵎⴳⴰⵍⵏ ⵏⵉⵖ ⴰⴷ ⵇⵇⵏⵏ ⴽⵓⵍⵍⵓ ⵉⴱⴻⵔⴷⴰⵏ ⵏ ⵢⴰⵏ ⵓⵎⵓⵔⴰⵔ. ⵏⴳⴻⵣ ⵖⴼ ⵓⵎⵓⵔⴰⵔ ⵢⴻⵍⵍⴰⵏ "
+      "ⵜⴰⵎⴰ ⵏⵏⴽ; ⵎⴰ ⵉⵃⴱⵙ ⵓⵏⴻⵇⵇⴻⵣ ⵓⵙⵔⵉⴷ, ⵏⴳⴻⵣ ⵙ ⵜⴰⵎⴰ ⵜⴰⵅⴰⵡⵉⵜ.",
+    "versusTextBarrierMove": "ⴷⴷⵓ",
+    "versusTextBarrierHorizontal": "ⴰⵃⴱⴰⵙ ⵙ ⵍⵄⵔⴹ",
+    "versusTextBarrierVertical": "ⴰⵃⴱⴰⵙ ⵙ ⵓⴼⵍⵍⴰ-ⴷⴰⵡ",
+    "versusTextBarrierRemaining": "ⵉⵃⴱⴰⵙⵏ ⵉⵇⵇⵉⵎⵏ",
+    "versusTextCumulativeTimer": "ⴰⵃⵙⴰⴱ ⵏ ⵡⴰⴽⵓⴷ ⵉⵜⵜⵉⵊⵎⴰⵄⵏ",
+    "versusTextCumulativeTimerInfo":
+      "ⵙⵎⵔⵙⵎ ⵢⴰⵏ ⵓⵃⵙⴰⴱ ⵏ ⵡⴰⴽⵓⴷ ⵉⴼⴼⴰⵔⵏ ⵙ ⵏⵏⵓⴱⴰⵜ. ⵃⴱⵙ ⵇⴱⵍ ⵎⴰ ⴰⴽⵓⴷ ⴽⵓⵍⵍⵓ ⵉⴳⴰ ⵓⴳⴳⴰⵔ ⵏ ⵙⵎⵎⵓⵙ ⵏ ⵜⴰⵙⵉⵏⵉⵏ, ⴼⴽⵉ ⵜⵉⵍⵉⴼⵓⵏ, ⴽⵎⵎⴻⵍ ⴰⵃⵙⴰⴱ ⴰⵏⵏ ⵖ ⵏⵏⵓⴱⵜ ⵉ ⴷ-ⵉⵜⵜⴷⴷⵓ. "
+      "ⵡⵉⵏ ⵉⵄⴻⴷⴷⴰⵏ ⵙⵎⵎⵓⵙ ⵏ ⵜⴰⵙⵉⵏⵉⵏ ⴷ ⴰⵎⵣⵡⴰⵔⵓ ⵔⴰⴷ ⵉⵅⵙⵔ.",
+    "versusTextCumulativeTimerRunning": "ⴰⴽⵓⴷ ⴽⵓⵍⵍⵓ ⵉⴼⴼⴰⵔⵏ. ⵃⴱⵙ ⵇⴱⵍ ⵎⴰ ⵜⵄⴰⴷⴷⵉⵜ ⵙⵎⵎⵓⵙ ⵏ ⵜⴰⵙⵉⵏⵉⵏ.",
+    "versusTextRules": "ⵍⵇⴰⵡⴰⵏⵉⵏ",
     "volumeTooltip": "ⵚⵚⵓⵜ",
     "wait": "ⵔⴵⵓ...",
     "webLoadGamesFailed": "ⵓⵔ ⵏⵥⴹⴰⵔ ⴰⴷ ⵏⵙⵙⴰⵍⵉ ⵓⵔⴰⵔⵏ. ⵥⵔ ⵉⵏⵜⴻⵔⵏⴻⵜ ⵏⵏⴽ.",
@@ -64376,6 +65984,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ႁႃတူၺ်း ႁၢင်ႈၽၢင် ဢၼ်ထုၵ်ႇမႅၼ်ႈၵၼ် 3 ဢၼ် ၼႂ်းၵႄႈ ၶႅပ်းႁၢင်ႈ ဢၼ်ၶၢႆႉၵႂႃႇမႃး 35 ဢၼ် ဢၼ်မီးၼႂ်း တူင်ႇဝူင်းတူဝ်ၵဝ်ႇၼၼ်ႉ။ ဢွၼ်တၢင်းသုတ်း တႃႇႁႃ 3 ဢ"
       "ွင်ႇပေႉတင်းမူတ်း။ ဝၢႆးသေ 20 ၸူဝ်ႈမူင်းယဝ်ႉ ဢၼ်လႆႈၶႅပ်းၼမ်လိူဝ်ၼၼ်ႉ ဢွင်ႇပေႉ၊ ၶႅပ်းၵၢင်ၸႂ်ၽဵင်ႇၵၼ် ပဵၼ်ၶႅပ်းၵၢင်ၸႂ်။",
     "versusTextWins": "ဢွင်ႇပေႉ!",
+    "versusTextBarrierRace": "ပၢင်ႇၶႄႉၶဵင်ႇ တၢင်းႁႄႉ",
+    "versusTextBarrierRaceInfo":
+      "ႁႂ်ႈထိုင်တီႈၶွပ်ႇပၢၼ်ႇ 9×9 ၽင်ႇၼိုင်ႈတၢင်းပုၼ်ႉ ဢွၼ်တၢင်း။ ထိုင်ပုၼ်ႈၸဝ်ႈၵဝ်ႇ ယၢႆႉၼိုင်ႈၶွၵ်ႈ ၸွမ်းသၢႆၼွၼ်း ဢမ်ႇၼၼ် သၢႆတင်ႈ၊ ဢမ်ႇၼၼ် ဝႆႉတၢင်း"
+      "ႁႄႉၼိုင်ႈဢၼ် တီႈၼႂ်းတၢင်းႁႄႉသိပ်းဢၼ် ဢၼ်ယၢဝ်းသွင်ၶွၵ်ႈ ၼႂ်းၵႄႈၶွၵ်ႈ။ တၢင်းႁႄႉဢမ်ႇလႆႈတပ်ႉၵၼ်၊ ၶၢမ်ႈၵၼ်၊ ဢမ်ႇၼၼ်ႁႄႉသဵၼ်ႈတၢင်းတင်းမူတ်းၶွင်ၽူႈလဵ"
+      "ၼ်ႈၵေႃႉလႂ်။ တႅတ်ႈၶၢမ်ႈၽူႈၶႄႉၶဵင်ႇယူႇႁိမ်းၵၼ်၊ သင်တၢင်းတႅတ်ႈသိုဝ်ႈႁႄႉဝႆႉ ပၼ်တႅတ်ႈၵႂႃႇၽင်ႇဢၼ်ဝၢင်ႇ။",
+    "versusTextBarrierMove": "ယၢႆႉ",
+    "versusTextBarrierHorizontal": "တၢင်းႁႄႉ သၢႆၼွၼ်း",
+    "versusTextBarrierVertical": "တၢင်းႁႄႉ သၢႆတင်ႈ",
+    "versusTextBarrierRemaining": "တၢင်းႁႄႉဢၼ်ၵိုတ်း",
+    "versusTextCumulativeTimer": "ၶိူင်ႈၼပ်ႉၶၢဝ်းယၢမ်းႁူမ်ႈ",
+    "versusTextCumulativeTimerInfo":
+      "ၸႂ်ႉၶိူင်ႈၼပ်ႉၶၢဝ်းယၢမ်းသိူင်ႇဝႆႉ ဢၼ်လဵဝ်ၵၼ် ပုတ်ႈလႅၵ်ႈပုၼ်ႈ။ ၵိုတ်းဝႆႉ ၵွၼ်ႇၶၢဝ်းယၢမ်းႁူမ်ႈပူၼ်ႉႁႃႈဝိၼႃႇထီႇ၊ ပၼ်ၾူၼ်းတေႃႇၵေႃႉထတ်းၵၼ်၊ ပုၼ်ႈထ"
+      "တ်းမႃးသိုပ်ႇၸႂ်ႉၶိူင်ႈဢၼ်လဵဝ်ၵၼ်။ ၵေႃႉဢၼ်ပူၼ်ႉႁႃႈဝိၼႃႇထီႇဢွၼ်တၢင်း သုမ်း။",
+    "versusTextCumulativeTimerRunning": "ၶၢဝ်းယၢမ်းႁူမ်ႈ သိူင်ႇဝႆႉ။ ၵိုတ်းၵွၼ်ႇပူၼ်ႉႁႃႈဝိၼႃႇထီႇ။",
+    "versusTextRules": "ပၵ်းပိူင်",
     "volumeTooltip": "သဵင်",
     "wait": "ပႂ်ႉ...",
     "webLoadGamesFailed": "ဢမ်ႇၸၢင်ႈ load ၵဵမ်းလႆႈ။ တူၺ်းလွင်ႈၵပ်းသိုပ်ႇၸဝ်ႈၵဝ်ႇ။",
@@ -64894,6 +66517,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ඔබේම ක්ෂේත්‍රයේ චලනය වන රූප 35ක් අතර ගැලපෙන අයිකන 3ක් සොයා ගන්න. මුලින්ම ජයග්‍රහණ 3ම හොයාගන්න. තත්පර 20 කට පසු, වැඩි ලකුණු දිනා ගනී; සමාන ලකු"
       "ණු දිනුම් ඇදීමක් වේ.",
     "versusTextWins": "ජය!",
+    "versusTextBarrierRace": "බාධක තරගය",
+    "versusTextBarrierRaceInfo":
+      "9×9 පුවරුවේ විරුද්ධ දාරයේ ඕනෑම කොටුවකට පළමුව ළඟා වන්න. ඔබේ වාරයේ තිරස් අතට හෝ සිරස් අතට කොටුවක් ගමන් කරන්න, නැත්නම් කොටු දෙකක් දිග ඔබේ බාධක ද"
+      "හයෙන් එකක් කොටු අතර තබන්න. බාධක එකිනෙක මත තැබීමට, හරහා යාමට හෝ කිසිදු ක්‍රීඩකයකුගේ සියලු මාර්ග වැසීමට නොහැකිය. යාබද ප්‍රතිවාදියා උඩින් පනින්න"
+      "; කෙළින් පැනීම අවහිර නම් හිස් පැත්තකට පනින්න.",
+    "versusTextBarrierMove": "ගමන් කරන්න",
+    "versusTextBarrierHorizontal": "තිරස් බාධකය",
+    "versusTextBarrierVertical": "සිරස් බාධකය",
+    "versusTextBarrierRemaining": "ඉතිරි බාධක",
+    "versusTextCumulativeTimer": "සමුච්චිත නැවතුම් ඔරලෝසුව",
+    "versusTextCumulativeTimerInfo":
+      "මාරුවෙන් මාරුවට එකම සැඟවූ නැවතුම් ඔරලෝසුව භාවිතා කරන්න. මුළු කාලය තත්පර පහ ඉක්මවීමට පෙර නවතා දුරකථනය දෙන්න. ඊළඟ වාරයේ එම ඔරලෝසුවම දිගටම ක්‍රි"
+      "යාත්මක කරන්න. තත්පර පහ පළමුව ඉක්මවන ක්‍රීඩකයා පරදියි.",
+    "versusTextCumulativeTimerRunning": "මුළු කාලය සැඟවී ඇත. තත්පර පහ ඉක්මවීමට පෙර නවත්වන්න.",
+    "versusTextRules": "නීති",
     "volumeTooltip": "පරිමාව",
     "wait": "ඉන්න...",
     "webLoadGamesFailed": "ක්‍රීඩා පූරණය කළ නොහැකි විය. ඔබගේ සම්බන්ධතාවය පරීක්ෂා කරන්න.",
@@ -65409,6 +67047,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Nájdite 3 zodpovedajúce ikony medzi 35 pohyblivými obrázkami vo svojom vlastnom poli. Najprv nájdete všetky 3 výhry. Po 20 sekundách vyhráva "
       "vyššie skóre; rovnaké skóre je remíza.",
     "versusTextWins": "vyhráva!",
+    "versusTextBarrierRace": "Preteky s prekážkami",
+    "versusTextBarrierRaceInfo":
+      "Dostaň sa ako prvý na ľubovoľné políčko na protiľahlom okraji dosky 9×9. Vo svojom ťahu sa posuň o jedno políčko vodorovne alebo zvislo, príp"
+      "adne polož medzi políčka jednu zo svojich desiatich prekážok dlhých dve políčka. Prekážky sa nesmú prekrývať, križovať ani uzavrieť všetky ce"
+      "sty niektorého hráča. Preskoč susedného súpera; ak je priamy skok zablokovaný, skoč na voľnú stranu.",
+    "versusTextBarrierMove": "Pohyb",
+    "versusTextBarrierHorizontal": "Vodorovná prekážka",
+    "versusTextBarrierVertical": "Zvislá prekážka",
+    "versusTextBarrierRemaining": "Zostávajúce prekážky",
+    "versusTextCumulativeTimer": "Kumulatívne stopky",
+    "versusTextCumulativeTimerInfo":
+      "Striedajte sa pri jedných skrytých stopkách. Zastav ich, kým celkový čas neprekročí päť sekúnd, podaj telefón ďalej a pokračuj s tými istými "
+      "stopkami v ďalšom ťahu. Prvý, kto prekročí päť sekúnd, prehráva.",
+    "versusTextCumulativeTimerRunning": "Celkový čas je skrytý. Zastav pred prekročením piatich sekúnd.",
+    "versusTextRules": "Pravidlá",
     "volumeTooltip": "Objem",
     "wait": "Počkaj...",
     "webLoadGamesFailed": "Hry sa nepodarilo načítať. Skontrolujte pripojenie.",
@@ -65943,6 +67596,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "آپݨے علاقے وچ ۳۵ چل دیاں تصویراں وچوں ۳ ہکو جہئے آئیکن لبھو۔ پہلے ترے لبھݨ آلا جتسی۔ ۲۰ سیکنڈ پچھوں ودھ پوائنٹ آلا جتسی؛ برابر پوائنٹ تاں برا"
       "بر۔",
     "versusTextWins": "جت ڳیا!",
+    "versusTextBarrierRace": "رکاوٹاں دی دوڑ",
+    "versusTextBarrierRaceInfo":
+      "9×9 تختے دے مخالف کنارے دے کسے وی خانے تائیں پہلے پہنچو۔ اپݨی واری وچ ہک خانہ افقی یا عمودی چلو، یا اپݨیاں دس دو خانے لمیاں رکاوٹاں وچوں ہک خ"
+      "انیاں دے وچ رکھو۔ رکاوٹاں ہک دوجے تے نہ آون، نہ ہک دوجے کوں کٹن تے نہ کسے کھیڈاری دے سارے رستے بند کرن۔ نال آلے مخالف دے اتوں ٹپ مارو؛ جے سدھ"
+      "ا ٹپ بند ہووے تاں خالی پاسے ٹپ مارو۔",
+    "versusTextBarrierMove": "چلو",
+    "versusTextBarrierHorizontal": "افقی رکاوٹ",
+    "versusTextBarrierVertical": "عمودی رکاوٹ",
+    "versusTextBarrierRemaining": "بچیاں رکاوٹاں",
+    "versusTextCumulativeTimer": "جمع تھیندا ویلا سٹاپ واچ",
+    "versusTextCumulativeTimerInfo":
+      "واری واری ہک ای لُکی سٹاپ واچ استعمال کرو۔ کل ویلا پنج سیکنڈ توں ودھݨ توں پہلے روکو، فون ݙیوو تے اگلی واری اوہی سٹاپ واچ جاری رکھو۔ جیڑھا پہل"
+      "ے پنج سیکنڈ توں ودھسی او ہارسی۔",
+    "versusTextCumulativeTimerRunning": "کل ویلا لُکیا اے۔ پنج سیکنڈ توں ودھݨ توں پہلے روکو۔",
+    "versusTextRules": "قاعدے",
     "volumeTooltip": "آواز",
     "wait": "اڈیکو...",
     "webLoadGamesFailed": "کھیڈاں لوڈ نئیں تھی سڳیاں۔ آپݨا انٹرنیٹ کنکشن ݙیکھو۔",
@@ -66462,6 +68130,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Poiščite 3 ujemajoče se ikone med 35 gibljivimi slikami v svojem polju. Prvi najde vse 3 zmage. Po 20 sekundah zmaga višji rezultat; enaki re"
       "zultati so neodločeni.",
     "versusTextWins": "zmaga!",
+    "versusTextBarrierRace": "Tekma z ovirami",
+    "versusTextBarrierRaceInfo":
+      "Prvi dosezi katero koli polje na nasprotnem robu plošče 9×9. Ko si na vrsti, se premakni za eno polje vodoravno ali navpično ali med polji po"
+      "stavi eno od desetih ovir, dolgih dve polji. Ovire se ne smejo prekrivati, križati ali zapreti vseh poti kateremu koli igralcu. Preskoči sose"
+      "dnjega nasprotnika; če je skok naravnost blokiran, skoči na prosto stran.",
+    "versusTextBarrierMove": "Premik",
+    "versusTextBarrierHorizontal": "Vodoravna ovira",
+    "versusTextBarrierVertical": "Navpična ovira",
+    "versusTextBarrierRemaining": "Preostale ovire",
+    "versusTextCumulativeTimer": "Seštevalna štoparica",
+    "versusTextCumulativeTimerInfo":
+      "Izmenično uporabljajte isto skrito štoparico. Ustavi jo, preden skupni čas preseže pet sekund, podaj telefon naprej in nadaljuj z isto štopar"
+      "ico v naslednjem krogu. Kdor prvi preseže pet sekund, izgubi.",
+    "versusTextCumulativeTimerRunning": "Skupni čas je skrit. Ustavi pred prekoračitvijo petih sekund.",
+    "versusTextRules": "Pravila",
     "volumeTooltip": "Glasnost",
     "wait": "Počakaj...",
     "webLoadGamesFailed": "Iger ni bilo mogoče naložiti. Preverite povezavo.",
@@ -67015,6 +68698,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Tsvaga mifananidzo 3 yakafanana nechiratidzo chiri kutsvakwa pakati pemifananidzo 35 iri kufamba munzvimbo yako. Anotanga kuwana yose mitatu "
       "anokunda. Kana masekonzi 20 apera, ane mapoinzi akawanda anokunda; kana mapoinzi akaenzana, vaenzana.",
     "versusTextWins": "akunda!",
+    "versusTextBarrierRace": "Mujaho wezvipingamupinyi",
+    "versusTextBarrierRaceInfo":
+      "Tanga wasvika pane chero sikweya kumucheto wakatarisana webhodhi re9×9. Pachijana chako, famba sikweya rimwe wakachinjika kana wakatwasuka, k"
+      "ana isa chimwe chezvipingamupinyi zvako gumi zvine urefu hwesikweya mbiri pakati pesikweya. Zvipingamupinyi hazvifaniri kufukidzana, kuyambuk"
+      "ana kana kuvhara nzira dzose dzomutambi upi zvake. Svetukira pamusoro pemupikisi ari pedyo; kana kusvetuka kwakananga kwakavharwa, svetukira "
+      "kudivi rakazaruka.",
+    "versusTextBarrierMove": "Famba",
+    "versusTextBarrierHorizontal": "Chipingamupinyi chakachinjika",
+    "versusTextBarrierVertical": "Chipingamupinyi chakatwasuka",
+    "versusTextBarrierRemaining": "Zvipingamupinyi zvasara",
+    "versusTextCumulativeTimer": "Wachi inounganidza nguva",
+    "versusTextCumulativeTimerInfo":
+      "Chinjanai kushandisa wachi imwe yakavanzwa yekuyera nguva. Imise nguva yose isati yapfuura masekonzi mashanu, ipa foni kune mumwe, moenderera"
+      " newachi imwe chete pachijana chinotevera. Anotanga kupfuura masekonzi mashanu anokundwa.",
+    "versusTextCumulativeTimerRunning": "Nguva yose yakavanzwa. Misa isati yapfuura masekonzi mashanu.",
+    "versusTextRules": "Mitemo",
     "volumeTooltip": "Vhoriyamu",
     "wait": "Mira...",
     "webLoadGamesFailed": "Mitambo haina kukwanisa kuvhurwa. Tarisa kubatana kwako neindaneti.",
@@ -67552,6 +69251,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Ka hel 3 calaamadood oo iswaafaqaya oo ka mid ah 35 sawir oo dhaqaaqa gudaha goobtaada. Marka hore si aad u hesho dhammaan 3 guul. 20 ilbiriq"
       "si ka dib, buundada sare ayaa guulaysata; dhibcaha siman waa barbaro.",
     "versusTextWins": "guulaysta",
+    "versusTextBarrierRace": "Tartanka caqabadaha",
+    "versusTextBarrierRaceInfo":
+      "Ugu horrayn gaadh unug kasta oo ku yaal cidhifka kaa soo horjeeda ee looxa 9×9. Marka ay tahay wareeggaaga, hal unug u dhaqaaq si jiif ah ama"
+      " toosan ama dhig mid ka mid ah tobanka caqabadood ee dhererkoodu yahay laba unug inta u dhexaysa unugyada. Caqabaduhu ma is dul saarmi karaan"
+      ", isma goyn karaan, mana xidhi karaan dhammaan waddooyinka ciyaaryahan kasta. Ka bood qofka kula tartamaya ee ku xiga; haddii boodka tooska a"
+      "h xidhan yahay, u bood dhinaca bannaan.",
+    "versusTextBarrierMove": "Dhaqaaq",
+    "versusTextBarrierHorizontal": "Caqabad jiif ah",
+    "versusTextBarrierVertical": "Caqabad toosan",
+    "versusTextBarrierRemaining": "Caqabadaha hadhay",
+    "versusTextCumulativeTimer": "Saacad wadarta wakhtiga",
+    "versusTextCumulativeTimerInfo":
+      "Isku beddela isticmaalka hal saacad oo qarsoon oo wakhtiga cabbirta. Jooji ka hor inta wadarta wakhtigu ka badan tahay shan ilbiriqsi, telefo"
+      "onka u gudbi qofka kale, sii wad isla saacadda wareegga xiga. Qofka ugu horreeya ee shan ilbiriqsi dhaafa wuu guuldarraystaa.",
+    "versusTextCumulativeTimerRunning": "Wadarta wakhtigu waa qarsoon tahay. Jooji ka hor intaadan shan ilbiriqsi dhaafin.",
+    "versusTextRules": "Xeerarka",
     "volumeTooltip": "Mugga",
     "wait": "Sug...",
     "webLoadGamesFailed": "Waa la shubi waayay ciyaaraha Hubi xidhiidhkaaga",
@@ -68070,6 +69785,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Gjeni 3 ikonat që përputhen midis 35 imazheve në lëvizje në fushën tuaj. I pari për të gjetur të 3 fitoret. Pas 20 sekondash, fiton rezultati"
       " më i lartë; pikët e barabarta janë barazim.",
     "versusTextWins": "fiton!",
+    "versusTextBarrierRace": "Gara me pengesa",
+    "versusTextBarrierRaceInfo":
+      "Mbërrij i pari në cilindo katror në skajin e kundërt të tabelës 9×9. Në radhën tënde lëviz një katror horizontalisht ose vertikalisht, ose ve"
+      "ndos ndërmjet katrorëve një nga dhjetë pengesat e tua me gjatësi dy katrorë. Pengesat nuk mund të mbivendosen, të kryqëzohen apo t'i bllokojn"
+      "ë të gjitha rrugët një lojtari. Kapërce kundërshtarin fqinj; nëse kërcimi drejt bllokohet, kërce në një anë të lirë.",
+    "versusTextBarrierMove": "Lëviz",
+    "versusTextBarrierHorizontal": "Pengesë horizontale",
+    "versusTextBarrierVertical": "Pengesë vertikale",
+    "versusTextBarrierRemaining": "Pengesat e mbetura",
+    "versusTextCumulativeTimer": "Kronometër kumulativ",
+    "versusTextCumulativeTimerInfo":
+      "Përdorni me radhë të njëjtin kronometër të fshehur. Ndaloje para se koha totale të kalojë pesë sekonda, jep telefonin dhe vazhdo të njëjtin k"
+      "ronometër në radhën tjetër. Humb ai që kalon i pari pesë sekonda.",
+    "versusTextCumulativeTimerRunning": "Koha totale është e fshehur. Ndalo para se të kalosh pesë sekonda.",
+    "versusTextRules": "Rregullat",
     "volumeTooltip": "Vëllimi",
     "wait": "Prit...",
     "webLoadGamesFailed": "Lojërat nuk mund të ngarkoheshin. Kontrolloni lidhjen tuaj.",
@@ -68583,6 +70313,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Пронађите 3 одговарајуће иконе међу 35 покретних слика у свом пољу. Први је пронашао све 3 победе. После 20 секунди побеђује већи резултат; ј"
       "еднаки резултати су нерешени.",
     "versusTextWins": "побеђује!",
+    "versusTextBarrierRace": "Трка са препрекама",
+    "versusTextBarrierRaceInfo":
+      "Стигни први до било ког поља на супротној ивици табле 9×9. У свом потезу помери се за једно поље водоравно или усправно или постави једну од "
+      "својих десет препрека дужине два поља између поља. Препреке се не смеју преклапати, укрштати или затворити све путеве неком играчу. Прескочи "
+      "суседног противника; ако је скок право блокиран, скочи на слободну страну.",
+    "versusTextBarrierMove": "Помери",
+    "versusTextBarrierHorizontal": "Водоравна препрека",
+    "versusTextBarrierVertical": "Усправна препрека",
+    "versusTextBarrierRemaining": "Преостале препреке",
+    "versusTextCumulativeTimer": "Збирна штоперица",
+    "versusTextCumulativeTimerInfo":
+      "Наизменично користите исту скривену штоперицу. Заустави је пре него што укупно време пређе пет секунди, предај телефон и настави исту штопери"
+      "цу у следећем потезу. Први који пређе пет секунди губи.",
+    "versusTextCumulativeTimerRunning": "Укупно време је скривено. Заустави пре него што пређеш пет секунди.",
+    "versusTextRules": "Правила",
     "volumeTooltip": "Волуме",
     "wait": "Сачекај...",
     "webLoadGamesFailed": "Није могуће учитати игре. Проверите своју везу.",
@@ -69122,6 +70867,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Tfola titfombe letingu-3 letifanako nesithonjana lesifunwako emkhakheni wakho emkhatsini wetitfombe letinyakatako letingu-35. Lotfola tonkhe "
       "letingu-3 kucala uyawina. Emuva kwemasekhondi langu-20, lonemaphuzu lamanyenti uyawina; uma emaphuzu alingana, kuyalingana.",
     "versusTextWins": "uyawina!",
+    "versusTextBarrierRace": "Umjaho wetihibe",
+    "versusTextBarrierRaceInfo":
+      "Fika kucala kunoma ngusiphi sikwele emphetselweni welibhodi le-9×9 longalena. Ngelitfuba lakho hamba sikwele sinye ngekuvundla noma kumisa, n"
+      "oma ubeke sinye setihibe takho letilishumi letindze ngetikwele letimbili emkhatsini wetikwele. Tihibe akukafaneli tigcagcane, tiphambane noma"
+      " tivale tonkhe tindlela temdlali. Yeqa umphikisi loseceleni kwakho; nangabe kweqa ucondze kuvaliwe, yeqa uye eceleni lelivulekile.",
+    "versusTextBarrierMove": "Hamba",
+    "versusTextBarrierHorizontal": "Sihibe lesivundlile",
+    "versusTextBarrierVertical": "Sihibe lesime mpo",
+    "versusTextBarrierRemaining": "Tihibe letisele",
+    "versusTextCumulativeTimer": "Sibali sesikhatsi lesihlanganisako",
+    "versusTextCumulativeTimerInfo":
+      "Shintjanani nisebentisa sibali sesikhatsi sinye lesifihliwe. Simise sikhatsi sonkhe singakendluli emasekhondi lasihlanu, dlulisa lucingo, bes"
+      "e uchubeka nesibali lesifanako ngelitfuba lelilandzelako. Lowendlula emasekhondi lasihlanu kucala uyehlulwa.",
+    "versusTextCumulativeTimerRunning": "Sikhatsi sonkhe sifihliwe. Misa ungakendluli emasekhondi lasihlanu.",
+    "versusTextRules": "Imitsetfo",
     "volumeTooltip": "Umsindvo",
     "wait": "Lindza...",
     "webLoadGamesFailed": "Imidlalo ayikwazanga kulayisha. Hlola kuchumana kwakho ne-inthanethi.",
@@ -69662,6 +71422,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Batla matšoao a 3 a tšoanang le letšoao leo u le batlang har'a litšoantšo tse 35 tse sisinyehang sebakeng sa hao. Ea fumanang kaofela a 3 pel"
       "e oa hlōla. Ka mor'a metsotsoana e 20, ea nang le lintlha tse ngata oa hlōla; ha li lekana, lea lekana.",
     "versusTextWins": "oa hlōla!",
+    "versusTextBarrierRace": "Peiso ea litšitiso",
+    "versusTextBarrierRaceInfo":
+      "Fihla pele sebakeng sefe kapa sefe moeling o shebaneng le uena oa boto ea 9×9. Ha e le nako ea hao, suthela sebaka se le seng ka ho rapama ka"
+      "pa ho tsepama, kapa beha se seng sa litšitiso tsa hao tse leshome tse bolelele ba libaka tse peli lipakeng tsa libaka. Litšitiso li se ke tsa"
+      " koahelana, tsa tšelana kapa tsa koala litsela tsohle tsa sebapali. Tlola mohanyetsi ea haufi; haeba ho tlola ka kotloloho ho thibetsoe, tlol"
+      "a lehlakoreng le bulehileng.",
+    "versusTextBarrierMove": "Sutha",
+    "versusTextBarrierHorizontal": "Tšitiso e rapameng",
+    "versusTextBarrierVertical": "Tšitiso e tsepameng",
+    "versusTextBarrierRemaining": "Litšitiso tse setseng",
+    "versusTextCumulativeTimer": "Oache e bokellang nako",
+    "versusTextCumulativeTimerInfo":
+      "Sebelisang oache e le 'ngoe e patiloeng ka ho fapanyetsana. E emise pele kakaretso ea nako e feta metsotsoana e mehlano, fetisa fono, 'me le "
+      "tsoele pele ka oache eona eo potolohong e latelang. Ea qalang ho feta metsotsoana e mehlano oa hloloa.",
+    "versusTextCumulativeTimerRunning": "Kakaretso ea nako e patiloe. Emisa pele e feta metsotsoana e mehlano.",
+    "versusTextRules": "Melao",
     "volumeTooltip": "Bophahamo ba molumo",
     "wait": "Ema...",
     "webLoadGamesFailed": "Lipapali ha lia khona ho buloa. Hlahloba khokahano ea hao.",
@@ -70184,6 +71960,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Téangan 3 gambar ikon nu sarua jeung target di antara 35 gambar nu obah di wewengkon sorangan. Nu pangheulana manggihan tiluanana meunang. Sa"
       "nggeus 20 detik, nu skorna pangluhurna meunang; lamun sarua, séri.",
     "versusTextWins": "meunang!",
+    "versusTextBarrierRace": "Balapan hahalang",
+    "versusTextBarrierRaceInfo":
+      "Nepi pangheulana ka kotak mana waé di sisi sabrang papan 9×9. Dina giliran anjeun, pindah hiji kotak ngagigir atawa nangtung atawa pasang hij"
+      "i tina sapuluh hahalang anu panjangna dua kotak di antara kotak. Hahalang teu meunang tumpang tindih, silih peuntas, atawa nutup sakabéh jala"
+      "n pamaén mana waé. Luncatan lawan anu padeukeut; lamun luncat lempeng kahalangan, luncat ka gigir nu kosong.",
+    "versusTextBarrierMove": "Pindah",
+    "versusTextBarrierHorizontal": "Hahalang ngagigir",
+    "versusTextBarrierVertical": "Hahalang nangtung",
+    "versusTextBarrierRemaining": "Hahalang sésa",
+    "versusTextCumulativeTimer": "Stopwatch akumulatif",
+    "versusTextCumulativeTimerInfo":
+      "Paké hiji stopwatch anu disumputkeun sacara bagilir. Eureunkeun saméméh jumlah waktu ngaleuwihan lima detik, pasihkeun telepon, teras teruske"
+      "un stopwatch anu sarua dina giliran salajengna. Anu pangheulana ngaleuwihan lima detik éléh.",
+    "versusTextCumulativeTimerRunning": "Jumlah waktu disumputkeun. Eureunkeun saméméh ngaleuwihan lima detik.",
+    "versusTextRules": "Aturan",
     "volumeTooltip": "Volume",
     "wait": "Antosan...",
     "webLoadGamesFailed": "Kaulinan teu bisa dimuat. Pariksa konéksina.",
@@ -70740,6 +72531,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Foto saxan fen naxee ɲa luxi keren na foto 35 naxee xuruxi i xa yire ma. Mixi naxan singe saxan birin toma a nan nɔma. Segɔndi 20 dangi, poin"
       " xasabi xungbe naxan yi ra a nan nɔma; xa poin lan e ɲa lanma.",
     "versusTextWins": "bara nɔ!",
+    "versusTextBarrierRace": "Ɲɛlɛxi balanta ginɛ",
+    "versusTextBarrierRaceInfo":
+      "Na fɔlɔ a ra siga yire fure yo ra tabla 9×9 fɔxɔ ra naxan i ya fɔxɔɛ tagi. I ya turee ra, siga yire keren tinxinxi hanma xunyi han bun, hanma"
+      " i ya balanti fu ma daxina keren naxan gbeli yire firin, a sa yiree tagi. Balantie mu lan e siga e boore ma, e tagi bɔ e boore ra, hanma e xa"
+      " ɲɛlɛxibaa keren na kira birin balan. Tondi i yaxui naxan na i fɔxɔ ra xunyi ra; xa tondi tinxinxi balaxi, tondi fɔxɔ fure ra.",
+    "versusTextBarrierMove": "Siga",
+    "versusTextBarrierHorizontal": "Balanta tinxinxi",
+    "versusTextBarrierVertical": "Balanta xunyi han bun",
+    "versusTextBarrierRemaining": "Balanti naxan luxi",
+    "versusTextCumulativeTimer": "Tɛmui xasabi malanxi",
+    "versusTextCumulativeTimerInfo":
+      "Wo xa tɛmui xasabi luxi lɔxɔxi keren nan baara turee ra. A lɔɛ tɛmui birin munma dangi segɔndi suuli ra, tɛlɛfɔn fi wo boore ma, a xa na tɛmu"
+      "i xasabi keren rawali turee nde ra. Mixi naxan dangi segɔndi suuli ra a fɔlɔ ra, a mu nɔma.",
+    "versusTextCumulativeTimerRunning": "Tɛmui birin lɔxɔxi. A lɔɛ i munma dangi segɔndi suuli ra.",
+    "versusTextRules": "Sariya",
     "volumeTooltip": "Xui xasabi",
     "wait": "Mamin…",
     "webLoadGamesFailed": "Ɲɛlɛxi ndee mu nɔxi rabide. Internet mato.",
@@ -71250,6 +73056,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Hitta de 3 rätta symbolerna bland 35 rörliga bilder på ditt eget område. Först att hitta alla 3 vinner. Efter 20 sekunder vinner högst poäng;"
       " lika poäng ger oavgjort.",
     "versusTextWins": "vinner!",
+    "versusTextBarrierRace": "Hinderlopp",
+    "versusTextBarrierRaceInfo":
+      "Nå först valfri ruta på motsatt kant av brädet på 9×9 rutor. På din tur flyttar du en ruta vågrätt eller lodrätt eller placerar ett av dina t"
+      "io två rutor långa hinder mellan rutorna. Hindren får inte överlappa, korsa varandra eller blockera alla vägar för någon spelare. Hoppa över "
+      "en motståndare på en intilliggande ruta; om det raka hoppet är blockerat kan du hoppa åt en ledig sida.",
+    "versusTextBarrierMove": "Flytta",
+    "versusTextBarrierHorizontal": "Vågrätt hinder",
+    "versusTextBarrierVertical": "Lodrätt hinder",
+    "versusTextBarrierRemaining": "Hinder kvar",
+    "versusTextCumulativeTimer": "Ackumulerande stoppur",
+    "versusTextCumulativeTimerInfo":
+      "Turas om att använda samma dolda stoppur. Stoppa det innan totaltiden överstiger fem sekunder, lämna över telefonen och fortsätt med samma st"
+      "oppur nästa tur. Den första som överskrider fem sekunder förlorar.",
+    "versusTextCumulativeTimerRunning": "Totaltiden är dold. Stoppa innan du går över fem sekunder.",
+    "versusTextRules": "Regler",
     "volumeTooltip": "Volym",
     "wait": "Vänta...",
     "webLoadGamesFailed": "Det gick inte att ladda spel. Kontrollera din anslutning.",
@@ -71773,6 +73594,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Tafuta ikoni 3 zinazolingana kati ya picha 35 zinazosonga kwenye uwanja wako mwenyewe. Kwanza kupata ushindi wote 3. Baada ya sekunde 20, ala"
       "ma ya juu inashinda; alama sawa ni sare.",
     "versusTextWins": "mafanikio!",
+    "versusTextBarrierRace": "Mbio za vizuizi",
+    "versusTextBarrierRaceInfo":
+      "Fika kwanza kwenye kisanduku chochote cha ukingo wa upande wa pili wa ubao wa 9×9. Katika zamu yako, songa kisanduku kimoja kwa mlalo au wima"
+      ", au weka kizuizi kimoja kati ya kumi vyenye urefu wa visanduku viwili katikati ya visanduku. Vizuizi haviruhusiwi kuingiliana, kukatizana au"
+      " kuziba njia zote za mchezaji yeyote. Mruke mpinzani aliye karibu; ikiwa kuruka moja kwa moja kumezuiwa, ruka upande ulio wazi.",
+    "versusTextBarrierMove": "Songa",
+    "versusTextBarrierHorizontal": "Kizuizi cha mlalo",
+    "versusTextBarrierVertical": "Kizuizi cha wima",
+    "versusTextBarrierRemaining": "Vizuizi vilivyobaki",
+    "versusTextCumulativeTimer": "Saa ya kujumuisha muda",
+    "versusTextCumulativeTimerInfo":
+      "Tumieni saa ileile iliyofichwa ya kupima muda kwa zamu. Isimamishe kabla ya jumla ya muda kuzidi sekunde tano, mpatie mwenzako simu, kisha en"
+      "delezeni saa ileile katika zamu inayofuata. Mchezaji wa kwanza kuzidi sekunde tano anashindwa.",
+    "versusTextCumulativeTimerRunning": "Jumla ya muda imefichwa. Simamisha kabla ya kuzidi sekunde tano.",
+    "versusTextRules": "Kanuni",
     "volumeTooltip": "Kiasi",
     "wait": "Subiri...",
     "webLoadGamesFailed": "Haikuweza kupakia michezo. Angalia muunganisho wako.",
@@ -72311,6 +74147,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Para icones 3 zinazofanana kati ya images 35 zinazosogea katika wahanu waho mwenyewe. Atakayepata tatu piya kwanza ashinda. Baada ya secondes"
       " 20, score kubwa zaidi ishinda; scores sawa ni égalité.",
     "versusTextWins": "ashinda!",
+    "versusTextBarrierRace": "Mbiyo za vizuizi",
+    "versusTextBarrierRaceInfo":
+      "Fika kwanza ho case yoyote ho upande wa pili wa ubao wa 9×9. Katika zamu yako, enda case moja kwa upande au ulu-chini, au weka kizuizi kimoja"
+      " katika kumi vya urefu wa case mbili kati ya case. Vizuizi haviruhusiwi kuwekwa juu ya vingine, kukutana au kufunga ndzia zote za mwangadzaji"
+      " yoyote. Ruka juu ya mpinzani aliye karibu; ikiwa ndzia ya kuruka moja kwa moja imefungwa, ruka upande ulio wazi.",
+    "versusTextBarrierMove": "Enda",
+    "versusTextBarrierHorizontal": "Kizuizi cha upande",
+    "versusTextBarrierVertical": "Kizuizi cha ulu-chini",
+    "versusTextBarrierRemaining": "Vizuizi vilivyobaki",
+    "versusTextCumulativeTimer": "Chronomètre ya jumla ya muda",
+    "versusTextCumulativeTimerInfo":
+      "Pitisheni chronomètre moja iliyofichwa kwa zamu. Isimamishe kabla ya jumla ya muda kupita secondes tano, mpelekee mwenzako téléphone na uende"
+      "lee na chronomètre ileile zamu ijayo. Atakayepita secondes tano kwanza ashindwa.",
+    "versusTextCumulativeTimerRunning": "Jumla ya muda imefichwa. Simamisha kabla ya kupita secondes tano.",
+    "versusTextRules": "Règles",
     "volumeTooltip": "Volume",
     "wait": "Ngoja...",
     "webLoadGamesFailed": "Miɗangadzo hainapara kufunguka. Angalia connexion yaho.",
@@ -72844,6 +74695,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "உங்கள் சொந்த புலத்தில் 35 நகரும் படங்களில் பொருந்தக்கூடிய 3 ஐகான்களைக் கண்டறியவும். முதலில் அனைத்து 3 வெற்றிகளையும் கண்டுபிடிக்க வேண்டும். 20"
       " வினாடிகளுக்குப் பிறகு, அதிக மதிப்பெண் வெற்றி பெறுகிறது; சம மதிப்பெண்கள் ஒரு டிரா ஆகும்.",
     "versusTextWins": "வெற்றி!",
+    "versusTextBarrierRace": "தடைப் பந்தயம்",
+    "versusTextBarrierRaceInfo":
+      "9×9 பலகையின் எதிர் ஓரத்தில் உள்ள எந்தக் கட்டத்தையும் முதலில் அடையுங்கள். உங்கள் முறையில் கிடைமட்டமாகவோ செங்குத்தாகவோ ஒரு கட்டம் நகருங்கள் அல்"
+      "லது இரண்டு கட்ட நீளமுள்ள உங்கள் பத்து தடைகளில் ஒன்றைக் கட்டங்களுக்கு இடையில் வையுங்கள். தடைகள் ஒன்றன்மேல் ஒன்று படரவோ குறுக்கிடவோ எந்த வீரரின"
+      "் எல்லா வழிகளையும் அடைக்கவோ கூடாது. அருகிலுள்ள எதிராளியைத் தாண்டிக் குதியுங்கள்; நேராகக் குதிக்க முடியாவிட்டால் காலியான பக்கத்திற்குக் குதியு"
+      "ங்கள்.",
+    "versusTextBarrierMove": "நகர்",
+    "versusTextBarrierHorizontal": "கிடைமட்டத் தடை",
+    "versusTextBarrierVertical": "செங்குத்துத் தடை",
+    "versusTextBarrierRemaining": "மீதமுள்ள தடைகள்",
+    "versusTextCumulativeTimer": "சேரும் நேரமானி",
+    "versusTextCumulativeTimerInfo":
+      "ஒரே மறைக்கப்பட்ட நேரமானியை மாறிமாறிப் பயன்படுத்துங்கள். மொத்த நேரம் ஐந்து வினாடிகளைத் தாண்டுவதற்குள் நிறுத்தி, கைப்பேசியை அடுத்தவரிடம் கொடுத்"
+      "து, அடுத்த முறையில் அதே நேரமானியைத் தொடருங்கள். முதலில் ஐந்து வினாடிகளைத் தாண்டுபவர் தோற்பார்.",
+    "versusTextCumulativeTimerRunning": "மொத்த நேரம் மறைக்கப்பட்டுள்ளது. ஐந்து வினாடிகளைத் தாண்டுமுன் நிறுத்துங்கள்.",
+    "versusTextRules": "விதிகள்",
     "volumeTooltip": "தொகுதி",
     "wait": "காத்திரு...",
     "webLoadGamesFailed": "கேம்களை ஏற்ற முடியவில்லை. உங்கள் இணைப்பைச் சரிபார்க்கவும்.",
@@ -73365,6 +75232,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "మీ స్వంత ఫీల్డ్‌లోని 35 కదిలే చిత్రాలలో 3 సరిపోలే చిహ్నాలను కనుగొనండి. మొత్తం 3 విజయాలను కనుగొనడంలో మొదటిది. 20 సెకన్ల తర్వాత, ఎక్కువ స్కోర్ "
       "గెలుస్తుంది; సమాన స్కోర్లు డ్రా.",
     "versusTextWins": "విజయాలు!",
+    "versusTextBarrierRace": "అడ్డంకుల పందెం",
+    "versusTextBarrierRaceInfo":
+      "9×9 బోర్డు అవతలి అంచులోని ఏ గడికైనా ముందుగా చేరుకో. నీ వంతులో ఒక గడి అడ్డంగా లేదా నిలువుగా కదులు లేదా రెండు గడుల పొడవున్న నీ పది అడ్డంకుల్లో "
+      "ఒకదాన్ని గడుల మధ్య ఉంచు. అడ్డంకులు ఒకదానిపై ఒకటి పడకూడదు, దాటకూడదు, ఏ ఆటగాడి దారులన్నీ మూసివేయకూడదు. పక్క గడిలోని ప్రత్యర్థిపై నుంచి దూకు; నే"
+      "రుగా దూకడం అడ్డుకుపోతే ఖాళీ వైపుకు దూకు.",
+    "versusTextBarrierMove": "కదులు",
+    "versusTextBarrierHorizontal": "అడ్డ అడ్డంకి",
+    "versusTextBarrierVertical": "నిలువు అడ్డంకి",
+    "versusTextBarrierRemaining": "మిగిలిన అడ్డంకులు",
+    "versusTextCumulativeTimer": "పేరుకుపోయే స్టాప్‌వాచ్",
+    "versusTextCumulativeTimerInfo":
+      "ఒకే దాచిన స్టాప్‌వాచ్‌ను వంతులవారీగా వాడండి. మొత్తం సమయం ఐదు సెకండ్లు దాటకముందే ఆపు, ఫోన్ అందించి తరువాతి వంతులో అదే స్టాప్‌వాచ్‌ను కొనసాగించ"
+      "ు. మొదట ఐదు సెకండ్లు దాటిన వ్యక్తి ఓడిపోతాడు.",
+    "versusTextCumulativeTimerRunning": "మొత్తం సమయం దాచబడింది. ఐదు సెకండ్లు దాటకముందే ఆపు.",
+    "versusTextRules": "నియమాలు",
     "volumeTooltip": "వాల్యూమ్",
     "wait": "వేచి ఉండండి...",
     "webLoadGamesFailed": "గేమ్‌లను లోడ్ చేయడం సాధ్యపడలేదు. మీ కనెక్షన్‌ని తనిఖీ చేయండి.",
@@ -73902,6 +75784,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Buka ikone 3 ne'ebé hanesan entre imajen 35 ne'ebé book iha ó-nia kampu rasik. Ema uluk hetan tolu hotu manaán. Depois de segundu 20, pontu a"
       "as liu manaán; pontu hanesan empate.",
     "versusTextWins": "manaán!",
+    "versusTextBarrierRace": "Korrida barreira",
+    "versusTextBarrierRaceInfo":
+      "To'o uluk iha kuadradu ida ne'ebé de'it iha ninin kotuk sorin seluk husi tabuleiru 9×9. Iha ó-nia turnu, muda kuadradu ida ba sorin ka ba let"
+      "en-kraik, ka tau barreira ida husi ó-nia barreira sanulu naruk kuadradu rua entre kuadradu sira. Barreira sira labele sobrepoin, kruza, ka ta"
+      "ka dalan hotu ba jogadór ida. Haksoit liu adversáriu iha besik; se haksoit loos taka, haksoit ba sorin mamuk.",
+    "versusTextBarrierMove": "Muda",
+    "versusTextBarrierHorizontal": "Barreira orizontál",
+    "versusTextBarrierVertical": "Barreira vertikál",
+    "versusTextBarrierRemaining": "Barreira ne'ebé sei iha",
+    "versusTextCumulativeTimer": "Kronómetru akumulativu",
+    "versusTextCumulativeTimerInfo":
+      "Uza kronómetru subar ida de'it tuir turnu. Para antes tempu totál liu segundu lima, fó telefone ba maluk no kontinua kronómetru hanesan iha t"
+      "urnu tuirmai. Ema dahuluk ne'ebé liu segundu lima lakon.",
+    "versusTextCumulativeTimerRunning": "Tempu totál subar hela. Para antes liu segundu lima.",
+    "versusTextRules": "Regra",
     "volumeTooltip": "Volume",
     "wait": "Hein...",
     "webLoadGamesFailed": "La konsege karrega jogu sira. Haree ó-nia koneksaun.",
@@ -74426,6 +76323,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Дар майдони худ аз 35 тасвири ҳаракаткунанда 3 аломати мувофиқро пайдо кунед. Аввал ҳама 3 ғалабаро пайдо кунед. Пас аз 20 сония, холҳои бала"
       "ндтар ғолиб мешаванд; холхои баробар дуранг мебошанд.",
     "versusTextWins": "ғалаба мекунад!",
+    "versusTextBarrierRace": "Пойгаи монеаҳо",
+    "versusTextBarrierRaceInfo":
+      "Аввал ба ҳар як хонаи канори муқобили тахтаи 9×9 бирас. Дар навбатат як хона ба таври уфуқӣ ё амудӣ ҳаракат кун ё яке аз даҳ монеаи ду хона д"
+      "арозатро байни хонаҳо гузор. Монеаҳо набояд рӯи ҳам афтанд, якдигарро буранд ё ҳамаи роҳҳои ягон бозигарро банданд. Аз болои ҳарифи ҳамсоя ҷа"
+      "ҳ; агар ҷаҳиши рост баста бошад, ба паҳлӯи озод ҷаҳ.",
+    "versusTextBarrierMove": "Ҳаракат",
+    "versusTextBarrierHorizontal": "Монеаи уфуқӣ",
+    "versusTextBarrierVertical": "Монеаи амудӣ",
+    "versusTextBarrierRemaining": "Монеаҳои боқимонда",
+    "versusTextCumulativeTimer": "Сониясанҷи ҷамъшаванда",
+    "versusTextCumulativeTimerInfo":
+      "Бо навбат як сониясанҷи пинҳониро истифода баред. Пеш аз он ки вақти умумӣ аз панҷ сония гузарад, онро боздор, телефонро деҳ ва дар навбати д"
+      "игар ҳамон сониясанҷро идома деҳ. Шахсе ки аввал аз панҷ сония мегузарад, мебозад.",
+    "versusTextCumulativeTimerRunning": "Вақти умумӣ пинҳон аст. Пеш аз гузаштани панҷ сония боздор.",
+    "versusTextRules": "Қоидаҳо",
     "volumeTooltip": "Ҳаҷм",
     "wait": "Интизор шав...",
     "webLoadGamesFailed": "Бозиҳо бор карда нашуд. Пайвастагии худро санҷед.",
@@ -74930,6 +76842,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ค้นหาไอคอนที่ตรงกัน 3 อันจากภาพเคลื่อนไหว 35 ภาพในฟิลด์ของคุณเอง อันดับแรกเพื่อค้นหาชัยชนะทั้งหมด 3 รายการ หลังจากผ่านไป 20 วินาที คะแนนที่สู"
       "งกว่าจะเป็นผู้ชนะ คะแนนเท่ากันคือเสมอกัน",
     "versusTextWins": "ชนะ!",
+    "versusTextBarrierRace": "แข่งฝ่ากำแพง",
+    "versusTextBarrierRaceInfo":
+      "ไปถึงช่องใดก็ได้ที่ขอบฝั่งตรงข้ามของกระดาน 9×9 ก่อน เมื่อถึงตา ให้เดินหนึ่งช่องตามแนวนอนหรือแนวตั้ง หรือวางกำแพงหนึ่งอันจากทั้งหมดสิบอันที่ยา"
+      "วสองช่องไว้ระหว่างช่อง กำแพงห้ามทับกัน ตัดกัน หรือปิดทุกเส้นทางของผู้เล่นคนใดคนหนึ่ง กระโดดข้ามคู่แข่งที่อยู่ช่องติดกันได้ หากกระโดดตรงไปไม่ไ"
+      "ด้ให้กระโดดไปด้านข้างที่ว่าง",
+    "versusTextBarrierMove": "เดิน",
+    "versusTextBarrierHorizontal": "กำแพงแนวนอน",
+    "versusTextBarrierVertical": "กำแพงแนวตั้ง",
+    "versusTextBarrierRemaining": "กำแพงที่เหลือ",
+    "versusTextCumulativeTimer": "นาฬิกาจับเวลาสะสม",
+    "versusTextCumulativeTimerInfo":
+      "ผลัดกันใช้เครื่องจับเวลาที่ซ่อนเวลาไว้อันเดียว หยุดก่อนเวลารวมเกินห้าวินาที ส่งโทรศัพท์ให้กัน แล้วจับเวลาต่อจากเดิมในตาถัดไป คนที่ทำให้เวลาเก"
+      "ินห้าวินาทีก่อนจะแพ้",
+    "versusTextCumulativeTimerRunning": "เวลารวมถูกซ่อนไว้ หยุดก่อนจะเกินห้าวินาที",
+    "versusTextRules": "กติกา",
     "volumeTooltip": "ปริมาณ",
     "wait": "รอ...",
     "webLoadGamesFailed": "ไม่สามารถโหลดเกมได้ ตรวจสอบการเชื่อมต่อของคุณ",
@@ -75445,6 +77372,20 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextWantedInfo":
       "आपन खेलके जगहमे 35 चलते चित्रमे 3 मिलत चिन्ह खोज। जे पहिले तीनो खोजै उ जितै। 20 सेकेन्ड बाद जादा अङ्कवाला जितै; अङ्क बराबर त बराबरी।",
     "versusTextWins": "जितल!",
+    "versusTextBarrierRace": "रोकावटके दौड़",
+    "versusTextBarrierRaceInfo":
+      "९×९ बोर्डके उल्टा किनारके कोनो खानामे पहिले पहुँच। अपन बारीमे एक खाना आड़ा वा सीधा चल, कि दुई खाना लम्बा दस रोकावटमेसे एक खानाके बीच राख। रोक"
+      "ावट एक-दोसर उपर नइ चढ़ै, नइ काटै, नइ कोनो खेलाड़ीक सब बाट बन्द करै। बगलके विरोधीके उपरसे कूद; सीधा कूद रोकल होइ त खाली बगलमे कूद।",
+    "versusTextBarrierMove": "चल",
+    "versusTextBarrierHorizontal": "आड़ा रोकावट",
+    "versusTextBarrierVertical": "सीधा रोकावट",
+    "versusTextBarrierRemaining": "बाँकी रोकावट",
+    "versusTextCumulativeTimer": "जमा समयके स्टपवाच",
+    "versusTextCumulativeTimerInfo":
+      "बारी-बारी एके लुकावल स्टपवाच चलाउ। कुल समय पाँच सेकेन्डसे जादा होएसँ पहिले रोक, मोबाइल दे आ अगिला बारीमे उहे स्टपवाच जारी राख। जे पहिले पाँच "
+      "सेकेन्ड नाघत से हारत।",
+    "versusTextCumulativeTimerRunning": "कुल समय लुकावल अछि। पाँच सेकेन्ड नाघएसँ पहिले रोक।",
+    "versusTextRules": "नियम",
     "volumeTooltip": "आवाज",
     "wait": "रुक...",
     "webLoadGamesFailed": "खेल लोड नै कर सकल। आपन कनेक्सन देख।",
@@ -75964,6 +77905,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "अपने खेलकी जगहमे 35 चलते चित्रमे 3 मिलते चिन्ह खोजो। जौन पहिले तीनो खोजै बो जीतैगो। 20 सेकेन्ड बाद जादा अङ्क बालो जीतैगो; अङ्क बराबर तव बराबर"
       "ी।",
     "versusTextWins": "जीत गयो!",
+    "versusTextBarrierRace": "रोकावटकी दौड़",
+    "versusTextBarrierRaceInfo":
+      "9×9 बोर्डके सामने किनारके कुनै खानामे पहले पहुँचो। अपनी बारीमे एक खानो आड़ो या सीधो चलो, या दुई खाना लम्बा दस रोकावटमेसे एक खानाके बीच राखो। "
+      "रोकावट एक-दूसरेके उपर नहीं चढ़ै, नहीं काटै, नाहीं किसी खिलाड़ीके सब बाट बन्द करै। बाजूके विरोधीके उपरसे कूदो; सीधो कूद रोकल होए तो खाली बाजूम"
+      "े कूदो।",
+    "versusTextBarrierMove": "चलो",
+    "versusTextBarrierHorizontal": "आड़ी रोकावट",
+    "versusTextBarrierVertical": "सीधी रोकावट",
+    "versusTextBarrierRemaining": "बाकी रोकावट",
+    "versusTextCumulativeTimer": "जमा समयकी स्टपवाच",
+    "versusTextCumulativeTimerInfo":
+      "बारी-बारी एउटे छुपी स्टपवाच इस्तेमाल करो। कुल समय पाँच सेकेन्डसे बढ़नसे पहले रोको, मोबाइल देओ और अगली बारीमे उही स्टपवाच चालू राखो। जो पहले प"
+      "ाँच सेकेन्ड पार करैगो वो हारैगो।",
+    "versusTextCumulativeTimerRunning": "कुल समय छुपो है। पाँच सेकेन्ड पार करनसे पहले रोको।",
+    "versusTextRules": "नियम",
     "volumeTooltip": "आवाज",
     "wait": "रुको...",
     "webLoadGamesFailed": "खेल लोड ना हो पाए। अपना कनेक्सन देखो।",
@@ -76458,6 +78414,19 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextWantedInfo":
       "ካብ 35 ተንቀሳቐስቲ ምስልታት ኣብ ናይ ገዛእ ርእስኻ ዓውዲ እቶም 3 ዝሰማምዑ ምልክታት ርኸብ። መጀመርታ ንኹለን 3 ዓወታት ንምርካብ። ድሕሪ 20 ካልኢት እቲ ዝለዓለ ነጥቢ ይዕወት፤ ማዕረ ነጥቢ ማዕረ እዩ።",
     "versusTextWins": "ይዕወት!",
+    "versusTextBarrierRace": "ውድድር መሰናኽላት",
+    "versusTextBarrierRaceInfo":
+      "ኣብ 9×9 ሰሌዳ ናብ ዝኾነ ስኴር ናይቲ ተጻራሪ ወሰን ቀዳማይ ብጻሕ። ኣብ ተራኻ ሓደ ስኴር ብጋድም ወይ ብቐጥታ ንቐሳቐስ፣ ወይ ካብ ዓሰርተ ክልተ ስኴር ዝንውሓቶም መሰናኽላትካ ሓደ ኣብ መንጎ ስኴራት ኣንብር። መሰናኽላት "
+      "ኣይደራረቡን፣ ኣይቆራረጹን፣ ናይ ዝኾነ ተጻዋታይ ኩሉ መንገዲ ኣይዓጽዉን። ኣብ ጎንኻ ዘሎ ተወዳዳሪ ስገሮ፤ ቀጥታ ምስጋር እንተተዓጽዩ ናብ ክፉት ጎኒ ስገር።",
+    "versusTextBarrierMove": "ተንቀሳቐስ",
+    "versusTextBarrierHorizontal": "ጋድም መሰናኽል",
+    "versusTextBarrierVertical": "ቀጥታ መሰናኽል",
+    "versusTextBarrierRemaining": "ዝተረፉ መሰናኽላት",
+    "versusTextCumulativeTimer": "ድምር ግዜ መቑጸሪ",
+    "versusTextCumulativeTimerInfo":
+      "ተራ ብተራ ሓንቲ ዝተሓብአት መቑጸሪት ግዜ ተጠቐሙ። ጠቕላላ ግዜ ሓሙሽተ ካልኢት ቅድሚ ምሕላፉ ደው ኣብላ፣ ስልኪ ኣሕልፍ፣ ኣብ ቀጻሊ ተራ ብእኣ ቀጽል። ሓሙሽተ ካልኢት ቀዲሙ ዝሓለፈ ይሰዓር።",
+    "versusTextCumulativeTimerRunning": "ጠቕላላ ግዜ ተሓቢኡ ኣሎ። ሓሙሽተ ካልኢት ቅድሚ ምሕላፉ ደው ኣብላ።",
+    "versusTextRules": "ሕግታት",
     "volumeTooltip": "ጥራዝ",
     "wait": "ተጸበ...",
     "webLoadGamesFailed": "ጸወታታት ክጽዕን ኣይከኣለን። ምትእስሳርካ መርምር።",
@@ -76967,6 +78936,19 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextWantedFind": "ሕተ",
     "versusTextWantedInfo": "35 ለልንቀሳቀሳ ስእላት እት ቦታከ ሰለስ ማዕረ ምልክታት ሕተ። ለአውል ክሎም 3 ለረከበ ልስዔር። ድሕረ 20 ሰከንድ አክተር ነጥቢ ልስዔር፤ ማዕረ ነጥቢ ማዕረ ቱ።",
     "versusTextWins": "ሰዐረ!",
+    "versusTextBarrierRace": "ሰብቀት ዐቀብ",
+    "versusTextBarrierRaceInfo":
+      "እት 9×9 ሰሌዳ እት ክል ካረ ለእት ሓበ ሰለፍ ጽሕ። ኣት ተራከ ሓደ ካረ በጎን አው ዲበኒ ሕረክ፣ አው እም ዐሰር ዐቀብ ለክልኤ ካረ ርሕቀት ለሎም ሓደ እት ቤን ካራት ደው በል። ዐቀብ ኢተራከብ፣ ኢተቓረጽ፣ አው ክል መን"
+      "ገል ሓደ ለዓቢ ኢትዓጼ። ለዲብ ካረ ለቀረበ ለዓቢ ዕለፍ፤ እን ለቀጥታ ምዕላፍ ተዐቀበ እት ሓደ ባዶ ጎን ዕለፍ።",
+    "versusTextBarrierMove": "ሕረክ",
+    "versusTextBarrierHorizontal": "ዐቀብ በጎን",
+    "versusTextBarrierVertical": "ዐቀብ ዲበኒ",
+    "versusTextBarrierRemaining": "ዐቀብ ለተረፈ",
+    "versusTextCumulativeTimer": "ጊዜ ምሕሳብ ለተጀምዐ",
+    "versusTextCumulativeTimerInfo":
+      "በተራ ሓደ ለተሐብአ ጊዜ ምሕሳብ አሰርሑ። ክል ጊዜ እም ኣምስ ሰከንድ ኢወለደ ደው በሎ፣ ቴሌፎን ሀብ፣ እት ተራ ለሰዓብ ሀይ ምሕሳብ ቀጽል። ሰለፍ እም ኣምስ ሰከንድ ለወለደ ልሰዓር።",
+    "versusTextCumulativeTimerRunning": "ክል ጊዜ ተሐብአ። እም ኣምስ ሰከንድ ኢወለደ ደው በሎ።",
+    "versusTextRules": "ሕግታት",
     "volumeTooltip": "ድምጺ",
     "wait": "ትሐዘብ...",
     "webLoadGamesFailed": "ላዕባት እግል ልትከፈቶ ኢቀደሮም። ናይ ኢንተርኔት ገመድከ ርአ።",
@@ -77478,6 +79460,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Öz meýdanyňyzdaky 35 hereketli şekiliň arasynda 3 gabat gelýän nyşany tapyň. Ilki bilen 3 ýeňşiň hemmesini tapmaly. 20 sekuntdan soň has ýoka"
       "ry bal ýeňýär; deň ballar deňme-deňdir.",
     "versusTextWins": "ýeňýär!",
+    "versusTextBarrierRace": "Päsgelçilik ýaryşy",
+    "versusTextBarrierRaceInfo":
+      "9×9 tagtanyň garşylykly gyrasyndaky islendik öýjüge ilki ýet. Nobatyňda keseligine ýa-da dikligine bir öýjük süýş ýa-da iki öýjük uzynlygynda"
+      "ky on päsgelçiligiň birini öýjükleriň arasyna goý. Päsgelçilikler biri-biriniň üstüne düşüp, kesişip ýa-da oýunçynyň ähli ýoluny ýapyp bilmez"
+      ". Ýanaşyk garşydaşyň üstünden bök; göni böküş ýapyk bolsa, boş gapdala bök.",
+    "versusTextBarrierMove": "Süýşür",
+    "versusTextBarrierHorizontal": "Kese päsgelçilik",
+    "versusTextBarrierVertical": "Dik päsgelçilik",
+    "versusTextBarrierRemaining": "Galan päsgelçilikler",
+    "versusTextCumulativeTimer": "Jemlenýän sekundomer",
+    "versusTextCumulativeTimerInfo":
+      "Bir gizlin sekundomeri gezekleşip ulanyň. Jemi wagt bäş sekuntdan geçmänkä ony sakla, telefony geçir we indiki nobatda şol sekundomeri dowam "
+      "etdir. Bäş sekuntdan ilkinji geçen utulýar.",
+    "versusTextCumulativeTimerRunning": "Jemi wagt gizlin. Bäş sekuntdan geçmänkä sakla.",
+    "versusTextRules": "Düzgünler",
     "volumeTooltip": "Ses",
     "wait": "Garaş...",
     "webLoadGamesFailed": "Oýun ýükläp bolmady Baglanyşygyňyzy barlaň.",
@@ -78010,6 +80007,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Iştə meydoni 35 hərəkət karde rəsmi miyandə 3 eyni ikoni peydo bıkə. Əvvəl har se tapə kas qələbə bəka. 20 saniyəni bəvədə ən ziodə xal do ka"
       "s qələbə bəka; xal bərabər be, bərabər.",
     "versusTextWins": "qələbə karde!",
+    "versusTextBarrierRace": "Moneonə yarış",
+    "versusTextBarrierRaceInfo":
+      "9×9 təxtənin o biri kənārədə hər xonə bıras əvəl. Növbədə i xonə üfüqi ya şaquli hərəkat bıkə, yaştə da moneon ki dı xonə dərəz inə i tənə xo"
+      "non miyoni bını. Moneon nəvon i-bini sədə bın, i-bini bıburin ya hər oyunçu bütün rohonə bıbəsin. Nəzikə rəqibi sədə bıpər; rostə pəriş bəsdə"
+      "be, holi tərəfə bıpər.",
+    "versusTextBarrierMove": "Hərəkat bıkə",
+    "versusTextBarrierHorizontal": "Üfüqi moneə",
+    "versusTextBarrierVertical": "Şaquli moneə",
+    "versusTextBarrierRemaining": "Qalə moneon",
+    "versusTextCumulativeTimer": "Cəm bəbe saniyəölçən",
+    "versusTextCumulativeTimerInfo":
+      "Növbəvon dəyiş bıbe, i pınə saniyəölçəni istofadə bıkən. Har vəxti cəm pench saniyə ziyod nıbə, dayandə, telefon bıdə, sonə növbədə onu davam"
+      " bıkə. Har kəs əvəl pench saniyə ziyod bıkə, məğlub bəbe.",
+    "versusTextCumulativeTimerRunning": "Cəm vəxti pınə ni. Pench saniyə ziyod nıbə dayandə.",
+    "versusTextRules": "Qaydon",
     "volumeTooltip": "Səs",
     "wait": "Çəş bıkə...",
     "webLoadGamesFailed": "Oyunon yüklə bıə nıbə. Iştə bağlantı bəvin.",
@@ -78548,6 +80560,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Af 3 timəḍranin win nəmṣădan seg 35 timəḍranin win təmussăn dăɣ sera-năk. Wa ifăn karaḍ amezwaru ad irbəḥ. Dăffăr 20 segond, wa ila hullen og"
       "ăr ad irbəḥ; ma ənəmṣădan, tənəmṣădam.",
     "versusTextWins": "irbəḥ!",
+    "versusTextBarrierRace": "Tazla n-iktănniwen",
+    "versusTextBarrierRaceInfo":
+      "Əwəḍ əməzwaru dăɣ adăg iyen dăɣ amădăn-nni n-9×9 wa yellan dăɣ tama tănăruft. Dăɣ tour-năk, əkk adăg iyen s-aserẓəf meɣ s-ddaw/s-ăganna, meɣ "
+      "əssərs iyen dăɣ iktănniwen-năk maraw, wa igân adăgăn əssen n-təɣzi, dăɣ agăd n-adăgăn. Iktănniwen wăr ikkanen iyyăn fell-iyyăn, wăr ităgăsen,"
+      " wăr ăkkăsen irăqqămăn kulləš n-amuddan. Əffəg fell-amuddan wa iḍărăn; măra tənăqqəl tamădălt srid, əffəg s-elle n-tama wa wăr ila arat.",
+    "versusTextBarrierMove": "Əkk",
+    "versusTextBarrierHorizontal": "Aktănni s-aserẓəf",
+    "versusTextBarrierVertical": "Aktănni s-ddaw/s-ăganna",
+    "versusTextBarrierRemaining": "Iktănniwen igănăn",
+    "versusTextCumulativeTimer": "Əssəḍən n-akud ittămsumnən",
+    "versusTextCumulativeTimerInfo":
+      "Əsmălăt əssəḍən n-akud iyen ifărăgăn s-tours. Əbəs-t s-ăffăl akud kulləš wăr izger semmus segond, əkfăt təlifon, ăqqəl əsḍən-nni dăɣ tour wa "
+      "dăffir. Wa izgar semmus segond əməzwaru ad ixser.",
+    "versusTextCumulativeTimerRunning": "Akud kulləš ifărăgăn. Əbəs s-ăffăl wăr t-izgir semmus segond.",
+    "versusTextRules": "Ilugan",
     "volumeTooltip": "Əmeẓli",
     "wait": "Ərǧu...",
     "webLoadGamesFailed": "Wăr năddobă ad nəssăli ăddălăn. Ănhəy internet-năk.",
@@ -79087,6 +81114,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Batla matshwao a le 3 a a tshwanang le letshwao le o le batlang mo ditshwantshong di le 35 tse di tsamayang mo lefelong la gago. Yo o a bonan"
       "g otlhe a le 3 pele o a fenya. Morago ga metsotswana e le 20 yo o nang le maduo a mantsi o a fenya; fa a lekana, lo a lekana.",
     "versusTextWins": "o a fenya!",
+    "versusTextBarrierRace": "Lobelo lwa dikgoreletsi",
+    "versusTextBarrierRaceInfo":
+      "Fitlha pele mo lebokoseng lefe kgotsa lefe kwa losing lo lo lebaganeng lwa boto ya 9×9. Fa e le sebaka sa gago, suta lebokose le le lengwe ka"
+      " go rapama kgotsa go ya kwa godimo kapa tlase, kgotsa baya se sengwe sa dikgoreletsi tsa gago di le lesome tse di boleele jwa mabokose a mabe"
+      "di fa gare ga mabokose. Dikgoreletsi ga di a tshwanela go aparelana, go kgabaganyana kgotsa go tswala ditsela tsotlhe tsa motshameki. Tlola m"
+      "ogaisani yo o fa thoko; fa go tlola ka tlhamalalo go kgoreleditswe, tlola kwa letlhakoreng le le bulegileng.",
+    "versusTextBarrierMove": "Suta",
+    "versusTextBarrierHorizontal": "Sekgoreletsi se se rapameng",
+    "versusTextBarrierVertical": "Sekgoreletsi se se emeng",
+    "versusTextBarrierRemaining": "Dikgoreletsi tse di setseng",
+    "versusTextCumulativeTimer": "Tshupanako e e kokoanyang nako",
+    "versusTextCumulativeTimerInfo":
+      "Dirisang tshupanako e le nngwe e e fitlhegileng ka go refosana. E emise pele ga palogotlhe ya nako e feta metsotswana e le metlhano, fetisets"
+      "a mogala kwa go yo mongwe, mme lo tswelele ka yone mo sebakeng se se latelang. Yo o fetang metsotswana e metlhano pele o a latlhegelwa.",
+    "versusTextCumulativeTimerRunning": "Palogotlhe ya nako e fitlhegile. Emisa pele o feta metsotswana e metlhano.",
+    "versusTextRules": "Melao",
     "volumeTooltip": "Bogodimo jwa modumo",
     "wait": "Ema...",
     "webLoadGamesFailed": "Metshameko ga e a kgona go bulwa. Sekaseka kgolagano ya gago.",
@@ -79622,6 +81665,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Painim 3 piksa i wankain namel long 35 piksa i muv insait long hap bilong yu yet. Husat i painim olgeta 3 pastaim i win. Bihain long 20 sekon"
       ", husat i gat moa poin i win; sapos poin i wankain, pilai i pas wankain.",
     "versusTextWins": "i win!",
+    "versusTextBarrierRace": "Resis bilong ol banis",
+    "versusTextBarrierRaceInfo":
+      "Go kamap pastaim long wanpela bokis long arapela arere bilong bod 9×9. Long taim bilong yu, muv wanpela bokis i go long sait o i go antap/ani"
+      "nit, o putim wanpela bilong tenpela banis bilong yu i longpela olsem tupela bokis namel long ol bokis. Ol banis i no ken karamapim, brukim wa"
+      "npela narapela banis, o pasim olgeta rot bilong wanpela pilaia. Kalap antap long pilaia i stap klostu; sapos rot bilong kalap stret i pas, ka"
+      "lap long sait i stap fri.",
+    "versusTextBarrierMove": "Go",
+    "versusTextBarrierHorizontal": "Banis i slip long sait",
+    "versusTextBarrierVertical": "Banis i sanap",
+    "versusTextBarrierRemaining": "Ol banis i stap yet",
+    "versusTextCumulativeTimer": "Stopwats i bungim taim",
+    "versusTextCumulativeTimerInfo":
+      "Olgeta i mas yusim wanpela stopwats hait long taim bilong ol yet. Stopim bipo olgeta taim i go antap long faiv sekon, givim fon long narapela"
+      " na go yet long dispela stopwats long nekis raun. Man husat i go antap long faiv sekon pastaim em i lus.",
+    "versusTextCumulativeTimerRunning": "Olgeta taim i hait. Stopim bipo yu go antap long faiv sekon.",
+    "versusTextRules": "Ol lo",
     "volumeTooltip": "Bikpela o liklik nois",
     "wait": "Wet...",
     "webLoadGamesFailed": "I no inap kisim ol pilai. Lukim koneksen bilong yu.",
@@ -80159,6 +82218,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Kendi alanınızdaki 35 hareketli görüntü arasından eşleşen 3 simgeyi bulun. 3 galibiyetin tamamını bulan ilk kişi. 20 saniye sonra yüksek puan"
       " alan kazanır; eşit puanlar beraberlik demektir.",
     "versusTextWins": "kazandı!",
+    "versusTextRules": "Kurallar",
     "volumeTooltip": "Hacim",
     "wait": "Bekle...",
     "webLoadGamesFailed": "Oyunlar yüklenemedi. Bağlantınızı kontrol edin.",
@@ -80716,6 +82776,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Kuma swifaniso swa 3 leswi fanaka eka swifaniso swa 35 leswi fambaka endhawini ya wena. Wo sungula ku kuma hinkwato ta 3 u hlula. Endzhaku ka"
       " tisekoni ta 20, la nga ni tipoyinti to tala u hlula; tipoyinti leti ringanaka i ku ringana.",
     "versusTextWins": "u hlurile!",
+    "versusTextBarrierRace": "Mphikizano wa swihinga",
+    "versusTextBarrierRaceInfo":
+      "Rhanga u fika eka xikwere xihi kumbe xihi eka makumu lama langutaneke ya bodo ya 9×9. Eka nkarhi wa wena, famba xikwere xin'we hi tlhelo kumb"
+      "e ehenhla na le hansi, kumbe veka xin'we xa swihinga swa wena swa khume swa ku leha swikwere swimbirhi exikarhini ka swikwere. Swihinga a swi"
+      " fanelanga ku funengetana, ku tsemakanyana kumbe ku pfala tindlela hinkwato ta mutlangi. Tlula mukaneti loyi a nga eka xikwere xa le kusuhi; "
+      "loko ku tlula hi ku kongoma ku pfariwe, tlulela etlhelweni leri pfulekeke.",
+    "versusTextBarrierMove": "Famba",
+    "versusTextBarrierHorizontal": "Xihinga xa tlhelo",
+    "versusTextBarrierVertical": "Xihinga xo yima",
+    "versusTextBarrierRemaining": "Swihinga leswi saleke",
+    "versusTextCumulativeTimer": "Xipimelo xa nkarhi lowu hlengeletiwaka",
+    "versusTextCumulativeTimerInfo":
+      "Tirhisani xipimelo xa nkarhi xin'we lexi fihliweke hi ku cincana. Xi yimise nkarhi hinkwawu wu nga si hundza tisekoni ta ntlhanu, nyika un'wa"
+      "na riqingho u ya mahlweni hi xipimelo lexi fanaka eka nkarhi lowu landzelaka. Loyi a rhangaka a hundza tisekoni ta ntlhanu wa hluriwa.",
+    "versusTextCumulativeTimerRunning": "Nkarhi hinkwawu wu fihliwile. Yimisa wu nga si hundza tisekoni ta ntlhanu.",
+    "versusTextRules": "Milawu",
     "volumeTooltip": "Mpfumawulo",
     "wait": "Yimela...",
     "webLoadGamesFailed": "A swi kotekanga ku layicha mitlangu. Kambela vuhlanganisi bya inthanete.",
@@ -81266,6 +83342,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Naga sa nangka dina cha gi par 35 barka par zemu 3 thurpu thopcho. Goma sam thamcherang thop-khan zakpe. Kar cha 20 pchi point namesame mangp"
       "u cha mi zakpe; point thurpu cha na thurpu gila.",
     "versusTextWins": "zakpa!",
+    "versusTextBarrierRace": "Barier gi dur",
+    "versusTextBarrierRaceInfo":
+      "9×9 board gi pha ta gi sa zemu thur ga ra changpe tham cho. Nanggi kor ga sa zemu thur sum ya thola ga dro, ba sa zemu nyikpu tsangma gi bari"
+      "er khepchu na thur sa zemu barka thang cho. Barier na khim ma-la, na kor ma-la, ba player thur gi lam gangpu nangka chang ma-la. Thepa player"
+      " gi kha tha jump cho; kha tha jump chang phiwa na, tomba side ga jump cho.",
+    "versusTextBarrierMove": "Dro",
+    "versusTextBarrierHorizontal": "Sum line barier",
+    "versusTextBarrierVertical": "Thola line barier",
+    "versusTextBarrierRemaining": "Lema gi barier",
+    "versusTextCumulativeTimer": "Thongla gi stopwatch",
+    "versusTextCumulativeTimerInfo":
+      "Kor kor gi hide phiwa gi stopwatch thur rang shek cho. Thongla gi kar cha nga kha ma lekpa na chang cho, phone bi, kor dung ga stopwatch thur"
+      " rang shek cho. Kar cha nga kha lekpa gi player tham cho zak ma-la.",
+    "versusTextCumulativeTimerRunning": "Thongla gi time hide phiwa. Kar cha nga kha ma lekpa na chang cho.",
+    "versusTextRules": "Rule",
     "volumeTooltip": "Kan ga ringmu",
     "wait": "Nongcho...",
     "webLoadGamesFailed": "Game-ba ruup ma-re. Internet connection gotcho.",
@@ -81803,6 +83894,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Үз кырыңдагы 35 хәрәкәт итүче рәсем арасыннан 3 туры килгән билгене тап. Беренче булып өчесен дә тапкан җиңә. 20 секундтан соң иң күп очко җы"
       "йган җиңә; очколар тигез булса, тигез исәп.",
     "versusTextWins": "җиңде!",
+    "versusTextBarrierRace": "Киртәләр ярышы",
+    "versusTextBarrierRaceInfo":
+      "9×9 тактасының каршы кырыендагы теләсә кайсы шакмакка беренче булып барып җит. Үз йөрешеңдә ятма яки асма юнәлештә бер шакмакка күч, яисә ике"
+      " шакмак озынлыгындагы ун киртәңнең берсен шакмаклар арасына куй. Киртәләр бер-берсен капламаска, кисмәскә һәм бер уенчының да бөтен юлларын б"
+      "икләмәскә тиеш. Күрше көндәш аша сикер; туры сикерү бикләнгән булса, буш якка сикер.",
+    "versusTextBarrierMove": "Күчү",
+    "versusTextBarrierHorizontal": "Ятма киртә",
+    "versusTextBarrierVertical": "Асма киртә",
+    "versusTextBarrierRemaining": "Калган киртәләр",
+    "versusTextCumulativeTimer": "Җыелма секундомер",
+    "versusTextCumulativeTimerInfo":
+      "Бер үк яшерен секундомерны чиратлашып кулланыгыз. Гомуми вакыт биш секундтан артканчы туктат, телефонны бир һәм киләсе йөрештә шул ук секундо"
+      "мерны дәвам иттер. Беренче булып биш секундтан арттыручы оттыра.",
+    "versusTextCumulativeTimerRunning": "Гомуми вакыт яшерен. Биш секундтан артканчы туктат.",
+    "versusTextRules": "Кагыйдәләр",
     "volumeTooltip": "Тавыш көче",
     "wait": "Көт...",
     "webLoadGamesFailed": "Уеннарны йөкләп булмады. Интернетка тоташуны тикшер.",
@@ -82334,6 +84440,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Af 3 n tawlafin icban ɣ 35 n tawlafin i itḥerriken ɣ ljih-nnc. Win yufan kraḍ amezwaru ad irbeḥ. Mbaɛd 20 tusnan, win ɣur ugar ad irbeḥ; ma q"
       "edden, tqaddem.",
     "versusTextWins": "irbeḥ!",
+    "versusTextBarrierRace": "Tazla n iḥbasen",
+    "versusTextBarrierRaceInfo":
+      "Aweḍ d amezwaru s kra n taxxamt ɣ tama nniḍn n tfelwit 9×9. Ɣ nnubat nnc, ddu yat taxxamt s lɛerḍ niɣ s uflla-daw, niɣ sers yan sg mraw n iḥb"
+      "asen nnc n snat n taxxamin gar taxxamin. Iḥbasen ur zmirn ad mḍallen, ad mgaln niɣ ad qqnen kullu iberdan n yan umurar. Ngez ɣf uɣyarlli yell"
+      "an tama; ma iḥbs uneqqez srid, ngez s tama taxawit.",
+    "versusTextBarrierMove": "Ddu",
+    "versusTextBarrierHorizontal": "Aḥbas s lɛerḍ",
+    "versusTextBarrierVertical": "Aḥbas s uflla-daw",
+    "versusTextBarrierRemaining": "Iḥbasen iqqimn",
+    "versusTextCumulativeTimer": "Lḥisab n lweqt ittijmaɛn",
+    "versusTextCumulativeTimerInfo":
+      "Smersat yan lḥisab n lweqt iffern s nnubat. Ḥbs qbl ma lweqt kullu iga uggar n smmus n tusnan, fki tilifun, kmmel lḥisab nni ɣ nnubat i d-itt"
+      "ddu. Win iɛeddan smmus n tusnan d amezwaru ad ixser.",
+    "versusTextCumulativeTimerRunning": "Lweqt kullu iffern. Ḥbs qbl ma tɛaddit smmus n tusnan.",
+    "versusTextRules": "Lqawanin",
     "volumeTooltip": "Ṣṣut",
     "wait": "Rǧu...",
     "webLoadGamesFailed": "Ur nezmir ša ad nssali uraren. Ẓer internet-nnc.",
@@ -82882,6 +85003,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ئۆز مەيدانىڭدىكى 35 دانە ھەرىكەتچان رەسىم ئارىسىدىن ماس كېلىدىغان 3 سىنبەلگىنى تاپ. ئۈچىنىمۇ بىرىنچى تاپقان ئۇتىدۇ. 20 سېكۇنتتىن كېيىن نومۇرى"
       " يۇقىرى بولغان ئۇتىدۇ؛ نومۇرلار تەڭ بولسا تەڭلىشىدۇ.",
     "versusTextWins": "ئۇتتى!",
+    "versusTextBarrierRace": "توساق مۇسابىقىسى",
+    "versusTextBarrierRaceInfo":
+      "9×9 تاختىنىڭ قارشى چېتىدىكى خالىغان كاتەكچىگە ئالدى بىلەن يېتىپ بار. نۆۋىتىڭدە بىر كاتەكچە توغرىسىغا ياكى تىك ھەرىكەت قىل، ياكى ئىككى كاتەكچە"
+      " ئۇزۇنلۇقتىكى ئون توساقنىڭ بىرىنى كاتەكچىلەرنىڭ ئارىسىغا قوي. توساقلار ئۈستى-ئۈستىگە قويۇلمايدۇ، كېسىشەلمەيدۇ ۋە ھېچقانداق ئويۇنچىنىڭ بارلىق "
+      "يوللىرىنى توسالمايدۇ. قوشنا رەقىبىنىڭ ئۈستىدىن سەكرە؛ تۈز سەكرەش توسۇلغان بولسا، بوش ياققا سەكرە.",
+    "versusTextBarrierMove": "يۆتكە",
+    "versusTextBarrierHorizontal": "توغرا توساق",
+    "versusTextBarrierVertical": "تىك توساق",
+    "versusTextBarrierRemaining": "قالغان توساقلار",
+    "versusTextCumulativeTimer": "جۇغلىنىدىغان ۋاقىت سانيغۇچ",
+    "versusTextCumulativeTimerInfo":
+      "بىرلا يوشۇرۇن ۋاقىت سانيغۇچنى نۆۋەت بىلەن ئىشلەت. ئومۇمىي ۋاقىت بەش سېكۇنتتىن ئېشىشتىن بۇرۇن توختات، تېلېفوننى ئۆتكۈزۈپ بەر ۋە كېيىنكى نۆۋەتت"
+      "ە شۇ ۋاقىت سانيغۇچنى داۋاملاشتۇر. بەش سېكۇنتتىن تۇنجى ئېشىپ كەتكەن ئۇتتۇرىدۇ.",
+    "versusTextCumulativeTimerRunning": "ئومۇمىي ۋاقىت يوشۇرۇلغان. بەش سېكۇنتتىن ئېشىشتىن بۇرۇن توختات.",
+    "versusTextRules": "قائىدىلەر",
     "volumeTooltip": "ئاۋاز كۈچلۈكلۈكى",
     "wait": "ساقلا...",
     "webLoadGamesFailed": "ئويۇنلارنى يۈكلىگىلى بولمىدى. تورنى تەكشۈر.",
@@ -83423,6 +85559,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Знайдіть 3 відповідні значки серед 35 рухомих зображень у вашому полі. Перший, щоб знайти всі 3 перемоги. Через 20 секунд виграє той, хто наб"
       "рав більше балів; рівні результати – нічия.",
     "versusTextWins": "виграє!",
+    "versusTextRules": "Правила",
     "volumeTooltip": "Обсяг",
     "wait": "Зачекай...",
     "webLoadGamesFailed": "Не вдалося завантажити ігри. Перевірте підключення.",
@@ -83957,6 +86094,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "اپنے فیلڈ میں 35 متحرک تصاویر میں سے 3 مماثل شبیہیں تلاش کریں۔ سب سے پہلے تمام 3 جیت تلاش کریں۔ 20 سیکنڈ کے بعد، زیادہ سکور جیت جاتا ہے۔ مساو"
       "ی سکور ڈرا ہیں۔",
     "versusTextWins": "جیتتا ہے!",
+    "versusTextBarrierRace": "رکاوٹوں کی دوڑ",
+    "versusTextBarrierRaceInfo":
+      "9×9 تختے کے مخالف کنارے کے کسی بھی خانے تک پہلے پہنچو۔ باری پر ایک خانہ افقی یا عمودی سمت میں چلو یا اپنی دس دو خانوں لمبی رکاوٹوں میں سے ایک"
+      " خانوں کے درمیان رکھو۔ رکاوٹیں ایک دوسرے پر نہیں آ سکتیں، ایک دوسرے کو کاٹ نہیں سکتیں اور کسی کھلاڑی کے سارے راستے بند نہیں کر سکتیں۔ ساتھ وا"
+      "لے حریف کے اوپر سے کودو؛ اگر سیدھی چھلانگ کا راستہ بند ہو تو خالی جانب کود سکتے ہو۔",
+    "versusTextBarrierMove": "چلو",
+    "versusTextBarrierHorizontal": "افقی رکاوٹ",
+    "versusTextBarrierVertical": "عمودی رکاوٹ",
+    "versusTextBarrierRemaining": "باقی رکاوٹیں",
+    "versusTextCumulativeTimer": "جمع ہونے والی اسٹاپ واچ",
+    "versusTextCumulativeTimerInfo":
+      "باری باری ایک ہی چھپی ہوئی اسٹاپ واچ استعمال کرو۔ کل وقت پانچ سیکنڈ سے بڑھنے سے پہلے اسے روکو، فون دوسرے کو دو اور اگلی باری میں اسی اسٹاپ وا"
+      "چ کو جاری رکھو۔ جو پہلے پانچ سیکنڈ سے تجاوز کرے وہ ہارے گا۔",
+    "versusTextCumulativeTimerRunning": "کل وقت چھپا ہوا ہے۔ پانچ سیکنڈ سے تجاوز کرنے سے پہلے روک دو۔",
+    "versusTextRules": "اصول",
     "volumeTooltip": "حجم",
     "wait": "انتظار کریں...",
     "webLoadGamesFailed": "گیمز لوڈ نہیں ہو سکے۔ اپنا کنکشن چیک کریں۔",
@@ -84484,6 +86636,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "O'z maydoningizdagi 35 ta harakatlanuvchi tasvir orasidan 3 ta mos piktogramma toping. Birinchi bo'lib barcha 3 g'alabani toping. 20 soniyada"
       "n keyin yuqori ball yutadi; teng hisoblar durang hisoblanadi.",
     "versusTextWins": "g'alaba qozonadi!",
+    "versusTextBarrierRace": "To‘siqlar poygasi",
+    "versusTextBarrierRaceInfo":
+      "9×9 taxtaning qarama-qarshi chetidagi istalgan katakka birinchi yetib bor. Navbatingda gorizontal yoki vertikal bir katakka yur yoki ikki kat"
+      "ak uzunlikdagi o‘nta to‘sig‘ingdan birini kataklar orasiga qo‘y. To‘siqlar ustma-ust tushishi, kesishishi yoki biror o‘yinchining barcha yo‘l"
+      "larini to‘sishi mumkin emas. Yonidagi raqib ustidan sakra; to‘g‘ri sakrash to‘silsa, bo‘sh yon tomonga sakra.",
+    "versusTextBarrierMove": "Yurish",
+    "versusTextBarrierHorizontal": "Gorizontal to‘siq",
+    "versusTextBarrierVertical": "Vertikal to‘siq",
+    "versusTextBarrierRemaining": "Qolgan to‘siqlar",
+    "versusTextCumulativeTimer": "Yig‘iluvchi sekundomer",
+    "versusTextCumulativeTimerInfo":
+      "Bitta yashirin sekundomerdan navbatma-navbat foydalaning. Umumiy vaqt besh soniyadan oshmasidan uni to‘xtat, telefonni uzat va keyingi navbat"
+      "da shu sekundomerni davom ettir. Besh soniyadan birinchi oshgan yutqazadi.",
+    "versusTextCumulativeTimerRunning": "Umumiy vaqt yashirin. Besh soniyadan oshirmay to‘xtat.",
+    "versusTextRules": "Qoidalar",
     "volumeTooltip": "Ovoz balandligi",
     "wait": "Kut...",
     "webLoadGamesFailed": "Oʻyinlarni yuklab boʻlmadi. Ulanishingizni tekshiring.",
@@ -85015,6 +87182,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Tìm 3 biểu tượng phù hợp trong số 35 hình ảnh chuyển động trong lĩnh vực của riêng bạn. Đầu tiên tìm được cả 3 chiến thắng. Sau 20 giây, số đ"
       "iểm cao hơn sẽ thắng; điểm bằng nhau là một trận hòa.",
     "versusTextWins": "thắng!",
+    "versusTextRules": "Luật chơi",
     "volumeTooltip": "khối lượng",
     "wait": "Chờ...",
     "webLoadGamesFailed": "Không thể tải trò chơi. Kiểm tra kết nối của bạn.",
@@ -85565,6 +87733,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Mphwanye ikone 3 soolikana variyari va imagens 35 sinirukunuwela mu nipuro nanyu. Mutthu oopacerya ophwanya sootheene tthaaru onixintta. Nuum"
       "ala sekundu 20, mutthu orina iponto sinceene onixintta; iponto soolikana, othweela onoolikana.",
     "versusTextWins": "ohooxintta!",
+    "versusTextBarrierRace": "Ethweelo ya soohivala",
+    "versusTextBarrierRaceInfo":
+      "Okhumelela woopacerya mu nipuro ti niipuro nikhala waamalo othela wa eboardi ya 9×9. Mu ekwaha anyu, thama nipuro nimosaru wikwatta wala wuul"
+      "u/waathi, wala mhele ehivala emosa wa ihiivala anyu muloko iireelihiye ni mapuro meeli, vari mapuro. Ihiivala khanitaphana, khanithikila wala"
+      " khanikhotta mikwaha soothe sa mutthu a othweela. Olumphuwele mutthu a othweela ori vakhiviru; akhala ethu enikhotta olumphuwa woolula, lumph"
+      "uwani waang'ano ohivaliwa.",
+    "versusTextBarrierMove": "Othama",
+    "versusTextBarrierHorizontal": "Ehivala wikwatta",
+    "versusTextBarrierVertical": "Ehivala wuulu na waathi",
+    "versusTextBarrierRemaining": "Ihiivala ikhanle",
+    "versusTextCumulativeTimer": "Cronómetro yootikana okathi",
+    "versusTextCumulativeTimerInfo":
+      "Muthweelane ni cronómetro emosa yoovithiwa khula ekwaha. Khoottihani ohinatthikela okathi wothe sekundu thanu, mvahane telefone, muttharele c"
+      "hronómetro emootha mukwaha onattharelana. Mutthu oopacerya othikela sekundu thanu oniruxa.",
+    "versusTextCumulativeTimerRunning": "Okathi wothe woovithiwa. Khoottihani ohinathikela sekundu thanu.",
+    "versusTextRules": "Malamulo",
     "volumeTooltip": "Nsu",
     "wait": "Mulipelele...",
     "webLoadGamesFailed": "Sothweela khansariwe. Mwaakanyihe ligação nanyu.",
@@ -86105,6 +88289,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Gisal ñetti nataal yu mel ni ci 35 nataal yiy dox ci say barab. Ki jëkk a gis ñett yépp daan. Su 20 segond wéyee, ki am poñ yu gën a bari daa"
       "n; su seen poñ yamee, dinañu yam.",
     "versusTextWins": "moo daan!",
+    "versusTextBarrierRace": "Dawante ak ay tere",
+    "versusTextBarrierRaceInfo":
+      "Tëjjekk ci benn kaas bu ne ci wet wu jàkkaarloo ci tablo 9×9 bi. Soo nekkee ci sa wàll, toxal benn kaas ci wàllu kaw/suuf walla ci wet, walla"
+      " teg benn ci sa fukki tere yu gudd ñaari kaas ci diggante kaas yi. Tere yi waruñoo tëkkante, jàllante walla tëj yépp yooni kenn ku ciy fo. Të"
+      "b ci kaw sa moroom mu nekk ci kaas bi ci sa wet; su yoon wu jub tëjee, tëb ci wet wu ubbiku.",
+    "versusTextBarrierMove": "Toxal",
+    "versusTextBarrierHorizontal": "Tere bu tëdd",
+    "versusTextBarrierVertical": "Tere bu taxaw",
+    "versusTextBarrierRemaining": "Tere yi des",
+    "versusTextCumulativeTimer": "Montar buy boole waxtu",
+    "versusTextCumulativeTimerInfo":
+      "Jëfandikuleen benn montar bu nëbb ci seen wàll. Taxawal ko bala waxtu bi yépp weesu juróomi segond, jox sa moroom telefon bi te wéyal benn mo"
+      "ntar bi ci wàll wi topp. Ku jëkk a weesu juróomi segond daanu na.",
+    "versusTextCumulativeTimerRunning": "Waxtu bi yépp nëbb na. Taxawal bala ngay weesu juróomi segond.",
+    "versusTextRules": "Sarti",
     "volumeTooltip": "Kàttanu baat",
     "wait": "Xaaral…",
     "webLoadGamesFailed": "Mënuñu feeñal fo yi. Xoolal sa jokkoo internet.",
@@ -86637,6 +88836,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Fumana imifanekiso emi-3 efana nophawu olufunwayo kwicala lakho phakathi kwemifanekiso ehambayo engama-35. Ofumene yomithathu kuqala uyaphume"
       "lela. Emva kwemizuzwana engama-20, onawona manqaku maninzi uyaphumelela; amanqaku alinganayo athetha ukuba kuyalingwana.",
     "versusTextWins": "uyaphumelela!",
+    "versusTextBarrierRace": "Ugqatso lwezithintelo",
+    "versusTextBarrierRaceInfo":
+      "Fika kuqala nakwesiphi na isikwere kumphetho ongaphaya webhodi eyi-9×9. Ngexesha lakho, hamba isikwere esinye ngokuthe tye okanye ngokuthe nk"
+      "qo, okanye ubeke esinye sezithintelo zakho ezilishumi ezinobude bezikwere ezimbini phakathi kwezikwere. Izithintelo azinakugqumana, ukunqumla"
+      "na okanye ukuvala zonke iindlela zakhe nawuphi na umdlali. Tsiba umchasi osecaleni; ukuba ukutsiba ngqo kuthintelwe, tsibela kwicala elivulek"
+      "ileyo.",
+    "versusTextBarrierMove": "Hamba",
+    "versusTextBarrierHorizontal": "Isithintelo esithe tye",
+    "versusTextBarrierVertical": "Isithintelo esithe nkqo",
+    "versusTextBarrierRemaining": "Izithintelo ezishiyekileyo",
+    "versusTextCumulativeTimer": "Iwotshi yokuqokelela ixesha",
+    "versusTextCumulativeTimerInfo":
+      "Tshintshanani nisebenzisa iwotshi yokulinganisa ixesha enye efihliweyo. Yimise ngaphambi kokuba ixesha lilonke lidlule imizuzwana emihlanu, d"
+      "lulisela ifowuni uze uqhubeke newotshi enye kwithuba elilandelayo. Owokuqala odlula imizuzwana emihlanu uyaphulukana.",
+    "versusTextCumulativeTimerRunning": "Ixesha lilonke lifihliwe. Yima ngaphambi kokudlula imizuzwana emihlanu.",
+    "versusTextRules": "Imithetho",
     "volumeTooltip": "Umthamo wesandi",
     "wait": "Linda...",
     "webLoadGamesFailed": "Imidlalo ayikwazanga ukulayishwa. Jonga uqhagamshelwano lwakho lwe-intanethi.",
@@ -87160,6 +89375,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Wa awọn aami ibaramu 3 laarin awọn aworan gbigbe 35 ni aaye tirẹ. Akọkọ lati wa gbogbo 3 bori. Lẹhin awọn aaya 20, Dimegilio ti o ga julọ bor"
       "i; dogba ikun ni o wa kan iyaworan.",
     "versusTextWins": "bori!",
+    "versusTextBarrierRace": "Eré ìdíje ìdènà",
+    "versusTextBarrierRaceInfo":
+      "Kọ́kọ́ dé àpótí èyíkéyìí ní etí òdìkejì pátákó 9×9. Nígbà tirẹ, lọ sí àpótí kan ní ìhà petele tàbí inaro, tàbí fi ọ̀kan lára ìdènà mẹ́wàá rẹ "
+      "tó gùn tó àpótí méjì sí àárín àwọn àpótí. Ìdènà kò gbọ́dọ̀ bò ara wọn, kọjá ara wọn tàbí dí gbogbo ọ̀nà ẹnikẹ́ni. Fò lórí alatako tó wà lẹ́gb"
+      "ẹ̀ẹ́; bí ọ̀nà fífò tààrà bá dí, fò sí ẹ̀gbẹ́ tó ṣí.",
+    "versusTextBarrierMove": "Lọ",
+    "versusTextBarrierHorizontal": "Ìdènà petele",
+    "versusTextBarrierVertical": "Ìdènà inaro",
+    "versusTextBarrierRemaining": "Ìdènà tó kù",
+    "versusTextCumulativeTimer": "Aago ìkójọpọ̀ àkókò",
+    "versusTextCumulativeTimerInfo":
+      "Ẹ máa lo aago ìwọ̀n àkókò kan náà tí a fi pamọ́ ní ìpele kọ̀ọ̀kan. Dá a dúró kí àkókò àpapọ̀ tó ju ìṣẹ́jú-àáyá márùn-ún lọ, fi fóònù fún ẹlòm"
+      "íràn, kí o sì tẹ̀síwájú pẹ̀lú aago kan náà ní ìpele tó kàn. Ẹni tó kọ́kọ́ ju ìṣẹ́jú-àáyá márùn-ún lọ ló pàdánù.",
+    "versusTextCumulativeTimerRunning": "A fi àkókò àpapọ̀ pamọ́. Dá a dúró kí o tó ju ìṣẹ́jú-àáyá márùn-ún lọ.",
+    "versusTextRules": "Àwọn òfin",
     "volumeTooltip": "Iwọn didun",
     "wait": "Dúró...",
     "webLoadGamesFailed": "Ko le gbe awọn ere. Ṣayẹwo asopọ rẹ.",
@@ -87643,6 +89873,17 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextWantedFind": "搵",
     "versusTextWantedInfo": "喺你自己嘅欄位入面嘅35張動態圖片入面搵3個相符嘅圖示。首先要搵晒3個贏家。秒後，分數較高嘅人贏；同等分數係平手。",
     "versusTextWins": "贏咗！",
+    "versusTextBarrierRace": "障礙競賽",
+    "versusTextBarrierRaceInfo":
+      "最快到達9×9棋盤對面邊界嘅任何一格就贏。輪到你時，可以橫向或者直向行一格，或者將你十塊兩格長嘅擋板其中一塊放喺格與格之間。擋板唔可以重疊、交叉，亦唔可以封死任何玩家所有路線。可以跳過相鄰格嘅對手；如果直跳被阻擋，就跳去有空位嘅一邊。",
+    "versusTextBarrierMove": "移動",
+    "versusTextBarrierHorizontal": "橫向擋板",
+    "versusTextBarrierVertical": "直向擋板",
+    "versusTextBarrierRemaining": "剩餘擋板",
+    "versusTextCumulativeTimer": "累計計時器",
+    "versusTextCumulativeTimerInfo": "輪流用同一個隱藏時間嘅計時器。喺總時間超過五秒之前停低，交手機畀對方，下一輪繼續用同一個計時器。邊個最先超過五秒就輸。",
+    "versusTextCumulativeTimerRunning": "總時間係隱藏嘅，未過五秒就要停低。",
+    "versusTextRules": "規則",
     "volumeTooltip": "音量",
     "wait": "等陣...",
     "webLoadGamesFailed": "載入唔到遊戲。檢查你嘅連線。",
@@ -88166,6 +90407,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Youq dieg bonjfaenh miz 35 doz doengh, ra sam aen doz doengz. Boux ra ndaej sam aen daeuz ndaej gvaq. Gvaq 20 miux, boux miz faen ceiq lai nd"
       "aej gvaq; faen doengz dwg bingzgvaq.",
     "versusTextWins": "Ndaej!",
+    "versusTextBarrierRace": "Baenzdingz daiqgvaq",
+    "versusTextBarrierRaceInfo":
+      "Daej gvanq diuz lawz youq henj duiqmienh neix board 9×9 daihsien. Baez mwngz, laed diuz ndeu vangz roxnaeuz doengq, roxnaeuz bangx aen gyaek "
+      "daiqgvaq ndeu nanz song diuz, youq cib aen mwngz miz, youq diuz gyang. Aen gyaek daiqgvaq mbouj ndaej tapq caeuq aenwnq, cengz gvaq aenwnq ro"
+      "xnaeuz daiqgvaq boux lawz de loh cungj. Diu gvaq boux duiqsouj gaenh mwngz; danghnaeuz loh cingq gvaq dingz, diu bae gizminz hoengq.",
+    "versusTextBarrierMove": "Laed",
+    "versusTextBarrierHorizontal": "Aen gyaek daiqgvaq vangz",
+    "versusTextBarrierVertical": "Aen gyaek daiqgvaq doengq",
+    "versusTextBarrierRemaining": "Aen gyaek daiqgvaq lij miz",
+    "versusTextCumulativeTimer": "Seizganq capq dinghseiz",
+    "versusTextCumulativeTimerInfo":
+      "Moix baez yungh aen dinghseiz ndeu cangz raen. Dingz hwnj goj seizganq cungj lij mbouj gvaq haj miux, hawj denva bouxwnq, baezlaeng caez yung"
+      "h aen dinghseiz neix. Boux lawz daihsien gvaq haj miux couh su.",
+    "versusTextCumulativeTimerRunning": "Seizganq cungj cangz raen. Dingz hwnj goj lij mbouj gvaq haj miux.",
+    "versusTextRules": "Gvejdingh",
     "volumeTooltip": "Siengloengh",
     "wait": "Caj...",
     "webLoadGamesFailed": "Mbouj ndaej dawz gij guh'angq daeuj. Cingj yawj lienzvangj.",
@@ -88702,6 +90958,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Para alama 3 zinazofanana kati ya picha 35 zinazosogea ho mahala mwaho. Atakayepata tatu zontsi wa mwanzo ashinda. Baada ya sekunde 20, score"
       " kubwa zaidi ishinda; scores sawa ni kukosa mshindi.",
     "versusTextWins": "ashinda!",
+    "versusTextBarrierRace": "Mbiyo za vizuizi",
+    "versusTextBarrierRaceInfo":
+      "Fika mbere ho case yoyote ho upande wa pili wa ubao wa 9×9. Ha zamu yaho, enda case moja ha upande au ha ulu na chini, au weka kizuizi kimoja"
+      " ha kumi vya urefu wa case mbili kati ya case. Vizuizi haviruhusiwi kuwekwa juu ya vingine, kukatizana au kufunga ndjia zote za mtshezadji yo"
+      "yote. Ruka juu ya mpinzani aliye karibu; ikiwa ndjia ya kuruka moja kwa moja ifungwa, ruka upande ulio wazi.",
+    "versusTextBarrierMove": "Enda",
+    "versusTextBarrierHorizontal": "Kizuizi cha upande",
+    "versusTextBarrierVertical": "Kizuizi cha ulu na chini",
+    "versusTextBarrierRemaining": "Vizuizi vilivyobaki",
+    "versusTextCumulativeTimer": "Chronomètre ya muda jumla",
+    "versusTextCumulativeTimerInfo":
+      "Pitisheni chronomètre moja iliyofichwa ha zamu. Isimamishe kabla muda jumla upite sekunde tano, mpe mwenzako téléphone na endelea na chronomè"
+      "tre ileile ha zamu inayofuata. Atakayepita sekunde tano kwanza ashindwa.",
+    "versusTextCumulativeTimerRunning": "Muda jumla umefichwa. Simamisha kabla ya kupita sekunde tano.",
+    "versusTextRules": "Kanuni",
     "volumeTooltip": "Volume",
     "wait": "Ngoja...",
     "webLoadGamesFailed": "Mitshezo ishindi kufunguka. Angalia connexion yaho.",
@@ -89232,6 +91503,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ⴰⴼ 3 ⵏ ⵜⴰⵡⵍⴰⴼⵉⵏ ⵉⵛⴱⴰⵏ ⴳ 35 ⵏ ⵜⴰⵡⵍⴰⴼⵉⵏ ⵉⵎⵎⵓⵙⵙⵓⵏⵉⵏ ⴳ ⵍⵊⵉⵀ ⵏⵏⴽ. ⵡⵉⵏ ⵢⵓⴼⴰⵏ ⴽⵔⴰⴹ ⴷ ⴰⵎⴻⵣⵡⴰⵔⵓ ⴰⴷ ⵉⵔⴱⴻⵃ. ⴷⴻⴼⴼⵉⵔ 20 ⵜⴰⵙⵉⵏⵉⵏ, ⵡⵉⵏ ⴷⴰⵔⴽ ⵓⴳⴰⵔ ⴰⴷ ⵉⵔⴱⴻⵃ; ⵎ"
       "ⴽ ⵇⴻⴷⴷⴻⵏ ⴰⴷ ⵜⵇⴰⴷⴷⴻⵎ.",
     "versusTextWins": "ⵉⵔⴱⴻⵃ!",
+    "versusTextBarrierRace": "ⵜⴰⵣⵍⴰ ⵏ ⵉⵃⴱⴰⵙⵏ",
+    "versusTextBarrierRaceInfo":
+      "ⴰⵡⴻⴹ ⴷ ⴰⵎⵣⵡⴰⵔⵓ ⵖⵔ ⴽⵔⴰ ⵏ ⵜⴰⵅⴰⵎⵜ ⴳ ⵜⴰⵎⴰ ⵏⵏⵉⴹⵏ ⵏ ⵜⴼⴻⵍⵡⵉⵜ 9×9. ⴳ ⵏⵏⵓⴱⵜ ⵏⵏⴽ, ⴷⴷⵓ ⵢⴰⵜ ⵜⴰⵅⴰⵎⵜ ⵙ ⵍⵄⵔⴹ ⵏⵉⵖ ⵙ ⵓⴼⵍⵍⴰ-ⴷⴰⵡ, ⵏⵉⵖ ⵙⵔⵙ ⵢⴰⵏ ⵙⴳ ⵎⵔⴰⵡ ⵏ ⵢⵉⵃⴱⴰⵙⵏ "
+      "ⵏⵏⴽ ⵏ ⵙⵏⴰⵜ ⵏ ⵜⴰⵅⴰⵎⵉⵏ ⴳⴰⵔ ⵜⴰⵅⴰⵎⵉⵏ. ⵓⵔ ⵣⵎⵉⵔⵏ ⵉⵃⴱⴰⵙⵏ ⴰⴷ ⵎⴷⴰⵍⵏ, ⴰⴷ ⵎⴳⴰⵍⵏ ⵏⵉⵖ ⴰⴷ ⵇⵇⵏⵏ ⴽⵓⵍⵍⵓ ⵉⴱⴻⵔⴷⴰⵏ ⵏ ⵢⴰⵏ ⵓⵎⵓⵔⴰⵔ. ⵏⴳⴻⵣ ⵖⴼ ⵓⵎⵓⵔⴰⵔ ⵢⴻⵍⵍⴰⵏ ⵜⴰⵎⴰ ⵏⵏⴽ; "
+      "ⵎⴰ ⵉⵃⴱⵙ ⵓⵏⴻⵇⵇⴻⵣ ⵓⵙⵔⵉⴷ, ⵏⴳⴻⵣ ⵙ ⵜⴰⵎⴰ ⵜⴰⵅⴰⵡⵜ.",
+    "versusTextBarrierMove": "ⴷⴷⵓ",
+    "versusTextBarrierHorizontal": "ⴰⵃⴱⴰⵙ ⵙ ⵍⵄⵔⴹ",
+    "versusTextBarrierVertical": "ⴰⵃⴱⴰⵙ ⵙ ⵓⴼⵍⵍⴰ-ⴷⴰⵡ",
+    "versusTextBarrierRemaining": "ⵉⵃⴱⴰⵙⵏ ⵉⵇⵇⵉⵎⵏ",
+    "versusTextCumulativeTimer": "ⴰⵃⵙⴰⴱ ⵏ ⵡⴰⴽⵓⴷ ⵉⵜⵜⵉⵊⵎⴰⵄⵏ",
+    "versusTextCumulativeTimerInfo":
+      "ⵙⵎⵔⵙⵜ ⵢⴰⵏ ⵓⵃⵙⴰⴱ ⵏ ⵡⴰⴽⵓⴷ ⵉⴼⴼⴻⵔⵏ ⵙ ⵏⵏⵓⴱⴰⵜ. ⵃⴱⵙ ⵇⴱⵍ ⵎⴰ ⴰⴽⵓⴷ ⴽⵓⵍⵍⵓ ⵉⴳⴰ ⵓⴳⴳⴰⵔ ⵏ ⵙⵎⵎⵓⵙ ⵏ ⵜⴰⵙⵉⵏⵉⵏ, ⴼⴽⵉ ⵜⵉⵍⵉⵖⵔⵉ, ⴽⵎⵎⴻⵍ ⴰⵃⵙⴰⴱ ⴰⵏⵏ ⴳ ⵏⵏⵓⴱⵜ ⵉ ⴷ-ⵉⵜⵜⴷⴷⵓ. "
+      "ⵡⵉⵏ ⵉⵄⴻⴷⴷⴰⵏ ⵙⵎⵎⵓⵙ ⵏ ⵜⴰⵙⵉⵏⵉⵏ ⴷ ⴰⵎⵣⵡⴰⵔⵓ ⴰⴷ ⵉⵅⵙⵔ.",
+    "versusTextCumulativeTimerRunning": "ⴰⴽⵓⴷ ⴽⵓⵍⵍⵓ ⵉⴼⴼⴻⵔⵏ. ⵃⴱⵙ ⵇⴱⵍ ⵎⴰ ⵜⵄⴰⴷⴷⵉⵜ ⵙⵎⵎⵓⵙ ⵏ ⵜⴰⵙⵉⵏⵉⵏ.",
+    "versusTextRules": "ⵉⵍⵓⴳⴰⵏ",
     "volumeTooltip": "ⵚⵚⵓⵜ",
     "wait": "ⵔⴵⵓ...",
     "webLoadGamesFailed": "ⵓⵔ ⵏⵣⵎⵉⵔ ⴰⴷ ⵏⵙⵙⴰⵍⵉ ⵓⵔⴰⵔⴻⵏ. ⵥⴻⵔ ⵉⵏⵜⴻⵔⵏⴻⵜ ⵏⵏⴽ.",
@@ -89724,6 +92010,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextWantedFind": "寻找",
     "versusTextWantedInfo": "在自己的区域中，从 35 张移动的图片里找出 3 个指定图标。先全部找出者获胜。20 秒后，得分较高者获胜；相同则为平局。",
     "versusTextWins": "获胜！",
+    "versusTextRules": "规则",
     "volumeTooltip": "体积",
     "wait": "请稍候……",
     "webLoadGamesFailed": "无法加载游戏。检查您的连接。",
@@ -90248,6 +92535,22 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Thola izithonjana ezi-3 ezifanayo phakathi kwezithombe ezinyakazayo ezingama-35 emkhakheni wakho. Okokuqala ukuthola wonke ama-wins angu-3. N"
       "gemva kwemizuzwana engu-20, amaphuzu aphezulu ayawina; amaphuzu alinganayo ayalingana.",
     "versusTextWins": "uyawina!",
+    "versusTextBarrierRace": "Umjaho wezithiyo",
+    "versusTextBarrierRaceInfo":
+      "Fika kuqala kunoma yiliphi isikwele ekugcineni okuphambene kwebhodi elingu-9×9. Ngethuba lakho, hamba isikwele esisodwa ngokuvundlile noma ng"
+      "okuqondile, noma ubeke esinye sezithiyo zakho eziyishumi ezinobude bezikwele ezimbili phakathi kwezikwele. Izithiyo azikwazi ukugqagqana, uku"
+      "phambana noma ukuvala zonke izindlela zanoma yimuphi umdlali. Yeqa umphikisi oseduze; uma ukweqa uqonde kuvaliwe, yeqa uye ohlangothini oluvu"
+      "lekile.",
+    "versusTextBarrierMove": "Hamba",
+    "versusTextBarrierHorizontal": "Isithiyo esivundlile",
+    "versusTextBarrierVertical": "Isithiyo esime mpo",
+    "versusTextBarrierRemaining": "Izithiyo ezisele",
+    "versusTextCumulativeTimer": "Iwashi eliqoqayo lesikhathi",
+    "versusTextCumulativeTimerInfo":
+      "Shintshanani nisebenzisa iwashi elilodwa lokukala isikhathi elifihliwe. Limise ngaphambi kokuba isikhathi esiphelele sidlule imizuzwana emihl"
+      "anu, dlulisa ucingo bese niqhubeka ngewashi elifanayo ngethuba elilandelayo. Owokuqala odlula imizuzwana emihlanu uyehlulwa.",
+    "versusTextCumulativeTimerRunning": "Isikhathi esiphelele sifihliwe. Misa ngaphambi kokudlula imizuzwana emihlanu.",
+    "versusTextRules": "Imithetho",
     "volumeTooltip": "Ivolumu",
     "wait": "Linda...",
     "webLoadGamesFailed": "Ayikwazanga ukulayisha imidlalo. Hlola uxhumano lwakho.",
@@ -90790,6 +93093,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "apanaa ilaakaa men chalat 35 taswir men se milat 3 nishaan khoja. tino pahile khoje waalaa jiti. 20 second ke baad sabase besi ank waalaa jit"
       "i; baraabar ank par baraabari.",
     "versusTextWins": "jit gail!",
+    "versusTextBarrierRace": "rukavata ke daura",
+    "versusTextBarrierRaceInfo":
+      "9×9 borda ke ulata kinara ke kavano khana para pahile pahuncin. apana bari men eka khana ara bha khara calin, bha du khana lamahara apana das"
+      "a rukavata men se ego khana sabha ke bica rakhin. rukavata eka-dusara para carhe, kate bha kavano khilari ke saba bata banda na kare. bagala "
+      "ke virodhi ke upara se kudin; sidha kuda rukala hokhe ta khali bagala men kudin.",
+    "versusTextBarrierMove": "calin",
+    "versusTextBarrierHorizontal": "ara rukavata",
+    "versusTextBarrierVertical": "khara rukavata",
+    "versusTextBarrierRemaining": "bacala rukavata",
+    "versusTextCumulativeTimer": "jurata samaya ke staॉpavaॉca",
+    "versusTextCumulativeTimerInfo":
+      "bari-bari eke chipala staॉpavaॉca ke istemala karin. kula samaya panca sekanda para hokhe se pahile rokin, phona din a agila bari men uhe sta"
+      "ॉpavaॉca calavata rahin. je pahile panca sekanda para kari u hari.",
+    "versusTextCumulativeTimerRunning": "kula samaya chipala ba. panca sekanda para hokhe se pahile rokin.",
+    "versusTextRules": "niyama",
     "volumeTooltip": "aawaaj",
     "wait": "ruka...",
     "webLoadGamesFailed": "khel load na ho paawal. internet jaancha.",
@@ -91333,6 +93651,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ߊߥ ߞߊ ߦߐߙߐ ߟߊ, ߖߊ ߓߏߟߌߟߋߣ ߃߅ ߗߍ, ߕߊߊߡߊߛߌߦߍߣ ߞߋߟߋߣߞߋߟߋߣ ߃ ߛߐߙߐ. ߡߌߣ ߓߍ ߃ ߓߍߍ ߛߐߙߐ ߝߐߟߐ ߏ ߓߍ ߛߋ. ߛߋߜ߭ߏߣߘߋ ߂߀ ߞߐ, ߡߌߣ ߞߊ ߔߐߦߍߣ ߞߊ ߗߊ ߏ ߓߍ ߛߋ; ߣߌ"
       " ߔߏߌߣߕߥ ߓߍ ߞߋߟߋߣ ߦߋ, ߞߋߟߋߣߞߋߟߋߣ.",
     "versusTextWins": "ߛߋߙߊ!",
+    "versusTextBarrierRace": "ߓߊߙߌߦߍߙߌ ߓߏߟߌ",
+    "versusTextBarrierRaceInfo":
+      "ߛߋ ߝߐߟߐ ߝߏ ߉×߉ ߕߊߓߟߏ ߞߐߝߍ ߘߊߣ ߞߊ ߞߊߙߋ ߏ ߞߊߙߋ. ߌ ߞߊ ߕߎߙߣ ߣߊ, ߕߊ߯ ߞߊߙߋ ߞߋߟߋߣ ߢߊ ߟߊ ߥߊߟߌߡߊ ߛߊߣߝߍ ߘߎߜߎߡߊ, ߥߊߟߌߡߊ ߌ ߞߊ ߓߊߙߌߦߍߙߌ ߕߊߣ, ߞߊߙߋ ߝߌߟߊ ߖߊߢ"
+      "ߊ, ߞߋߟߋߣ ߓߌߟߊ ߞߊߙߋߥ ߗߍ. ߓߊߙߌߦߍߙߌߥ ߡߊߣ ߞߊߣ ߞߊ ߘߏߣ ߢߐߜߐߣ ߞߊߣ, ߞߊ ߕߍߡߍ ߢߐߜߐߣ ߞߊߣ ߥߊߟߌߡߊ ߞߊ ߕߎߟߏߣߞߍߟߊ ߘߐ ߞߊ ߛߌߙߊ ߓߍ߯ ߘߊߕߎߜߎ. ߌ ߞߍߟߍߢߐߜߐߣ ߡߌߣ ߓߍ ߌ"
+      " ߘߊߝߍ, ߔߊߣ ߊ ߞߎߣ ߣߊ; ߣߌ ߔߊߣ ߛߌߙߊ ߕߌߟߋߣߣߋߣ ߕߎߜߎ, ߔߊߣ ߝߊߙߊ ߝߍߣ ߞߏߟߏߣ ߣߊ.",
+    "versusTextBarrierMove": "ߕߊ߯",
+    "versusTextBarrierHorizontal": "ߓߊߙߌߦߍߙߌ ߞߊߘߌߟߊߣ",
+    "versusTextBarrierVertical": "ߓߊߙߌߦߍߙߌ ߖߐߟߋߣ",
+    "versusTextBarrierRemaining": "ߓߊߙߌߦߍߙߌߥ ߡߌߣߣߎ ߕߏߙߊ",
+    "versusTextCumulativeTimer": "ߥߊ߯ߕߌ ߖߊߕߋ ߟߊߖߍߟߋߣ",
+    "versusTextCumulativeTimerInfo":
+      "ߊߥ ߓߍ ߥߊ߯ߕߌ ߖߊߕߋ ߘߏߜߏߟߋߣ ߞߋߟߋߣ ߓߊ߯ߙߊߞߍ ߊߥ ߕߎߙߣ ߏ ߕߎߙߣ. ߊ ߘߊߓߌߟߊ ߛߊߣߌ ߥߊ߯ߕߌ ߟߊߖߍߟߋߣ ߞߊ ߕߍߡߍ ߛߋߞߏߣߘߌ ߘߎ߯ߙߎ ߞߊߣ, ߕߋߟߋߝߐߣߌ ߘߌ ߢߐߜߐߣ ߡߊ ߞߊ ߕߌߟߊ ߞߊ"
+      " ߥߊ߯ߕߌ ߖߊߕߋ ߞߋߟߋߣ ߞߍ ߌ ߣߐߝߍ ߕߎߙߣ ߣߊ. ߡߌߣ ߓߍ ߛߋߞߏߣߘߌ ߘߎ߯ߙߎ ߕߍߡߍ ߝߐߟߐ, ߏ ߓߍ ߝߌߟߍ.",
+    "versusTextCumulativeTimerRunning": "ߥߊ߯ߕߌ ߟߊߖߍߟߋߣ ߘߏߜߏߟߋߣ ߘߏߣ. ߊ ߘߊߓߌߟߊ ߛߊߣߌ ߌ ߞߊ ߕߍߡߍ ߛߋߞߏߣߘߌ ߘߎ߯ߙߎ ߞߊߣ.",
+    "versusTextRules": "ߛߊߙߌߦߊߥ",
     "volumeTooltip": "ߡߊߣߊߞߊߣ",
     "wait": "ߡߊߞߐߣߐ...",
     "webLoadGamesFailed": "ߕߎߟߏߣߥ ߘߊߦߍߟߍߟߌ ߡߊ ߛߋ ߞߊ ߞߍ. ߌߣߕߋߙߣߋߕ ߟߊߖߍ.",
@@ -91917,6 +94250,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "𞤒𞤭𞤴𞤼𞤵 𞤲𞤢𞤼𞤢𞤤 𞤼𞤢𞤼𞤭 𞤲𞤢𞤲𞥆𞤣𞤵𞤯𞤭 𞤸𞤢𞤳𞥆𞤵𞤲𞤣𞤫 𞤲𞤢𞤼𞤢𞤤 𞥓𞥕 𞤱𞤮𞤲𞤯𞤭 𞤣𞤭𞤪𞤼𞤵𞤣𞤫 𞤫 𞤲𞤮𞤳𞥆𞤵 𞤥𞤢𞥄. 𞤃𞤮 𞤴𞤭𞤴𞤼𞤭 𞤯𞤭 𞤼𞤢𞤼𞤭 𞤢𞤣𞤢𞤲 𞤶𞤢𞥄𞤤𞤢𞤼𞤢. 𞤕𞤢𞤺𞥆𞤢𞤤 𞤧𞤫𞤳𞤮𞤲𞤣𞤭 𞥒𞥐, 𞤥𞤮 𞤶𞤮𞤺𞤭𞥅 𞤩𞤵𞤪𞤯𞤭 𞤸𞤫𞥅𞤱𞤣"
       "𞤫 𞤶𞤢𞥄𞤤𞤢𞤼𞤢; 𞤧𞤮 𞤨𞤮𞤼𞤭, 𞤨𞤮𞤼𞤭𞤶𞤭.",
     "versusTextWins": "𞤶𞤢𞥄𞤤𞤭𞥅!",
+    "versusTextBarrierRace": "𞤣𞤮𞤺𞥆𞤮𞤤 𞤳𞤢𞤯𞤭𞤪𞤯𞤫",
+    "versusTextBarrierRaceInfo":
+      "𞤴𞤫𞤼𞥆𞤮 𞤴𞤫𞥄𞤧𞤮 𞤲𞤮𞤳𞥆𞤵 𞤺𞤮𞥄𞤼𞤮 𞤫 𞤺𞤫𞤯𞤢𞤤 𞤩𞤵𞤪𞤯𞤢𞤤 𞤸𞤫𞥄𞤲 𞤫 𞤣𞤢𞤽𞤢𞤤 𞥙×𞥙. 𞤫 𞤤𞤢𞥄𞤱𞤮𞤤 𞤥𞤢𞥄, 𞤣𞤭𞤪𞤼𞤵 𞤲𞤮𞤳𞥆𞤵 𞤺𞤮𞥄𞤼𞤮 𞤫 𞤤𞤫𞤧-𞤳𞤢𞤥𞥆𞤵 𞤱𞤢𞤤𞥆𞤢 𞤫 𞤧𞤫𞤪𞤢𞥄𞤶𞤭, 𞤱𞤢𞤤𞥆𞤢 𞤱𞤢𞤯 𞤳𞤢𞤯𞤭𞤪𞤺𞤢𞤤 𞤺𞤮𞥄𞤼"
+      "𞤢𞤤 𞤫 𞤯𞤫 𞤧𞤢𞤨𞥆𞤮 𞤥𞤢𞥄 𞤶𞤵𞥄𞤼𞤯𞤫 𞤲𞤮𞤳𞥆𞤵𞥄𞤶𞤭 𞤯𞤭𞤯𞤭 𞤸𞤢𞤳𞥆𞤵𞤲𞤣𞤫 𞤲𞤮𞤳𞥆𞤵𞥄𞤶𞤭. 𞤳𞤢𞤯𞤭𞤪𞤯𞤫 𞤯𞤫 𞤱𞤢𞥄𞤱𞤢𞥄 𞤯𞤮𞥄𞤬𞤼𞤮𞤲𞤣𞤭𞤪𞤢𞤤, 𞤼𞤢𞤰𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤱𞤢𞤤𞥆𞤢 𞤵𞤣𞥆𞤵𞤣𞤫 𞤤𞤢𞥄𞤦𞤭 𞤳𞤢𞤤𞤢 𞤬𞤭𞤶𞤮𞥄𞤯𞤮 𞤬𞤮𞤬. 𞤣𞤭𞤱"
+      " 𞤣𞤮𞤱 𞤺𞤮𞤯𞤯𞤮 𞤫 𞤲𞤮𞤳𞥆𞤵 𞤩𞤢𞤣𞤭𞥄𞤯𞤮; 𞤧𞤮 𞤣𞤭𞤱𞤺𞤮𞤤 𞤬𞤫𞥄𞤱𞤲𞤺𞤮𞤤 𞤸𞤢𞤯𞤢𞥄, 𞤣𞤭𞤱 𞤼𞤮 𞤧𞤫𞤪𞤢 𞤥𞤫𞥄𞤯𞤮.",
+    "versusTextBarrierMove": "𞤣𞤭𞤪𞤼𞤵",
+    "versusTextBarrierHorizontal": "𞤳𞤢𞤯𞤭𞤪𞤺𞤢𞤤 𞤧𞤫𞤪𞤢𞥄𞤶𞤭",
+    "versusTextBarrierVertical": "𞤳𞤢𞤯𞤭𞤪𞤺𞤢𞤤 𞤤𞤫𞤧-𞤳𞤢𞤥𞥆𞤵",
+    "versusTextBarrierRemaining": "𞤳𞤢𞤯𞤭𞤪𞤯𞤫 𞤳𞤫𞤣𞥆𞤭𞥄𞤯𞤫",
+    "versusTextCumulativeTimer": "𞤤𞤭𞤥𞤼𞤭𞤪𞤺𞤢𞤤 𞤥𞤮𞥄𞤬𞤼𞤵𞤺𞤮𞤤 𞤧𞤢𞤸𞤢𞥄",
+    "versusTextCumulativeTimerInfo":
+      "𞤳𞤵𞥄𞤼𞤮𞤪𞤮𞤲 𞤤𞤭𞤥𞤼𞤭𞤪𞤺𞤢𞤤 𞤧𞤢𞤸𞤢𞥄 𞤧𞤵𞥄𞤯𞤭𞥄𞤲𞤺𞤢𞤤 𞤺𞤮𞥄𞤼𞤢𞤤 𞤫 𞤤𞤢𞥄𞤦𞤭. 𞤣𞤢𞤪𞤼𞤭𞤲𞤵 𞤲𞤺𞤢𞤤 𞤸𞤢𞤣𞤫 𞤧𞤢𞤸𞤢𞥄 𞤬𞤮𞤬 𞤩𞤵𞤪𞤼𞤵𞤣𞤫 𞤧𞤫𞤳𞤮𞤲𞤣𞤭𞥄𞤶𞤭 𞤶𞤮𞤴𞤭, 𞤶𞤮𞤲𞥆𞤵 𞤼𞤫𞤤𞤫𞤬𞤮𞤲, 𞤷𞤢𞤺𞥆𞤢𞤤 𞤯𞤵𞤥 𞤶𞤮𞤳𞥆𞤵 𞤤𞤭𞤥𞤼"
+      "𞤭𞤪𞤺𞤢𞤤 𞤲𞤺𞤢𞤤 𞤫 𞤤𞤢𞥄𞤱𞤮𞤤 𞤺𞤢𞤪𞤮𞤱𞤮𞤤. 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤧𞤫𞤳𞤮𞤲𞤣𞤭𞥄𞤶𞤭 𞤶𞤮𞤴𞤭 𞤼𞤢𞤱𞤮, 𞤶𞤢𞥄𞤴𞤭𞥄.",
+    "versusTextCumulativeTimerRunning": "𞤧𞤢𞤸𞤢𞥄 𞤬𞤮𞤬 𞤧𞤵𞥄𞤯𞤢𞥄. 𞤣𞤢𞤪𞤼𞤭𞤲𞤵 𞤸𞤢𞤣𞤫 𞤩𞤵𞤪𞤼𞤵𞤣𞤫 𞤧𞤫𞤳𞤮𞤲𞤣𞤭𞥄𞤶𞤭 𞤶𞤮𞤴𞤭.",
+    "versusTextRules": "𞤤𞤢𞥄𞤦𞤭",
     "volumeTooltip": "𞤁𞤢𞥄𞤲𞤣𞤫",
     "wait": "𞤅𞤢𞤦𞥆𞤮...",
     "webLoadGamesFailed": "𞤏𞤢𞥄𞤱𞤢𞥄𞤤𞤭 𞤤𞤮𞥅𞤱𞤣𞤫 𞤬𞤭𞤶𞤭𞤪𞤯𞤫. 𞤎𞤫𞥅𞤱𞤼𞤮 𞤶𞤮𞤳𞥆𞤮𞤤 𞤭𞤲𞤼𞤫𞤪𞤲𞤫𞤼.",
@@ -92472,6 +94820,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ٴوز ورىسىڭىزدەگى 35 قوزغالمالى كەسكىننىڭ ىشىنەن سايكەس كەلەتىن 3 بەلگىشەنى تابىڭىز. الدىمەن بارلىق 3 جەڭىستى تابىڭىز. 20 سەكۋندتان كەيىن جوغا"
       "رى ۇپاي جەڭەدى; تەڭ ۇپاي - تەڭ ويىن.",
     "versusTextWins": "جەڭەدى!",
+    "versusTextBarrierRace": "كەدەرگٸلەر جارىسى",
+    "versusTextBarrierRaceInfo":
+      "9×9 تاقتانىڭ قاراما-قارسى شەتٸنە كەز كەلگەن ۇياشىققا بٸرٸنشٸ بولىپ جەت. ۅز كەزەگٸڭدە كۅلدەنەڭ نە تٸگٸنەن بٸر ۇياشىققا جىلجى نەمەسە ۇياشىقتارد"
+      "ىڭ اراسىنا ەكٸ ۇياشىق ۇزىندىعىنداعى ون كەدەرگٸنٸڭ بٸرٸن قوي. كەدەرگٸلەر قاباتتاسپايدى, قيىلىسپايدى جٵنە ويىنشىنىڭ بارلىق جولىن بۅگەي المايدى."
+      " كۅرشٸلەس قارسىلاستىڭ ٷستٸنەن سەكٸر; تۋرا سەكٸرۋگە كەدەرگٸ بولسا, بوس بٷيٸرگە سەكٸر.",
+    "versusTextBarrierMove": "جىلجۋ",
+    "versusTextBarrierHorizontal": "كۅلدەنەڭ كەدەرگٸ",
+    "versusTextBarrierVertical": "تٸك كەدەرگٸ",
+    "versusTextBarrierRemaining": "قالعان كەدەرگٸلەر",
+    "versusTextCumulativeTimer": "جيناقتاۋشى سەكۋندومەر",
+    "versusTextCumulativeTimerInfo":
+      "بٸر جاسىرىن سەكۋندومەردٸ كەزەكپەن پايدالانىڭدار. جالپى ۋاقىت بەس سەكۋندتان اسقانشا توقتات, تەلەفوندى بەر دە كەلەسٸ كەزەكتە سول سەكۋندومەردٸ ج"
+      "العاستىر. بەس سەكۋندتان بٸرٸنشٸ اسقان ويىنشى جەڭٸلەدٸ.",
+    "versusTextCumulativeTimerRunning": "جالپى ۋاقىت جاسىرىن. بەس سەكۋندتان اسىرماي توقتات.",
+    "versusTextRules": "ەرەجەلەر",
     "volumeTooltip": "كولەمى",
     "wait": "كۇت...",
     "webLoadGamesFailed": "ويىندار جۇكتەلمەدى. بايلانىستى تەكسەرىڭىز.",
@@ -93062,6 +95425,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "3 ئیکۆنێن وەکهەڤ د ناڤ 35 وێنەیێن د هەرەکەتێ دە ل قادا خوە ببینە. یێ هەر 3 پێشی دبینە ب سەر دکەڤە. پشتی 20 چرکەیان, خالێن هەری بلند ب سەر دکە"
       "ڤن; هەمان خال وەکهەڤی یە.",
     "versusTextWins": "ب سەر دکەڤە!",
+    "versusTextBarrierRace": "پێشبازییا استەنگان",
+    "versusTextBarrierRaceInfo":
+      "پێشی بیگیھیژە ھەر قادەکە لی کێلەکا ھەمبەر ا تابلۆیا 9×9. دی دۆرا خوە دە قادەکێ بەر بی اسۆیی ان ژۆر-ژێر ڤە ھەرە, ان ژی یەک ژی دەھ استەنگێن خوە"
+      " یێن بی دیرێژاھییا دو قادان دی ناڤبەرا قادان دە دەینێ. استەنگ نیکارین لی سەر ھەڤ بیکەڤین, ھەڤ بیبیرین ان ھەموو رێیێن لیستیکڤانەکی بیگیرین. ژی"
+      " سەر دیژبەرێ لی قادا جیران باز بیدە; ھەکە بازدانا راستەراست گیرتی بە, لی الییێ ڤالا ھەرە.",
+    "versusTextBarrierMove": "بیزیڤە",
+    "versusTextBarrierHorizontal": "استەنگا اسۆیی",
+    "versusTextBarrierVertical": "استەنگا ستوونی",
+    "versusTextBarrierRemaining": "استەنگێن مایی",
+    "versusTextCumulativeTimer": "دەما کۆمکیری",
+    "versusTextCumulativeTimerInfo":
+      "بیدۆر ھەمان دەمپیڤا ڤەشارتی بی کار بینین. بەری کو دەما گیشتی ژی پێنج چیرکەیان دەرباس بیبە بیسەکینینە, تەلەفۆنێ بیدە وو دی دۆرا دین دە ھەمان د"
+      "ەمپیڤێ بیدۆمینە. یێ کو پێشی ژی پێنج چیرکەیان دەرباس دیبە ویندا دیکە.",
+    "versusTextCumulativeTimerRunning": "دەما گیشتی ڤەشارتی یە. بەری کو ژی پێنج چیرکەیان دەرباس بیبی بیسەکینینە.",
+    "versusTextRules": "رێزیک",
     "volumeTooltip": "ئاستێ دەنگ",
     "wait": "بسێکنە...",
     "webLoadGamesFailed": "لیستک نەهاتن بارکرن. گرێدانا خوە بنێرە.",
@@ -93609,6 +95987,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ߖߊ߯ ߛߓߊ߬ ߡߍ߲ ߠߎ߬ ߓߍ߫ ߘߊߢߐ߲߯ ߟߊ߫ ߢߌߣߌ ߖߊ߯ 35 ߡߍ߲ ߠߎ߬ ߓߍ߫ ߕߊ߯ߡߊ ߟߊ߫ ߌ ߟߊ߫ ߦߏߙߏ ߟߊ߫. ߡߐ߱ ߝߟߐ ߡߍ߲ ߦߋ߫ ߛߓߊ߬ ߓߍ߯ ߛߐ߬ߘߐ߲߬ ߓߍ߫ ߛߋ߫ ߛߐߘߐ߲. ߛߋߞߏ߲ߘߌ 20 "
       "ߞߏߡߊ߸ ߡߐ߱ ߡߍ߲ ߟߊ߫ ߔߏߌ߲ߘߌ ߞߊ߬ ߗߊ ߓߍ߫ ߛߋ߫ ߛߐߘߐ߲; ߣߌ߫ ߔߏߌ߲ߘߌߟߎ ߓߍ߫ ߞߋߟߋ߲ ߕߌ߸ ߖߊߕߋ ߞߋߟߋ߲.",
     "versusTextWins": "ߣߏߕߊ߹",
+    "versusTextBarrierRace": "ߓߊߙߌߦߋ ߓߏߟߏ߯",
+    "versusTextBarrierRaceInfo":
+      "ߛߌ߯ ߝߏߟߏ ߉×߉ ߕߊߓߎߟߏ ߞߊ߯ߛߌ ߥߏߕߏ߯ ߥߎߟߊ ߟߊ ߞߊ߯ߛߌ ߏ ߞߊ߯ߛߌ ߕߏ. ߌ ߕߎߙߣ ߣߊ, ߕߊ߯ ߞߊ߯ߛߌ ߞߌߟߌߒ ߢߊ߯ ߟߊ ߥߏ ߟߋ ߛߊߒߏ-ߘߎߟߊ ߟߊ, ߣߕߋ ߓߊߙߌߦߋ ߕߊߒ ߡߌߣ ߘߎߟߊ ߓߋ ߞߊ"
+      "߯ߛߌ ߝߌߟߊ ߟߊ, ߓߊߙߌߦߋ ߘߏ߯ ߟߊ ߞߊ߯ߛߌ ߟߎ ߗߋߡߊ. ߓߊߙߌߦߋ ߟߎ ߞߊߣߊ ߕߊ߯ ߢߏߒ ߞߊߣ, ߞߊߣߊ ߢߏߒ ߕߌߜߋ, ߞߊߣߊ ߕߎߟߏߣߞߋ߯ߟߊ߯ ߡߏ߯ߟߎ ߞߊ ߛߌߙߊ߯ ߓߋ߯ ߕߎߒ. ߌ ߞߍߟߍߢߏ߯ ߡߌߣ ߓ"
+      "ߋ ߌ ߘߎߟߊ ߟߊ, ߔߊߒ ߊ ߞߎߒ ߞߊߣ; ߣߌ ߔߊߒ ߛߌߙߊ߯ ߕߌߟߌߣߕߊ ߕߎߒ ߕߊ, ߔߊߒ ߥߊ߯ߕߌ ߘߎߟߊ߯ ߟߊ.",
+    "versusTextBarrierMove": "ߕߊ߯",
+    "versusTextBarrierHorizontal": "ߓߊߙߌߦߋ ߢߊ߯ ߟߊ",
+    "versusTextBarrierVertical": "ߓߊߙߌߦߋ ߛߊߒߏ-ߘߎߟߊ ߟߊ",
+    "versusTextBarrierRemaining": "ߓߊߙߌߦߋ ߟߎ ߡߌߣ ߕߏߙߊ",
+    "versusTextCumulativeTimer": "ߥߊ߯ߕߏ ߖߊߕߋ ߟߊߖߋ",
+    "versusTextCumulativeTimerInfo":
+      "ߊߥ ߞߊ ߥߊ߯ߕߏ ߖߊߕߋ ߛߎߕߎߙߊ ߞߌߟߌߒ ߣߋ ߓߊ߯ߙߊ ߞߋ ߌ ߕߎߙߣ ߟߎ ߟߊ. ߊ ߕߌߣߣߊ ߛߊߣߌ ߥߊ߯ߕߏ ߖߎߣߕߎߣߌ ߞߊ ߕߋߡߋ ߛߋߞߏߣߘߌ ߟߎ߯ߟߎ ߞߊߣ, ߕߋߟߋߝߏߣߏ ߘߌ ߢߏߒ ߡߊ, ߥߊ߯ߕߏ ߖߊߕߋ "
+      "ߞߌߟߌߒ ߣߋ ߕߊ߯ ߌ ߕߎߙߣ ߞߋߣߘߏ߯ ߟߊ. ߡߏ߯ ߡߌߣ ߞߊ ߕߋߡߋ ߛߋߞߏߣߘߌ ߟߎ߯ߟߎ ߞߊߣ ߝߏߟߏ, ߥߏ ߟߋ ߓߋ ߛߋߒ.",
+    "versusTextCumulativeTimerRunning": "ߥߊ߯ߕߏ ߖߎߣߕߎߣߌ ߛߎߕߎߙߊ ߕߊ. ߊ ߕߌߣߣߊ ߛߊߣߌ ߌ ߞߊ ߕߋߡߋ ߛߋߞߏߣߘߌ ߟߎ߯ߟߎ ߞߊߣ.",
+    "versusTextRules": "ߞߊߣߕߏ߯ ߟߎ",
     "volumeTooltip": "ߞߎߡߐ߯ ߝߊ߲ߞߊ߯",
     "wait": "ߡߊߞߏ߯…",
     "webLoadGamesFailed": "ߕߏߟߏ߲ߟߎ ߡߊ߫ ߛߋ߫ ߞߊ߬ ߥߎߟߌ. ߌ ߟߊ߫ ߌ߲ߕߋߙߣߋߕ ߓߊߕߊ߯ ߦߋ߫.",
@@ -94184,6 +96577,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ᠰᠢᠨ᠎ᠡ ᠲᠣᠭᠠᠯᠠᠭᠤᠷ᠎ᠤᠳ ᠡᠨᠡ ᠰᠢᠨᠡᠴᠢᠯᠡᠯᠲᠡ᠎ᠡᠴᠡ ᠡᠬᠯᠡᠨ ᠪᠦᠷᠢᠳᠬᠡᠨ᠎ᠡ.",
     "gameStats_spins": "ᠡᠷᠭᠢᠯᠲᠡ",
     "rouletteModeForFun": "ᠵᠤᠭᠠᠴᠠᠬᠤ",
+    "versusTextBarrierRace": "ᠰᠠᠭᠠᠳ ᠲᠠᠢ ᠤᠷᠤᠯᠳᠤᠭᠠᠨ",
+    "versusTextBarrierRaceInfo":
+      "9×9 ᠰᠠᠮᠪᠠᠷ ᠤᠨ ᠡᠰᠡᠷᠭᠦ ᠲᠠᠯ᠎ᠠ ᠶᠢᠨ ᠵᠠᠬ᠎ᠠ ᠶᠢᠨ ᠶᠠᠮᠠᠷ ᠨᠢᠭᠡᠨ ᠨᠢᠳᠦ ᠳᠦ ᠲᠡᠷᠢᠭᠦᠨ ᠬᠦᠷᠦ᠃ ᠡᠭᠡᠯᠵᠢ ᠳᠡᠭᠡᠨ ᠨᠢᠭᠡ ᠨᠢᠳᠦ ᠬᠡᠪᠲᠡᠭᠡ ᠪᠤᠶᠤ ᠪᠣᠰᠣᠭ᠎ᠠ ᠨᠡᠭᠦ᠂ ᠡᠰᠡᠪᠡᠯ ᠬᠣᠶᠠᠷ ᠨᠢᠳ"
+      "ᠦ ᠶᠢᠨ ᠤᠷᠲᠤ ᠲᠠᠢ ᠠᠷᠪᠠᠨ ᠰᠠᠭᠠᠳ ᠤᠨ ᠨᠢᠭᠡ ᠶᠢ ᠨᠢᠳᠦᠨ ᠦ ᠬᠣᠭᠤᠷᠤᠨᠳᠤ ᠲᠠᠪᠢ᠃ ᠰᠠᠭᠠᠳ ᠳᠠᠪᠬᠤᠷᠳᠠᠵᠤ᠂ ᠣᠭᠲᠣᠯᠴᠠᠵᠤ ᠪᠣᠯᠣᠬᠤ ᠦᠭᠡᠢ᠂ ᠲᠣᠭᠯᠠᠭᠴᠢ ᠶᠢᠨ ᠪᠦᠬᠦ ᠵᠠᠮ ᠢ ᠬᠠᠭᠠᠵᠤ ᠪᠣᠯᠣᠬᠤ "
+      "ᠦᠭᠡᠢ᠃ ᠵᠡᠷᠭᠡᠯᠳᠡᠭᠡ ᠡᠰᠡᠷᠭᠦ ᠲᠣᠭᠯᠠᠭᠴᠢ ᠶᠢᠨ ᠳᠡᠭᠡᠭᠦᠷ ᠦᠰᠦᠷ᠃ ᠰᠢᠭᠤᠳ ᠦᠰᠦᠷᠬᠦ ᠵᠠᠮ ᠬᠠᠭᠠᠭᠳᠠᠪᠠᠯ ᠴᠢᠯᠥᠭᠡᠲᠡᠢ ᠬᠠᠵᠠᠭᠤ ᠲᠢᠶᠢᠰᠢ ᠦᠰᠦᠷ᠃",
+    "versusTextBarrierMove": "ᠨᠡᠭᠦᠬᠦ",
+    "versusTextBarrierHorizontal": "ᠬᠡᠪᠲᠡᠭᠡ ᠰᠠᠭᠠᠳ",
+    "versusTextBarrierVertical": "ᠪᠣᠰᠣᠭ᠎ᠠ ᠰᠠᠭᠠᠳ",
+    "versusTextBarrierRemaining": "ᠦᠯᠡᠳᠡᠭᠰᠡᠨ ᠰᠠᠭᠠᠳ",
+    "versusTextCumulativeTimer": "ᠴᠠᠭ ᠬᠤᠷᠢᠮᠲᠠᠯᠠᠬᠤ ᠰᠧᠻᠦᠨᠳ᠋ ᠬᠡᠮᠵᠢᠭᠴᠢ",
+    "versusTextCumulativeTimerInfo":
+      "ᠨᠢᠭᠡ ᠳᠠᠯᠳᠠ ᠰᠧᠻᠦᠨᠳ᠋ ᠬᠡᠮᠵᠢᠭᠴᠢ ᠶᠢ ᠡᠭᠡᠯᠵᠢᠯᠡᠨ ᠠᠰᠢᠭᠯᠠ᠃ ᠨᠡᠶᠢᠲᠡ ᠴᠠᠭ ᠲᠠᠪᠤᠨ ᠰᠧᠻᠦᠨᠳ᠋ ᠡᠴᠡ ᠬᠡᠲᠦᠷᠡᠬᠦ ᠡᠴᠡ ᠡᠮᠦᠨ᠎ᠡ ᠵᠣᠭᠰᠣᠭᠠᠵᠤ᠂ ᠤᠲᠠᠰᠤ ᠪᠠᠨ ᠳᠠᠮᠵᠢᠭᠤᠯ᠂ ᠳᠠᠷᠠᠭ᠎ᠠ ᠶᠢᠨ "
+      "ᠡᠭᠡᠯᠵᠢ ᠳᠦ ᠳᠡᠬᠢᠨ ᠦᠷᠭᠦᠯᠵᠢᠯᠡᠭᠦᠯ᠃ ᠲᠠᠪᠤᠨ ᠰᠧᠻᠦᠨᠳ᠋ ᠡᠴᠡ ᠲᠡᠷᠢᠭᠦᠨ ᠬᠡᠲᠦᠷᠡᠭᠰᠡᠨ ᠨᠢ ᠢᠯᠠᠭᠳᠠᠨ᠎ᠠ᠃",
+    "versusTextCumulativeTimerRunning": "ᠨᠡᠶᠢᠲᠡ ᠴᠠᠭ ᠳᠠᠯᠳᠠ᠃ ᠲᠠᠪᠤᠨ ᠰᠧᠻᠦᠨᠳ᠋ ᠡᠴᠡ ᠬᠡᠲᠦᠷᠡᠬᠦ ᠡᠴᠡ ᠡᠮᠦᠨ᠎ᠡ ᠵᠣᠭᠰᠣᠭᠠ᠃",
+    "versusTextRules": "ᠳᠦᠷᠢᠮ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ᠠᠷᠢᠬᠢ ᠤᠭᠤᠬᠤ ᠪᠦᠬᠦ ᠴᠠᠭ᠎ᠢ ᠣᠯᠵᠤ ᠮᠡᠳᠡᠷᠡᠢ.",
     if (includesDrinkingPrompts)
@@ -94681,6 +97089,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ꯅꯍꯥꯛꯀꯤ ꯃꯐꯝꯗꯥ ꯆꯠꯂꯤꯕꯥ ꯂꯥꯢ ꯳꯵ꯒꯤ ꯃꯅꯨꯡꯗꯥ ꯃꯥꯟꯅꯕꯥ ꯂꯥꯢ ꯳ ꯊꯤꯔꯣ꯫ ꯳ꯃꯛ ꯑꯍꯥꯟꯕꯥ ꯐꯪꯈꯤꯕꯥ ꯃꯤ ꯃꯥꯢ ꯄꯥꯛꯀꯅꯤ꯫ ꯁꯦꯀꯦꯟ꯭ꯗ ꯲꯰ ꯃꯇꯨꯡꯗꯥ ꯄꯣꯏꯟꯠ ꯍꯦꯅꯕꯥ ꯃꯤ ꯃꯥꯢ ꯄꯥꯛꯀꯅꯤ; ꯄꯣꯏꯟꯠ ꯃꯥ"
       "ꯟꯅꯔꯕꯗꯤ ꯃꯥꯟꯅꯒꯅꯤ꯫",
     "versusTextWins": "ꯃꯥꯢꯄꯥꯛꯂꯦ!",
+    "versusTextBarrierRace": "ꯊꯤꯪꯖꯤꯅꯕ ꯆꯪꯗꯝꯅꯕ",
+    "versusTextBarrierRaceInfo":
+      "꯹×꯹ ꯕꯣꯔ꯭ꯗ ꯑꯗꯨꯒꯤ ꯃꯟꯅꯗꯕ ꯃꯌꯀꯩꯒꯤ ꯈ꯭ꯕꯏꯗꯒꯤ ꯃꯄꯅꯒꯤ ꯃꯐꯝ ꯑꯃꯠꯇꯗ ꯑꯍꯅꯕ ꯊꯨꯪꯎ꯫ ꯅꯍꯛꯀꯤ ꯇꯔꯛꯀꯤ ꯃꯇꯃꯗ ꯃꯇꯦꯛ ꯑꯃ ꯄꯔꯦꯪ ꯅꯠꯔꯒ ꯋꯪꯅ ꯆꯠꯂꯣ, ꯅꯠꯔꯒ ꯃꯇꯦꯛ ꯑꯅꯤ ꯆꯪꯗꯕ ꯊꯤꯪꯖꯤꯅꯕ ꯗꯁꯒꯤ "
+      "ꯑꯃ ꯃꯇꯦꯀꯁꯤꯪꯒꯤ ꯃꯔꯛꯇ ꯊꯝꯃꯨ꯫ ꯊꯤꯪꯖꯤꯅꯕꯁꯤꯪ ꯑꯃ ꯑꯃꯒꯤ ꯃꯊꯛꯇ ꯊꯝꯕ, ꯛꯔꯁ ꯇꯧꯕ, ꯅꯠꯔꯒ ꯈꯦꯂꯣꯌꯔ ꯑꯃꯠꯇꯒꯤ ꯂꯝꯕꯤ ꯄꯨꯝꯅꯃꯛ ꯊꯤꯪꯕ ꯌꯗꯦ꯫ ꯃꯅꯛꯀꯤ ꯀꯪꯕꯨ ꯅꯠꯔꯒ ꯈꯦꯂꯣꯌꯔ ꯑꯗꯨ ꯊꯣꯛꯅ ꯆꯠꯂꯣ; "
+      "ꯆꯨꯝꯅ ꯊꯣꯀꯄ ꯌꯗ꯭ꯔꯕꯗꯤ ꯑꯍꯪꯕ ꯃꯌꯀꯩꯗ ꯊꯣꯀꯎ꯫",
+    "versusTextBarrierMove": "ꯆꯠꯂꯣ",
+    "versusTextBarrierHorizontal": "ꯄꯔꯦꯪꯒꯤ ꯊꯤꯪꯖꯤꯅꯕ",
+    "versusTextBarrierVertical": "ꯋꯪꯅ ꯊꯤꯪꯖꯤꯅꯕ",
+    "versusTextBarrierRemaining": "ꯂꯩꯔꯤꯕ ꯊꯤꯪꯖꯤꯅꯕꯁꯤꯪ",
+    "versusTextCumulativeTimer": "ꯇꯤꯟꯅꯕ ꯃꯇꯃꯒꯤ ꯘꯔꯤ",
+    "versusTextCumulativeTimerInfo":
+      "ꯇꯔꯛꯀꯤ ꯇꯔꯛꯀꯤ ꯎꯠꯇꯕ ꯘꯔꯤ ꯑꯃ ꯃꯇꯝ ꯈꯔꯗ ꯁꯤꯖꯤꯟꯅꯔꯣ꯫ ꯑꯄꯨꯅꯕ ꯃꯇꯝ ꯁꯦꯀꯦꯟꯗ ꯃꯉ ꯍꯦꯅꯗ꯭ꯔꯤꯉꯩꯗ ꯂꯦꯞꯂꯨ, ꯐꯣꯟ ꯄꯤꯔꯣ ꯑꯃꯁꯨꯪ ꯃꯇꯨꯪꯒꯤ ꯇꯔꯛꯀꯤ ꯑꯗꯨꯃꯛ ꯘꯔꯤ ꯍꯧꯒꯠꯂꯣ꯫ ꯑꯍꯅꯕ ꯁꯦꯀꯦꯟꯗ ꯃꯉ "
+      "ꯍꯦꯅꯕ ꯃꯤ ꯃꯌ ꯄꯃꯍꯅꯒꯅꯤ꯫",
+    "versusTextCumulativeTimerRunning": "ꯑꯄꯨꯅꯕ ꯃꯇꯝ ꯎꯠꯇꯗꯦ꯫ ꯁꯦꯀꯦꯟꯗ ꯃꯉ ꯍꯦꯅꯗ꯭ꯔꯤꯉꯩꯗ ꯂꯦꯞꯂꯨ꯫",
+    "versusTextRules": "ꯅꯤꯌꯃꯁꯤꯪ",
     "volumeTooltip": "ꯃꯈꯣꯟ ꯃꯌꯥꯡ",
     "wait": "ꯉꯥꯢꯔꯣ...",
     "webLoadGamesFailed": "ꯒꯦꯃꯁꯤꯡ ꯍꯥꯡꯗꯣꯛꯄꯥ ꯉꯝꯗꯦ꯫ ꯏꯟꯇꯔꯅꯦꯠ ꯌꯦꯡꯁꯤꯅꯎ꯫",
@@ -95238,6 +97661,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "نویں کاؤنٹر ایس اپ ڈیٹ توں ڈیٹا درج کرنا شروع کردے نیں۔",
     "gameStats_spins": "گھماؤ",
     "rouletteModeForFun": "مزے لئی",
+    "versusTextBarrierRace": "رکاوٹاں دی دوڑ",
+    "versusTextBarrierRaceInfo":
+      "9×9 بورڈ دے الٹ کنارے دے کسے وی خانے تائیں پہلاں پہنچو۔ اپنی واری وچ ہک خانہ افقی یا عمودی چلو یا اپنی دس دو خانے لمیاں رکاوٹاں وچوں ہک خانیا"
+      "ں دے وچکار لاؤ۔ رکاوٹاں ہک دوجی دے اتے نہیں آ سکدیاں، ہک دوجی نوں کاٹ نہیں سکدیاں تے کسے کھڈاری دے سارے راستے بند نہیں کر سکدیاں۔ نال والے مخ"
+      "الف اتوں چھال مارو؛ جے سدھی چھال رک گئی اے تاں خالی پاسے چھال مارو۔",
+    "versusTextBarrierMove": "چلو",
+    "versusTextBarrierHorizontal": "افقی رکاوٹ",
+    "versusTextBarrierVertical": "عمودی رکاوٹ",
+    "versusTextBarrierRemaining": "باقی رکاوٹاں",
+    "versusTextCumulativeTimer": "جمع ہون والے سمے دی سٹاپ واچ",
+    "versusTextCumulativeTimerInfo":
+      "واری واری اکو لکی ہوئی سٹاپ واچ ورتو۔ کل سما پنج سیکنڈ توں ودھن توں پہلاں روکو، فون اگے دیو تے اگلی واری اوسے سٹاپ واچ نوں جاری رکھو۔ جیہڑا پ"
+      "ہلاں پنج سیکنڈ پار کرے گا اوہ ہارے گا۔",
+    "versusTextCumulativeTimerRunning": "کل سما لکیا ہویا اے۔ پنج سیکنڈ پار کرن توں پہلاں روکو۔",
+    "versusTextRules": "اصول",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "پین دے ہر پروںپٹ دی کھوج کرو۔",
     if (includesDrinkingPrompts)
@@ -95832,6 +98270,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ⴰⴼ 3 ⵏ ⵜⵉⵚⵓⵡⴰⵔ ⵉⵜⵜⵛⴰⴱⴰⵏ ⵊⴰⵔ 35 ⵏ ⵜⵉⵚⵓⵡⴰⵔ ⵉⵜⵃⴻⵔⵔⵉⴽⴻⵏ ⴷⵉ ⵍⵊⵉⵀ ⵏⵏⴻⵛ. ⵡⴻⵏⵏⵉ ⴷ ⴰⵎⴻⵣⵡⴰⵔⵓ ⵢⵓⴼⴰⵏ ⴽⵔⴰⴹ ⴰⴷ ⵉⵔⴱⴻⵃ. ⴷⴻⴼⴼⵉⵔ 20 ⵏ ⵉⵙⴳⵓⵔⴻⵏ, ⵡⴻⵏⵏⵉ ⵖⴰⵔⴻⵙ ⴽⵜⴻⵕ"
       " ⴰⴷ ⵉⵔⴱⴻⵃ; ⵎⴰ ⵇⴰⴷⴷⴻⵏ ⴰⴷ ⵜⵇⴰⴷⴷⴻⵎ.",
     "versusTextWins": "ⵉⵔⴱⴻⵃ!",
+    "versusTextBarrierRace": "ⵜⴰⵉⵖⵓⵔⵉ ⵏ ⵢⵉⵃⴱⴰⵙⴻⵏ",
+    "versusTextBarrierRaceInfo":
+      "ⴰⵡⴻⴹ ⴷ ⴰⵎⴻⵣⵡⴰⵔⵓ ⵖⴻⵔ ⴽⵓⵔ ⵜⵉⵅⵅⴰⵎⵜ ⵣⵉ ⵔⵊⵉⵀⵜ ⵏⵏⵉⴹⴻⵏ ⵏ ⵜⴰⴱⵍⴻⵔⵓ 9×9. ⴷⵉ ⵏⵏⵓⴱⴰ ⵏⵏⵛ, ⵃⴻⵔⵔⴽ ⵜⵉⵅⵅⴰⵎⵜ ⵉⵛⵜ ⵙ ⵔⵄⴻⵔⴹ ⵏⴻⵖ ⵖⴻⵔ ⵡⴰⴷⴷⴰ ⵏⴻⵖ ⴰⵙⴰⵡⴻⵏ, ⵏⴻⵖ ⵙⴻⵔⵙ ⵉⵊⵊ"
+      "ⴻⵏ ⵣⵉ ⵎⵔⴰⵡ ⵏ ⵢⵉⵃⴱⴰⵙⴻⵏ ⵏⵏⵛ ⵏ ⵜⵏⴰⵢⵉⵏ ⵏ ⵜⵉⵅⵅⴰⵎⵉⵏ ⵊⴰⵔ ⵜⵉⵅⵅⴰⵎⵉⵏ. ⵉⵃⴱⴰⵙⴻⵏ ⵡⴰⵔ ⵣⵎⵉⵔⴻⵏ ⴰⴷ ⵎⵙⴻⴽⴽⵏⴻⵏ ⵏⴻⵖ ⴰⴷ ⵎⵏⴻⵖⴻⵏ ⵏⴻⵖ ⴰⴷ ⵃⴻⴱⵙⴻⵏ ⵎⴰⵔⵔⴰ ⵉⴱⴻⵔⴷⴰⵏ ⵏ ⵓⵎⵓⵔⴰⵔ"
+      ". ⵏⴳⴻⵣ ⵙ ⵓⴼⴻⵍⵍⴰ ⵏ ⵓⵎⵏⴰⵖ ⵢⴻⵍⵍⴰⵏ ⵖⴻⵔ ⵜⴰⵎⴰ ⵏⵏⵛ; ⵎⴰ ⵉⵃⴱⴻⵙ ⵓⵏⴻⵇⵇⴻⵣ ⵙⵔⵉⴷ, ⵏⴳⴻⵣ ⵖⴻⵔ ⵜⴰⵎⴰ ⵜⴰⵅⴰⵡⵉⵜ.",
+    "versusTextBarrierMove": "ⵃⴻⵔⵔⴽ",
+    "versusTextBarrierHorizontal": "ⴰⵃⴱⴰⵙ ⵙ ⵔⵄⴻⵔⴹ",
+    "versusTextBarrierVertical": "ⴰⵃⴱⴰⵙ ⴰⵙⴰⵡⴻⵏ-ⵡⴰⴷⴷⴰ",
+    "versusTextBarrierRemaining": "ⵉⵃⴱⴰⵙⴻⵏ ⵉⵇⵇⵉⵎⴻⵏ",
+    "versusTextCumulativeTimer": "ⵔⵃⵉⵙⴰⴱ ⵏ ⵔⵡⴻⵇⵜ ⵉⵜⵜⴻⵎⵍⴻⵍ",
+    "versusTextCumulativeTimerInfo":
+      "ⵙⵎⴻⵔⵙⵎ ⵉⵊⵊⴻⵏ ⵏ ⵔⵃⵉⵙⴰⴱ ⵏ ⵔⵡⴻⵇⵜ ⵢⴻⴼⴼⵔⴻⵏ ⵙ ⵏⵏⵓⴱⴰ. ⵃⴱⴻⵙ-ⵉⵜ ⵇⴱⴻⵔ ⵎⴰ ⵉⵄⴻⴷⴷⴰ ⵔⵡⴻⵇⵜ ⴽⴰⵎⴻⵍ ⵙⴻⵎⵎⵓⵙ ⵏ ⵜⴰⵙⵉⵏⵉⵏ, ⴼⴽⴻⵎ ⵜⵉⵍⵉⵒⵀⵓⵏⴻ, ⴽⴻⵎⵎⴻⵍ ⵙ ⵔⵃⵉⵙⴰⴱ-ⵏⵏⵉ ⴷⵉ ⵏⵏ"
+      "ⵓⴱⴰ ⵉ ⴷ-ⵢⵓⵙⴰⵏ. ⵡⴻⵏⵏⵉ ⵉⵄⴻⴷⴷⴰⵏ ⵙⴻⵎⵎⵓⵙ ⵏ ⵜⴰⵙⵉⵏⵉⵏ ⴷ ⴰⵎⴻⵣⵡⴰⵔⵓ ⴰⴷ ⵉⴹⴻⵄ.",
+    "versusTextCumulativeTimerRunning": "ⵔⵡⴻⵇⵜ ⴽⴰⵎⴻⵍ ⵢⴻⴼⴼⵔⴻⵏ. ⵃⴱⴻⵙ ⵇⴱⴻⵔ ⵎⴰ ⵜⵄⴻⴷⴷⴰⴷ ⵙⴻⵎⵎⵓⵙ ⵏ ⵜⴰⵙⵉⵏⵉⵏ.",
+    "versusTextRules": "ⵔⵇⴰⵡⴰⵏⵉⵏ",
     "volumeTooltip": "ⵚⵚⵓⵜ",
     "wait": "ⵄⴻⵙ...",
     "webLoadGamesFailed": "ⵡⴰⵔ ⵏⴻⵣⵎⵉⵔ ⵛⴰ ⴰⴷ ⵏⴻⵙⵙⴰⵍⵉ ⵓⵔⴰⵔⴰⵜ. ⵥⴻⵔ ⵍ'ⵉⵏⵜⴻⵔⵏⴻⵜ ⵏⵏⴻⵛ.",
@@ -96396,6 +98849,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "हिन अपडेट खां पोइ नवां काउंटर रिकार्ड कया व्या आहिनि",
     "gameStats_spins": "स्पिन",
     "rouletteModeForFun": "मज़े लाइ",
+    "versusTextBarrierRace": "रुकावटुनि जी डौड़",
+    "versusTextBarrierRaceInfo":
+      "9×9 तख़्ते जे साम्हूं वारे किनारे जे कंहिं बि खाने ताईं पहिरियां पंहुचो। पंहिंजी वारीअ में हिकु ख़ानो आडो या उभो हलो, या ॿनि खाननि जी डीघाईअ "
+      "वारीअ पंहिंजीअ डह रुकावटुनि मां हिक रुकावट खाननि जे विच रखो। रुकावटूं हिक ॿीअ मथां न अचनि, हिक ॿीअ खे न काटिनि या कंहिं रांदीगर जा सभ रस्ता ब"
+      "ंद न करिनि। पासे वारे विरोधीअ मथां टपो; जेकर सिधी छलांग बंद हुजे त ख़ाली पासे टपो।",
+    "versusTextBarrierMove": "हलो",
+    "versusTextBarrierHorizontal": "आडी रुकावट",
+    "versusTextBarrierVertical": "उभी रुकावट",
+    "versusTextBarrierRemaining": "बाक़ी रुकावटूं",
+    "versusTextCumulativeTimer": "गॼु थींदड़ वक़्त जी स्टॉपवॉच",
+    "versusTextCumulativeTimerInfo":
+      "वारी वारी हिक ई लिकल स्टॉपवॉच इस्तेमाल कयो। कुल वक़्त पंज सेकंडनि खां वधण खां पहिरियां रोको, फोन ॾियो ऐं अॻली वारीअ में साॻी स्टॉपवॉच जारी रख"
+      "ो। जेको पहिरियां पंज सेकंडनि खां वधे सो हाराईंदो।",
+    "versusTextCumulativeTimerRunning": "कुल वक़्त लिकल आहे। पंज सेकंडनि खां वधण खां पहिरियां रोको।",
+    "versusTextRules": "क़ाइदा",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "हर पींदे प्रॉम्प्ट खे खोजो",
     if (includesDrinkingPrompts)
@@ -96886,6 +99354,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Af 3 tiṣuwar icban ɣ 35 tiṣuwar immussunin ɣ ljih nnk. Win yufan kraḍ d amzwaru rad irbḥ. Dffir 20 tasinin, win ɣur ugar rad irbḥ; iɣ qaddn, "
       "tqaddam.",
     "versusTextWins": "irbḥ!",
+    "versusTextBarrierRace": "Tazla n iḥbasn",
+    "versusTextBarrierRaceInfo":
+      "Awi rriḥ qbl wiyyad s kra n tixxamt ɣ tama nniḍn n tfelwit 9×9. Ɣ nnubt nnk, ddu yat tixxamt s lɛrḍ niɣ s uflla-daw, niɣ srs yan sg mraw n yi"
+      "ḥbasn nnk n snat n tixxamin ɣ gar tixxamin. Ur zmirn iḥbasn ad mḍaln, ad mgaln niɣ ad qqnn kullu iberdan n yan umurar. Ngez ɣf umurar yellan "
+      "tama nnk; ma iḥbs uneqqez usrid, ngez s tama taxawit.",
+    "versusTextBarrierMove": "Ddu",
+    "versusTextBarrierHorizontal": "Aḥbas s lɛrḍ",
+    "versusTextBarrierVertical": "Aḥbas s uflla-daw",
+    "versusTextBarrierRemaining": "Iḥbasn iqqimn",
+    "versusTextCumulativeTimer": "Aḥsab n wakud ittijmaɛn",
+    "versusTextCumulativeTimerInfo":
+      "Smrsm yan uḥsab n wakud iffarn s nnubat. Ḥbs qbl ma akud kullu iga uggar n smmus n tasinin, fki tilifun, kmmel aḥsab ann ɣ nnubt i d-ittddu. "
+      "Win iɛeddan smmus n tasinin d amzwaru rad ixsr.",
+    "versusTextCumulativeTimerRunning": "Akud kullu iffarn. Ḥbs qbl ma tɛaddit smmus n tasinin.",
+    "versusTextRules": "Lqawanin",
     "volumeTooltip": "Ṣṣut",
     "wait": "Rǧu...",
     "webLoadGamesFailed": "Ur nẓḍar ad nssali urarn. Ẓr internet nnk.",
@@ -97415,6 +99898,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Pronađite 3 odgovarajuće ikone među 35 pokretnih slika u svom polju. Prvi je pronašao sve 3 pobede. Posle 20 sekundi pobeđuje veći rezultat; "
       "jednaki rezultati su nerešeni.",
     "versusTextWins": "pobeđuje!",
+    "versusTextBarrierRace": "Trka sa preprekama",
+    "versusTextBarrierRaceInfo":
+      "Stigni prvi do bilo kog polja na suprotnoj ivici table 9×9. U svom potezu pomeri se za jedno polje vodoravno ili uspravno ili postavi jednu o"
+      "d svojih deset prepreka dužine dva polja između polja. Prepreke se ne smeju preklapati, ukrštati ili zatvoriti sve puteve nekom igraču. Presk"
+      "oči susednog protivnika; ako je skok pravo blokiran, skoči na slobodnu stranu.",
+    "versusTextBarrierMove": "Pomeri",
+    "versusTextBarrierHorizontal": "Vodoravna prepreka",
+    "versusTextBarrierVertical": "Uspravna prepreka",
+    "versusTextBarrierRemaining": "Preostale prepreke",
+    "versusTextCumulativeTimer": "Zbirna štoperica",
+    "versusTextCumulativeTimerInfo":
+      "Naizmenično koristite istu skrivenu štopericu. Zaustavi je pre nego što ukupno vreme pređe pet sekundi, predaj telefon i nastavi istu štoperi"
+      "cu u sledećem potezu. Prvi koji pređe pet sekundi gubi.",
+    "versusTextCumulativeTimerRunning": "Ukupno vreme je skriveno. Zaustavi pre nego što pređeš pet sekundi.",
+    "versusTextRules": "Pravila",
     "volumeTooltip": "Jačina zvuka",
     "wait": "Sačekaj...",
     "webLoadGamesFailed": "Nije moguće učitati igre. Proverite svoju vezu.",
@@ -97954,6 +100452,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ۆز مېیدانیڭیزداکی 35 حېرېکېتلی شېکیلیڭ اراسىندا 3 گابات گېلیەن نیشانی تاپیڭ. یلکی بیلېن 3 یېڭشیڭ حېممېسینی تاپمالی. 20 سېکۇنتدان سوڭ حاس یوکا"
       "رى بال یېڭیەر; دېڭ باللار دېڭمې-دېڭدیر.",
     "versusTextWins": "یېڭیەر!",
+    "versusTextBarrierRace": "پأسگەلچیلیك یاریشی",
+    "versusTextBarrierRaceInfo":
+      "9×9 تاگتانیڭ گارشیلیكلی گیراسینداكی یسلەندیك ؤیجۈگە یلكی یەت. نوباتیڭدا كەسەلیگینە یا-دا دیكلیگینە بیر ؤیجۈك سۈیش یا-دا یكی ؤیجۈك ۇزینلیگیندا"
+      "كی ون پأسگەلچیلیگیڭ بیرینی ؤیجۈكلەریڭ اراسینا گوی. پأسگەلچیلیكلەر بیری-بیرینیڭ ۈستۈنە دۈشۈپ, كەسیشیپ یا-دا ویۇنچینیڭ أھلی یولۇنی یاپیپ بیلمەز"
+      ". یاناشیك گارشیداشیڭ ۈستۈندەن بؤك; گؤنی بؤكۈش یاپیك بولسا, بوش گاپدالا بؤك.",
+    "versusTextBarrierMove": "سۈیشۈر",
+    "versusTextBarrierHorizontal": "كەسە پأسگەلچیلیك",
+    "versusTextBarrierVertical": "دیك پأسگەلچیلیك",
+    "versusTextBarrierRemaining": "گالان پأسگەلچیلیكلەر",
+    "versusTextCumulativeTimer": "جەملەنیأن سەكۇندومەر",
+    "versusTextCumulativeTimerInfo":
+      "بیر گیزلین سەكۇندومەری گەزەكلەشیپ ۇلانیڭ. جەمی واگت بأش سەكۇنتدان گەچمأنكأ ونی ساكلا, تەلەفونی گەچیر وە یندیكی نوباتدا شول سەكۇندومەری دووام "
+      "ەتدیر. بأش سەكۇنتدان یلكینجی گەچەن ۇتۇلیار.",
+    "versusTextCumulativeTimerRunning": "جەمی واگت گیزلین. بأش سەكۇنتدان گەچمأنكأ ساكلا.",
+    "versusTextRules": "دۈزگۈنلەر",
     "volumeTooltip": "سېس",
     "wait": "گاراش...",
     "webLoadGamesFailed": "ویۇن یۈکلەپ بولمادى باگلانیشیگیڭیزی بارلاڭ.",
@@ -98494,6 +101007,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "Өз мәйданиңдики 35 данә һәрикәтчан рәсим арисидин мас келидиған 3 синбәлгини тап. Үчиниму биринчи тапқан утиду. 20 секунттин кейин номури юқи"
       "ри болған утиду; номурлар тәң болса тәңлишиду.",
     "versusTextWins": "Утти!",
+    "versusTextBarrierRace": "тосақ мусабиқиси",
+    "versusTextBarrierRaceInfo":
+      "9×9 тахтиниң қарши четидики халиған катәкчигә алди билән йетип бар. нөвитиңдә бир катәкчә тоғрисиға йаки тик һәрикәт қил, йаки икки катәкчә у"
+      "зунлуқтики он тосақниң бирини катәкчиләрниң арисиға қой. тосақлар үсти-үстигә қойулмайду, кесишәлмәйду вә һечқандақ ойунчиниң барлиқ йоллирин"
+      "и тосалмайду. қошна рәқибиниң үстидин сәкрә; түз сәкрәш тосулған болса, бош йаққа сәкрә.",
+    "versusTextBarrierMove": "йөткә",
+    "versusTextBarrierHorizontal": "тоғра тосақ",
+    "versusTextBarrierVertical": "тик тосақ",
+    "versusTextBarrierRemaining": "қалған тосақлар",
+    "versusTextCumulativeTimer": "җуғлинидиған вақит санйғуч",
+    "versusTextCumulativeTimerInfo":
+      "бирла йошурун вақит санйғучни нөвәт билән ишләт. омумий вақит бәш секунттин ешиштин бурун тохтат, телефонни өткүзүп бәр вә кейинки нөвәттә шу"
+      " вақит санйғучни давамлаштур. бәш секунттин тунҗи ешип кәткән уттуриду.",
+    "versusTextCumulativeTimerRunning": "омумий вақит йошурулған. бәш секунттин ешиштин бурун тохтат.",
+    "versusTextRules": "қаидиләр",
     "volumeTooltip": "Аваз күчлүклүки",
     "wait": "Сақла...",
     "webLoadGamesFailed": "Оюнларни йүклигили болмиди. Торни тәкшүр.",
@@ -99040,6 +101568,21 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ۉز مایدانینگیزداگی 35 تا هاراکاتلانووچی تاسویر اراسیدان 3 تا ماس پیکتاگرامما تاپینگ. بیرینچی بۉلیب بارچا 3 غالابانی تاپینگ. 20 سانییادان کېیی"
       "ن یوقاری بالل یوتادی; تېنگ هیسابلار دورانگ هیسابلانادی.",
     "versusTextWins": "غالابا قازانادی!",
+    "versusTextBarrierRace": "تۆسیقلار پایگاسی",
+    "versusTextBarrierRaceInfo":
+      "9×9 تاختانینگ قاراما-قارشی چەتیداگی یستالگان کاتاککا بیرینچی یەتیب بار. ناۋباتینگدا گاریزانتال یاکی ۋەرتیکال بیر کاتاککا یۇر یاکی یککی کاتاک "
+      "ۇزۇنلیکداگی ۆنتا تۆسیغینگدان بیرینی کاتاکلار اراسیگا قۆی. تۆسیقلار ۇستما-ۇست تۇشیشی, کەسیشیشی یاکی بیرار ۆیینچینینگ بارچا یۆللارینی تۆسیشی مۇ"
+      "مکین ەماس. یانیداگی راقیب ۇستیدان ساکرا; تۆغری ساکراش تۆسیلسا, بۆش یان تامانگا ساکرا.",
+    "versusTextBarrierMove": "یۇریش",
+    "versusTextBarrierHorizontal": "گاریزانتال تۆسیق",
+    "versusTextBarrierVertical": "ۋەرتیکال تۆسیق",
+    "versusTextBarrierRemaining": "قالگان تۆسیقلار",
+    "versusTextCumulativeTimer": "ییغیلۇۋچی سەکۇندامەر",
+    "versusTextCumulativeTimerInfo":
+      "بیتتا یاشیرین سەکۇندامەردان ناۋباتما-ناۋبات فایدالانینگ. ۇمۇمیی ۋاقت بەش سانییادان اشماسیدان ۇنی تۆختات, تەلەفاننی ۇزات ۋا کەیینگی ناۋباتدا ش"
+      "ۇ سەکۇندامەرنی داۋام ەتتیر. بەش سانییادان بیرینچی اشگان یۇتقازادی.",
+    "versusTextCumulativeTimerRunning": "ۇمۇمیی ۋاقت یاشیرین. بەش سانییادان اشیرمای تۆختات.",
+    "versusTextRules": "قایدالار",
     "volumeTooltip": "اواز بالاندلیگی",
     "wait": "کوت...",
     "webLoadGamesFailed": "اۉیینلارنی یوکلاب بۉلمادی. ولانیشینگیزنی تېکشیرینگ.",
@@ -99536,6 +102079,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_spins": "轉動次數",
     "rouletteModeForFun": "娛樂模式",
     "versusTextBriscaShowHand": "檢視我的手牌",
+    "versusTextBarrierRace": "障礙競速",
+    "versusTextBarrierRaceInfo": "率先到達 9×9 棋盤對邊的任意一格。每個回合可橫向或縱向移動一格，或放置十道長度為兩格的障礙之一。障礙不能重疊、交叉，也不能封死任何玩家的全部路線。對手相鄰時可以跳過；若直跳被阻擋，可跳到空閒側格。",
+    "versusTextBarrierMove": "移動",
+    "versusTextBarrierHorizontal": "橫向障礙",
+    "versusTextBarrierVertical": "縱向障礙",
+    "versusTextBarrierRemaining": "剩餘障礙",
+    "versusTextCumulativeTimer": "累積秒錶",
+    "versusTextCumulativeTimerInfo": "輪流使用同一個隱藏的秒錶。在累計時間超過5秒之前停表，把手機交給對方，下一個回合繼續計時。先超過5秒的玩家輸。",
+    "versusTextCumulativeTimerRunning": "累計時間已隱藏。請在超過5秒之前停表。",
+    "versusTextRules": "規則",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "發現每一個飲酒提示。",
     if (includesDrinkingPrompts)
