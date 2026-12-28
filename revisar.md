@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Kpelle — game_data_kpe.json
 
-- Las 16 cláusulas parciales detectadas en el diagnóstico anterior se reconstruyeron por completo en las ocho parejas. Queda contraste sintáctico/ortográfico de esas oraciones compuestas y comprensión Guinea/Liberia; los nueve casos provisionales específicos anteriores se cerraron en significado. Las nuevas señales están en [diagnostico-v2.md](diagnostico-v2.md), sin correcciones.
+- Las 16 cláusulas parciales detectadas en el diagnóstico anterior se reconstruyeron por completo en las ocho parejas. Queda contraste sintáctico/ortográfico de esas oraciones compuestas y comprensión Guinea/Liberia; los nueve casos provisionales específicos anteriores se cerraron en significado. Los residuos y el contraste de los provisionales se documentan en [diagnostico-v2.md](diagnostico-v2.md); no se duplica el listado.
 
 - El bloque original contenía frases completas en inglés, una negación experiencial inconsistente y parejas artificiales de Impostor. Se corrigieron las frases y reconstruyeron las 300 parejas; queda una dificultad concreta de naturalidad y cobertura dialectal: comprobar las construcciones con `Fé tá … ní` frente a la variante guineana, especialmente en las frases largas, y decidir las equivalencias de uso juvenil para los conceptos técnicos y sexuales que aún conservan préstamos ingleses (p. ej., `sex`, `masturbate`, `challenge`, `player` y las especies e instrumentos poco documentados de Impostor). No confundir la validación estructural con una certificación nativa. Referencias: [Thach y Dwyer, gramática y léxico del kpelle liberiano](https://files.eric.ed.gov/fulltext/ED217690.pdf) y [Konoshenko, diccionario kpelle guineano](https://llacan.cnrs.fr/PDF/Mandenkan62/62konoshenko.pdf).
 
@@ -251,7 +251,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Dudas específicas de las pruebas V2
 
-- Cerradas las 175 incidencias específicas (148 corregidas, 27 justificadas). Segunda revisión: todos los casos residuales documentados de Kpelle, Fon y Tamasheq contrastados, 3.629 direcciones modificadas. Persisten casos sin equivalente acreditado, correcciones parciales y composiciones provisionales; consultar las matrices vigentes de [diagnostico-v2.json](diagnostico-v2.json), sin duplicar listados. No confundir adaptación cultural justificada con error semántico.
+- Tercera revisión: 2.025 direcciones provisionales/parciales examinadas; 848 cerradas documentalmente, 1.177 mantienen dudas específicas sin corroboración suficiente, incluidas las locuciones especializadas de Kpelle, Tamasheq y Fon. Consultar la matriz vigente de [diagnostico-v2.json](diagnostico-v2.json). No confundir adaptación cultural justificada con error semántico.
 - Al traspasar estas versiones a main, actualizar las cuatro claves exactas de la carta del huevo en app/lib/common/easter_dare_words.dart (Kpelle tɛ́ɛ-ɣaloŋ, Tamasheq tasădalt; el JSON detalla antes/después). No se ha tocado el código de main.
 
 - Los dos textos casi redundantes de origen (seis colisiones en Nuosu y kazajo) no presentan una desviación atribuible a la traducción; no se elimina ninguna carta sin decidir el cambio editorial global.
