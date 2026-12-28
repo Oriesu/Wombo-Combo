@@ -1,4 +1,5 @@
 import 'package:flutter/services.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:wombo_combo_test_target/common/app_assets.dart';
@@ -24,6 +25,26 @@ void main() {
       final key = appAssetKey(path);
       expect(keys, contains(key));
       expect((await rootBundle.load(key)).lengthInBytes, greaterThan(0));
+    }
+  });
+
+  test('the seven original gallery SVG icons load in every theme', () async {
+    const icons = [
+      'minigame_secret_sum.svg', 'minigame_blackjack.svg', 'minigame_connect_four.svg', 'minigame_card_match.svg',
+      'minigame_poker.svg', 'minigame_pong.svg', 'minigame_sliding_tic_tac_toe.svg'
+    ];
+    for (final icon in icons) {
+      final key = appAssetKey('assets/icons/$icon');
+      final picture = await vg.loadPicture(SvgAssetLoader(key, assetBundle: rootBundle), null);
+      try {
+        expect(picture.size.width, 64, reason: icon);
+        expect(picture.size.height, 64, reason: icon);
+        for (final theme in AppEventTheme.values) {
+          expect(await EventAssetBundle(theme).loadString('assets/icons/$icon'), await rootBundle.loadString(key), reason: icon);
+        }
+      } finally {
+        picture.picture.dispose();
+      }
     }
   });
 

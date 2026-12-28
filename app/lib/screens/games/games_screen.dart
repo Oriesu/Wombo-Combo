@@ -1,10 +1,12 @@
 import 'dart:async' show unawaited;
 
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../achievements/achievement_service.dart';
 
 import '../../common/app_accessibility.dart';
+import '../../common/app_assets.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/screen_components.dart';
 import '../../common/event_theme.dart';
@@ -27,23 +29,38 @@ class GamesScreen extends StatelessWidget {
 
   static String _iconFor(VersusChallenge game) => switch (game) {
     VersusChallenge.ticTacToe => 'ui_grid_on.webp',
-    VersusChallenge.pong => 'ui_sports_esports.webp',
+    VersusChallenge.pong => 'minigame_pong.svg',
     VersusChallenge.memory => 'ui_extension.webp',
-    VersusChallenge.poker => 'ui_style.webp',
+    VersusChallenge.poker => 'minigame_poker.svg',
     VersusChallenge.wanted => 'ui_center_focus_strong.webp',
     VersusChallenge.tapRace => 'ui_touch_app.webp',
     VersusChallenge.trafficLight => 'ui_traffic.webp',
     VersusChallenge.perfectTimer => 'ui_timer.webp',
     VersusChallenge.higherLower => 'ui_trending_up.webp',
-    VersusChallenge.cardMatch => 'ui_view_carousel.webp',
+    VersusChallenge.cardMatch => 'minigame_card_match.svg',
     VersusChallenge.precision => 'ui_gps_fixed.webp',
-    VersusChallenge.blackjack => 'ui_credit_card.webp',
+    VersusChallenge.blackjack => 'minigame_blackjack.svg',
     VersusChallenge.diceDuel => 'ui_casino.webp',
-    VersusChallenge.connectFour || VersusChallenge.slidingTicTacToe => 'ui_grid_on.webp',
+    VersusChallenge.connectFour => 'minigame_connect_four.svg',
+    VersusChallenge.slidingTicTacToe => 'minigame_sliding_tic_tac_toe.svg',
     VersusChallenge.brisca => 'ui_style.webp',
-    VersusChallenge.secretSum => 'ui_casino.webp',
+    VersusChallenge.secretSum => 'minigame_secret_sum.svg',
     _ => 'ui_sports_esports.webp'
   };
+
+  Widget _buildIcon(BuildContext context, VersusChallenge game) {
+    final asset = _iconFor(game);
+    final color = AppEventPalette.headingColor;
+    if (!asset.endsWith('.svg')) return WebpIcon(asset, color: color, size: 52);
+    final tint = AppEventPalette.neutralInk(color);
+    final opacity = IconTheme.of(context).opacity ?? 1;
+    final effectiveTint = tint.withValues(alpha: (tint.a * opacity).clamp(0.0, 1.0).toDouble());
+    return SvgPicture.asset(
+      appAssetKey('assets/icons/$asset'),
+      width: 52, height: 52, colorFilter: ColorFilter.mode(effectiveTint, BlendMode.srcIn),
+      excludeFromSemantics: true
+    );
+  }
 
   void _openGame(BuildContext context, VersusChallenge challenge) {
     // Gallery games always use localized generic player labels, regardless
@@ -91,11 +108,7 @@ class GamesScreen extends StatelessWidget {
                         flex: 3,
                         child: FittedBox(
                           fit: BoxFit.scaleDown,
-                          child: WebpIcon(
-                            _iconFor(game),
-                            color: AppEventPalette.headingColor,
-                            size: 52
-                          )
+                          child: _buildIcon(context, game)
                         )
                       ),
                       const SizedBox(height: 6),
