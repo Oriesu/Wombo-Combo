@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Har bir o'yinchi telefonning oxiridagi belkurakni boshqaradi. Birinchi 3 ochko g'alaba qozonadi.",
   "versusTextPrecision": "Aniqlik",
   "versusTextPrecisionAttempt": "Urinish",
-  "versusTextPrecisionInfo": "Ikkala o'yinchi ham o'zlarining harakatlanuvchi markerini iloji boricha markazga yaqinroq to'xtatadilar. Har birida 3 ta urinish va jami 15 soniya bor. Har bir urinish 100 ballgacha oladi; eng yuqori umumiy g'alaba.",
+  "versusTextPrecisionInfo": "Ikkala o'yinchi ham o'zlarining harakatlanuvchi markerini iloji boricha markazga yaqinroq to'xtatadilar. Har bir urinish 100 ballgacha oladi; eng yuqori umumiy g'alaba.",
   "versusTextPrecisionLast": "Oxirgi urinish",
   "versusTextPrecisionPoints": "ball",
   "versusTextPrecisionStop": "TO'XT!",

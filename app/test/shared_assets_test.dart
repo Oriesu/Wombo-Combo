@@ -28,10 +28,10 @@ void main() {
     }
   });
 
-  test('the seven original gallery SVG icons load in every theme', () async {
+  test('the eight original minigame SVG icons load in every theme', () async {
     const icons = [
       'minigame_secret_sum.svg', 'minigame_blackjack.svg', 'minigame_connect_four.svg', 'minigame_card_match.svg',
-      'minigame_poker.svg', 'minigame_pong.svg', 'minigame_sliding_tic_tac_toe.svg'
+      'minigame_poker.svg', 'minigame_pong.svg', 'minigame_sliding_tic_tac_toe.svg', 'minigame_barrier_race.svg'
     ];
     for (final icon in icons) {
       final key = appAssetKey('assets/icons/$icon');

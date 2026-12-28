@@ -510,7 +510,7 @@
   "versusTextPongInfo": "દરેક ખેલાડી ફોનના છેડે ચપ્પુને નિયંત્રિત કરે છે. પ્રથમ થી 3 પોઈન્ટ જીતે છે.",
   "versusTextPrecision": "ચોકસાઇ",
   "versusTextPrecisionAttempt": "પ્રયાસ",
-  "versusTextPrecisionInfo": "બંને ખેલાડીઓ શક્ય તેટલું કેન્દ્રની નજીક તેમના પોતાના ફરતા માર્કરને રોકે છે. તમારી પાસે દરેક 3 પ્રયાસો અને કુલ 15 સેકન્ડ છે. દરેક પ્રયાસ 100 પોઈન્ટ સુધી કમાય છે; સૌથી વધુ કુલ જીત.",
+  "versusTextPrecisionInfo": "બંને ખેલાડીઓ શક્ય તેટલું કેન્દ્રની નજીક તેમના પોતાના ફરતા માર્કરને રોકે છે. દરેક પ્રયાસ 100 પોઈન્ટ સુધી કમાય છે; સૌથી વધુ કુલ જીત.",
   "versusTextPrecisionLast": "છેલ્લો પ્રયાસ",
   "versusTextPrecisionPoints": "પોઈન્ટ",
   "versusTextPrecisionStop": "રોકો!",

@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Minden játékos vezérli a telefon végén lévő lapátot. Az első a 3 pontig nyer.",
   "versusTextPrecision": "Precizitás",
   "versusTextPrecisionAttempt": "Kísérlet",
-  "versusTextPrecisionInfo": "Mindkét játékos állítsa le a saját mozgó jelzőjét a lehető legközelebb a középponthoz. 3 kísérleted van, összesen 15 másodperced. Minden kísérlet legfeljebb 100 pontot ér; a legtöbb nyer.",
+  "versusTextPrecisionInfo": "Mindkét játékos állítsa le a saját mozgó jelzőjét a lehető legközelebb a középponthoz. Mindkét játékosnak 3 kísérlete van. Minden kísérlet legfeljebb 100 pontot ér; a legtöbb nyer.",
   "versusTextPrecisionLast": "Utolsó próbálkozás",
   "versusTextPrecisionPoints": "pontokat",
   "versusTextPrecisionStop": "ÁLLJ!",

@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Elke speler beheer die paddle aan hul einde van die telefoon. Eerste tot 3 punte wen.",
   "versusTextPrecision": "Presisie",
   "versusTextPrecisionAttempt": "Poging",
-  "versusTextPrecisionInfo": "Albei spelers stop hul eie bewegende merker so na as moontlik aan die middel. Jy het 3 pogings elk en 15 sekondes in totaal. Elke poging verdien tot 100 punte; die hoogste totaal wen.",
+  "versusTextPrecisionInfo": "Albei spelers stop hul eie bewegende merker so na as moontlik aan die middel. Elke poging verdien tot 100 punte; die hoogste totaal wen.",
   "versusTextPrecisionLast": "Laaste poging",
   "versusTextPrecisionPoints": "punte",
   "versusTextPrecisionStop": "STOP!",

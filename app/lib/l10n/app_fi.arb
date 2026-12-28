@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Jokainen pelaaja ohjaa melaa puhelimen päässä. Ensimmäinen 3 pisteeseen voittaa.",
   "versusTextPrecision": "Tarkkuus",
   "versusTextPrecisionAttempt": "Yritä",
-  "versusTextPrecisionInfo": "Molemmat pelaajat pysäyttävät oman liikkuvan merkkinsä mahdollisimman lähelle keskustaa. Sinulla on 3 yritystä kutakin ja yhteensä 15 sekuntia. Jokainen yritys ansaitsee jopa 100 pistettä; korkein kokonaisvoitto.",
+  "versusTextPrecisionInfo": "Molemmat pelaajat pysäyttävät oman liikkuvan merkkinsä mahdollisimman lähelle keskustaa. Kummallakin on 3 yritystä. Jokainen yritys ansaitsee jopa 100 pistettä; korkein kokonaisvoitto.",
   "versusTextPrecisionLast": "Viimeinen yritys",
   "versusTextPrecisionPoints": "pisteitä",
   "versusTextPrecisionStop": "LOPETA!",

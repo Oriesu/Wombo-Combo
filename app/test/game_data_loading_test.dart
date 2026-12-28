@@ -56,6 +56,7 @@ void main() {
     await GameData.loadForLocale(locale);
     expect(GameData.beber.length, usesIosTarget ? 0 : 88);
     expect(GameData.rules.length, usesIosTarget ? 0 : 33);
+    expect(GameData.equipos.where((entry) => entry.contains('****')).length, 34);
 
     final logic = WomboComboLogic(players: ['A', 'B'], l10n: AppLocalizations(locale));
     addTearDown(logic.dispose);

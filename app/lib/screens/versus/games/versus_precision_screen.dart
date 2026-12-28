@@ -30,7 +30,6 @@ class VersusPrecisionScreen extends StatefulWidget {
 }
 
 class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
-  static const int _durationMs = 15000;
   static const int _attemptsPerPlayer = 3;
   static const int _minTapIntervalMs = 350;
 
@@ -46,7 +45,6 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
   Timer? _ticker;
   bool _started = false;
   bool _finished = false;
-  int _remainingSeconds = _durationMs ~/ 1000;
 
   @override
   void dispose() {
@@ -64,15 +62,7 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
       ..start();
     _ticker = Timer.periodic(const Duration(milliseconds: 32), (_) {
       if (!mounted || _finished) return;
-      final time = _clock.elapsedMilliseconds;
-      final remaining = math.max(0, (_durationMs - time + 999) ~/ 1000);
-      if (remaining != _remainingSeconds || time >= _durationMs) {
-        setState(() {
-          _remainingSeconds = remaining;
-          if (time >= _durationMs) _finish();
-        });
-      }
-      _motion.value = time;
+      _motion.value = _clock.elapsedMilliseconds;
     });
   }
 
@@ -99,13 +89,6 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
       return;
     }
     final now = _clock.elapsedMilliseconds;
-    if (now >= _durationMs) {
-      setState(() {
-        _remainingSeconds = 0;
-        _finish();
-      });
-      return;
-    }
     if (now - _lastTapMs[player] < _minTapIntervalMs) return;
 
     final reduceMotion = AppAccessibility.reduceMotion(context);
@@ -307,6 +290,11 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
       showPlayers: !_started,
       showBetPrompt: !_started,
       instructions: !_started ? text.value('precisionInfo') : null,
+      instructionsContent: !_started ? Padding(
+        padding: const EdgeInsets.only(top: 8),
+        child: Text('${text.value('precisionAttempt')} 0/3',
+          textAlign: TextAlign.center, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white)))
+      ) : null,
       start: !_started ? _start : null,
       next: _finished ? widget.onNext : null,
       result: result,
@@ -319,8 +307,6 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
         return Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            GameTimerDisplay(seconds: _remainingSeconds, durationSeconds: _durationMs / 1000, compact: true),
-            SizedBox(height: gap),
             _track(context, text, 0, trackHeight, buttonHeight),
             SizedBox(height: gap),
             _track(context, text, 1, trackHeight, buttonHeight)

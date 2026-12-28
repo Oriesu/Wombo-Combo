@@ -136,9 +136,9 @@ class GameData {
       final entries = value.cast<String>().toList(growable: true);
       if (key == 'equipos') {
         final markers = entries.where((entry) => entry.contains('****')).length;
-        if (markers == 27 || markers == 29) {
+        if (markers == 27 || markers == 29 || markers == 33) {
           final last = entries.lastIndexWhere((entry) => entry.contains('****'));
-          entries.insertAll(last + 1, List.filled(33 - markers, entries[last]));
+          entries.insertAll(last + 1, List.filled(34 - markers, entries[last]));
         }
       }
       result[key] = List<String>.unmodifiable(entries);

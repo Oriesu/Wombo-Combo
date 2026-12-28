@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Setiap pemain mengawal dayung di hujung telefon mereka. Pertama hingga 3 mata menang.",
   "versusTextPrecision": "Ketepatan",
   "versusTextPrecisionAttempt": "Percubaan",
-  "versusTextPrecisionInfo": "Kedua-dua pemain menghentikan penanda bergerak mereka sendiri sedekat mungkin dengan pusat. Anda mempunyai 3 percubaan setiap satu dan 15 saat secara keseluruhan. Setiap percubaan memperoleh sehingga 100 mata; jumlah kemenangan tertinggi.",
+  "versusTextPrecisionInfo": "Kedua-dua pemain menghentikan penanda bergerak mereka sendiri sedekat mungkin dengan pusat. Setiap percubaan memperoleh sehingga 100 mata; jumlah kemenangan tertinggi.",
   "versusTextPrecisionLast": "Percubaan terakhir",
   "versusTextPrecisionPoints": "mata",
   "versusTextPrecisionStop": "BERHENTI!",

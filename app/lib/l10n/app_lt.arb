@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Kiekvienas žaidėjas valdo irklą savo telefono gale. Laimi pirmas iki 3 taškų.",
   "versusTextPrecision": "Tikslumas",
   "versusTextPrecisionAttempt": "Bandymas",
-  "versusTextPrecisionInfo": "Abu žaidėjai sustabdo savo judantį žymeklį kuo arčiau centro. Turite 3 bandymus ir iš viso 15 sekundžių. Kiekvienas bandymas uždirba iki 100 taškų; didžiausias bendras laimėjimas.",
+  "versusTextPrecisionInfo": "Abu žaidėjai sustabdo savo judantį žymeklį kuo arčiau centro. Kiekvienas bandymas uždirba iki 100 taškų; didžiausias bendras laimėjimas.",
   "versusTextPrecisionLast": "Paskutinis bandymas",
   "versusTextPrecisionPoints": "taškų",
   "versusTextPrecisionStop": "STABDYK!",

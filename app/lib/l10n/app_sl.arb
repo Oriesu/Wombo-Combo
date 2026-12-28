@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Vsak igralec nadzoruje veslo na svojem koncu telefona. Prvi do 3 točk zmaga.",
   "versusTextPrecision": "Natančnost",
   "versusTextPrecisionAttempt": "Poskus",
-  "versusTextPrecisionInfo": "Oba igralca ustavita svoj premikajoči se marker čim bližje sredini. Na voljo imate 3 poskuse in skupaj 15 sekund. Vsak poskus prinese do 100 točk; največji skupni zmaga.",
+  "versusTextPrecisionInfo": "Oba igralca ustavita svoj premikajoči se marker čim bližje sredini. Vsak poskus prinese do 100 točk; največji skupni zmaga.",
   "versusTextPrecisionLast": "Zadnji poskus",
   "versusTextPrecisionPoints": "točke",
   "versusTextPrecisionStop": "USTAVI!",

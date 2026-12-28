@@ -510,7 +510,7 @@
   "versusTextPongInfo": "هر لوبغاړی د تلیفون په پای کې پیډل کنټرولوي. لومړی څخه تر 3 پوائنټونو ګټل.",
   "versusTextPrecision": "دقیق",
   "versusTextPrecisionAttempt": "هڅه",
-  "versusTextPrecisionInfo": "دواړه لوبغاړي د امکان تر حده مرکز ته نږدې خپل حرکت مارکر ودروي. تاسو په ټوله کې 3 هڅې او 15 ثانیې لرئ. هره هڅه تر 100 پوائنټونو ترلاسه کوي؛ تر ټولو لوړې بریا.",
+  "versusTextPrecisionInfo": "دواړه لوبغاړي د امکان تر حده مرکز ته نږدې خپل حرکت مارکر ودروي. هره هڅه تر 100 پوائنټونو ترلاسه کوي؛ تر ټولو لوړې بریا.",
   "versusTextPrecisionLast": "وروستۍ هڅه",
   "versusTextPrecisionPoints": "ټکي",
   "versusTextPrecisionStop": "ودروئ!",

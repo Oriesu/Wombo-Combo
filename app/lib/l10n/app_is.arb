@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Hver leikmaður stjórnar spaðann við enda símans. Fyrst til 3 stig vinnur.",
   "versusTextPrecision": "Nákvæmni",
   "versusTextPrecisionAttempt": "Tilraun",
-  "versusTextPrecisionInfo": "Báðir leikmenn stöðva eigin hreyfimerkið sitt eins nálægt miðju og mögulegt er. Þú hefur 3 tilraunir hver og 15 sekúndur samtals. Hver tilraun fær allt að 100 stig; hæsti heildarfjöldi vinnur.",
+  "versusTextPrecisionInfo": "Báðir leikmenn stöðva eigin hreyfimerkið sitt eins nálægt miðju og mögulegt er. Hver tilraun fær allt að 100 stig; hæsti heildarfjöldi vinnur.",
   "versusTextPrecisionLast": "Síðasta tilraun",
   "versusTextPrecisionPoints": "stig",
   "versusTextPrecisionStop": "HÆTTU!",

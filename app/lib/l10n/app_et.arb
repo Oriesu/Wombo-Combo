@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Iga mängija juhib oma telefoni otsas olevat aeru. Esimene kuni 3 punkti võidab.",
   "versusTextPrecision": "Täpsus",
   "versusTextPrecisionAttempt": "Katse",
-  "versusTextPrecisionInfo": "Mõlemad mängijad peatavad oma liikuva markeri võimalikult keskpunkti lähedal. Teil on iga kord 3 katset ja kokku 15 sekundit. Iga katse teenib kuni 100 punkti; suurim koguvõit.",
+  "versusTextPrecisionInfo": "Mõlemad mängijad peatavad oma liikuva markeri võimalikult keskpunkti lähedal. Iga katse teenib kuni 100 punkti; suurim koguvõit.",
   "versusTextPrecisionLast": "Viimane katse",
   "versusTextPrecisionPoints": "punktid",
   "versusTextPrecisionStop": "PEATA!",

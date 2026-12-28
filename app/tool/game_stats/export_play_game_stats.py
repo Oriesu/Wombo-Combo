@@ -83,7 +83,7 @@ GAMES = {
     "bottle": MODES["bottle"],
 }
 GROUPS = {
-    "classic": (["rockPaper", "oddsEvens", "ticTacToe", "diceDuel", "connectFour", "slidingTicTacToe", "secretSum"], "icons/ui_grid_on.webp"),
+    "classic": (["rockPaper", "oddsEvens", "ticTacToe", "diceDuel", "connectFour", "slidingTicTacToe", "secretSum", "barrierRace"], "icons/ui_grid_on.webp"),
     "cards": (["poker", "higherLower", "cardMatch", "blackjack", "brisca"], "icons/ui_style.webp"),
     "reaction": (["pong", "tapRace", "trafficLight", "perfectTimer", "precision"], "icons/ui_traffic.webp"),
     "observation": (["memory", "wanted"], "icons/ui_center_focus_strong.webp"),

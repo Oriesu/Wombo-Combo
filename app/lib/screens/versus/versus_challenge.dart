@@ -34,7 +34,8 @@ enum VersusChallenge {
   connectFour,
   slidingTicTacToe,
   brisca,
-  secretSum;
+  secretSum,
+  barrierRace;
 
   bool get onPhone => this == VersusChallenge.ticTacToe ||
       this == VersusChallenge.pong || this == VersusChallenge.memory ||
@@ -50,7 +51,8 @@ enum VersusChallenge {
       this == VersusChallenge.connectFour ||
       this == VersusChallenge.slidingTicTacToe ||
       this == VersusChallenge.brisca ||
-      this == VersusChallenge.secretSum;
+      this == VersusChallenge.secretSum ||
+      this == VersusChallenge.barrierRace;
 
   String title(VersusText text) => text.value(switch (this) {
     VersusChallenge.rockPaper => 'rockPaper',
@@ -85,7 +87,8 @@ enum VersusChallenge {
     VersusChallenge.connectFour => 'connectFour',
     VersusChallenge.slidingTicTacToe => 'slidingTicTacToe',
     VersusChallenge.brisca => 'brisca',
-    VersusChallenge.secretSum => 'secretSum'
+    VersusChallenge.secretSum => 'secretSum',
+    VersusChallenge.barrierRace => 'barrierRace'
   });
 
   String instructions(VersusText text) => text.value(switch (this) {
@@ -111,6 +114,7 @@ enum VersusChallenge {
     VersusChallenge.slidingTicTacToe => 'slidingTicTacToeInfo',
     VersusChallenge.brisca => 'briscaInfo',
     VersusChallenge.secretSum => 'secretSumInfo',
+    VersusChallenge.barrierRace => 'barrierRaceInfo',
     _ => ''
   });
 }

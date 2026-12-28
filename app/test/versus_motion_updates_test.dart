@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:wombo_combo_test_target/common/screen_components.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_pong_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_precision_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_tap_race_screen.dart';
@@ -34,7 +35,7 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('Precision retains the frame between score and displayed-time changes', (tester) async {
+  testWidgets('Precision keeps the frame and stays playable beyond the former time limit', (tester) async {
     await tester.pumpWidget(MaterialApp(home: VersusBannerHost(child: VersusPrecisionScreen(
       players: const ['Ana', 'Bea'], onBack: () {}, onNext: () {}
     ))));
@@ -47,6 +48,11 @@ void main() {
       await tester.pump(const Duration(milliseconds: 32));
       expect(tester.widget<VersusGameFrame>(frame), same(previous));
     }
+    await tester.pump(const Duration(seconds: 20));
+    expect(tester.widget<VersusGameFrame>(frame), same(previous));
+    expect(tester.widget<VersusGameFrame>(frame).next, isNull);
+    expect(find.text('STOP!'), findsNWidgets(2));
+    expect(find.byType(GameTimerDisplay), findsNothing);
     await tester.pumpWidget(const SizedBox.shrink());
     expect(tester.takeException(), isNull);
   });

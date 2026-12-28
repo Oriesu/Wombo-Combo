@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Varje spelare styr paddeln vid sin ände av mobilen. Först till 3 poäng vinner.",
   "versusTextPrecision": "Pricksäkerhet",
   "versusTextPrecisionAttempt": "Försök",
-  "versusTextPrecisionInfo": "Båda spelarna stoppar sin egen rörliga markör så nära mitten som möjligt. Ni har 3 försök var och totalt 15 sekunder. Varje försök ger upp till 100 poäng; högst totalpoäng vinner.",
+  "versusTextPrecisionInfo": "Båda spelarna stoppar sin egen rörliga markör så nära mitten som möjligt. Ni har 3 försök var. Varje försök ger upp till 100 poäng; högst totalpoäng vinner.",
   "versusTextPrecisionLast": "Sista försöket",
   "versusTextPrecisionPoints": "poäng",
   "versusTextPrecisionStop": "STOPP!",

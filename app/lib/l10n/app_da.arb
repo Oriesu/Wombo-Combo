@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Hver spiller styrer padlen i deres ende af telefonen. Først til 3 point vinder.",
   "versusTextPrecision": "Præcision",
   "versusTextPrecisionAttempt": "Forsøg",
-  "versusTextPrecisionInfo": "Begge spillere stopper deres egen bevægelige markør så tæt på midten som muligt. Du har 3 forsøg hver og 15 sekunder i alt. Hvert forsøg giver op til 100 point; den højeste samlede vinder.",
+  "versusTextPrecisionInfo": "Begge spillere stopper deres egen bevægelige markør så tæt på midten som muligt. Hver spiller har 3 forsøg. Hvert forsøg giver op til 100 point; den højeste samlede vinder.",
   "versusTextPrecisionLast": "Sidste forsøg",
   "versusTextPrecisionPoints": "point",
   "versusTextPrecisionStop": "STOP!",

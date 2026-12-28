@@ -510,7 +510,7 @@
   "versusTextPongInfo": "כל שחקן שולט במשוט בקצה הטלפון שלו. ראשון ל-3 נקודות מנצח.",
   "versusTextPrecision": "דיוק",
   "versusTextPrecisionAttempt": "ניסיון",
-  "versusTextPrecisionInfo": "שני השחקנים עוצרים את הסמן הנע שלהם קרוב ככל האפשר למרכז. יש לך 3 ניסיונות כל אחד ו-15 שניות בסך הכל. כל ניסיון מזכה עד 100 נקודות; הסכום הגבוה ביותר מנצח.",
+  "versusTextPrecisionInfo": "שני השחקנים עוצרים את הסמן הנע שלהם קרוב ככל האפשר למרכז. לכל שחקן יש 3 ניסיונות. כל ניסיון מזכה עד 100 נקודות; הסכום הגבוה ביותר מנצח.",
   "versusTextPrecisionLast": "ניסיון אחרון",
   "versusTextPrecisionPoints": "נקודות",
   "versusTextPrecisionStop": "עצור!",

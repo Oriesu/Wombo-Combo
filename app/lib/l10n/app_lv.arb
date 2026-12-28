@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Katrs spēlētājs kontrolē lāpstiņu savā tālruņa galā. Uzvar pirmais līdz 3 punktiem.",
   "versusTextPrecision": "Precizitāte",
   "versusTextPrecisionAttempt": "Mēģinājums",
-  "versusTextPrecisionInfo": "Abi spēlētāji aptur savu kustīgo marķieri pēc iespējas tuvāk centram. Jums ir 3 mēģinājumi katram un kopā 15 sekundes. Katrs mēģinājums nopelna līdz 100 punktiem; lielākās kopējās uzvaras.",
+  "versusTextPrecisionInfo": "Abi spēlētāji aptur savu kustīgo marķieri pēc iespējas tuvāk centram. Katrs mēģinājums nopelna līdz 100 punktiem; lielākās kopējās uzvaras.",
   "versusTextPrecisionLast": "Pēdējais mēģinājums",
   "versusTextPrecisionPoints": "punktus",
   "versusTextPrecisionStop": "APTURI!",

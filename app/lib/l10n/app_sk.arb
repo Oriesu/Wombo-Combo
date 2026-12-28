@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Každý hráč ovláda pádlo na svojom konci telefónu. Prvý až 3 body vyhráva.",
   "versusTextPrecision": "Presnosť",
   "versusTextPrecisionAttempt": "Pokus",
-  "versusTextPrecisionInfo": "Obaja hráči zastavia svoju pohyblivú značku čo najbližšie k stredu. Každý máte 3 pokusy a celkovo 15 sekúnd. Za každý pokus získate až 100 bodov; najvyšší súčet vyhráva.",
+  "versusTextPrecisionInfo": "Obaja hráči zastavia svoju pohyblivú značku čo najbližšie k stredu. Každý máte 3 pokusy. Za každý pokus získate až 100 bodov; najvyšší súčet vyhráva.",
   "versusTextPrecisionLast": "Posledný pokus",
   "versusTextPrecisionPoints": "bodov",
   "versusTextPrecisionStop": "ZASTAV!",

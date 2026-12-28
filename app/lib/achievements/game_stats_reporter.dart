@@ -50,7 +50,7 @@ abstract final class GameStatsReporter {
   /// configurations. Google displays only the total Versus match count.
   static const versusGroups = <String, String>{
     'rockPaper': 'classic', 'oddsEvens': 'classic', 'ticTacToe': 'classic',
-    'diceDuel': 'classic', 'connectFour': 'classic', 'slidingTicTacToe': 'classic', 'secretSum': 'classic',
+    'diceDuel': 'classic', 'connectFour': 'classic', 'slidingTicTacToe': 'classic', 'secretSum': 'classic', 'barrierRace': 'classic',
     'poker': 'cards', 'higherLower': 'cards', 'cardMatch': 'cards',
     'blackjack': 'cards', 'brisca': 'cards',
     'pong': 'reaction', 'tapRace': 'reaction', 'trafficLight': 'reaction',

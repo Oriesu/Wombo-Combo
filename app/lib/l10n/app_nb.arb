@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Hver spiller styrer racketen i sin ende av telefonen. Den første til 3 poeng vinner.",
   "versusTextPrecision": "Presisjon",
   "versusTextPrecisionAttempt": "Forsøk",
-  "versusTextPrecisionInfo": "Begge spillerne prøver å stoppe sin bevegelige markør så nær midten som mulig. Dere får 3 forsøk hver og 15 sekunder totalt. Hvert forsøk gir opptil 100 poeng; høyest totalsum vinner.",
+  "versusTextPrecisionInfo": "Begge spillerne prøver å stoppe sin bevegelige markør så nær midten som mulig. Hvert forsøk gir opptil 100 poeng; høyest totalsum vinner.",
   "versusTextPrecisionLast": "Siste forsøk",
   "versusTextPrecisionPoints": "poeng",
   "versusTextPrecisionStop": "STOPP!",

@@ -510,7 +510,7 @@
   "versusTextPongInfo": "每個玩家都可以控制手機尾部嘅桨。第一個至 3 分先贏。",
   "versusTextPrecision": "精確度",
   "versusTextPrecisionAttempt": "嘗試",
-  "versusTextPrecisionInfo": "兩個玩家都會喺盡量靠近中心嘅地方停止自己嘅移動標記。你每次有3次嘗試，總共15秒。每次嘗試最多可以獲得100分；總贏數最高",
+  "versusTextPrecisionInfo": "兩個玩家都會喺盡量靠近中心嘅地方停止自己嘅移動標記。每人有 3 次嘗試。每次嘗試最多可以獲得100分；總贏數最高",
   "versusTextPrecisionLast": "最後一次嘗試",
   "versusTextPrecisionPoints": "分",
   "versusTextPrecisionStop": "停啦！",

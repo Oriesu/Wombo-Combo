@@ -380,7 +380,7 @@
   "versusTextPongInfo": "Svaki igrač kontroliše lopaticu na svom kraju telefona. Prvi do 3 boda pobeđuje.",
   "versusTextPrecision": "Preciznost",
   "versusTextPrecisionAttempt": "Pokušaj",
-  "versusTextPrecisionInfo": "Oba igrača zaustavljaju svoj pokretni marker što bliže centru. Imate po 3 pokušaja i ukupno 15 sekundi. Svaki pokušaj donosi do 100 poena; najveći ukupan broj pobeda.",
+  "versusTextPrecisionInfo": "Oba igrača zaustavljaju svoj pokretni marker što bliže centru. Svaki pokušaj donosi do 100 poena; najveći ukupan broj pobeda.",
   "versusTextPrecisionLast": "Poslednji pokušaj",
   "versusTextPrecisionPoints": "bodova",
   "versusTextPrecisionStop": "ZAUSTAVI!",

@@ -352,7 +352,7 @@
   "versusTextPongInfo": "雙方分別控制手機兩端的球拍。先得到 3 分的人獲勝。",
   "versusTextPrecision": "精準挑戰",
   "versusTextPrecisionAttempt": "嘗試",
-  "versusTextPrecisionInfo": "雙方分別在移動標記儘量靠近中心時停止標記。每人有 3 次機會，總共 15 秒。每次最多獲得 100 分，累計分數更高者獲勝。",
+  "versusTextPrecisionInfo": "雙方分別在移動標記儘量靠近中心時停止標記。每人有 3 次機會。每次最多獲得 100 分，累計分數更高者獲勝。",
   "versusTextPrecisionLast": "最後一次機會",
   "versusTextPrecisionPoints": "點",
   "versusTextPrecisionStop": "停下來！",

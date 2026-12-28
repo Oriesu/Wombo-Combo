@@ -510,7 +510,7 @@
   "versusTextPongInfo": "እያንዳንዱ ተጫዋች በስልኩ መጨረሻ ላይ መቅዘፊያውን ይቆጣጠራል። ከአንደኛ እስከ 3 ነጥብ ያሸንፋል።",
   "versusTextPrecision": "ትክክለኛነት",
   "versusTextPrecisionAttempt": "ሙከራ",
-  "versusTextPrecisionInfo": "ሁለቱም ተጫዋቾች በተቻለ መጠን ወደ መሃሉ ቅርብ ሆነው የራሳቸውን ተንቀሳቃሽ ምልክት ያቆማሉ። እያንዳንዳቸው 3 ሙከራዎች እና በአጠቃላይ 15 ሰከንዶች አሉዎት። እያንዳንዱ ሙከራ እስከ 100 ነጥብ ይደርሳል; ከፍተኛው ጠቅላላ ያሸንፋል.",
+  "versusTextPrecisionInfo": "ሁለቱም ተጫዋቾች በተቻለ መጠን ወደ መሃሉ ቅርብ ሆነው የራሳቸውን ተንቀሳቃሽ ምልክት ያቆማሉ። እያንዳንዱ ሙከራ እስከ 100 ነጥብ ይደርሳል; ከፍተኛው ጠቅላላ ያሸንፋል.",
   "versusTextPrecisionLast": "የመጨረሻ ሙከራ",
   "versusTextPrecisionPoints": "ነጥቦች",
   "versusTextPrecisionStop": "አቁም!",

@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Svaki igrač kontrolira veslo na svom kraju telefona. Prvi do 3 boda pobjeđuje.",
   "versusTextPrecision": "Preciznost",
   "versusTextPrecisionAttempt": "pokušaj",
-  "versusTextPrecisionInfo": "Oba igrača zaustavljaju vlastiti pokretni marker što je moguće bliže centru. Imate 3 pokušaja za svaki i ukupno 15 sekundi. Svaki pokušaj donosi do 100 bodova; najveći ukupni pobjednik.",
+  "versusTextPrecisionInfo": "Oba igrača zaustavljaju vlastiti pokretni marker što je moguće bliže centru. Svaki pokušaj donosi do 100 bodova; najveći ukupni pobjednik.",
   "versusTextPrecisionLast": "Zadnji pokušaj",
   "versusTextPrecisionPoints": "bodova",
   "versusTextPrecisionStop": "STANI!",

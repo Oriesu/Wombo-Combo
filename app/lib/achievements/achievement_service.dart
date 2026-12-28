@@ -807,10 +807,14 @@ class AchievementService extends ChangeNotifier {
 
     final teams = poolKey == AchievementPoolKeys.teams;
     final current = teams ? await AchievementBackend.readPool(_prefs!, teamsRemainingKey) : null;
-    final remainingRaw = current ?? await AchievementBackend.readPool(_prefs!, '$remainingPrefix$poolKey');
+    final v4 = teams && current == null ? await AchievementBackend.readPool(_prefs!, teamsV4RemainingKey) : null;
+    final remainingRaw = current ?? v4 ?? await AchievementBackend.readPool(_prefs!, '$remainingPrefix$poolKey');
     if (remainingRaw == null || (!usesWebGameLayout && remainingRaw.isEmpty)) return <int>{};
 
-    final remaining = teams && current == null
+    final remaining = v4 != null
+        ? upgradedTeamsV4Pending(decodeAchievementIndexSet(v4, teamsPreviousLength + teamsNewGameCount - 1))
+            .map((id) => promptIndexFromStorage(poolKey, id)!).toSet()
+        : teams && current == null
         ? (await upgradedTeamsPending(decodeAchievementIndexSet(remainingRaw, teamsPreviousLength), (key) => AchievementBackend.readPool(_prefs!, key)))
             .map((id) => promptIndexFromStorage(poolKey, id)!).toSet()
         : _decodePoolIndices(poolKey, remainingRaw, length);

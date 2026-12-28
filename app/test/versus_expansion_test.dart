@@ -16,26 +16,26 @@ import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('the four new Teams slots preserve previous prompt and Versus IDs', () {
+  test('the five appended Teams slots preserve previous prompt and Versus IDs', () {
     const pool = PromptPoolKeys.equipos;
-    expect(VersusChallenge.values.skip(29).map((game) => game.name), ['connectFour', 'slidingTicTacToe', 'brisca', 'secretSum']);
+    expect(VersusChallenge.values.skip(29).map((game) => game.name), ['connectFour', 'slidingTicTacToe', 'brisca', 'secretSum', 'barrierRace']);
     expect(VersusChallenge.values.where((game) => game.onPhone).length, achievementTargets[AchievementKeys.minigameExplorer]);
-    for (var id = 0; id < teamsPreviousLength + 4; id++) {
+    for (var id = 0; id < teamsPreviousLength + 5; id++) {
       final index = promptIndexFromStorage(pool, id)!;
       expect(promptIndexForStorage(pool, index), id);
-      if (id < teamsPreviousLength) expect(index, id < teamsNewGameStart ? id : id + 4);
+      if (id < teamsPreviousLength) expect(index, id < teamsNewGameStart ? id : id + 5);
       else expect(index, teamsNewGameStart + id - teamsPreviousLength);
     }
   });
 
-  test('upgrading a saved Teams cycle keeps the finale and adds all four games once', () async {
+  test('upgrading a saved Teams cycle keeps the finale and adds all five appended games once', () async {
     final pending = await upgradedTeamsPending([0, teamsPreviousLength - 1, 0, -1], (_) async => '1');
     expect(pending.map((id) => promptIndexFromStorage(PromptPoolKeys.equipos, id)).toSet(), {
-      0, teamsPreviousLength + 3, for (var i = 0; i < 4; i++) teamsNewGameStart + i
+      0, teamsPreviousLength + 4, for (var i = 0; i < 5; i++) teamsNewGameStart + i
     });
   });
 
-  test('only pre-expansion gallery completions survive the change to 17', () async {
+  test('only pre-expansion gallery completions survive the change to 18', () async {
     final old = CloudProgress(lists: {galleryGamesKey: originalGalleryGames}).toJson()..remove('gallerySize');
     expect(CloudProgress.fromJson(old).legacyGalleryComplete, isTrue);
     final current = CloudProgress(lists: {galleryGamesKey: originalGalleryGames});
@@ -47,6 +47,23 @@ void main() {
     expect(await preserveGalleryCompletion(prefs), isFalse);
     SharedPreferences.setMockInitialValues({galleryGamesKey: originalGalleryGames.toList()});
     expect(await preserveGalleryCompletion(await SharedPreferences.getInstance()), isTrue);
+  });
+
+  test('v4 Teams migration adds the new game without losing any saved stable ID', () {
+    final old = [0, teamsPreviousLength - 1, teamsPreviousLength + 3];
+    expect(upgradedTeamsV4Pending(old), {...old, teamsPreviousLength + 4});
+  });
+
+  test('completed 17-game galleries remain completed but new galleries require 18', () async {
+    SharedPreferences.setMockInitialValues({
+      galleryCatalogMigrationKey: true, legacyGalleryKey: false, galleryGamesKey: expandedLegacyGalleryGames.toList()
+    });
+    expect(await preserveGalleryCompletion(await SharedPreferences.getInstance()), isTrue);
+    SharedPreferences.setMockInitialValues({
+      galleryCatalogMigrationKey: true, galleryBarrierMigrationKey: true,
+      legacyGalleryKey: false, galleryGamesKey: expandedLegacyGalleryGames.toList()
+    });
+    expect(await preserveGalleryCompletion(await SharedPreferences.getInstance()), isFalse);
   });
 
   test('Play Games uses the configured scale and waits for every gallery game', () {

@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Kinokontrol ng bawat manlalaro ang paddle sa kani-kanilang dulo ng telepono. Ang unang makakuha ng 3 puntos ang panalo.",
   "versusTextPrecision": "Katumpakan",
   "versusTextPrecisionAttempt": "Pagtatangka",
-  "versusTextPrecisionInfo": "Subukang ihinto ang gumagalaw na marka nang pinakamalapit sa gitna. May tatlong pagtatangka bawat manlalaro at 15 segundo sa kabuuan. Hanggang 100 puntos bawat pagtatangka; panalo ang may pinakamataas na kabuuang puntos.",
+  "versusTextPrecisionInfo": "Subukang ihinto ang gumagalaw na marka nang pinakamalapit sa gitna. Hanggang 100 puntos bawat pagtatangka; panalo ang may pinakamataas na kabuuang puntos.",
   "versusTextPrecisionLast": "Huling pagtatangka",
   "versusTextPrecisionPoints": "puntos",
   "versusTextPrecisionStop": "TIGIL!",

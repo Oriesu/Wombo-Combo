@@ -1,10 +1,11 @@
 import '../common/platform_configuration.dart';
 import 'prompt_pool_keys.dart';
 
-const teamsNewGameCount = 4;
+const teamsNewGameCount = 5;
 const teamsNewGameStart = usesIosTarget ? 43 : 47;
 const teamsPreviousLength = usesIosTarget ? 110 : 125;
-const teamsRemainingKey = 'shared_prompt_pool_remaining_v4_equipos';
+const teamsV4RemainingKey = 'shared_prompt_pool_remaining_v4_equipos';
+const teamsRemainingKey = 'shared_prompt_pool_remaining_v5_equipos';
 
 const retiredIosTruthIndex = 175;
 
@@ -34,6 +35,11 @@ Future<Set<int>> upgradedTeamsPending(Iterable<int> oldIds, Future<String?> Func
   if (!expanded) pending.addAll([45, 46]);
   return pending;
 }
+
+Set<int> upgradedTeamsV4Pending(Iterable<int> ids) => {
+  ...ids.where((id) => id >= 0 && id < teamsPreviousLength + teamsNewGameCount - 1),
+  teamsPreviousLength + teamsNewGameCount - 1
+};
 
 bool isRetiredPromptIndex(String poolKey, int storedIndex) => _retiredPromptIndices(poolKey).contains(storedIndex);
 

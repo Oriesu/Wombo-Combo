@@ -45,6 +45,7 @@ class GamesScreen extends StatelessWidget {
     VersusChallenge.slidingTicTacToe => 'minigame_sliding_tic_tac_toe.svg',
     VersusChallenge.brisca => 'ui_style.webp',
     VersusChallenge.secretSum => 'minigame_secret_sum.svg',
+    VersusChallenge.barrierRace => 'minigame_barrier_race.svg',
     _ => 'ui_sports_esports.webp'
   };
 

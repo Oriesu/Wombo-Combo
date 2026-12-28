@@ -6,7 +6,7 @@ import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
 import 'package:wombo_combo_test_target/l10n/locale_routes.dart';
 
 void main() {
-  test('every ARB locale displays the translated gallery and four game labels', () {
+  test('every ARB locale displays the gallery and five game labels using the locale fallback', () {
     final catalogs = <String, Map<String, dynamic>>{};
     for (final file in Directory('../../app/lib/l10n').listSync().whereType<File>()) {
       final match = RegExp(r'^app_(.+)\.arb$').firstMatch(file.uri.pathSegments.last);
@@ -21,7 +21,8 @@ void main() {
     const keys = [
       'connectFour', 'connectFourInfo', 'slidingTicTacToe', 'slidingTicTacToeInfo', 'selectPiece', 'selectDestination',
       'brisca', 'briscaInfo', 'briscaTrump', 'briscaShowHand', 'briscaNextTrick', 'secretSum', 'secretSumInfo',
-      'secretNumber', 'totalGuess', 'confirmChoice'
+      'secretNumber', 'totalGuess', 'confirmChoice', 'barrierRace', 'barrierRaceInfo',
+      'barrierMove', 'barrierHorizontal', 'barrierVertical', 'barrierRemaining'
     ];
     for (final locale in AppLocalizations.supportedLocales) {
       final text = AppLocalizations(locale);

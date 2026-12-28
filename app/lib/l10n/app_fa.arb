@@ -510,7 +510,7 @@
   "versusTextPongInfo": "هر بازیکن دست و پا زدن در انتهای تلفن خود را کنترل می کند. اول تا 3 امتیاز برد.",
   "versusTextPrecision": "دقت",
   "versusTextPrecisionAttempt": "تلاش",
-  "versusTextPrecisionInfo": "هر دو بازیکن نشانگر متحرک خود را تا حد امکان نزدیک به مرکز متوقف می کنند. شما 3 بار و در مجموع 15 ثانیه دارید. هر تلاش تا 100 امتیاز کسب می کند. بالاترین کل برد",
+  "versusTextPrecisionInfo": "هر دو بازیکن نشانگر متحرک خود را تا حد امکان نزدیک به مرکز متوقف می کنند. هر تلاش تا 100 امتیاز کسب می کند. بالاترین کل برد",
   "versusTextPrecisionLast": "آخرین تلاش",
   "versusTextPrecisionPoints": "امتیاز",
   "versusTextPrecisionStop": "توقف!",

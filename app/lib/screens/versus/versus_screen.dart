@@ -28,6 +28,7 @@ import '../../data/prompt_pool_repository.dart';
 import 'games/versus_higher_lower_screen.dart';
 import 'games/versus_card_match_screen.dart';
 import 'games/versus_precision_screen.dart';
+import 'games/versus_barrier_race_screen.dart';
 import 'games/versus_blackjack_screen.dart';
 import 'games/versus_dice_duel_screen.dart';
 import 'games/versus_line_games_screen.dart';
@@ -242,6 +243,8 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
         VersusChallenge.brisca => VersusBriscaScreen(
           players: duelists, onNext: _nextRound, onBack: _exit),
         VersusChallenge.secretSum => VersusSecretSumScreen(
+          players: duelists, onNext: _nextRound, onBack: _exit),
+        VersusChallenge.barrierRace => VersusBarrierRaceScreen(
           players: duelists, onNext: _nextRound, onBack: _exit),
         _ => VersusPhysicalChallengeScreen(
           title: challenge.title(text),

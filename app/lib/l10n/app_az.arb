@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Hər bir oyunçu telefonun sonundakı avarlara nəzarət edir. İlk 3 xala qədər qalib gəlir.",
   "versusTextPrecision": "Dəqiqlik",
   "versusTextPrecisionAttempt": "cəhd",
-  "versusTextPrecisionInfo": "Hər iki oyunçu öz hərəkət markerini mərkəzə mümkün qədər yaxın dayandırır. Hər birində 3 cəhd və cəmi 15 saniyəniz var. Hər cəhd 100-ə qədər xal qazanır; ən yüksək ümumi qalibiyyət.",
+  "versusTextPrecisionInfo": "Hər iki oyunçu öz hərəkət markerini mərkəzə mümkün qədər yaxın dayandırır. Hər cəhd 100-ə qədər xal qazanır; ən yüksək ümumi qalibiyyət.",
   "versusTextPrecisionLast": "Son cəhd",
   "versusTextPrecisionPoints": "xal",
   "versusTextPrecisionStop": "DAYAN!",

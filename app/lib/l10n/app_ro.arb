@@ -510,7 +510,7 @@
   "versusTextPongInfo": "Fiecare jucător controlează paleta de la capătul său al telefonului. Primul la 3 puncte câștigă.",
   "versusTextPrecision": "Precizie",
   "versusTextPrecisionAttempt": "încercare",
-  "versusTextPrecisionInfo": "Ambii jucători își opresc marcatorul în mișcare cât mai aproape de centru. Aveți 3 încercări fiecare și 15 secunde în total. Fiecare încercare câștigă până la 100 de puncte; cel mai mare total de victorii.",
+  "versusTextPrecisionInfo": "Ambii jucători își opresc marcatorul în mișcare cât mai aproape de centru. Aveți câte 3 încercări. Fiecare încercare câștigă până la 100 de puncte; cel mai mare total de victorii.",
   "versusTextPrecisionLast": "Ultima încercare",
   "versusTextPrecisionPoints": "puncte",
   "versusTextPrecisionStop": "OPREȘTE!",

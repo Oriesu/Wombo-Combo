@@ -84,7 +84,9 @@ class PromptPoolRepository {
 
     var raw = await PlatformWidgetStore.getString(storageKey(poolKey));
     final legacyTeams = raw == null && poolKey == PromptPoolKeys.equipos;
-    if (legacyTeams) raw = await PlatformWidgetStore.getString('$storagePrefix$poolKey');
+    if (legacyTeams) raw = await PlatformWidgetStore.getString(teamsV4RemainingKey);
+    final v4Teams = legacyTeams && raw != null;
+    if (legacyTeams && !v4Teams) raw = await PlatformWidgetStore.getString('$storagePrefix$poolKey');
     List<int>? remaining;
     if (raw != null) {
       final Object? decoded;
@@ -94,7 +96,7 @@ class PromptPoolRepository {
         return _startNewPool(poolKey, length);
       }
       if (decoded is List) {
-        final stored = legacyTeams
+        final stored = v4Teams ? upgradedTeamsV4Pending(decoded.whereType<int>()) : legacyTeams
             ? await upgradedTeamsPending(decoded.whereType<int>(), PlatformWidgetStore.getString)
             : decoded.whereType<int>().toSet();
         remaining = stored.map((id) => promptIndexFromStorage(poolKey, id)).whereType<int>().where((i) => i >= 0 && i < length).toList();

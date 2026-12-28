@@ -592,8 +592,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Cakkih caddo",
     "versusTextPrecisionAttempt": "Gibbat",
     "versusTextPrecisionInfo":
-      "Kulli digirta num isi elle gexa asmat fanta fan inkih xayi le gital soolisa. Kulli numuh 3 fursat kee 15 sekondi inkih yan. Kulli fursat 100 "
-      "poyinti fan geyta; mango koborte poyinti yayseh.",
+      "Kulli digirta num isi elle gexa asmat fanta fan inkih xayi le gital soolisa. Kulli fursat 100 poyinti fan geyta; mango koborte poyinti yayseh"
+      ".",
     "versusTextPrecisionLast": "Ellecaboh gibbat",
     "versusTextPrecisionPoints": "poyinti",
     "versusTextPrecisionStop": "SOOLIS!",
@@ -1132,8 +1132,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Keuteupatan",
     "versusTextPrecisionAttempt": "Coba",
     "versusTextPrecisionInfo":
-      "Tiëp ureuëng meu'èn peupiyôh tanda nyang geulinyu bak layar droe paléng rab ngon teungöh. Gata na 3 coba tiëp droe ngon 15 detik bandum. Tiëp"
-      " coba meuteumè sampoe 100 poin; jumlah paléng manyang meunang.",
+      "Tiëp ureuëng meu'èn peupiyôh tanda nyang geulinyu bak layar droe paléng rab ngon teungöh. Tiëp coba meuteumè sampoe 100 poin; jumlah paléng m"
+      "anyang meunang.",
     "versusTextPrecisionLast": "Coba akhé",
     "versusTextPrecisionPoints": "poin",
     "versusTextPrecisionStop": "PIYÔH!",
@@ -1649,8 +1649,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Presisie",
     "versusTextPrecisionAttempt": "Poging",
     "versusTextPrecisionInfo":
-      "Albei spelers stop hul eie bewegende merker so na as moontlik aan die middel. Jy het 3 pogings elk en 15 sekondes in totaal. Elke poging verd"
-      "ien tot 100 punte; die hoogste totaal wen.",
+      "Albei spelers stop hul eie bewegende merker so na as moontlik aan die middel. Elke poging verdien tot 100 punte; die hoogste totaal wen.",
     "versusTextPrecisionLast": "Laaste poging",
     "versusTextPrecisionPoints": "punte",
     "versusTextPrecisionStop": "STOP!",
@@ -2170,8 +2169,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Pɛpɛɛpɛ",
     "versusTextPrecisionAttempt": "Mmɔdenbɔ",
     "versusTextPrecisionInfo":
-      "Agodifo baanu no nyinaa gyae wɔn ankasa agyiraehyɛde a ɛretu no bɛn mfinimfini sɛnea wobetumi. Wowɔ mmɔdenbɔ 3 biara na ne nyinaa yɛ sikani 1"
-      "5. Mmɔden biara a wɔbɔ no nya nkontaa a ɛkɔ soro kodu 100; ne nyinaa dodow a ɛkorɔn sen biara no na edi nkonim.",
+      "Agodifo baanu no nyinaa gyae wɔn ankasa agyiraehyɛde a ɛretu no bɛn mfinimfini sɛnea wobetumi. Mmɔden biara a wɔbɔ no nya nkontaa a ɛkɔ soro "
+      "kodu 100; ne nyinaa dodow a ɛkorɔn sen biara no na edi nkonim.",
     "versusTextPrecisionLast": "Mmɔden a etwa to",
     "versusTextPrecisionPoints": "nsɛntitiriw",
     "versusTextPrecisionStop": "GYAE!",
@@ -2670,9 +2669,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "እያንዳንዱ ተጫዋች በስልኩ መጨረሻ ላይ መቅዘፊያውን ይቆጣጠራል። ከአንደኛ እስከ 3 ነጥብ ያሸንፋል።",
     "versusTextPrecision": "ትክክለኛነት",
     "versusTextPrecisionAttempt": "ሙከራ",
-    "versusTextPrecisionInfo":
-      "ሁለቱም ተጫዋቾች በተቻለ መጠን ወደ መሃሉ ቅርብ ሆነው የራሳቸውን ተንቀሳቃሽ ምልክት ያቆማሉ። እያንዳንዳቸው 3 ሙከራዎች እና በአጠቃላይ 15 ሰከንዶች አሉዎት። እያንዳንዱ ሙከራ እስከ 100 ነጥብ ይደርሳል; ከፍተኛው ጠቅላ"
-      "ላ ያሸንፋል.",
+    "versusTextPrecisionInfo": "ሁለቱም ተጫዋቾች በተቻለ መጠን ወደ መሃሉ ቅርብ ሆነው የራሳቸውን ተንቀሳቃሽ ምልክት ያቆማሉ። እያንዳንዱ ሙከራ እስከ 100 ነጥብ ይደርሳል; ከፍተኛው ጠቅላላ ያሸንፋል.",
     "versusTextPrecisionLast": "የመጨረሻ ሙከራ",
     "versusTextPrecisionPoints": "ነጥቦች",
     "versusTextPrecisionStop": "አቁም!",
@@ -3098,6 +3095,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "النوع الرابح",
     "versusTextBriscaShowHand": "اعرض بطاقاتي",
     "versusTextBriscaNextTrick": "الجولة التالية",
+    "versusTextBarrierRace": "سباق الحواجز",
+    "versusTextBarrierRaceInfo":
+      "كن أول من يصل إلى أي مربع على الحافة المقابلة للوحة 9×9. في دورك تحرك مربعًا واحدًا أفقيًا أو عموديًا، أو ضع واحدًا من حواجزك العشرة بطول مرب"
+      "عين. لا يجوز تداخل الحواجز أو تقاطعها أو سد جميع طرق أي لاعب. اقفز فوق الخصم المجاور، وإذا تعذر القفز المستقيم فاقفز إلى جانب متاح.",
+    "versusTextBarrierMove": "تحرك",
+    "versusTextBarrierHorizontal": "حاجز أفقي",
+    "versusTextBarrierVertical": "حاجز عمودي",
+    "versusTextBarrierRemaining": "الحواجز المتبقية",
     "versusTextSecretSum": "المجموع السري",
     "versusTextSecretSumInfo":
       "يختار كل لاعب سرًا رقمًا من ١ إلى ٣ ويخمّن مجموع الرقمين من ٢ إلى ٦. يفوز أقرب تخمين. إذا تساوت المسافتان فالنتيجة تعادل.",
@@ -3186,8 +3191,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "الدقة",
     "versusTextPrecisionAttempt": "محاولة",
     "versusTextPrecisionInfo":
-      "يقوم كلا اللاعبين بإيقاف العلامة المتحركة الخاصة بهم بالقرب من المركز قدر الإمكان. لديك 3 محاولات لكل منها و15 ثانية إجمالاً. كل محاولة تكسب "
-      "ما يصل إلى 100 نقطة؛ أعلى مجموع الانتصارات.",
+      "يقوم كلا اللاعبين بإيقاف العلامة المتحركة الخاصة بهم بالقرب من المركز قدر الإمكان. لكل لاعب 3 محاولات. كل محاولة تكسب ما يصل إلى 100 نقطة؛ أع"
+      "لى مجموع الانتصارات.",
     "versusTextPrecisionLast": "المحاولة الأخيرة",
     "versusTextPrecisionPoints": "نقاط",
     "versusTextPrecisionStop": "توقف!",
@@ -3723,8 +3728,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "নিখুঁততা",
     "versusTextPrecisionAttempt": "চেষ্টা",
     "versusTextPrecisionInfo":
-      "দুয়োজন খেলুৱৈয়ে নিজৰ নিজৰ চলন্ত মাৰ্কাৰটো কেন্দ্ৰৰ যিমান পাৰি ওচৰত বন্ধ কৰি দিয়ে। আপোনাৰ 3টাকৈ চেষ্টা আৰু মুঠ 15 ছেকেণ্ড। প্ৰতিটো প্ৰচেষ্ট"
-      "াই 100 পইণ্ট পৰ্যন্ত লাভ কৰে; সৰ্বাধিক মুঠ জয়।",
+      "দুয়োজন খেলুৱৈয়ে নিজৰ নিজৰ চলন্ত মাৰ্কাৰটো কেন্দ্ৰৰ যিমান পাৰি ওচৰত বন্ধ কৰি দিয়ে। প্ৰতিটো প্ৰচেষ্টাই 100 পইণ্ট পৰ্যন্ত লাভ কৰে; সৰ্বাধিক ম"
+      "ুঠ জয়।",
     "versusTextPrecisionLast": "শেষ প্ৰচেষ্টা",
     "versusTextPrecisionPoints": "পইণ্ট",
     "versusTextPrecisionStop": "STOP কৰক!",
@@ -4253,8 +4258,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "सटीकता",
     "versusTextPrecisionAttempt": "कोसिस",
     "versusTextPrecisionInfo":
-      "दूनों खिलाड़ी आपन चलत निशान का बीच के जितना करीब होइ सकै रोके। हर एक का 3 कोसिस अउर कुल 15 सेकंड मिली। हर कोसिस पर 100 तक पॉइंट मिली; सबसे ज्"
-      "यादा जोड़ वाला जीती।",
+      "दूनों खिलाड़ी आपन चलत निशान का बीच के जितना करीब होइ सकै रोके। हर कोसिस पर 100 तक पॉइंट मिली; सबसे ज्यादा जोड़ वाला जीती।",
     "versusTextPrecisionLast": "आखिरी कोसिस",
     "versusTextPrecisionPoints": "पॉइंट",
     "versusTextPrecisionStop": "रुका!",
@@ -4764,8 +4768,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Dəqiqlik",
     "versusTextPrecisionAttempt": "cəhd",
     "versusTextPrecisionInfo":
-      "Hər iki oyunçu öz hərəkət markerini mərkəzə mümkün qədər yaxın dayandırır. Hər birində 3 cəhd və cəmi 15 saniyəniz var. Hər cəhd 100-ə qədər "
-      "xal qazanır; ən yüksək ümumi qalibiyyət.",
+      "Hər iki oyunçu öz hərəkət markerini mərkəzə mümkün qədər yaxın dayandırır. Hər cəhd 100-ə qədər xal qazanır; ən yüksək ümumi qalibiyyət.",
     "versusTextPrecisionLast": "Son cəhd",
     "versusTextPrecisionPoints": "xal",
     "versusTextPrecisionStop": "DAYAN!",
@@ -5299,8 +5302,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "درستی",
     "versusTextPrecisionAttempt": "جهد",
     "versusTextPrecisionInfo":
-      "هر دو بازیکن وتی جُنبانیں نشانه ءَ میان ءِ همے قدر نزیک ءَ اُشتیننت. هر کس ءَ ۳ جهد و گیش ءَ گیش ۱۵ سیکنڈ ءِ وهد هست. هر جهد ءَ ۱۰۰ ءَ تاں پو"
-      "ائنٹ رسنت؛ بازیں جمع ءِ کس بردیت.",
+      "هر دو بازیکن وتی جُنبانیں نشانه ءَ میان ءِ همے قدر نزیک ءَ اُشتیننت. هر جهد ءَ ۱۰۰ ءَ تاں پوائنٹ رسنت؛ بازیں جمع ءِ کس بردیت.",
     "versusTextPrecisionLast": "آخری جهد",
     "versusTextPrecisionPoints": "پوائنٹ",
     "versusTextPrecisionStop": "اُشتین!",
@@ -5821,8 +5823,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Ukulungama",
     "versusTextPrecisionAttempt": "Ukwesha",
     "versusTextPrecisionInfo":
-      "Cila muntu aiminisha icilangililo cakwe icileenda mupepi sana no pakati. Mwalikwata imiku 3 cila muntu na masekondi 15 pamo. Cila kwesesha ku"
-      "pela ukufika pa mapointi 100; uwakwata ayengi eucimfya.",
+      "Cila muntu aiminisha icilangililo cakwe icileenda mupepi sana no pakati. Cila kwesesha kupela ukufika pa mapointi 100; uwakwata ayengi eucimf"
+      "ya.",
     "versusTextPrecisionLast": "Ukwesha kwa kulekelesha",
     "versusTextPrecisionPoints": "amapointi",
     "versusTextPrecisionStop": "IMINISHA!",
@@ -6347,8 +6349,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Прецизност",
     "versusTextPrecisionAttempt": "опит",
     "versusTextPrecisionInfo":
-      "И двамата играчи спират собствения си движещ се маркер възможно най-близо до центъра. Имате 3 опита всеки и общо 15 секунди. Всеки опит носи "
-      "до 100 точки; най-високият сбор печели.",
+      "И двамата играчи спират собствения си движещ се маркер възможно най-близо до центъра. Всеки опит носи до 100 точки; най-високият сбор печели.",
     "versusTextPrecisionLast": "Последен опит",
     "versusTextPrecisionPoints": "точки",
     "versusTextPrecisionStop": "СПРИ!",
@@ -6879,8 +6880,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "सटीक निशाना",
     "versusTextPrecisionAttempt": "कोशिश",
     "versusTextPrecisionInfo":
-      "दूनो खिलाड़ी आपन चलत निशान के बीच के जेतना नजदीक हो सके ओतना पर रोकऽ। तीन-तीन कोशिश आ कुल 15 सेकंड बा। हर कोशिश में 100 तक अंक मिली; सबसे बेस"
-      "ी कुल अंक वाला जीती।",
+      "दूनो खिलाड़ी आपन चलत निशान के बीच के जेतना नजदीक हो सके ओतना पर रोकऽ। हर कोशिश में 100 तक अंक मिली; सबसे बेसी कुल अंक वाला जीती।",
     "versusTextPrecisionLast": "आखिरी कोशिश",
     "versusTextPrecisionPoints": "अंक",
     "versusTextPrecisionStop": "रोकऽ!",
@@ -7422,8 +7422,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Tilennenya",
     "versusTextPrecisionAttempt": "Jijali",
     "versusTextPrecisionInfo":
-      "Tulonkɛla fila bɛ u yɛrɛ taamasiyɛnnin bolilen dabila cɛmancɛ kɛrɛfɛ kosɛbɛ. Aw kelen o kelen bɛ fɛɛrɛ 3 sɔrɔ segonde 15 kɔnɔ bɛɛ la. Fɛɛrɛ k"
-      "elen o kelen bɛ point 100 sɔrɔ fo; min ka jati bɛɛ ka ca o bɛ se.",
+      "Tulonkɛla fila bɛ u yɛrɛ taamasiyɛnnin bolilen dabila cɛmancɛ kɛrɛfɛ kosɛbɛ. Fɛɛrɛ kelen o kelen bɛ point 100 sɔrɔ fo; min ka jati bɛɛ ka ca "
+      "o bɛ se.",
     "versusTextPrecisionLast": "Jijali laban",
     "versusTextPrecisionPoints": "point",
     "versusTextPrecisionStop": "DABILA!",
@@ -7943,8 +7943,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "যথার্থতা",
     "versusTextPrecisionAttempt": "প্রয়াস",
     "versusTextPrecisionInfo":
-      "উভয় খেলোয়াড়ই তাদের নিজস্ব চলমান মার্কার যতটা সম্ভব কেন্দ্রের কাছাকাছি বন্ধ করে দেয়। আপনার প্রতিটি 3টি প্রচেষ্টা এবং মোট 15 সেকেন্ড আছে। প"
-      "্রতিটি প্রচেষ্টা 100 পয়েন্ট পর্যন্ত উপার্জন করে; সর্বোচ্চ মোট জয়।",
+      "উভয় খেলোয়াড়ই তাদের নিজস্ব চলমান মার্কার যতটা সম্ভব কেন্দ্রের কাছাকাছি বন্ধ করে দেয়। প্রতি খেলোয়াড়ের 3টি প্রচেষ্টা আছে। প্রতিটি প্রচেষ্ট"
+      "া 100 পয়েন্ট পর্যন্ত উপার্জন করে; সর্বোচ্চ মোট জয়।",
     "versusTextPrecisionLast": "শেষ চেষ্টা",
     "versusTextPrecisionPoints": "পয়েন্ট",
     "versusTextPrecisionStop": "থামো!",
@@ -8474,8 +8474,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ཚད་འཛིན།",
     "versusTextPrecisionAttempt": "ཚོད་ལྟ།",
     "versusTextPrecisionInfo":
-      "རྩེད་མོ་བ་གཉིས་ཀས་རང་གི་འགུལ་བའི་རྟགས་དེ་དབུས་ལ་ཉེ་ཤོས་སུ་མཚམས་ཞོག རེ་རེར་ཚོད་ལྟ་3 དང་བསྡོམས་སྐར་ཆ་15 ཡོད། ཚོད་ལྟ་རེར་སྐར་མ་100 བར་ཐོབ། བསྡོམ"
-      "ས་སྐར་མ་མཐོ་ཤོས་རྒྱལ།",
+      "རྩེད་མོ་བ་གཉིས་ཀས་རང་གི་འགུལ་བའི་རྟགས་དེ་དབུས་ལ་ཉེ་ཤོས་སུ་མཚམས་ཞོག། ཚོད་ལྟ་རེར་སྐར་མ་100 བར་ཐོབ། བསྡོམས་སྐར་མ་མཐོ་ཤོས་རྒྱལ།",
     "versusTextPrecisionLast": "ཚོད་ལྟ་མཐའ་མ།",
     "versusTextPrecisionPoints": "སྐར་མ།",
     "versusTextPrecisionStop": "མཚམས་ཞོག",
@@ -9017,8 +9016,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "थार जानाय",
     "versusTextPrecisionAttempt": "नाजानाय",
     "versusTextPrecisionInfo":
-      "गेलेग्रा सानैबो गावनि थांबाय थानाय सिनखौ मिरुनि खाथिसिनआव बन्द खालामो। सासेफ्रोमनि थाखाय नाजानाय 3 आरो गासै 15 सेकेन्ड दं। मोनफ्रोम नाजानायाव"
-      " 100 पइन्टसिम मोननो हायो; बांसिन जथाय पइन्ट मोनग्राया देरहागोन।",
+      "गेलेग्रा सानैबो गावनि थांबाय थानाय सिनखौ मिरुनि खाथिसिनआव बन्द खालामो। मोनफ्रोम नाजानायाव 100 पइन्टसिम मोननो हायो; बांसिन जथाय पइन्ट मोनग्राय"
+      "ा देरहागोन।",
     "versusTextPrecisionLast": "जोबथा नाजानाय",
     "versusTextPrecisionPoints": "पइन्ट",
     "versusTextPrecisionStop": "बन्द खालाम!",
@@ -9437,6 +9436,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "Trumfo",
     "versusTextBriscaShowHand": "Mostra’m la mà",
     "versusTextBriscaNextTrick": "Base següent",
+    "versusTextBarrierRace": "Cursa de barreres",
+    "versusTextBarrierRaceInfo":
+      "Arriba abans a qualsevol casella de la vora oposada del tauler de 9×9. A cada torn, mou-te una casella horitzontalment o verticalment, o col·"
+      "loca una de les deu barreres de dues caselles. No es poden superposar ni creuar, ni bloquejar tots els camins de cap jugador. Salta per sobre"
+      " del rival adjacent; si el salt recte està bloquejat, salta cap a un costat lliure.",
+    "versusTextBarrierMove": "Moure",
+    "versusTextBarrierHorizontal": "Barrera horitzontal",
+    "versusTextBarrierVertical": "Barrera vertical",
+    "versusTextBarrierRemaining": "Barreres restants",
     "versusTextSecretSum": "Suma secreta",
     "versusTextSecretSumInfo":
       "Trieu en secret un nombre de l’1 al 3 i endevineu la suma dels dos nombres, del 2 al 6. Guanya qui s’hi acosta més. A la mateixa distància, e"
@@ -9526,8 +9534,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Precisió",
     "versusTextPrecisionAttempt": "Intent",
     "versusTextPrecisionInfo":
-      "Cadascú ha d'aturar l'indicador mòbil tan a prop del centre com pugui. Teniu 3 intents per persona i 15 segons en total. Cada intent val fins"
-      " a 100 punts. Guanya qui en tingui més.",
+      "Cadascú ha d'aturar l'indicador mòbil tan a prop del centre com pugui. Teniu 3 intents per persona. Cada intent val fins a 100 punts. Guanya "
+      "qui en tingui més.",
     "versusTextPrecisionLast": "Últim intent",
     "versusTextPrecisionPoints": "punts",
     "versusTextPrecisionStop": "ATURA!",
@@ -10048,8 +10056,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Katukma",
     "versusTextPrecisionAttempt": "Pagsulay",
     "versusTextPrecisionInfo":
-      "Ang matag magdudula mopahunong sa iyang naglihok nga timailhan nga labing duol sa tunga. Aduna moy tig-3 ka pagsulay ug 15 segundos sa kinati"
-      "buk-an. Ang matag pagsulay makahatag og hangtod 100 ka puntos; modaog ang may pinakataas nga total.",
+      "Ang matag magdudula mopahunong sa iyang naglihok nga timailhan nga labing duol sa tunga. Ang matag pagsulay makahatag og hangtod 100 ka punto"
+      "s; modaog ang may pinakataas nga total.",
     "versusTextPrecisionLast": "Kataposang pagsulay",
     "versusTextPrecisionPoints": "puntos",
     "versusTextPrecisionStop": "HUNONG!",
@@ -10585,8 +10593,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "وردی",
     "versusTextPrecisionAttempt": "هەوڵ",
     "versusTextPrecisionInfo":
-      "هەردوو یاریزانەکە نیشانە جووڵاوەکەی خۆیان لە نزیکترین شوێن بە ناوەڕاست ڕادەگرن. هەر یەک ٣ هەوڵ و کۆی ١٥ چرکەتان هەیە. هەر هەوڵێک تا ١٠٠ خاڵە؛"
-      " زۆرترین کۆ دەباتەوە.",
+      "هەردوو یاریزانەکە نیشانە جووڵاوەکەی خۆیان لە نزیکترین شوێن بە ناوەڕاست ڕادەگرن. هەر هەوڵێک تا ١٠٠ خاڵە؛ زۆرترین کۆ دەباتەوە.",
     "versusTextPrecisionLast": "هەوڵی کۆتایی",
     "versusTextPrecisionPoints": "خاڵ",
     "versusTextPrecisionStop": "ڕایبگرە!",
@@ -11118,8 +11125,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Presizyon",
     "versusTextPrecisionAttempt": "Lesey",
     "versusTextPrecisionInfo":
-      "Sak zwer i aret son marker ki pe bouze pli pros posib avek sant. Zot annan 3 lesey sakenn e 15 segonn an tou. Sak lesey i donn ziska 100 pwen"
-      "; sa pli gran total i gannyen.",
+      "Sak zwer i aret son marker ki pe bouze pli pros posib avek sant. Sak lesey i donn ziska 100 pwen; sa pli gran total i gannyen.",
     "versusTextPrecisionLast": "Dernyen lesey",
     "versusTextPrecisionPoints": "pwen",
     "versusTextPrecisionStop": "ARETE!",
@@ -11634,8 +11640,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Přesnost",
     "versusTextPrecisionAttempt": "Pokus",
     "versusTextPrecisionInfo":
-      "Oba hráči zastaví svou vlastní pohybující se značku co nejblíže středu. Každý máte 3 pokusy a celkem 15 sekund. Za každý pokus lze získat až "
-      "100 bodů; nejvyšší součet vyhrává.",
+      "Oba hráči zastaví svou vlastní pohybující se značku co nejblíže středu. Každý máte 3 pokusy. Za každý pokus lze získat až 100 bodů; nejvyšší "
+      "součet vyhrává.",
     "versusTextPrecisionLast": "Poslední pokus",
     "versusTextPrecisionPoints": "body",
     "versusTextPrecisionStop": "STOP!",
@@ -12156,8 +12162,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Præcision",
     "versusTextPrecisionAttempt": "Forsøg",
     "versusTextPrecisionInfo":
-      "Begge spillere stopper deres egen bevægelige markør så tæt på midten som muligt. Du har 3 forsøg hver og 15 sekunder i alt. Hvert forsøg give"
-      "r op til 100 point; den højeste samlede vinder.",
+      "Begge spillere stopper deres egen bevægelige markør så tæt på midten som muligt. Hver spiller har 3 forsøg. Hvert forsøg giver op til 100 poi"
+      "nt; den højeste samlede vinder.",
     "versusTextPrecisionLast": "Sidste forsøg",
     "versusTextPrecisionPoints": "point",
     "versusTextPrecisionStop": "STOP!",
@@ -12577,6 +12583,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "Trumpf",
     "versusTextBriscaShowHand": "Meine Karten zeigen",
     "versusTextBriscaNextTrick": "Nächster Stich",
+    "versusTextBarrierRace": "Barrierenrennen",
+    "versusTextBarrierRaceInfo":
+      "Erreiche zuerst ein Feld am gegenüberliegenden Rand des 9×9-Bretts. Ziehe pro Runde ein Feld waagerecht oder senkrecht oder platziere eine de"
+      "iner zehn zwei Felder langen Barrieren. Barrieren dürfen sich nicht überlappen, kreuzen oder alle Wege eines Spielers versperren. Überspringe"
+      " einen benachbarten Gegner; ist der gerade Sprung blockiert, springe auf eine freie Seite.",
+    "versusTextBarrierMove": "Ziehen",
+    "versusTextBarrierHorizontal": "Waagerechte Barriere",
+    "versusTextBarrierVertical": "Senkrechte Barriere",
+    "versusTextBarrierRemaining": "Verbleibende Barrieren",
     "versusTextSecretSum": "Geheime Summe",
     "versusTextSecretSumInfo":
       "Jede Person wählt geheim eine Zahl von 1 bis 3 und schätzt die Summe beider Zahlen von 2 bis 6. Die nähere Schätzung gewinnt. Bei gleichem Ab"
@@ -12670,8 +12685,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Präzision",
     "versusTextPrecisionAttempt": "Versuch",
     "versusTextPrecisionInfo":
-      "Beide stoppen ihren bewegten Marker möglichst nah an der Mitte. Ihr habt jeweils 3 Versuche und insgesamt 15 Sekunden. Pro Versuch gibt es bi"
-      "s zu 100 Punkte. Die höchste Punktzahl gewinnt.",
+      "Beide stoppen ihren bewegten Marker möglichst nah an der Mitte. Ihr habt jeweils 3 Versuche. Pro Versuch gibt es bis zu 100 Punkte. Die höchs"
+      "te Punktzahl gewinnt.",
     "versusTextPrecisionLast": "Letzter Versuch",
     "versusTextPrecisionPoints": "Punkte",
     "versusTextPrecisionStop": "STOPP!",
@@ -13214,8 +13229,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Tammasa cimi",
     "versusTextPrecisionAttempt": "Ceeciyan",
     "versusTextPrecisionInfo":
-      "Ciyako hinka kulu ga nga boŋ tammaasa kaŋ ga dira kay nango game kaŋ ga maati gumo ra. Araŋ boro kulu gonda ceeci cee 3 nda segondi 15 kulu. "
-      "Ceeci cee kulu ga point 100 hala no; boro kaŋ pointowey margu hinna ga bisa kulu ga hin.",
+      "Ciyako hinka kulu ga nga boŋ tammaasa kaŋ ga dira kay nango game kaŋ ga maati gumo ra. Ceeci cee kulu ga point 100 hala no; boro kaŋ pointowe"
+      "y margu hinna ga bisa kulu ga hin.",
     "versusTextPrecisionLast": "Ceeciyan kokor banda",
     "versusTextPrecisionPoints": "pointowey",
     "versusTextPrecisionStop": "FAY!",
@@ -13749,8 +13764,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "सटीकता",
     "versusTextPrecisionAttempt": "कोशिश",
     "versusTextPrecisionInfo":
-      "दोनूं खिलाड़ी अपने चलदे निशान गी बिच्च दे सब्भनें शा नेड़ै रोकन। हर इक दे कोल त्रै कोशिशां ते कुल 15 सकिंट न। हर कोशिश च 100 अंक तक मिलदे न; "
-      "सब्भनें शा मता जोड़ जित्तदा ऐ।",
+      "दोनूं खिलाड़ी अपने चलदे निशान गी बिच्च दे सब्भनें शा नेड़ै रोकन। हर कोशिश च 100 अंक तक मिलदे न; सब्भनें शा मता जोड़ जित्तदा ऐ।",
     "versusTextPrecisionLast": "आखरी कोशिश",
     "versusTextPrecisionPoints": "अंक",
     "versusTextPrecisionStop": "रुको!",
@@ -14293,8 +14307,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ސިގާ ކަށަވަރުކަން",
     "versusTextPrecisionAttempt": "ފުރުސަތު",
     "versusTextPrecisionInfo":
-      "ދެމީހުން އަމިއްލަ ދުވާ ނިޝާން މެދަށް އެންމެ ކައިރިން ހުއްޓާލާ. ކޮންމެ މީހަކަށް 3 ފުރުސަތު، ޖުމްލަ 15 ސިކުންތު. ކޮންމެ ފުރުސަތަކަށް ގިނަވެގެން"
-      " 100 ޕޮއިންޓް؛ އެންމެ ގިނަ ޖުމްލަ މޮޅުވާނެ.",
+      "ދެމީހުން އަމިއްލަ ދުވާ ނިޝާން މެދަށް އެންމެ ކައިރިން ހުއްޓާލާ. ކޮންމެ ފުރުސަތަކަށް ގިނަވެގެން 100 ޕޮއިންޓް؛ އެންމެ ގިނަ ޖުމްލަ މޮޅުވާނެ.",
     "versusTextPrecisionLast": "އެންމެ ފަހު ފުރުސަތު",
     "versusTextPrecisionPoints": "ޕޮއިންޓް",
     "versusTextPrecisionStop": "ހުއްޓާށެވެ!",
@@ -14821,8 +14834,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "གཏན་ཚིགས།",
     "versusTextPrecisionAttempt": "དཔའ་བཅམ།",
     "versusTextPrecisionInfo":
-      "རྩེད་འགྲན་པ་གཉིས་ཆ་ར་གིས་ རང་སོའི་འགུལ་སྐྱོད་ཀྱི་རྟགས་འདི་ ག་དེ་དྲག་དྲག་སྦེ་ ལྟེ་བ་གི་ཉེ་འདབས་ལུ་ བཀག་བཞགཔ་ཨིན། ཁྱོད་ལུ་ དཔའ་བཅམ་མི་ 3 རེ་དང་"
-      " བསྡོམས་སྐར་ཆ་ 15 ཡོདཔ་ཨིན། དཔའ་བཅམ་རེ་རེ་གིས་ སྐུགས་100 ཚུན་ཐོབ་ཨིན། བསྡོམས་རྩིས་མཐོ་ཤོས་རྒྱལ་ཁ་ཐོབ་ཡོདཔ།",
+      "རྩེད་འགྲན་པ་གཉིས་ཆ་ར་གིས་ རང་སོའི་འགུལ་སྐྱོད་ཀྱི་རྟགས་འདི་ ག་དེ་དྲག་དྲག་སྦེ་ ལྟེ་བ་གི་ཉེ་འདབས་ལུ་ བཀག་བཞགཔ་ཨིན། དཔའ་བཅམ་རེ་རེ་གིས་ སྐུགས་100 "
+      "ཚུན་ཐོབ་ཨིན། བསྡོམས་རྩིས་མཐོ་ཤོས་རྒྱལ་ཁ་ཐོབ་ཡོདཔ།",
     "versusTextPrecisionLast": "མཐའ་མའི་འབད་བརྩོན།",
     "versusTextPrecisionPoints": "སྐར་གྲངས།",
     "versusTextPrecisionStop": "བཀག!",
@@ -15363,8 +15376,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Dzɔdzɔe",
     "versusTextPrecisionAttempt": "Dodo kpɔ",
     "versusTextPrecisionInfo":
-      "Fefewɔla sia ame atɔ eƒe dzesi si le ʋuʋum te ɖe titina la ŋu. Miate ŋu ado kpɔ zi etɔ̃ le sɛkɔnd 15 me. Dodo kpɔ sia ame me dzesi 100; ame s"
-      "i ƒe ƒuƒoƒo lolo wu aɖu dzi.",
+      "Fefewɔla sia ame atɔ eƒe dzesi si le ʋuʋum te ɖe titina la ŋu. Dodo kpɔ sia ame me dzesi 100; ame si ƒe ƒuƒoƒo lolo wu aɖu dzi.",
     "versusTextPrecisionLast": "Dodo kpɔ mamlɛtɔ",
     "versusTextPrecisionPoints": "dzesiwo",
     "versusTextPrecisionStop": "TƆ!",
@@ -15887,8 +15899,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Ακρίβεια",
     "versusTextPrecisionAttempt": "Προσπάθεια",
     "versusTextPrecisionInfo":
-      "Και οι δύο παίκτες σταματούν τον δικό τους κινούμενο μαρκαδόρο όσο το δυνατόν πιο κοντά στο κέντρο. Έχετε 3 προσπάθειες η καθεμία και 15 δευτ"
-      "ερόλεπτα συνολικά. Κάθε προσπάθεια κερδίζει έως και 100 πόντους. το υψηλότερο σύνολο κερδίζει.",
+      "Και οι δύο παίκτες σταματούν τον δικό τους κινούμενο μαρκαδόρο όσο το δυνατόν πιο κοντά στο κέντρο. Κάθε παίκτης έχει 3 προσπάθειες. Κάθε προ"
+      "σπάθεια κερδίζει έως και 100 πόντους. το υψηλότερο σύνολο κερδίζει.",
     "versusTextPrecisionLast": "Τελευταία προσπάθεια",
     "versusTextPrecisionPoints": "σημεία",
     "versusTextPrecisionStop": "ΣΤΑΜΑΤΗΣΤΕ!",
@@ -16309,6 +16321,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "Trump",
     "versusTextBriscaShowHand": "Show my hand",
     "versusTextBriscaNextTrick": "Next trick",
+    "versusTextBarrierRace": "Barrier Race",
+    "versusTextBarrierRaceInfo":
+      "Reach any square on the opposite edge of the 9×9 board first. On your turn, move one square orthogonally or place one of your ten two-square "
+      "barriers between squares. Barriers cannot overlap, cross, or block every route for either player. Jump over an adjacent opponent; if the stra"
+      "ight jump is blocked, you may jump to an available side.",
+    "versusTextBarrierMove": "Move",
+    "versusTextBarrierHorizontal": "Horizontal barrier",
+    "versusTextBarrierVertical": "Vertical barrier",
+    "versusTextBarrierRemaining": "Barriers left",
     "versusTextSecretSum": "Secret sum",
     "versusTextSecretSumInfo":
       "Each player secretly picks a number from 1 to 3 and guesses the sum of both picks from 2 to 6. The closest guess wins. An equal distance is a"
@@ -16405,8 +16426,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Precision",
     "versusTextPrecisionAttempt": "Attempt",
     "versusTextPrecisionInfo":
-      "Both players stop their own moving marker as close to the center as possible. You have 3 attempts each and 15 seconds in total. Each attempt "
-      "earns up to 100 points; the highest total wins.",
+      "Both players stop their own moving marker as close to the center as possible. You have 3 attempts each. Each attempt earns up to 100 points; "
+      "the highest total wins.",
     "versusTextPrecisionLast": "Last attempt",
     "versusTextPrecisionPoints": "points",
     "versusTextPrecisionStop": "STOP!",
@@ -16822,6 +16843,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "Triunfo",
     "versusTextBriscaShowHand": "Ver mis cartas",
     "versusTextBriscaNextTrick": "Siguiente baza",
+    "versusTextBarrierRace": "Carrera de barreras",
+    "versusTextBarrierRaceInfo":
+      "Llega antes que tu rival a cualquier casilla del borde opuesto del tablero de 9×9. En tu turno, muévete una casilla en horizontal o vertical,"
+      " o coloca una de tus diez barreras de dos casillas entre las casillas del tablero. Las barreras no pueden solaparse, cruzarse ni cerrar todas"
+      " las rutas de ningún jugador. Puedes saltar sobre tu rival si está al lado; si el salto recto está bloqueado, salta hacia un lateral libre.",
+    "versusTextBarrierMove": "Mover",
+    "versusTextBarrierHorizontal": "Barrera horizontal",
+    "versusTextBarrierVertical": "Barrera vertical",
+    "versusTextBarrierRemaining": "Barreras restantes",
     "versusTextSecretSum": "Suma secreta",
     "versusTextSecretSumInfo":
       "Cada jugador elige en secreto un número del 1 al 3 y predice la suma de ambos números, del 2 al 6. Gana quien se acerque más. Si quedan igual"
@@ -16917,8 +16947,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Precisión",
     "versusTextPrecisionAttempt": "Intento",
     "versusTextPrecisionInfo":
-      "Cada jugador detiene su indicador móvil lo más cerca posible del centro. Tenéis 3 intentos por persona y 15 segundos en total. Cada intento s"
-      "uma hasta 100 puntos. Gana quien más consiga.",
+      "Cada jugador detiene su indicador móvil lo más cerca posible del centro. Tenéis 3 intentos por persona. Cada intento suma hasta 100 puntos. G"
+      "ana quien más consiga.",
     "versusTextPrecisionLast": "Último intento",
     "versusTextPrecisionPoints": "puntos",
     "versusTextPrecisionStop": "¡DETENER!",
@@ -17431,8 +17461,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Täpsus",
     "versusTextPrecisionAttempt": "Katse",
     "versusTextPrecisionInfo":
-      "Mõlemad mängijad peatavad oma liikuva markeri võimalikult keskpunkti lähedal. Teil on iga kord 3 katset ja kokku 15 sekundit. Iga katse teeni"
-      "b kuni 100 punkti; suurim koguvõit.",
+      "Mõlemad mängijad peatavad oma liikuva markeri võimalikult keskpunkti lähedal. Iga katse teenib kuni 100 punkti; suurim koguvõit.",
     "versusTextPrecisionLast": "Viimane katse",
     "versusTextPrecisionPoints": "punktid",
     "versusTextPrecisionStop": "PEATA!",
@@ -17948,8 +17977,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "دقت",
     "versusTextPrecisionAttempt": "تلاش",
     "versusTextPrecisionInfo":
-      "هر دو بازیکن نشانگر متحرک خود را تا حد امکان نزدیک به مرکز متوقف می کنند. شما 3 بار و در مجموع 15 ثانیه دارید. هر تلاش تا 100 امتیاز کسب می ک"
-      "ند. بالاترین کل برد",
+      "هر دو بازیکن نشانگر متحرک خود را تا حد امکان نزدیک به مرکز متوقف می کنند. هر تلاش تا 100 امتیاز کسب می کند. بالاترین کل برد",
     "versusTextPrecisionLast": "آخرین تلاش",
     "versusTextPrecisionPoints": "امتیاز",
     "versusTextPrecisionStop": "توقف!",
@@ -18483,9 +18511,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "Fijooɗo kala ɗowata peewol mum gonngol e sera telefon mum. Mo heɓi toɓɓe 3 adan jaalata.",
     "versusTextPrecision": "Feewal",
     "versusTextPrecisionAttempt": "Etaare",
-    "versusTextPrecisionInfo":
-      "Gooto kala dartina maantoƴe maa ɓattude dow hakkunde. On woodi laabi tati gooto kala e sekondi 15 fof. Laawol kala heɓata haa toɓɓe 100; mo ɓ"
-      "uri heewde jaalata.",
+    "versusTextPrecisionInfo": "Gooto kala dartina maantoƴe maa ɓattude dow hakkunde. Laawol kala heɓata haa toɓɓe 100; mo ɓuri heewde jaalata.",
     "versusTextPrecisionLast": "Etaare sakkitiinde",
     "versusTextPrecisionPoints": "toɓɓe",
     "versusTextPrecisionStop": "DARTO!",
@@ -18999,8 +19025,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Tarkkuus",
     "versusTextPrecisionAttempt": "Yritä",
     "versusTextPrecisionInfo":
-      "Molemmat pelaajat pysäyttävät oman liikkuvan merkkinsä mahdollisimman lähelle keskustaa. Sinulla on 3 yritystä kutakin ja yhteensä 15 sekunti"
-      "a. Jokainen yritys ansaitsee jopa 100 pistettä; korkein kokonaisvoitto.",
+      "Molemmat pelaajat pysäyttävät oman liikkuvan merkkinsä mahdollisimman lähelle keskustaa. Kummallakin on 3 yritystä. Jokainen yritys ansaitsee"
+      " jopa 100 pistettä; korkein kokonaisvoitto.",
     "versusTextPrecisionLast": "Viimeinen yritys",
     "versusTextPrecisionPoints": "pisteitä",
     "versusTextPrecisionStop": "LOPETA!",
@@ -19529,8 +19555,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Katumpakan",
     "versusTextPrecisionAttempt": "Pagtatangka",
     "versusTextPrecisionInfo":
-      "Subukang ihinto ang gumagalaw na marka nang pinakamalapit sa gitna. May tatlong pagtatangka bawat manlalaro at 15 segundo sa kabuuan. Hanggan"
-      "g 100 puntos bawat pagtatangka; panalo ang may pinakamataas na kabuuang puntos.",
+      "Subukang ihinto ang gumagalaw na marka nang pinakamalapit sa gitna. Hanggang 100 puntos bawat pagtatangka; panalo ang may pinakamataas na kab"
+      "uuang puntos.",
     "versusTextPrecisionLast": "Huling pagtatangka",
     "versusTextPrecisionPoints": "puntos",
     "versusTextPrecisionStop": "TIGIL!",
@@ -20049,8 +20075,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Nágreinileiki",
     "versusTextPrecisionAttempt": "Roynd",
     "versusTextPrecisionInfo":
-      "Báðir leikararnir steðga sínum egna rørandi markøri so tætt við miðjuna sum gjørligt. Tú hevur 3 royndir hvør og 15 sekund tilsamans. Hvør ro"
-      "ynd fær upp til 100 stig; hægsta samlaða sigurin.",
+      "Báðir leikararnir steðga sínum egna rørandi markøri so tætt við miðjuna sum gjørligt. Hvør roynd fær upp til 100 stig; hægsta samlaða sigurin"
+      ".",
     "versusTextPrecisionLast": "Seinasta roynd",
     "versusTextPrecisionPoints": "stig",
     "versusTextPrecisionStop": "STEÐGA!",
@@ -20594,8 +20620,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Tegbete",
     "versusTextPrecisionAttempt": "Tẹ́nkpɔ́n",
     "versusTextPrecisionInfo":
-      "Ayihúntɔ́ ɖokpó ɖokpó na tɔn nǔ e ɖò zɔ̀nzɔ̀ mɛ tɔn ɖe kpá tɛntin ɔ́ hú. Mi ɖò tẹ́nkpɔ́n atɔ̀n ɖokpó ɖokpó ɖò segɔ̀n 15 mɛ. Tẹ́nkpɔ́n ɖokpó ɖ"
-      "okpó na hɛn agun 100 sɛ́; mɛ e ɖò agun hú ɔ́ na ɖù.",
+      "Ayihúntɔ́ ɖokpó ɖokpó na tɔn nǔ e ɖò zɔ̀nzɔ̀ mɛ tɔn ɖe kpá tɛntin ɔ́ hú. Tẹ́nkpɔ́n ɖokpó ɖokpó na hɛn agun 100 sɛ́; mɛ e ɖò agun hú ɔ́ na ɖù.",
     "versusTextPrecisionLast": "Tẹ́nkpɔ́n godo tɔn",
     "versusTextPrecisionPoints": "agun",
     "versusTextPrecisionStop": "TƆN!",
@@ -21013,6 +21038,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "Atout",
     "versusTextBriscaShowHand": "Voir ma main",
     "versusTextBriscaNextTrick": "Pli suivant",
+    "versusTextBarrierRace": "Course aux barrières",
+    "versusTextBarrierRaceInfo":
+      "Atteins en premier une case du bord opposé du plateau de 9×9. À ton tour, déplace-toi d’une case horizontalement ou verticalement, ou pose un"
+      "e de tes dix barrières de deux cases. Elles ne peuvent ni se chevaucher, ni se croiser, ni bloquer tous les chemins d’un joueur. Saute par-de"
+      "ssus un adversaire adjacent ; si le saut droit est bloqué, saute sur un côté libre.",
+    "versusTextBarrierMove": "Déplacer",
+    "versusTextBarrierHorizontal": "Barrière horizontale",
+    "versusTextBarrierVertical": "Barrière verticale",
+    "versusTextBarrierRemaining": "Barrières restantes",
     "versusTextSecretSum": "Somme secrète",
     "versusTextSecretSumInfo":
       "Chacun choisit en secret un nombre de 1 à 3 et estime la somme des deux nombres, de 2 à 6. L’estimation la plus proche gagne. À écart égal, m"
@@ -21104,8 +21138,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Précision",
     "versusTextPrecisionAttempt": "Essai",
     "versusTextPrecisionInfo":
-      "Chaque joueur arrête son curseur au plus près du centre. Vous avez 3 essais chacun et 15 secondes au total. Chaque essai rapporte jusqu'à 100"
-      " points. Le meilleur score gagne.",
+      "Chaque joueur arrête son curseur au plus près du centre. Vous avez 3 essais chacun. Chaque essai rapporte jusqu'à 100 points. Le meilleur sco"
+      "re gagne.",
     "versusTextPrecisionLast": "Dernier essai",
     "versusTextPrecisionPoints": "points",
     "versusTextPrecisionStop": "STOP !",
@@ -21621,8 +21655,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Jekuaa Hendaitépe",
     "versusTextPrecisionAttempt": "Ñeha'ã",
     "versusTextPrecisionInfo":
-      "Mokõivéva pemombyta pende marcador oku'éva hi'aguĩve hag̃ua mbyte rehe. Peguereko 3 ñeha'ã peteĩteĩ ha 15 segundo opa mba'erã. Peteĩteĩ ñeha'"
-      "ã ome'ẽ 100 punto peve; pe total yvateve ogana.",
+      "Mokõivéva pemombyta pende marcador oku'éva hi'aguĩve hag̃ua mbyte rehe. Peteĩteĩ ñeha'ã ome'ẽ 100 punto peve; pe total yvateve ogana.",
     "versusTextPrecisionLast": "Ñeha'ã paha",
     "versusTextPrecisionPoints": "punto",
     "versusTextPrecisionStop": "¡EMOMBYTA!",
@@ -22133,8 +22166,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ચોકસાઇ",
     "versusTextPrecisionAttempt": "પ્રયાસ",
     "versusTextPrecisionInfo":
-      "બંને ખેલાડીઓ શક્ય તેટલું કેન્દ્રની નજીક તેમના પોતાના ફરતા માર્કરને રોકે છે. તમારી પાસે દરેક 3 પ્રયાસો અને કુલ 15 સેકન્ડ છે. દરેક પ્રયાસ 100 પ"
-      "ોઈન્ટ સુધી કમાય છે; સૌથી વધુ કુલ જીત.",
+      "બંને ખેલાડીઓ શક્ય તેટલું કેન્દ્રની નજીક તેમના પોતાના ફરતા માર્કરને રોકે છે. દરેક પ્રયાસ 100 પોઈન્ટ સુધી કમાય છે; સૌથી વધુ કુલ જીત.",
     "versusTextPrecisionLast": "છેલ્લો પ્રયાસ",
     "versusTextPrecisionPoints": "પોઈન્ટ",
     "versusTextPrecisionStop": "રોકો!",
@@ -22652,8 +22684,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Daidaitawa",
     "versusTextPrecisionAttempt": "Ƙoƙari",
     "versusTextPrecisionInfo":
-      "Duk 'yan wasan biyu suna dakatar da alamar motsi nasu a matsayin kusa da cibiyar kamar yadda zai yiwu. Kuna da ƙoƙari 3 kowane da daƙiƙa 15 g"
-      "abaɗaya. Kowane ƙoƙari yana samun maki 100; mafi girman jimlar nasara.",
+      "Duk 'yan wasan biyu suna dakatar da alamar motsi nasu a matsayin kusa da cibiyar kamar yadda zai yiwu. Kowane ƙoƙari yana samun maki 100; maf"
+      "i girman jimlar nasara.",
     "versusTextPrecisionLast": "Ƙoƙarin ƙarshe",
     "versusTextPrecisionPoints": "maki",
     "versusTextPrecisionStop": "TSAYA!",
@@ -23154,8 +23186,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "דיוק",
     "versusTextPrecisionAttempt": "ניסיון",
     "versusTextPrecisionInfo":
-      "שני השחקנים עוצרים את הסמן הנע שלהם קרוב ככל האפשר למרכז. יש לך 3 ניסיונות כל אחד ו-15 שניות בסך הכל. כל ניסיון מזכה עד 100 נקודות; הסכום הגב"
-      "וה ביותר מנצח.",
+      "שני השחקנים עוצרים את הסמן הנע שלהם קרוב ככל האפשר למרכז. לכל שחקן יש 3 ניסיונות. כל ניסיון מזכה עד 100 נקודות; הסכום הגבוה ביותר מנצח.",
     "versusTextPrecisionLast": "ניסיון אחרון",
     "versusTextPrecisionPoints": "נקודות",
     "versusTextPrecisionStop": "עצור!",
@@ -23577,6 +23608,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "तुरुप",
     "versusTextBriscaShowHand": "मेरे पत्ते दिखाएँ",
     "versusTextBriscaNextTrick": "अगली बाज़ी",
+    "versusTextBarrierRace": "बाधा दौड़",
+    "versusTextBarrierRaceInfo":
+      "9×9 बोर्ड के विपरीत किनारे के किसी खाने पर पहले पहुँचें। अपनी बारी में एक खाना क्षैतिज या लंबवत चलें या दो खानों की लंबाई वाली दस बाधाओं में "
+      "से एक लगाएँ। बाधाएँ एक-दूसरे पर नहीं चढ़ सकतीं, काट नहीं सकतीं और किसी खिलाड़ी के सभी रास्ते बंद नहीं कर सकतीं। पास के प्रतिद्वंद्वी को कूदकर"
+      " पार करें; सीधी छलाँग बंद हो तो खुले बगल के खाने में कूदें।",
+    "versusTextBarrierMove": "चलें",
+    "versusTextBarrierHorizontal": "क्षैतिज बाधा",
+    "versusTextBarrierVertical": "लंबवत बाधा",
+    "versusTextBarrierRemaining": "बाकी बाधाएँ",
     "versusTextSecretSum": "गुप्त जोड़",
     "versusTextSecretSumInfo":
       "दोनों गुप्त रूप से 1 से 3 तक एक संख्या चुनें और दोनों संख्याओं का जोड़ 2 से 6 के बीच अनुमान लगाएँ। सबसे नज़दीकी अनुमान जीतता है। समान दूरी पर"
@@ -23675,8 +23715,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "परिशुद्धता",
     "versusTextPrecisionAttempt": "प्रयास",
     "versusTextPrecisionInfo":
-      "दोनों खिलाड़ी अपने-अपने गतिशील मार्कर को यथासंभव केंद्र के करीब रोकते हैं। आपके पास प्रत्येक 3 प्रयास और कुल 15 सेकंड हैं। प्रत्येक प्रयास 10"
-      "0 अंक तक अर्जित करता है; उच्चतम कुल जीत.",
+      "दोनों खिलाड़ी अपने-अपने गतिशील मार्कर को यथासंभव केंद्र के करीब रोकते हैं। हर खिलाड़ी के पास 3 प्रयास हैं। प्रत्येक प्रयास 100 अंक तक अर्जित "
+      "करता है; उच्चतम कुल जीत.",
     "versusTextPrecisionLast": "आखिरी प्रयास",
     "versusTextPrecisionPoints": "अंक",
     "versusTextPrecisionStop": "रुको!",
@@ -24190,8 +24230,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Preciznost",
     "versusTextPrecisionAttempt": "pokušaj",
     "versusTextPrecisionInfo":
-      "Oba igrača zaustavljaju vlastiti pokretni marker što je moguće bliže centru. Imate 3 pokušaja za svaki i ukupno 15 sekundi. Svaki pokušaj don"
-      "osi do 100 bodova; najveći ukupni pobjednik.",
+      "Oba igrača zaustavljaju vlastiti pokretni marker što je moguće bliže centru. Svaki pokušaj donosi do 100 bodova; najveći ukupni pobjednik.",
     "versusTextPrecisionLast": "Zadnji pokušaj",
     "versusTextPrecisionPoints": "bodova",
     "versusTextPrecisionStop": "STANI!",
@@ -24704,8 +24743,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Presizyon",
     "versusTextPrecisionAttempt": "Eseye",
     "versusTextPrecisionInfo":
-      "Tou de jwè yo sispann pwòp makè k ap deplase pi pre sant la ke posib. Ou gen 3 tantativ chak ak 15 segonn nan total. Chak tantativ touche jis"
-      "ka 100 pwen; viktwa total ki pi wo yo.",
+      "Tou de jwè yo sispann pwòp makè k ap deplase pi pre sant la ke posib. Chak tantativ touche jiska 100 pwen; viktwa total ki pi wo yo.",
     "versusTextPrecisionLast": "Dènye tantativ",
     "versusTextPrecisionPoints": "pwen",
     "versusTextPrecisionStop": "SISPANN!",
@@ -25225,8 +25263,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Precizitás",
     "versusTextPrecisionAttempt": "Kísérlet",
     "versusTextPrecisionInfo":
-      "Mindkét játékos állítsa le a saját mozgó jelzőjét a lehető legközelebb a középponthoz. 3 kísérleted van, összesen 15 másodperced. Minden kísé"
-      "rlet legfeljebb 100 pontot ér; a legtöbb nyer.",
+      "Mindkét játékos állítsa le a saját mozgó jelzőjét a lehető legközelebb a középponthoz. Mindkét játékosnak 3 kísérlete van. Minden kísérlet le"
+      "gfeljebb 100 pontot ér; a legtöbb nyer.",
     "versusTextPrecisionLast": "Utolsó próbálkozás",
     "versusTextPrecisionPoints": "pontokat",
     "versusTextPrecisionStop": "ÁLLJ!",
@@ -25747,8 +25785,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Ճշգրտություն",
     "versusTextPrecisionAttempt": "Փորձ",
     "versusTextPrecisionInfo":
-      "Երկու խաղացողներն էլ կենտրոնին հնարավորինս մոտ կանգնեցնում են իրենց շարժվող նշիչը: Դուք ունեք 3-ական փորձ և ընդհանուր առմամբ 15 վայրկյան: Յու"
-      "րաքանչյուր փորձ վաստակում է մինչև 100 միավոր; ամենաբարձր ընդհանուր հաղթում է:",
+      "Երկու խաղացողներն էլ կենտրոնին հնարավորինս մոտ կանգնեցնում են իրենց շարժվող նշիչը: Յուրաքանչյուր փորձ վաստակում է մինչև 100 միավոր; ամենաբարձ"
+      "ր ընդհանուր հաղթում է:",
     "versusTextPrecisionLast": "Վերջին փորձը",
     "versusTextPrecisionPoints": "միավորներ",
     "versusTextPrecisionStop": "ԿԱՆԳՆԵՑՐՈ՛Ւ։",
@@ -26167,6 +26205,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "Truf",
     "versusTextBriscaShowHand": "Lihat kartu saya",
     "versusTextBriscaNextTrick": "Putaran berikutnya",
+    "versusTextBarrierRace": "Balap penghalang",
+    "versusTextBarrierRaceInfo":
+      "Jadilah yang pertama mencapai petak mana pun di tepi seberang papan 9×9. Pada giliranmu, bergerak satu petak secara horizontal atau vertikal,"
+      " atau pasang salah satu dari sepuluh penghalang sepanjang dua petak. Penghalang tidak boleh tumpang tindih, bersilangan, atau menutup semua j"
+      "alur pemain. Lompat melewati lawan yang bersebelahan; jika lompatan lurus terhalang, lompat ke sisi yang kosong.",
+    "versusTextBarrierMove": "Bergerak",
+    "versusTextBarrierHorizontal": "Penghalang horizontal",
+    "versusTextBarrierVertical": "Penghalang vertikal",
+    "versusTextBarrierRemaining": "Sisa penghalang",
     "versusTextSecretSum": "Jumlah rahasia",
     "versusTextSecretSumInfo":
       "Setiap pemain diam-diam memilih angka 1–3 dan menebak jumlah kedua angka itu dari 2–6. Tebakan terdekat menang. Selisih yang sama berarti ser"
@@ -26270,8 +26317,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Presisi",
     "versusTextPrecisionAttempt": "Mencoba",
     "versusTextPrecisionInfo":
-      "Kedua pemain menghentikan penanda bergeraknya sedekat mungkin ke tengah. Anda memiliki 3 percobaan masing-masing dan total 15 detik. Setiap u"
-      "paya menghasilkan hingga 100 poin; total kemenangan tertinggi.",
+      "Kedua pemain menghentikan penanda bergeraknya sedekat mungkin ke tengah. Setiap pemain memiliki 3 percobaan. Setiap upaya menghasilkan hingga"
+      " 100 poin; total kemenangan tertinggi.",
     "versusTextPrecisionLast": "Upaya terakhir",
     "versusTextPrecisionPoints": "poin",
     "versusTextPrecisionStop": "BERHENTI!",
@@ -26790,8 +26837,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Nkenkenke",
     "versusTextPrecisionAttempt": "Mgbalị",
     "versusTextPrecisionInfo":
-      "Ndị egwuregwu abụọ ahụ na-akwụsị akara mmegharị nke ha ka ọ dị nso na etiti dị ka o kwere mee. Ị nwere mgbalị 3 nke ọ bụla na 15 sekọnd n'ozu"
-      "zu. Mgbalị ọ bụla na-enweta ihe ruru 100 isi; ọnụ ọgụgụ kasị elu na-enweta mmeri.",
+      "Ndị egwuregwu abụọ ahụ na-akwụsị akara mmegharị nke ha ka ọ dị nso na etiti dị ka o kwere mee. Mgbalị ọ bụla na-enweta ihe ruru 100 isi; ọnụ "
+      "ọgụgụ kasị elu na-enweta mmeri.",
     "versusTextPrecisionLast": "Mgbalị ikpeazụ",
     "versusTextPrecisionPoints": "isi",
     "versusTextPrecisionStop": "Kwụsị!",
@@ -27305,7 +27352,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "ꈩꀜꊿꋍꂷꋍꂷꊨꏦꄆꅇꈌꏯꇬꇬꇇꇀꃼꇀꑳꏯꌳ。ꇬꂾꌐ3ꂷꊌꌠꊿꊋ。",
     "versusTextPrecision": "ꊋꐛꃅꌌꊋꐛ",
     "versusTextPrecisionAttempt": "ꉪꉚ",
-    "versusTextPrecisionInfo": "ꈩꀜꊿꑍꂷꊨꏦꃅꈯꄜꇬꄉꈌꈽꇬꑟꌠꊐ。ꈩꀜꊿꋍꂷꋍꂷ3ꃢ，ꏓꐯꇯ15 s。ꋍꃢꇬ100ꁧꊌꑟ，ꏓꌗꌠꀊꂥꌠꊋ。",
+    "versusTextPrecisionInfo": "ꈩꀜꊿꑍꂷꊨꏦꃅꈯꄜꇬꄉꈌꈽꇬꑟꌠꊐ。ꋍꃢꇬ100ꁧꊌꑟ，ꏓꌗꌠꀊꂥꌠꊋ。",
     "versusTextPrecisionLast": "ꀋꂿꑘꃅꑍ",
     "versusTextPrecisionPoints": "ꁸ",
     "versusTextPrecisionStop": "ꀋꆏꃅ",
@@ -27812,8 +27859,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Nákvæmni",
     "versusTextPrecisionAttempt": "Tilraun",
     "versusTextPrecisionInfo":
-      "Báðir leikmenn stöðva eigin hreyfimerkið sitt eins nálægt miðju og mögulegt er. Þú hefur 3 tilraunir hver og 15 sekúndur samtals. Hver tilrau"
-      "n fær allt að 100 stig; hæsti heildarfjöldi vinnur.",
+      "Báðir leikmenn stöðva eigin hreyfimerkið sitt eins nálægt miðju og mögulegt er. Hver tilraun fær allt að 100 stig; hæsti heildarfjöldi vinnur"
+      ".",
     "versusTextPrecisionLast": "Síðasta tilraun",
     "versusTextPrecisionPoints": "stig",
     "versusTextPrecisionStop": "HÆTTU!",
@@ -28232,6 +28279,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "Briscola",
     "versusTextBriscaShowHand": "Mostra le mie carte",
     "versusTextBriscaNextTrick": "Prossima presa",
+    "versusTextBarrierRace": "Corsa a barriere",
+    "versusTextBarrierRaceInfo":
+      "Raggiungi per primo una casella del lato opposto del tabellone 9×9. A ogni turno, spostati di una casella in orizzontale o verticale oppure p"
+      "osiziona una delle tue dieci barriere lunghe due caselle. Non possono sovrapporsi, incrociarsi o bloccare tutti i percorsi di un giocatore. S"
+      "alta oltre l’avversario adiacente; se il salto diritto è bloccato, salta di lato.",
+    "versusTextBarrierMove": "Muovi",
+    "versusTextBarrierHorizontal": "Barriera orizzontale",
+    "versusTextBarrierVertical": "Barriera verticale",
+    "versusTextBarrierRemaining": "Barriere rimaste",
     "versusTextSecretSum": "Somma segreta",
     "versusTextSecretSumInfo":
       "Ciascuno sceglie in segreto un numero da 1 a 3 e stima la somma dei due numeri, da 2 a 6. Vince la stima più vicina. A pari distanza è paregg"
@@ -28323,8 +28379,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Precisione",
     "versusTextPrecisionAttempt": "Tentativo",
     "versusTextPrecisionInfo":
-      "Ogni giocatore ferma il proprio indicatore in movimento il più vicino possibile al centro. Avete 3 tentativi a testa e 15 secondi totali. Ogn"
-      "i tentativo vale fino a 100 punti. Vince il punteggio più alto.",
+      "Ogni giocatore ferma il proprio indicatore in movimento il più vicino possibile al centro. Avete 3 tentativi a testa. Ogni tentativo vale fin"
+      "o a 100 punti. Vince il punteggio più alto.",
     "versusTextPrecisionLast": "Ultimo tentativo",
     "versusTextPrecisionPoints": "punti",
     "versusTextPrecisionStop": "FERMA!",
@@ -28735,6 +28791,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "切り札",
     "versusTextBriscaShowHand": "手札を見る",
     "versusTextBriscaNextTrick": "次のトリック",
+    "versusTextBarrierRace": "バリアレース",
+    "versusTextBarrierRaceInfo":
+      "9×9の盤面で相手側の端のマスに先に到達しよう。自分のターンに縦か横に1マス移動するか、長さ2マスのバリア10本のうち1本を置ける。バリアを重ねたり交差させたり、どちらかの進路を完全に塞いだりすることはできない。隣接する相手は飛び越えられ、直進できなければ空いている横のマスに跳べる"
+      "。",
+    "versusTextBarrierMove": "移動",
+    "versusTextBarrierHorizontal": "横のバリア",
+    "versusTextBarrierVertical": "縦のバリア",
+    "versusTextBarrierRemaining": "残りのバリア",
     "versusTextSecretSum": "ひみつの合計",
     "versusTextSecretSumInfo": "各自、1〜3の数字を内緒で選び、2人の数字の合計を2〜6から予想します。正解に近い方の勝ちで、差が同じなら引き分けです。",
     "versusTextSecretNumber": "ひみつの数字",
@@ -28813,7 +28877,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "2人がスマホの上下それぞれのパドルを操作します。先に3点取った人の勝ち。",
     "versusTextPrecision": "精密ストップ",
     "versusTextPrecisionAttempt": "挑戦回数",
-    "versusTextPrecisionInfo": "2人がそれぞれ動くマーカーをできるだけ中央に止めよう。1人3回ずつ、合計15秒で挑戦。1回につき最大100点。合計得点が高い人の勝ち。",
+    "versusTextPrecisionInfo": "2人がそれぞれ動くマーカーをできるだけ中央に止めよう。1人3回ずつ挑戦。1回につき最大100点。合計得点が高い人の勝ち。",
     "versusTextPrecisionLast": "最後の挑戦",
     "versusTextPrecisionPoints": "点",
     "versusTextPrecisionStop": "ストップ！",
@@ -29319,8 +29383,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Presisi",
     "versusTextPrecisionAttempt": "Cobaan",
     "versusTextPrecisionInfo":
-      "Saben pemain mandhegake tandha sing obah sacedhak-cedhake karo tengah. Saben pemain entuk 3 kesempatan, wektu totale 15 detik. Saben cobaan e"
-      "ntuk nganti 100 poin; sing jumlah poine paling akeh menang.",
+      "Saben pemain mandhegake tandha sing obah sacedhak-cedhake karo tengah. Saben cobaan entuk nganti 100 poin; sing jumlah poine paling akeh mena"
+      "ng.",
     "versusTextPrecisionLast": "Cobaan pungkasan",
     "versusTextPrecisionPoints": "poin",
     "versusTextPrecisionStop": "MANDHEG!",
@@ -29840,8 +29904,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "სიზუსტე",
     "versusTextPrecisionAttempt": "მცდელობა",
     "versusTextPrecisionInfo":
-      "ორივე მოთამაშე აჩერებს საკუთარ მოძრავ მარკერს რაც შეიძლება ახლოს ცენტრთან. თქვენ გაქვთ 3 მცდელობა და ჯამში 15 წამი. თითოეული მცდელობა აგროვებ"
-      "ს 100 ქულას; ყველაზე მაღალი ჯამი იმარჯვებს.",
+      "ორივე მოთამაშე აჩერებს საკუთარ მოძრავ მარკერს რაც შეიძლება ახლოს ცენტრთან. თითოეული მცდელობა აგროვებს 100 ქულას; ყველაზე მაღალი ჯამი იმარჯვებ"
+      "ს.",
     "versusTextPrecisionLast": "ბოლო მცდელობა",
     "versusTextPrecisionPoints": "ქულები",
     "versusTextPrecisionStop": "გაჩერდი!",
@@ -30382,8 +30446,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Dállik",
     "versusTextPrecisionAttempt": "Háreket",
     "versusTextPrecisionInfo":
-      "Hár oyınshı jıljıp turǵan óz belgisin orayǵa múmkin bolǵansha jaqın jerde toqtatadı. Hár birińizge 3 háreket hám ulıwma 15 sekund beriledi. H"
-      "ár háreket 100 upayǵa shekem alıp keledi; eń kóp ulıwma upay alǵan jeńedi.",
+      "Hár oyınshı jıljıp turǵan óz belgisin orayǵa múmkin bolǵansha jaqın jerde toqtatadı. Hár háreket 100 upayǵa shekem alıp keledi; eń kóp ulıwma"
+      " upay alǵan jeńedi.",
     "versusTextPrecisionLast": "Aqırǵı háreket",
     "versusTextPrecisionPoints": "upay",
     "versusTextPrecisionStop": "TOQTAT!",
@@ -30924,8 +30988,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Tiseddi",
     "versusTextPrecisionAttempt": "Aɛraḍ",
     "versusTextPrecisionInfo":
-      "Yal amurar ad yeḥbes azamul-is yettḥerriken akken ara iqreb ugar ɣer tlemmast. Sɛam kraḍ n tikkal yal yiwen d 15 n tasinin s umata. Yal aɛraḍ"
-      " yettak alamma d 100 n wagazen. Win yesɛan ugar ad yerbeḥ.",
+      "Yal amurar ad yeḥbes azamul-is yettḥerriken akken ara iqreb ugar ɣer tlemmast. Yal aɛraḍ yettak alamma d 100 n wagazen. Win yesɛan ugar ad ye"
+      "rbeḥ.",
     "versusTextPrecisionLast": "Aɛraḍ aneggaru",
     "versusTextPrecisionPoints": "n wagazen",
     "versusTextPrecisionStop": "ḤBES!",
@@ -31477,8 +31541,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Dingman dik ai",
     "versusTextPrecisionAttempt": "Shakut ai",
     "versusTextPrecisionInfo":
-      "Ginsup ai wa lahkawng tinang a matut matut nawng ai masat hpe gaw ang hte grau jing hkra hkring shangun u. Masha langai shagu masum lang shak"
-      "ut mai ai, sekon 15 yawng nga ai. Lang shagu point 100 du hkra lu mai ai; point grau law ai wa awng na.",
+      "Ginsup ai wa lahkawng tinang a matut matut nawng ai masat hpe gaw ang hte grau jing hkra hkring shangun u. Lang shagu point 100 du hkra lu ma"
+      "i ai; point grau law ai wa awng na.",
     "versusTextPrecisionLast": "Jahtum shakut ai",
     "versusTextPrecisionPoints": "point ni",
     "versusTextPrecisionStop": "HKRING U!",
@@ -32014,8 +32078,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Prizison",
     "versusTextPrecisionAttempt": "Tentátiva",
     "versusTextPrecisionInfo":
-      "Kada jogadór ta para se markadór ki sta mexe más pértu pusível di sentru. Nhos ten 3 tentátiva kada un y 15 sigundu na total. Kada tentátiva "
-      "ta da ti 100 pontu; total más altu ta ganha.",
+      "Kada jogadór ta para se markadór ki sta mexe más pértu pusível di sentru. Kada tentátiva ta da ti 100 pontu; total más altu ta ganha.",
     "versusTextPrecisionLast": "Última tentátiva",
     "versusTextPrecisionPoints": "pontu",
     "versusTextPrecisionStop": "PARA!",
@@ -32565,8 +32628,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Kuluta mbote",
     "versusTextPrecisionAttempt": "Mbandu",
     "versusTextPrecisionInfo":
-      "Konso muntu ya nsaka yambula kidimbu na yandi yina ke tambuka pene-pene na kati. Konso muntu kele ti mimekano 3 mpi basegonde 15 yonso. Konso"
-      " mbandu lenda baka bapoint 100. Muntu yina kele ti bapoint mingi ke nunga.",
+      "Konso muntu ya nsaka yambula kidimbu na yandi yina ke tambuka pene-pene na kati. Konso mbandu lenda baka bapoint 100. Muntu yina kele ti bapo"
+      "int mingi ke nunga.",
     "versusTextPrecisionLast": "Mbandu ya nsuka",
     "versusTextPrecisionPoints": "bapoint",
     "versusTextPrecisionStop": "YAMBULA!",
@@ -33085,8 +33148,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Дәлдік",
     "versusTextPrecisionAttempt": "Әрекет",
     "versusTextPrecisionInfo":
-      "Екі ойыншы да өздерінің қозғалатын маркерін мүмкіндігінше орталыққа жақын тоқтатады. Сізде әрқайсысында 3 әрекет және барлығы 15 секунд бар. "
-      "Әрбір әрекет 100 ұпайға дейін жинайды; ең жоғары жалпы жеңіс.",
+      "Екі ойыншы да өздерінің қозғалатын маркерін мүмкіндігінше орталыққа жақын тоқтатады. Әрбір әрекет 100 ұпайға дейін жинайды; ең жоғары жалпы ж"
+      "еңіс.",
     "versusTextPrecisionLast": "Соңғы әрекет",
     "versusTextPrecisionPoints": "ұпай",
     "versusTextPrecisionStop": "ТОҚТАҢЫЗ!",
@@ -33617,9 +33680,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Eqqorluarneq",
     "versusTextPrecisionAttempt": "Misilittagaq",
     "versusTextPrecisionInfo":
-      "Arsaattartut marluk tamarmik namminneq ingerlaarnermik markeritik sapinngisamik centerimut qaninnerpaamik unitsittarpaat. Illit tamarmik immi"
-      "kkut 3-nik misilittagaqarsinnaavutit aammalu katillugit 15 sekundinik. Misilitsinnermi ataasiakkaani 100 pointit tikillugit pissarsiarineqart"
-      "arpoq; annerpaamik katillugit ajugaavoq.",
+      "Arsaattartut marluk tamarmik namminneq ingerlaarnermik markeritik sapinngisamik centerimut qaninnerpaamik unitsittarpaat. Misilitsinnermi ata"
+      "asiakkaani 100 pointit tikillugit pissarsiarineqartarpoq; annerpaamik katillugit ajugaavoq.",
     "versusTextPrecisionLast": "Kingullermik misileraaneq",
     "versusTextPrecisionPoints": "pointinik pissarsivoq",
     "versusTextPrecisionStop": "UNITSIGUK!",
@@ -34138,8 +34200,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ភាពជាក់លាក់",
     "versusTextPrecisionAttempt": "ការប៉ុនប៉ង",
     "versusTextPrecisionInfo":
-      "អ្នកលេងទាំងពីរបញ្ឈប់សញ្ញាសម្គាល់ផ្លាស់ទីរបស់ពួកគេឱ្យជិតទៅកណ្តាលតាមដែលអាចធ្វើទៅបាន។ អ្នកមានការព្យាយាមចំនួន 3 ដង និង 15 វិនាទីសរុប។ ការប៉ុនប៉ងន"
-      "ីមួយៗទទួលបានរហូតដល់ 100 ពិន្ទុ; ការឈ្នះសរុបខ្ពស់បំផុត។",
+      "អ្នកលេងទាំងពីរបញ្ឈប់សញ្ញាសម្គាល់ផ្លាស់ទីរបស់ពួកគេឱ្យជិតទៅកណ្តាលតាមដែលអាចធ្វើទៅបាន។។ ការប៉ុនប៉ងនីមួយៗទទួលបានរហូតដល់ 100 ពិន្ទុ; ការឈ្នះសរុបខ្ព"
+      "ស់បំផុត។",
     "versusTextPrecisionLast": "ការប៉ុនប៉ងចុងក្រោយ",
     "versusTextPrecisionPoints": "ពិន្ទុ",
     "versusTextPrecisionStop": "ឈប់!",
@@ -34659,8 +34721,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ನಿಖರತೆ",
     "versusTextPrecisionAttempt": "ಪ್ರಯತ್ನ",
     "versusTextPrecisionInfo":
-      "ಇಬ್ಬರೂ ಆಟಗಾರರು ತಮ್ಮದೇ ಆದ ಚಲಿಸುವ ಮಾರ್ಕರ್ ಅನ್ನು ಕೇಂದ್ರಕ್ಕೆ ಸಾಧ್ಯವಾದಷ್ಟು ಹತ್ತಿರ ನಿಲ್ಲಿಸುತ್ತಾರೆ. ನೀವು ತಲಾ 3 ಪ್ರಯತ್ನಗಳನ್ನು ಹೊಂದಿದ್ದೀರಿ ಮತ್ತು ಒಟ್ಟು"
-      " 15 ಸೆಕೆಂಡುಗಳು. ಪ್ರತಿ ಪ್ರಯತ್ನವು 100 ಅಂಕಗಳನ್ನು ಗಳಿಸುತ್ತದೆ; ಅತ್ಯಧಿಕ ಒಟ್ಟು ಗೆಲುವುಗಳು.",
+      "ಇಬ್ಬರೂ ಆಟಗಾರರು ತಮ್ಮದೇ ಆದ ಚಲಿಸುವ ಮಾರ್ಕರ್ ಅನ್ನು ಕೇಂದ್ರಕ್ಕೆ ಸಾಧ್ಯವಾದಷ್ಟು ಹತ್ತಿರ ನಿಲ್ಲಿಸುತ್ತಾರೆ. ಪ್ರತಿ ಪ್ರಯತ್ನವು 100 ಅಂಕಗಳನ್ನು ಗಳಿಸುತ್ತದೆ; ಅತ್ಯಧಿ"
+      "ಕ ಒಟ್ಟು ಗೆಲುವುಗಳು.",
     "versusTextPrecisionLast": "ಕೊನೆಯ ಪ್ರಯತ್ನ",
     "versusTextPrecisionPoints": "ಅಂಕಗಳು",
     "versusTextPrecisionStop": "ನಿಲ್ಲಿಸು!",
@@ -35076,6 +35138,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "으뜸패 무늬",
     "versusTextBriscaShowHand": "내 패 보기",
     "versusTextBriscaNextTrick": "다음 판",
+    "versusTextBarrierRace": "장벽 경주",
+    "versusTextBarrierRaceInfo":
+      "9×9 보드의 반대쪽 끝 칸에 먼저 도착하세요. 매 턴 가로나 세로로 한 칸 이동하거나 두 칸 길이의 장벽 10개 중 하나를 설치하세요. 장벽은 겹치거나 교차할 수 없으며 어느 플레이어의 모든 경로도 막을 수 없습니다. 인접한 상대를 뛰어넘을 수 있고,"
+      " 직선으로 뛰어넘을 수 없으면 빈 옆 칸으로 뛰세요.",
+    "versusTextBarrierMove": "이동",
+    "versusTextBarrierHorizontal": "가로 장벽",
+    "versusTextBarrierVertical": "세로 장벽",
+    "versusTextBarrierRemaining": "남은 장벽",
     "versusTextSecretSum": "비밀 합계",
     "versusTextSecretSumInfo": "각자 1부터 3까지 수를 몰래 하나 골라 두 수의 합을 2부터 6까지 중에서 맞힙니다. 실제 합에 더 가까운 사람이 이깁니다. 차이가 같으면 무승부입니다.",
     "versusTextSecretNumber": "비밀 숫자",
@@ -35154,7 +35224,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "각자 휴대전화 양쪽 끝의 패들을 조작합니다. 먼저 3점을 얻는 사람이 승리합니다.",
     "versusTextPrecision": "정밀도 대결",
     "versusTextPrecisionAttempt": "시도",
-    "versusTextPrecisionInfo": "각자 움직이는 표시를 중앙에 최대한 가깝게 멈추세요. 각각 3번, 총 15초 동안 도전합니다. 시도마다 최대 100점을 얻으며 총점이 높은 사람이 승리합니다.",
+    "versusTextPrecisionInfo": "각자 움직이는 표시를 중앙에 최대한 가깝게 멈추세요. 각각 3번 도전합니다. 시도마다 최대 100점을 얻으며 총점이 높은 사람이 승리합니다.",
     "versusTextPrecisionLast": "마지막 시도",
     "versusTextPrecisionPoints": "점",
     "versusTextPrecisionStop": "정지!",
@@ -35658,8 +35728,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "सुक्ष्मताय",
     "versusTextPrecisionAttempt": "यत्न करप",
     "versusTextPrecisionInfo":
-      "दोनूय खेळगडे आपलो स्वताचो हालचालीचो मार्कर केंद्राक शक्य तितले लागीं थांबयतात. तुमचे कडेन दरेकीं 3 यत्न आनी वट्ट 15 सेकंद आसात. दर एका यत्नाक"
-      " 100 गुणां मेरेन मेळटात; सगळ्यांत चड वट्ट जैतिवंत जाता.",
+      "दोनूय खेळगडे आपलो स्वताचो हालचालीचो मार्कर केंद्राक शक्य तितले लागीं थांबयतात. दर एका यत्नाक 100 गुणां मेरेन मेळटात; सगळ्यांत चड वट्ट जैतिवंत"
+      " जाता.",
     "versusTextPrecisionLast": "निमाणो यत्न",
     "versusTextPrecisionPoints": "गुणांचो आस्पाव जाता",
     "versusTextPrecisionStop": "थांबयात!",
@@ -36188,8 +36258,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Maa gɛi kɛɛ",
     "versusTextPrecisionAttempt": "Meka",
     "versusTextPrecisionInfo":
-      "Pɛlɛ-nuu feere a ka wɔ gɛi ɓe a ɓu pulu kɛ nɔ pɔlɔ kole a pɛli. Ka kele meka 3 da segon 15 kɛlee nɔ. Meka kele a point 100 du. Nuu ɓe a point"
-      " ɓuri a baraa lee.",
+      "Pɛlɛ-nuu feere a ka wɔ gɛi ɓe a ɓu pulu kɛ nɔ pɔlɔ kole a pɛli. Meka kele a point 100 du. Nuu ɓe a point ɓuri a baraa lee.",
     "versusTextPrecisionLast": "Meka pulu",
     "versusTextPrecisionPoints": "point-ŋai",
     "versusTextPrecisionStop": "PULU!",
@@ -36698,8 +36767,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Gɛt am stret",
     "versusTextPrecisionAttempt": "Trayal",
     "versusTextPrecisionInfo":
-      "Una tu stɔp una yon mak we de muv nia di midul as una kin du. Wan wan gɛt 3 trayal ɛn 15 sɛkɔn togɛda. Wan wan trayal gi at mos 100 pɔynt; ud"
-      "at gɛt di ayɛst total go win.",
+      "Una tu stɔp una yon mak we de muv nia di midul as una kin du. Wan wan trayal gi at mos 100 pɔynt; udat gɛt di ayɛst total go win.",
     "versusTextPrecisionLast": "Las trayal",
     "versusTextPrecisionPoints": "pɔynt",
     "versusTextPrecisionStop": "STƆP!",
@@ -37228,9 +37296,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "ہر کھِلاڑی فۅنہٕ ہِنٛدِ پانُن سرٕ پیڈل سنبھٲلِ۔ یُس گۄڈٕ 3 پوٚینٛٹ نِہ سُہ جیتِ۔",
     "versusTextPrecision": "ٹھیک نشانہٕ",
     "versusTextPrecisionAttempt": "کوٗشِش",
-    "versusTextPrecisionInfo":
-      "دوشوے کھِلاڑۍ پنُن چَلان نشان مرکزَس زیادٕ نٔزدیک رُکٲوِن۔ ہر اَکِس چھے 3 کوٗشِش تہٕ کُل 15 سیکنٛڈ۔ ہر کوٗشِش مِلِ 100 پوٚینٛٹ تام؛ زیادٕ کل "
-      "نمبر وول جیتِ۔",
+    "versusTextPrecisionInfo": "دوشوے کھِلاڑۍ پنُن چَلان نشان مرکزَس زیادٕ نٔزدیک رُکٲوِن۔ ہر کوٗشِش مِلِ 100 پوٚینٛٹ تام؛ زیادٕ کل نمبر وول جیتِ۔",
     "versusTextPrecisionLast": "ٲخری کوٗشِش",
     "versusTextPrecisionPoints": "پوٚینٛٹ",
     "versusTextPrecisionStop": "رُکٲو!",
@@ -37765,8 +37831,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Rastarmancî",
     "versusTextPrecisionAttempt": "Hewldan",
     "versusTextPrecisionInfo":
-      "Her du lîstikvan nîşana xwe ya di hereketê de heta mimkun nêzîkê navendê disekinînin. Ji her kesî re 3 hewldan û bi tevahî 15 çirke hene. Her"
-      " hewldan heta 100 xalan dide; kombûna herî bilind bi ser dikeve.",
+      "Her du lîstikvan nîşana xwe ya di hereketê de heta mimkun nêzîkê navendê disekinînin. Her hewldan heta 100 xalan dide; kombûna herî bilind bi"
+      " ser dikeve.",
     "versusTextPrecisionLast": "Hewldana dawî",
     "versusTextPrecisionPoints": "xal",
     "versusTextPrecisionStop": "RAWESTE!",
@@ -38284,8 +38350,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Тактык",
     "versusTextPrecisionAttempt": "аракет",
     "versusTextPrecisionInfo":
-      "Эки оюнчу тең борборго мүмкүн болушунча жакын өздөрүнүн кыймылдуу маркерин токтотушат. Сизде 3 аракет жана жалпысынан 15 секунд бар. Ар бир а"
-      "ракет 100 упайга чейин алат; эң жогорку жалпы утуш.",
+      "Эки оюнчу тең борборго мүмкүн болушунча жакын өздөрүнүн кыймылдуу маркерин токтотушат. Ар бир аракет 100 упайга чейин алат; эң жогорку жалпы "
+      "утуш.",
     "versusTextPrecisionLast": "Акыркы аракет",
     "versusTextPrecisionPoints": "упайлар",
     "versusTextPrecisionStop": "ТОКТОТ!",
@@ -38825,8 +38891,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Prezisioun",
     "versusTextPrecisionAttempt": "Versuch",
     "versusTextPrecisionInfo":
-      "Béid Spiller stoppen hiren eegene beweegleche Marker esou no wéi méiglech bei d'Mëtt. Dir hutt jee 3 Versich a 15 Sekonnen am Ganzen. All Ver"
-      "such bréngt bis zu 100 Punkten. Déi héchst Gesamtzuel gewënnt.",
+      "Béid Spiller stoppen hiren eegene beweegleche Marker esou no wéi méiglech bei d'Mëtt. All Versuch bréngt bis zu 100 Punkten. Déi héchst Gesam"
+      "tzuel gewënnt.",
     "versusTextPrecisionLast": "Leschte Versuch",
     "versusTextPrecisionPoints": "Punkten",
     "versusTextPrecisionStop": "STOPP!",
@@ -39345,8 +39411,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Obutuufu",
     "versusTextPrecisionAttempt": "Okugezaako",
     "versusTextPrecisionInfo":
-      "Buli muzannyi ayimiriza akabonero ke akatambula nga kasemberedde nnyo wakati. Buli omu alina emirundi 3 okugezaako era mwenna mulina sikonda "
-      "15. Buli kugezako kuwa obubonero obutasukka 100; alina omugatte ogusinga awangula.",
+      "Buli muzannyi ayimiriza akabonero ke akatambula nga kasemberedde nnyo wakati. Buli kugezako kuwa obubonero obutasukka 100; alina omugatte ogu"
+      "singa awangula.",
     "versusTextPrecisionLast": "Okugezaako okusembayo",
     "versusTextPrecisionPoints": "obubonero",
     "versusTextPrecisionStop": "YIMIRIZA!",
@@ -39889,8 +39955,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Précision",
     "versusTextPrecisionAttempt": "Komeka",
     "versusTextPrecisionInfo":
-      "Basani mibale batika elembo na bango oyo ezali kotambola pene koleka na katikati. Moto na moto azali na komeka misato mpe basegonde 15 nyonso"
-      ". Komeka moko epesi kino bapwɛ 100; motángo monene elongi.",
+      "Basani mibale batika elembo na bango oyo ezali kotambola pene koleka na katikati. Komeka moko epesi kino bapwɛ 100; motángo monene elongi.",
     "versusTextPrecisionLast": "Komeka ya suka",
     "versusTextPrecisionPoints": "bapwɛ",
     "versusTextPrecisionStop": "TIKÁ!",
@@ -40396,8 +40461,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ຄວາມຊັດເຈນ",
     "versusTextPrecisionAttempt": "ຄວາມພະຍາຍາມ",
     "versusTextPrecisionInfo":
-      "ຜູ້ນທັງສອງຢຸດເຄື່ອງຫມາຍການເຄື່ອນຍ້າຍຂອງຕົນເອງຢູ່ໃກ້ກັບສູນກາງທີ່ເປັນໄປໄດ້. ທ່ານມີຄວາມພະຍາຍາມ 3 ຄັ້ງໃນແຕ່ລະຄັ້ງ ແລະທັງໝົດ 15 ວິນາທີ. ຄວາມພະຍາຍາ"
-      "ມແຕ່ລະຄົນໄດ້ຮັບສູງເຖິງ 100 ຄະແນນ; ຊະນະທັງໝົດສູງສຸດ.",
+      "ຜູ້ນທັງສອງຢຸດເຄື່ອງຫມາຍການເຄື່ອນຍ້າຍຂອງຕົນເອງຢູ່ໃກ້ກັບສູນກາງທີ່ເປັນໄປໄດ້. ຄວາມພະຍາຍາມແຕ່ລະຄົນໄດ້ຮັບສູງເຖິງ 100 ຄະແນນ; ຊະນະທັງໝົດສູງສຸດ.",
     "versusTextPrecisionLast": "ຄວາມພະຍາຍາມຄັ້ງສຸດທ້າຍ",
     "versusTextPrecisionPoints": "ຈຸດ",
     "versusTextPrecisionStop": "ຢຸດ!",
@@ -40917,8 +40981,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Tikslumas",
     "versusTextPrecisionAttempt": "Bandymas",
     "versusTextPrecisionInfo":
-      "Abu žaidėjai sustabdo savo judantį žymeklį kuo arčiau centro. Turite 3 bandymus ir iš viso 15 sekundžių. Kiekvienas bandymas uždirba iki 100 "
-      "taškų; didžiausias bendras laimėjimas.",
+      "Abu žaidėjai sustabdo savo judantį žymeklį kuo arčiau centro. Kiekvienas bandymas uždirba iki 100 taškų; didžiausias bendras laimėjimas.",
     "versusTextPrecisionLast": "Paskutinis bandymas",
     "versusTextPrecisionPoints": "taškų",
     "versusTextPrecisionStop": "STABDYK!",
@@ -41468,8 +41531,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Kukwatakanya bwino",
     "versusTextPrecisionAttempt": "Kumeka",
     "versusTextPrecisionInfo":
-      "Bashani babidi baleka kilembwa kyabo kidi kwendakana pabwipi na pakachi. Mudi na kumeka misunsa 3 muntu ense ne segonde 15 yonso pamo. Kumeka"
-      " konso kupa bipimo kufika 100; motángo mutampe ukonsha.",
+      "Bashani babidi baleka kilembwa kyabo kidi kwendakana pabwipi na pakachi. Kumeka konso kupa bipimo kufika 100; motángo mutampe ukonsha.",
     "versusTextPrecisionLast": "Kumeka kwa mfulo",
     "versusTextPrecisionPoints": "bipimo",
     "versusTextPrecisionStop": "LEKA!",
@@ -42019,8 +42081,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Diakumbana",
     "versusTextPrecisionAttempt": "Mutshishu",
     "versusTextPrecisionInfo":
-      "Munayi yonso wimanyina marque wende udi wenda pabuepi bimpe ne pankatshi. Nudi ne mitshishu 3 bua munayi yonso ne secondes 15 bonso. Mutshish"
-      "u yonso upesha too ne ba point 100; mubalu wa muulu kupita udi ushimuna.",
+      "Munayi yonso wimanyina marque wende udi wenda pabuepi bimpe ne pankatshi. Mutshishu yonso upesha too ne ba point 100; mubalu wa muulu kupita "
+      "udi ushimuna.",
     "versusTextPrecisionLast": "Mutshishu wa nshikidilu",
     "versusTextPrecisionPoints": "point",
     "versusTextPrecisionStop": "IMANYINA!",
@@ -42540,8 +42602,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Precizitāte",
     "versusTextPrecisionAttempt": "Mēģinājums",
     "versusTextPrecisionInfo":
-      "Abi spēlētāji aptur savu kustīgo marķieri pēc iespējas tuvāk centram. Jums ir 3 mēģinājumi katram un kopā 15 sekundes. Katrs mēģinājums nopel"
-      "na līdz 100 punktiem; lielākās kopējās uzvaras.",
+      "Abi spēlētāji aptur savu kustīgo marķieri pēc iespējas tuvāk centram. Katrs mēģinājums nopelna līdz 100 punktiem; lielākās kopējās uzvaras.",
     "versusTextPrecisionLast": "Pēdējais mēģinājums",
     "versusTextPrecisionPoints": "punktus",
     "versusTextPrecisionStop": "APTURI!",
@@ -43068,8 +43129,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "सटीकता",
     "versusTextPrecisionAttempt": "कोसिस",
     "versusTextPrecisionInfo":
-      "दूनों खिलाड़ी अपन चलैत निशान के बीच के जेतना नजदीक हो सके रोके। हर एक के 3 कोसिस आउर कुल 15 सेकंड मिलतइ। हर कोसिस पर 100 तक पॉइंट मिलतइ; सबसे"
-      " जादे जोड़ वाला जीततइ।",
+      "दूनों खिलाड़ी अपन चलैत निशान के बीच के जेतना नजदीक हो सके रोके। हर कोसिस पर 100 तक पॉइंट मिलतइ; सबसे जादे जोड़ वाला जीततइ।",
     "versusTextPrecisionLast": "आखिरी कोसिस",
     "versusTextPrecisionPoints": "पॉइंट",
     "versusTextPrecisionStop": "रोकऽ!",
@@ -43592,8 +43652,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "सटीकता",
     "versusTextPrecisionAttempt": "प्रयास",
     "versusTextPrecisionInfo":
-      "दुनू खेलाड़ी अपन चलैत निशान केँ बीचक जतेक नजदीक भऽ सकय रोकय। हर एक केँ 3 प्रयास आ कुल 15 सेकंड भेटत। हर प्रयास पर 100 धरि पॉइंट भेटत; सभसँ बे"
-      "सी कुल पॉइंटवला जीतत।",
+      "दुनू खेलाड़ी अपन चलैत निशान केँ बीचक जतेक नजदीक भऽ सकय रोकय। हर प्रयास पर 100 धरि पॉइंट भेटत; सभसँ बेसी कुल पॉइंटवला जीतत।",
     "versusTextPrecisionLast": "अन्तिम प्रयास",
     "versusTextPrecisionPoints": "पॉइंट",
     "versusTextPrecisionStop": "रोकू!",
@@ -44133,8 +44192,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Tiñaata",
     "versusTextPrecisionAttempt": "Kotoobo",
     "versusTextPrecisionInfo":
-      "Tuloŋkeelaa fula bee ka i la taamakuma tinna ka si cema la a be se cogo min na. Ali bee be kotoobo saba niŋ sekondi 15 soto bee la. Kotoobo k"
-      "iliŋ-kiliŋ be se ka poindi 100 soto; moo min la jate ka ca be no.",
+      "Tuloŋkeelaa fula bee ka i la taamakuma tinna ka si cema la a be se cogo min na. Kotoobo kiliŋ-kiliŋ be se ka poindi 100 soto; moo min la jate"
+      " ka ca be no.",
     "versusTextPrecisionLast": "Kotoobo labaŋ",
     "versusTextPrecisionPoints": "poindi",
     "versusTextPrecisionStop": "TINNA!",
@@ -44662,8 +44721,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Prezision",
     "versusTextPrecisionAttempt": "Esey",
     "versusTextPrecisionInfo":
-      "Toulede zwer aret zot prop marker ki pe bouze pli pre posib ar sant. Zot ena 3 esey sakenn ek 15 segonn an total. Sak esey donn ziska 100 pwi"
-      "n; pli ot total gagne.",
+      "Toulede zwer aret zot prop marker ki pe bouze pli pre posib ar sant. Sak esey donn ziska 100 pwin; pli ot total gagne.",
     "versusTextPrecisionLast": "Dernie esey",
     "versusTextPrecisionPoints": "pwin",
     "versusTextPrecisionStop": "ARETE!",
@@ -45214,8 +45272,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Fahitsiana",
     "versusTextPrecisionAttempt": "Andrana",
     "versusTextPrecisionInfo":
-      "Samy mampijanona ny marika mihetsika ho akaiky indrindra ny afovoany. Samy manana andrana 3 ary 15 segondra amin’ny fitambarany. Ny andrana i"
-      "ray mahazo hatramin’ny isa 100; izay manana fitambarana ambony indrindra no mandresy.",
+      "Samy mampijanona ny marika mihetsika ho akaiky indrindra ny afovoany. Ny andrana iray mahazo hatramin’ny isa 100; izay manana fitambarana amb"
+      "ony indrindra no mandresy.",
     "versusTextPrecisionLast": "Andrana farany",
     "versusTextPrecisionPoints": "isa",
     "versusTextPrecisionStop": "AJANÒNY!",
@@ -45734,8 +45792,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Прецизност",
     "versusTextPrecisionAttempt": "Обид",
     "versusTextPrecisionInfo":
-      "Двајцата играчи го запираат својот маркер што се движи што е можно поблиску до центарот. Имате по 3 обиди и вкупно 15 секунди. Секој обид зар"
-      "аботува до 100 поени; највисоките вкупни победи.",
+      "Двајцата играчи го запираат својот маркер што се движи што е можно поблиску до центарот. Секој обид заработува до 100 поени; највисоките вкуп"
+      "ни победи.",
     "versusTextPrecisionLast": "Последен обид",
     "versusTextPrecisionPoints": "поени",
     "versusTextPrecisionStop": "СТОП!",
@@ -46258,8 +46316,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "കൃത്യത",
     "versusTextPrecisionAttempt": "ശ്രമം",
     "versusTextPrecisionInfo":
-      "രണ്ട് കളിക്കാരും അവരുടെ സ്വന്തം ചലിക്കുന്ന മാർക്കർ കേന്ദ്രത്തോട് കഴിയുന്നത്ര അടുത്ത് നിർത്തുന്നു. നിങ്ങൾക്ക് 3 ശ്രമങ്ങൾ വീതവും ആകെ 15 സെക്കൻഡ"
-      "ും ഉണ്ട്. ഓരോ ശ്രമവും 100 പോയിൻ്റുകൾ വരെ നേടുന്നു; ഏറ്റവും ഉയർന്ന മൊത്തം വിജയങ്ങൾ.",
+      "രണ്ട് കളിക്കാരും അവരുടെ സ്വന്തം ചലിക്കുന്ന മാർക്കർ കേന്ദ്രത്തോട് കഴിയുന്നത്ര അടുത്ത് നിർത്തുന്നു. ഓരോ ശ്രമവും 100 പോയിൻ്റുകൾ വരെ നേടുന്നു; ഏറ"
+      "്റവും ഉയർന്ന മൊത്തം വിജയങ്ങൾ.",
     "versusTextPrecisionLast": "അവസാന ശ്രമം",
     "versusTextPrecisionPoints": "പോയിൻ്റുകൾ",
     "versusTextPrecisionStop": "നിർത്തുക!",
@@ -46777,8 +46835,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Нарийвчлал",
     "versusTextPrecisionAttempt": "оролдлого",
     "versusTextPrecisionInfo":
-      "Хоёр тоглогч хоёулаа төв рүү аль болох ойрхон өөрийн хөдөлгөөнт тэмдэглэгээг зогсооно. Танд тус бүр 3 оролдлого, нийт 15 секунд байна. оролдл"
-      "ого бүр 100 хүртэл оноо авдаг; хамгийн их нийт ялалт.",
+      "Хоёр тоглогч хоёулаа төв рүү аль болох ойрхон өөрийн хөдөлгөөнт тэмдэглэгээг зогсооно. оролдлого бүр 100 хүртэл оноо авдаг; хамгийн их нийт я"
+      "лалт.",
     "versusTextPrecisionLast": "Сүүлийн оролдлого",
     "versusTextPrecisionPoints": "оноо",
     "versusTextPrecisionStop": "ЗОГС!",
@@ -47311,8 +47369,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "চুম্না তৌবা",
     "versusTextPrecisionAttempt": "হোৎনবা",
     "versusTextPrecisionInfo":
-      "শান্নরিবা মী অনিমক্না চৎলিবা মখোয়গী মার্কর ময়ায়দা খ্বাইদগী নক্না লেপহল্লু। মী অমমম্না হোৎনবা ৩রক ফংগনি অমসুং অপুনবা সেকেন্দ ১৫ ফংগনি। হোৎন"
-      "বা অমদা পোইন্ত ১০০ ফাও ফংগনি; অপুনবা পোইন্ত হেনবা মী মায় পাক্কনি।",
+      "শান্নরিবা মী অনিমক্না চৎলিবা মখোয়গী মার্কর ময়ায়দা খ্বাইদগী নক্না লেপহল্লু। হোৎনবা অমদা পোইন্ত ১০০ ফাও ফংগনি; অপুনবা পোইন্ত হেনবা মী মায় প"
+      "াক্কনি।",
     "versusTextPrecisionLast": "অরোইবা হোৎনবা",
     "versusTextPrecisionPoints": "পোইন্ত",
     "versusTextPrecisionStop": "লেপ্লু!",
@@ -47840,8 +47898,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ဍာံစၟတ်",
     "versusTextPrecisionAttempt": "အလန်ဂစာန်",
     "versusTextPrecisionInfo":
-      "ညးဝေၚ်ၜါတၠ ဒေါံသၟတ်မဂေတ်မံၚ်ဇကု ကဵုကြပ်ကဵုလဒေါဝ်ဂၠိုၚ်အိုတ်။ ဇၟာပ်တၠ နွံအလန်ဂစာန် ၃၊ အခိၚ် ၁၅ စက္ကန်ပံၚ်ဖအိုတ်။ ဇၟာပ်အလန်ဂွံစဵုကဵု ၁၀၀ စၟတ်။ "
-      "ညးဂွံစၟတ်ပံၚ်ဂၠိုၚ်အိုတ် အံၚ်ဇၞး။",
+      "ညးဝေၚ်ၜါတၠ ဒေါံသၟတ်မဂေတ်မံၚ်ဇကု ကဵုကြပ်ကဵုလဒေါဝ်ဂၠိုၚ်အိုတ်။ ဇၟာပ်အလန်ဂွံစဵုကဵု ၁၀၀ စၟတ်။ ညးဂွံစၟတ်ပံၚ်ဂၠိုၚ်အိုတ် အံၚ်ဇၞး။",
     "versusTextPrecisionLast": "အလန်ဂစာန်လက္ကရဴ",
     "versusTextPrecisionPoints": "စၟတ်",
     "versusTextPrecisionStop": "ဒေါံ!",
@@ -48372,8 +48429,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Sɩda",
     "versusTextPrecisionAttempt": "Makre",
     "versusTextPrecisionInfo":
-      "Reemdba a yiib bas b wilgr sẽn gilgd n pʋɩɩsd sʋkã n yɩɩd. Ned fãa tara makr a tãab la sekõnd 15 fãa. Makr fãa tõe n kõ põẽ 100 hal; ned sẽn "
-      "tar lagm sõor sẽn yɩɩd tõogda.",
+      "Reemdba a yiib bas b wilgr sẽn gilgd n pʋɩɩsd sʋkã n yɩɩd. Makr fãa tõe n kõ põẽ 100 hal; ned sẽn tar lagm sõor sẽn yɩɩd tõogda.",
     "versusTextPrecisionLast": "Makr yaoolem",
     "versusTextPrecisionPoints": "põẽ",
     "versusTextPrecisionStop": "BAS!",
@@ -48886,8 +48942,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "सुस्पष्टता",
     "versusTextPrecisionAttempt": "प्रयत्न",
     "versusTextPrecisionInfo":
-      "दोन्ही खेळाडू त्यांचे स्वतःचे हलणारे मार्कर शक्य तितक्या केंद्राच्या जवळ थांबवतात. तुमच्याकडे प्रत्येकी 3 प्रयत्न आणि एकूण 15 सेकंद आहेत. प्र"
-      "त्येक प्रयत्न 100 गुणांपर्यंत कमावतो; सर्वाधिक एकूण विजय.",
+      "दोन्ही खेळाडू त्यांचे स्वतःचे हलणारे मार्कर शक्य तितक्या केंद्राच्या जवळ थांबवतात. प्रत्येक प्रयत्न 100 गुणांपर्यंत कमावतो; सर्वाधिक एकूण विज"
+      "य.",
     "versusTextPrecisionLast": "शेवटचा प्रयत्न",
     "versusTextPrecisionPoints": "गुण",
     "versusTextPrecisionStop": "थांबा!",
@@ -49408,8 +49464,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Ketepatan",
     "versusTextPrecisionAttempt": "Percubaan",
     "versusTextPrecisionInfo":
-      "Kedua-dua pemain menghentikan penanda bergerak mereka sendiri sedekat mungkin dengan pusat. Anda mempunyai 3 percubaan setiap satu dan 15 saa"
-      "t secara keseluruhan. Setiap percubaan memperoleh sehingga 100 mata; jumlah kemenangan tertinggi.",
+      "Kedua-dua pemain menghentikan penanda bergerak mereka sendiri sedekat mungkin dengan pusat. Setiap percubaan memperoleh sehingga 100 mata; ju"
+      "mlah kemenangan tertinggi.",
     "versusTextPrecisionLast": "Percubaan terakhir",
     "versusTextPrecisionPoints": "mata",
     "versusTextPrecisionStop": "BERHENTI!",
@@ -49928,8 +49984,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Preċiżjoni",
     "versusTextPrecisionAttempt": "Tentattiv",
     "versusTextPrecisionInfo":
-      "Iż-żewġ plejers iwaqqfu l-markatur li jiċċaqlaq tagħhom stess kemm jista’ jkun qrib iċ-ċentru. Għandek 3 tentattivi kull wieħed u 15-il sekon"
-      "da b'kollox. Kull tentattiv jaqla’ sa 100 punt; l-ogħla rebħiet totali.",
+      "Iż-żewġ plejers iwaqqfu l-markatur li jiċċaqlaq tagħhom stess kemm jista’ jkun qrib iċ-ċentru. Kull tentattiv jaqla’ sa 100 punt; l-ogħla reb"
+      "ħiet totali.",
     "versusTextPrecisionLast": "L-aħħar tentattiv",
     "versusTextPrecisionPoints": "punti",
     "versusTextPrecisionStop": "WAQQAF!",
@@ -50453,8 +50509,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "တိကျမှု",
     "versusTextPrecisionAttempt": "ကြိုးစားမှု",
     "versusTextPrecisionInfo":
-      "ကစားသမားနှစ်ဦးစလုံးသည် ၎င်းတို့၏ ရွေ့လျားနေသည့် အမှတ်အသားကို တတ်နိုင်သမျှ ဗဟိုနှင့် နီးစပ်အောင် ရပ်တန့်ထားကြသည်။ တစ်ကြိမ်လျှင် 3 ကြိမ်နှင့် စ"
-      "ုစုပေါင်း 15 စက္ကန့်ရှိသည်။ ကြိုးစားမှုတစ်ခုစီသည် အမှတ် 100 အထိ ရရှိသည်။ စုစုပေါင်းအမြင့်ဆုံးအနိုင်ရ။",
+      "ကစားသမားနှစ်ဦးစလုံးသည် ၎င်းတို့၏ ရွေ့လျားနေသည့် အမှတ်အသားကို တတ်နိုင်သမျှ ဗဟိုနှင့် နီးစပ်အောင် ရပ်တန့်ထားကြသည်။ ကြိုးစားမှုတစ်ခုစီသည် အမှတ် "
+      "100 အထိ ရရှိသည်။ စုစုပေါင်းအမြင့်ဆုံးအနိုင်ရ။",
     "versusTextPrecisionLast": "နောက်ဆုံးကြိုးစားမှု",
     "versusTextPrecisionPoints": "အမှတ်များ",
     "versusTextPrecisionStop": "ရပ်ပါ။",
@@ -50971,8 +51027,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Presisjon",
     "versusTextPrecisionAttempt": "Forsøk",
     "versusTextPrecisionInfo":
-      "Begge spillerne prøver å stoppe sin bevegelige markør så nær midten som mulig. Dere får 3 forsøk hver og 15 sekunder totalt. Hvert forsøk gir"
-      " opptil 100 poeng; høyest totalsum vinner.",
+      "Begge spillerne prøver å stoppe sin bevegelige markør så nær midten som mulig. Hvert forsøk gir opptil 100 poeng; høyest totalsum vinner.",
     "versusTextPrecisionLast": "Siste forsøk",
     "versusTextPrecisionPoints": "poeng",
     "versusTextPrecisionStop": "STOPP!",
@@ -51518,8 +51573,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Kururama",
     "versusTextPrecisionAttempt": "Kuedza",
     "versusTextPrecisionInfo":
-      "Vatambi vaviri vanomisa mucherechedzo wavo unofamba pedo nepakati sezvavanokwanisa. Mune mikana mitatu umwe ngaumwe nemasekondi 15 eshe. Mued"
-      "zo umwe ngaumwe unokwanisa kupa mapoinzi 100; ane huwandu hukuru unokunda.",
+      "Vatambi vaviri vanomisa mucherechedzo wavo unofamba pedo nepakati sezvavanokwanisa. Muedzo umwe ngaumwe unokwanisa kupa mapoinzi 100; ane huw"
+      "andu hukuru unokunda.",
     "versusTextPrecisionLast": "Kuedza kwokupedzisira",
     "versusTextPrecisionPoints": "mapoinzi",
     "versusTextPrecisionStop": "MIRA!",
@@ -52033,8 +52088,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "परिशुद्धता",
     "versusTextPrecisionAttempt": "प्रयास",
     "versusTextPrecisionInfo":
-      "दुबै खेलाडीहरूले आफ्नो गतिशील मार्करलाई सकेसम्म केन्द्रको नजिक रोक्छन्। तपाईंसँग प्रत्येक 3 प्रयास र कुल 15 सेकेन्ड छ। प्रत्येक प्रयासले 100 "
-      "अंकसम्म कमाउँछ; उच्चतम कुल जीत।",
+      "दुबै खेलाडीहरूले आफ्नो गतिशील मार्करलाई सकेसम्म केन्द्रको नजिक रोक्छन्। प्रत्येक प्रयासले 100 अंकसम्म कमाउँछ; उच्चतम कुल जीत।",
     "versusTextPrecisionLast": "अन्तिम प्रयास",
     "versusTextPrecisionPoints": "अंक",
     "versusTextPrecisionStop": "रोक्नुहोस्!",
@@ -52564,9 +52618,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "हरेक कासामिं फोनया थःगु पाखे र्‍याकेट नियन्त्रण याइ। न्हापां 3 अङ्क दुम्हं जित याइ।",
     "versusTextPrecision": "ठीक निशाना",
     "versusTextPrecisionAttempt": "प्रयास",
-    "versusTextPrecisionInfo":
-      "निम्हसिं थःगु चलय् जूगु सङ्केत दथुइ दकले नजिक रोकय् या। हरेकया 3 प्रयास व जम्मा 15 सेकेन्ड दु। हरेक प्रयासय् 100 अङ्क तक दइ; दकले अप्वः जम्मा"
-      "ं जित याइ।",
+    "versusTextPrecisionInfo": "निम्हसिं थःगु चलय् जूगु सङ्केत दथुइ दकले नजिक रोकय् या। हरेक प्रयासय् 100 अङ्क तक दइ; दकले अप्वः जम्मां जित याइ।",
     "versusTextPrecisionLast": "दकले लिपाया प्रयास",
     "versusTextPrecisionPoints": "अङ्क",
     "versusTextPrecisionStop": "रोकय् या!",
@@ -52984,6 +53036,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "Troef",
     "versusTextBriscaShowHand": "Toon mijn kaarten",
     "versusTextBriscaNextTrick": "Volgende slag",
+    "versusTextBarrierRace": "Barrièrerace",
+    "versusTextBarrierRaceInfo":
+      "Bereik als eerste een vak aan de overkant van het 9×9-bord. Verplaats je per beurt één vak horizontaal of verticaal, of plaats een van je tie"
+      "n barrières van twee vakken lang. Barrières mogen elkaar niet overlappen, kruisen of alle routes van een speler blokkeren. Spring over een aa"
+      "ngrenzende tegenstander; als de rechte sprong geblokkeerd is, spring dan naar een vrije zijkant.",
+    "versusTextBarrierMove": "Verplaatsen",
+    "versusTextBarrierHorizontal": "Horizontale barrière",
+    "versusTextBarrierVertical": "Verticale barrière",
+    "versusTextBarrierRemaining": "Resterende barrières",
     "versusTextSecretSum": "Geheime som",
     "versusTextSecretSumInfo":
       "Kies allebei stiekem een getal van 1 tot 3 en schat de som van beide getallen, van 2 tot 6. Wie het dichtstbij zit wint. Bij gelijke afstand "
@@ -53080,8 +53141,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Precisie",
     "versusTextPrecisionAttempt": "Poging",
     "versusTextPrecisionInfo":
-      "Beide spelers stoppen hun eigen bewegende markering zo dicht mogelijk bij het midden. Je krijgt elk 3 pogingen en in totaal 15 seconden. Elke"
-      " poging kan 100 punten opleveren; de hoogste totaalscore wint.",
+      "Beide spelers stoppen hun eigen bewegende markering zo dicht mogelijk bij het midden. Je hebt elk 3 pogingen. Elke poging kan 100 punten ople"
+      "veren; de hoogste totaalscore wint.",
     "versusTextPrecisionLast": "Laatste poging",
     "versusTextPrecisionPoints": "punten",
     "versusTextPrecisionStop": "STOP!",
@@ -53625,8 +53686,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Kulondola",
     "versusTextPrecisionAttempt": "Kuyesa",
     "versusTextPrecisionInfo":
-      "Osewera awiriwa ayimitse chizindikiro chawo choyenda pafupi ndi pakati momwe angathere. Aliyense ali ndi mayeso 3 ndi masekondi 15 onse pamod"
-      "zi. Kuyesa kulikonse kungapeze mpaka mapointi 100; amene ali ndi mapointi ambiri apambana.",
+      "Osewera awiriwa ayimitse chizindikiro chawo choyenda pafupi ndi pakati momwe angathere. Kuyesa kulikonse kungapeze mpaka mapointi 100; amene "
+      "ali ndi mapointi ambiri apambana.",
     "versusTextPrecisionLast": "Kuyesa komaliza",
     "versusTextPrecisionPoints": "mapointi",
     "versusTextPrecisionStop": "IMANI!",
@@ -54181,8 +54242,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Sirrummaa",
     "versusTextPrecisionAttempt": "Yaalii",
     "versusTextPrecisionInfo":
-      "Taphattoonni lamaan mallattoo isaanii socho'u hanga dandeessanitti gara giddugaleessaatti dhiyeessanii dhaabu. Tokkoon tokkoon keessan yaalii"
-      " 3 fi sekondii 15 walitti qabamanii qabdu. Yaaliin tokko hanga qabxii 100 argata; ida'ama guddaa kan qabu mo'ata.",
+      "Taphattoonni lamaan mallattoo isaanii socho'u hanga dandeessanitti gara giddugaleessaatti dhiyeessanii dhaabu. Yaaliin tokko hanga qabxii 100"
+      " argata; ida'ama guddaa kan qabu mo'ata.",
     "versusTextPrecisionLast": "Yaalii dhumaa",
     "versusTextPrecisionPoints": "qabxiilee",
     "versusTextPrecisionStop": "DHAABI!",
@@ -54699,8 +54760,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ସଠିକତା",
     "versusTextPrecisionAttempt": "ଚେଷ୍ଟା",
     "versusTextPrecisionInfo":
-      "ଉଭୟ ଖେଳାଳି ନିଜର ଚଳପ୍ରଚଳ ମାର୍କରକୁ ଯଥାସମ୍ଭବ କେନ୍ଦ୍ରର ନିକଟତର କରନ୍ତି | ତୁମର ପ୍ରତ୍ୟେକ 3 ଟି ଚେଷ୍ଟା ଏବଂ ସମୁଦାୟ 15 ସେକେଣ୍ଡ | ପ୍ରତ୍ୟେକ ପ୍ରୟାସ 100 ପଏଣ୍"
-      "ଟ ପର୍ଯ୍ୟନ୍ତ ରୋଜଗାର କରେ; ସର୍ବାଧିକ ମୋଟ ବିଜୟ |",
+      "ଉଭୟ ଖେଳାଳି ନିଜର ଚଳପ୍ରଚଳ ମାର୍କରକୁ ଯଥାସମ୍ଭବ କେନ୍ଦ୍ରର ନିକଟତର କରନ୍ତି | ପ୍ରତ୍ୟେକ ପ୍ରୟାସ 100 ପଏଣ୍ଟ ପର୍ଯ୍ୟନ୍ତ ରୋଜଗାର କରେ; ସର୍ବାଧିକ ମୋଟ ବିଜୟ |",
     "versusTextPrecisionLast": "ଶେଷ ପ୍ରୟାସ |",
     "versusTextPrecisionPoints": "ପଏଣ୍ଟଗୁଡିକ |",
     "versusTextPrecisionStop": "ବନ୍ଦ!",
@@ -55212,8 +55272,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ਸ਼ੁੱਧਤਾ",
     "versusTextPrecisionAttempt": "ਕੋਸ਼ਿਸ਼",
     "versusTextPrecisionInfo":
-      "ਦੋਵੇਂ ਖਿਡਾਰੀ ਆਪਣੇ ਖੁਦ ਦੇ ਮੂਵਿੰਗ ਮਾਰਕਰ ਨੂੰ ਜਿੰਨਾ ਸੰਭਵ ਹੋ ਸਕੇ ਕੇਂਦਰ ਦੇ ਨੇੜੇ ਰੋਕਦੇ ਹਨ। ਤੁਹਾਡੇ ਕੋਲ 3 ਕੋਸ਼ਿਸ਼ਾਂ ਹਨ ਅਤੇ ਕੁੱਲ 15 ਸਕਿੰਟ ਹਨ। ਹਰ ਕੋਸ਼ਿਸ"
-      "਼ 100 ਪੁਆਇੰਟ ਤੱਕ ਕਮਾਉਂਦੀ ਹੈ; ਸਭ ਤੋਂ ਵੱਧ ਕੁੱਲ ਜਿੱਤਾਂ।",
+      "ਦੋਵੇਂ ਖਿਡਾਰੀ ਆਪਣੇ ਖੁਦ ਦੇ ਮੂਵਿੰਗ ਮਾਰਕਰ ਨੂੰ ਜਿੰਨਾ ਸੰਭਵ ਹੋ ਸਕੇ ਕੇਂਦਰ ਦੇ ਨੇੜੇ ਰੋਕਦੇ ਹਨ। ਹਰ ਕੋਸ਼ਿਸ਼ 100 ਪੁਆਇੰਟ ਤੱਕ ਕਮਾਉਂਦੀ ਹੈ; ਸਭ ਤੋਂ ਵੱਧ ਕੁੱਲ ਜਿੱ"
+      "ਤਾਂ।",
     "versusTextPrecisionLast": "ਆਖਰੀ ਕੋਸ਼ਿਸ਼",
     "versusTextPrecisionPoints": "ਅੰਕ",
     "versusTextPrecisionStop": "ਰੁਕੋ!",
@@ -55727,8 +55787,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Aim well",
     "versusTextPrecisionAttempt": "Try",
     "versusTextPrecisionInfo":
-      "Both of una stop una own moving marker as close to the middle as una fit. Each person get 3 tries and una get 15 seconds altogether. Each try"
-      " fit give up to 100 points. Who get more points altogether win.",
+      "Both of una stop una own moving marker as close to the middle as una fit. Each try fit give up to 100 points. Who get more points altogether "
+      "win.",
     "versusTextPrecisionLast": "Last try",
     "versusTextPrecisionPoints": "Point wey you get",
     "versusTextPrecisionStop": "STOP AM!",
@@ -56153,6 +56213,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "Atut",
     "versusTextBriscaShowHand": "Pokaż moje karty",
     "versusTextBriscaNextTrick": "Następna lewa",
+    "versusTextBarrierRace": "Wyścig z barierami",
+    "versusTextBarrierRaceInfo":
+      "Dotrzyj pierwszy do dowolnego pola na przeciwległej krawędzi planszy 9×9. W swojej turze przesuń się o jedno pole w poziomie lub pionie albo "
+      "ustaw jedną z dziesięciu barier o długości dwóch pól. Bariery nie mogą się nakładać, krzyżować ani blokować wszystkich dróg żadnego gracza. P"
+      "rzeskocz sąsiedniego przeciwnika; jeśli prosty skok jest zablokowany, skocz na wolne pole z boku.",
+    "versusTextBarrierMove": "Ruch",
+    "versusTextBarrierHorizontal": "Bariera pozioma",
+    "versusTextBarrierVertical": "Bariera pionowa",
+    "versusTextBarrierRemaining": "Pozostałe bariery",
     "versusTextSecretSum": "Sekretna suma",
     "versusTextSecretSumInfo":
       "Każdy wybiera w tajemnicy liczbę od 1 do 3 i zgaduje sumę obu liczb od 2 do 6. Wygrywa najbliższa odpowiedź. Taka sama różnica oznacza remis.",
@@ -56251,8 +56320,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Precyzja",
     "versusTextPrecisionAttempt": "Próba",
     "versusTextPrecisionInfo":
-      "Obaj gracze zatrzymują swój ruchomy znacznik jak najbliżej środka. Masz 3 próby każda i łącznie 15 sekund. Każda próba pozwala zdobyć do 100 "
-      "punktów; najwyższa łączna wygrana.",
+      "Obaj gracze zatrzymują swój ruchomy znacznik jak najbliżej środka. Każdy gracz ma 3 próby. Każda próba pozwala zdobyć do 100 punktów; najwyżs"
+      "za łączna wygrana.",
     "versusTextPrecisionLast": "Ostatnia próba",
     "versusTextPrecisionPoints": "punkty",
     "versusTextPrecisionStop": "ZATRZYMAJ SIĘ!",
@@ -56777,8 +56846,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "دقیق",
     "versusTextPrecisionAttempt": "هڅه",
     "versusTextPrecisionInfo":
-      "دواړه لوبغاړي د امکان تر حده مرکز ته نږدې خپل حرکت مارکر ودروي. تاسو په ټوله کې 3 هڅې او 15 ثانیې لرئ. هره هڅه تر 100 پوائنټونو ترلاسه کوي؛ ت"
-      "ر ټولو لوړې بریا.",
+      "دواړه لوبغاړي د امکان تر حده مرکز ته نږدې خپل حرکت مارکر ودروي. هره هڅه تر 100 پوائنټونو ترلاسه کوي؛ تر ټولو لوړې بریا.",
     "versusTextPrecisionLast": "وروستۍ هڅه",
     "versusTextPrecisionPoints": "ټکي",
     "versusTextPrecisionStop": "ودروئ!",
@@ -57196,6 +57264,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "Trunfo",
     "versusTextBriscaShowHand": "Ver as minhas cartas",
     "versusTextBriscaNextTrick": "Próxima vaza",
+    "versusTextBarrierRace": "Corrida de barreiras",
+    "versusTextBarrierRaceInfo":
+      "Chega primeiro a qualquer casa do lado oposto do tabuleiro de 9×9. No teu turno, move-te uma casa na horizontal ou vertical, ou coloca uma da"
+      "s tuas dez barreiras de duas casas. As barreiras não podem sobrepor-se, cruzar-se nem bloquear todos os caminhos de um jogador. Salta por cim"
+      "a de um adversário adjacente; se o salto em frente estiver bloqueado, salta para um lado livre.",
+    "versusTextBarrierMove": "Mover",
+    "versusTextBarrierHorizontal": "Barreira horizontal",
+    "versusTextBarrierVertical": "Barreira vertical",
+    "versusTextBarrierRemaining": "Barreiras restantes",
     "versusTextSecretSum": "Soma secreta",
     "versusTextSecretSumInfo":
       "Cada jogador escolhe em segredo um número de 1 a 3 e arrisca a soma dos dois números, de 2 a 6. Ganha quem chegar mais perto. À mesma distânc"
@@ -57285,8 +57362,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Precisão",
     "versusTextPrecisionAttempt": "Tentativa",
     "versusTextPrecisionInfo":
-      "Cada jogador para o seu marcador móvel o mais perto possível do centro. Têm 3 tentativas por pessoa e 15 segundos no total. Cada tentativa va"
-      "le até 100 pontos. Ganha a maior pontuação.",
+      "Cada jogador para o seu marcador móvel o mais perto possível do centro. Cada jogador tem 3 tentativas. Cada tentativa vale até 100 pontos. Ga"
+      "nha a maior pontuação.",
     "versusTextPrecisionLast": "Última tentativa",
     "versusTextPrecisionPoints": "pontos",
     "versusTextPrecisionStop": "PARAR!",
@@ -57811,8 +57888,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "निसाणो",
     "versusTextPrecisionAttempt": "कोसिस",
     "versusTextPrecisionInfo":
-      "दोनूं खेलाड़ी आपरा चलता निसाण नै बीच रै जिणतो नजदीक हो सकै उणतो रोकै। हरेक रै कणै 3 कोसिस अर कुल 15 सेकंड है। हरेक कोसिस रा 100 तक अंक मिलै; "
-      "कुल ज्यादा अंक आळो जीतै।",
+      "दोनूं खेलाड़ी आपरा चलता निसाण नै बीच रै जिणतो नजदीक हो सकै उणतो रोकै। हरेक कोसिस रा 100 तक अंक मिलै; कुल ज्यादा अंक आळो जीतै।",
     "versusTextPrecisionLast": "आखरी कोसिस",
     "versusTextPrecisionPoints": "अंक",
     "versusTextPrecisionStop": "रुको!",
@@ -58350,8 +58426,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Fokka nican",
     "versusTextPrecisionAttempt": "Kucíc",
     "versusTextPrecisionInfo":
-      "Dui kéloyai nizor lorede nican mazor zagar zéddur usse fare támaibou. Harek zon tin kucíc ar zoma 15 sekén asé. Harek kucíc 100 point foijjon"
-      "to de; bicí ottú bicí zoma zitté.",
+      "Dui kéloyai nizor lorede nican mazor zagar zéddur usse fare támaibou. Harek kucíc 100 point foijjonto de; bicí ottú bicí zoma zitté.",
     "versusTextPrecisionLast": "Ahéri kucíc",
     "versusTextPrecisionPoints": "point",
     "versusTextPrecisionStop": "TÁMAO!",
@@ -58884,9 +58959,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "Kuř amurar ad iḥerrek taɣawsa zeg ljih nnes n téléphone. Wenni iweḍen amezwaru i 3 n ineqqiḍen ad irbeḥ.",
     "versusTextPrecision": "Taseḥḥit",
     "versusTextPrecisionAttempt": "Tikkelt",
-    "versusTextPrecisionInfo":
-      "Kuř amurar ad iḥbes řicara itḥerriken nnes qrib i řwest. Ɣarkem kraḍ n tujjar i kuř ijjen u 15 n isguren jmiɛ. Kuř tikkelt ar 100 n ineqqiḍen"
-      "; wenni ɣares kteṛ ad irbeḥ.",
+    "versusTextPrecisionInfo": "Kuř amurar ad iḥbes řicara itḥerriken nnes qrib i řwest. Kuř tikkelt ar 100 n ineqqiḍen; wenni ɣares kteṛ ad irbeḥ.",
     "versusTextPrecisionLast": "Tikkelt taneggarut",
     "versusTextPrecisionPoints": "n ineqqiḍen",
     "versusTextPrecisionStop": "ḤBES!",
@@ -59408,8 +59481,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Gushika neza ku ntumbero",
     "versusTextPrecisionAttempt": "Igerageza",
     "versusTextPrecisionInfo":
-      "Abakinyi bombi bahagarika ikimenyetso cabo kiriko kiragenda cegere hagati uko bashoboye. Buri wese afise amagerageza 3 mu masegonda 15 yose h"
-      "amwe. Igerageza rimwe rishobora gutanga amanota ashika ku 100. Uwuronse amanota menshi aratsinda.",
+      "Abakinyi bombi bahagarika ikimenyetso cabo kiriko kiragenda cegere hagati uko bashoboye. Igerageza rimwe rishobora gutanga amanota ashika ku "
+      "100. Uwuronse amanota menshi aratsinda.",
     "versusTextPrecisionLast": "Igerageza rya nyuma",
     "versusTextPrecisionPoints": "amanota",
     "versusTextPrecisionStop": "HAGARIKA!",
@@ -59932,8 +60005,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Precizie",
     "versusTextPrecisionAttempt": "încercare",
     "versusTextPrecisionInfo":
-      "Ambii jucători își opresc marcatorul în mișcare cât mai aproape de centru. Aveți 3 încercări fiecare și 15 secunde în total. Fiecare încercar"
-      "e câștigă până la 100 de puncte; cel mai mare total de victorii.",
+      "Ambii jucători își opresc marcatorul în mișcare cât mai aproape de centru. Aveți câte 3 încercări. Fiecare încercare câștigă până la 100 de p"
+      "uncte; cel mai mare total de victorii.",
     "versusTextPrecisionLast": "Ultima încercare",
     "versusTextPrecisionPoints": "puncte",
     "versusTextPrecisionStop": "OPREȘTE!",
@@ -60367,6 +60440,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "Козырь",
     "versusTextBriscaShowHand": "Показать мои карты",
     "versusTextBriscaNextTrick": "Следующая взятка",
+    "versusTextBarrierRace": "Гонка с преградами",
+    "versusTextBarrierRaceInfo":
+      "Первым дойди до любой клетки на противоположном краю поля 9×9. За ход переместись на одну клетку по горизонтали или вертикали либо поставь од"
+      "ну из десяти преград длиной в две клетки. Преграды не могут перекрываться, пересекаться или закрывать все пути любого игрока. Перепрыгни чере"
+      "з соседнего соперника; если прямой прыжок закрыт, прыгни на свободную боковую клетку.",
+    "versusTextBarrierMove": "Ход",
+    "versusTextBarrierHorizontal": "Горизонтальная преграда",
+    "versusTextBarrierVertical": "Вертикальная преграда",
+    "versusTextBarrierRemaining": "Осталось преград",
     "versusTextSecretSum": "Тайная сумма",
     "versusTextSecretSumInfo":
       "Каждый тайно выбирает число от 1 до 3 и угадывает сумму обоих чисел от 2 до 6. Побеждает ближайшая догадка. При равном отклонении — ничья.",
@@ -60465,8 +60547,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "На точность",
     "versusTextPrecisionAttempt": "Попытка",
     "versusTextPrecisionInfo":
-      "Каждый игрок останавливает движущийся маркер как можно ближе к центру. У каждого по 3 попытки, всего 15 секунд. За попытку можно получить до "
-      "100 очков. Побеждает тот, у кого больше очков.",
+      "Каждый игрок останавливает движущийся маркер как можно ближе к центру. У каждого по 3 попытки. За попытку можно получить до 100 очков. Побежд"
+      "ает тот, у кого больше очков.",
     "versusTextPrecisionLast": "Последняя попытка",
     "versusTextPrecisionPoints": "очков",
     "versusTextPrecisionStop": "СТОП!",
@@ -61001,8 +61083,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Icyitonderwa",
     "versusTextPrecisionAttempt": "Kugerageza",
     "versusTextPrecisionInfo":
-      "Abakinnyi bombi bahagarika ibimenyetso byabo byimuka hafi yikigo bishoboka. Ugerageza 3 buri segonda 15 yose hamwe. Buri kigeragezo cyinjiza "
-      "amanota 100; hejuru cyane yatsinze.",
+      "Abakinnyi bombi bahagarika ibimenyetso byabo byimuka hafi yikigo bishoboka. Buri kigeragezo cyinjiza amanota 100; hejuru cyane yatsinze.",
     "versusTextPrecisionLast": "Kugerageza kwa nyuma",
     "versusTextPrecisionPoints": "ingingo",
     "versusTextPrecisionStop": "Hagarara!",
@@ -61537,8 +61618,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ᱥᱩᱦᱤ ᱱᱤᱥᱟᱱ",
     "versusTextPrecisionAttempt": "ᱠᱩᱨᱩᱢᱩᱴᱩ",
     "versusTextPrecisionInfo":
-      "ᱵᱟᱱᱟᱨ ᱠᱷᱮᱞᱚᱰᱤᱭᱟᱹ ᱟᱡᱟᱜ ᱥᱟᱦᱟᱜ ᱪᱤᱱᱦᱟᱹ ᱛᱟᱞᱟ ᱥᱩᱨ ᱫᱟᱲᱮ ᱞᱮᱠᱟ ᱛᱷᱤᱨ ᱢᱟᱭ᱾ ᱡᱚᱛᱚ ᱦᱚᱲ 3 ᱠᱩᱨᱩᱢᱩᱴᱩ ᱟᱨ ᱢᱮᱥᱟ 15 ᱥᱮᱠᱮᱱᱰ ᱧᱟᱢᱟᱭ᱾ ᱡᱚᱛᱚ ᱠᱩᱨᱩᱢᱩᱴᱩ ᱨᱮ 100 ᱯᱚᱭᱮᱱᱴ ᱫᱷᱟᱹ"
-      "ᱵᱤᱡ ᱧᱟᱢᱚᱜᱼᱟ; ᱡᱚᱛᱚ ᱢᱮᱥᱟ ᱵᱟᱲᱛᱤ ᱯᱚᱭᱮᱱᱴ ᱦᱚᱲ ᱡᱤᱛᱠᱟᱹᱨᱚᱜᱼᱟ᱾",
+      "ᱵᱟᱱᱟᱨ ᱠᱷᱮᱞᱚᱰᱤᱭᱟᱹ ᱟᱡᱟᱜ ᱥᱟᱦᱟᱜ ᱪᱤᱱᱦᱟᱹ ᱛᱟᱞᱟ ᱥᱩᱨ ᱫᱟᱲᱮ ᱞᱮᱠᱟ ᱛᱷᱤᱨ ᱢᱟᱭ᱾ ᱡᱚᱛᱚ ᱠᱩᱨᱩᱢᱩᱴᱩ ᱨᱮ 100 ᱯᱚᱭᱮᱱᱴ ᱫᱷᱟᱹᱵᱤᱡ ᱧᱟᱢᱚᱜᱼᱟ; ᱡᱚᱛᱚ ᱢᱮᱥᱟ ᱵᱟᱲᱛᱤ ᱯᱚᱭᱮᱱᱴ ᱦᱚᱲ ᱡᱤᱛᱠᱟ"
+      "ᱹᱨᱚᱜᱼᱟ᱾",
     "versusTextPrecisionLast": "ᱢᱩᱪᱟᱹᱫ ᱠᱩᱨᱩᱢᱩᱴᱩ",
     "versusTextPrecisionPoints": "ᱯᱚᱭᱮᱱᱴ",
     "versusTextPrecisionStop": "ᱛᱷᱤᱨ ᱢᱮ!",
@@ -62047,8 +62128,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "سڌائي",
     "versusTextPrecisionAttempt": "ڪوشش",
     "versusTextPrecisionInfo":
-      "ٻنهي رانديگرن کي ممڪن حد تائين مرڪز جي ويجهو پنهنجي پنهنجي حرڪت واري مارڪر کي روڪيو. توھان وٽ آھي 3 ڪوششون ھر ھڪ ۽ ڪل 15 سيڪنڊ. هر ڪوشش 100 پ"
-      "وائنٽس تائين ڪمائي ٿي؛ سڀ کان وڌيڪ مجموعي فتح.",
+      "ٻنهي رانديگرن کي ممڪن حد تائين مرڪز جي ويجهو پنهنجي پنهنجي حرڪت واري مارڪر کي روڪيو. هر ڪوشش 100 پوائنٽس تائين ڪمائي ٿي؛ سڀ کان وڌيڪ مجموعي ف"
+      "تح.",
     "versusTextPrecisionLast": "آخري ڪوشش",
     "versusTextPrecisionPoints": "پوائنٽون",
     "versusTextPrecisionStop": "روڪيو!",
@@ -62588,8 +62669,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Dárkilvuohta",
     "versusTextPrecisionAttempt": "Geahččaleapmi",
     "versusTextPrecisionInfo":
-      "Goappaš spealli bisánahttá iežas lihkadeaddji mearkka nu lahka guovdilis go sáhttá. Juohkehaččas leat 3 geahččaleami ja oktiibuot 15 sekunda."
-      " Juohke geahččaleapmi addá gitta 100 čuoggá; stuorimus oktiibuotrehket vuoitá.",
+      "Goappaš spealli bisánahttá iežas lihkadeaddji mearkka nu lahka guovdilis go sáhttá. Juohke geahččaleapmi addá gitta 100 čuoggá; stuorimus okt"
+      "iibuotrehket vuoitá.",
     "versusTextPrecisionLast": "Maŋemus geahččaleapmi",
     "versusTextPrecisionPoints": "čuoggá",
     "versusTextPrecisionStop": "BISÁN!",
@@ -63132,8 +63213,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Biani ti lege",
     "versusTextPrecisionAttempt": "Meka",
     "versusTextPrecisionInfo":
-      "Joueur use use alungula marqueur ti lo so atambela na ndima mingi ti popo. Ala yeke na meka 3 na zo oko oko na seconde 15 kwe. Meka oko oko a"
-      "lingbi mû juska point 100. Zo so amû point mingi agagne.",
+      "Joueur use use alungula marqueur ti lo so atambela na ndima mingi ti popo. Meka oko oko alingbi mû juska point 100. Zo so amû point mingi aga"
+      "gne.",
     "versusTextPrecisionLast": "Meka ti suka",
     "versusTextPrecisionPoints": "point",
     "versusTextPrecisionStop": "LUNGULA!",
@@ -63666,9 +63747,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "ⴽⵓⵍⵍⵓ ⴰⵎⵓⵔⴰⵔ ⴰⴷ ⵉⵎⵓⵙⵙⵓ ⵜⴰⵖⴰⵡⵙⴰ ⵙⴳ ⵍⵊⵉⵀ ⵏⵏⵙ ⵏ ⵜⵉⵍⵉⴼⵓⵏ. ⵡⵉⵏ ⵉⵡⴹⵏ ⴰⵎⵣⵡⴰⵔⵓ ⵙ 3 ⵜⵏⴻⵇⵇⴰⴹ ⵔⴰⴷ ⵉⵔⴱⵃ.",
     "versusTextPrecision": "ⵜⴰⵙⴻⵃⵃⵉⵜ",
     "versusTextPrecisionAttempt": "ⵜⵉⴽⴽⵍⵜ",
-    "versusTextPrecisionInfo":
-      "ⴽⵓⵍⵍⵓ ⴰⵎⵓⵔⴰⵔ ⴰⴷ ⵉⵃⴱⵙ ⴰⵣⵎⵓⵍ ⵉⵎⵎⵓⵙⵙⵓⵏ ⵏⵏⵙ ⵇⵔⵉⴱ ⵉ ⵍⵡⵡⵙⵜ. ⵖⵓⵔ-ⴽⵓⵎ ⴽⵔⴰⴹ ⵜⵉⴽⴽⴰⵍ ⵉ ⴽⵓⵍⵍⵓ ⵢⴰⵏ ⴷ 15 ⵜⴰⵙⵉⵏⵉⵏ ⵖ ⵍⵎⵊⵎⵓⵄ. ⴽⵓⵍⵍⵓ ⵜⵉⴽⴽⵍⵜ ⴰⵔ 100 ⵜⵏⴻⵇⵇⴰⴹ; ⵡⵉⵏ"
-      " ⵖⵓⵔ ⵓⴳⴰⵔ ⵔⴰⴷ ⵉⵔⴱⵃ.",
+    "versusTextPrecisionInfo": "ⴽⵓⵍⵍⵓ ⴰⵎⵓⵔⴰⵔ ⴰⴷ ⵉⵃⴱⵙ ⴰⵣⵎⵓⵍ ⵉⵎⵎⵓⵙⵙⵓⵏ ⵏⵏⵙ ⵇⵔⵉⴱ ⵉ ⵍⵡⵡⵙⵜ. ⴽⵓⵍⵍⵓ ⵜⵉⴽⴽⵍⵜ ⴰⵔ 100 ⵜⵏⴻⵇⵇⴰⴹ; ⵡⵉⵏ ⵖⵓⵔ ⵓⴳⴰⵔ ⵔⴰⴷ ⵉⵔⴱⵃ.",
     "versusTextPrecisionLast": "ⵜⵉⴽⴽⵍⵜ ⵜⴰⵏⵎⴳⴳⵔⵓⵜ",
     "versusTextPrecisionPoints": "ⵜⵉⵏⴻⵇⵇⴰⴹ",
     "versusTextPrecisionStop": "ⵃⴱⵙ!",
@@ -64184,8 +64263,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "လွင်ႈတႅတ်ႈတေႃး",
     "versusTextPrecisionAttempt": "ၶတ်းၸႂ်",
     "versusTextPrecisionInfo":
-      "ၽူႈလဵၼ်ႈတင်းသွင်ၵေႃႉ ၵိုတ်းယိုတ်း လွင်ႈၶၢႆႉတီႈ တူဝ်ၵဝ်ႇ ႁႂ်ႈၸမ်ၵၢင်မၼ်း ၼင်ႇပွင်ပဵၼ်လႆႈ။ ၸဝ်ႈၵဝ်ႇ တေလႆႈၶတ်းၸႂ် ၼိုင်ႈပွၵ်ႈ 3 ပွၵ်ႈ ႁူမ်ႈၵၼ် 1"
-      "5 ၸူဝ်ႈမူင်း။ ၶတ်းၸႂ်ၼိုင်ႈပွၵ်ႈ လႆႈ 100 ဝၢၵ်ႈ၊ ႁူမ်ႈၵၼ်ၼမ်သုတ်း လႆႈဢွင်ႇပေႉ။",
+      "ၽူႈလဵၼ်ႈတင်းသွင်ၵေႃႉ ၵိုတ်းယိုတ်း လွင်ႈၶၢႆႉတီႈ တူဝ်ၵဝ်ႇ ႁႂ်ႈၸမ်ၵၢင်မၼ်း ၼင်ႇပွင်ပဵၼ်လႆႈ။ ၶတ်းၸႂ်ၼိုင်ႈပွၵ်ႈ လႆႈ 100 ဝၢၵ်ႈ၊ ႁူမ်ႈၵၼ်ၼမ်သုတ်း လ"
+      "ႆႈဢွင်ႇပေႉ။",
     "versusTextPrecisionLast": "ၶတ်းၸႂ်ၵမ်းလိုၼ်းသုတ်း",
     "versusTextPrecisionPoints": "10 ဝၢၵ်ႈ",
     "versusTextPrecisionStop": "ၵိုတ်း!",
@@ -64703,8 +64782,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "නිරවද්යතාව",
     "versusTextPrecisionAttempt": "උත්සාහය",
     "versusTextPrecisionInfo":
-      "ක්‍රීඩකයන් දෙදෙනාම තමන්ගේම චලනය වන සලකුණ හැකිතාක් මධ්‍යයට ආසන්නව නතර කරති. ඔබට උත්සාහයන් 3 බැගින් සහ මුළු තත්පර 15ක් ඇත. සෑම උත්සාහයක්ම ලකුණු"
-      " 100ක් දක්වා උපයයි; ඉහළම මුළු ජයග්රහණ.",
+      "ක්‍රීඩකයන් දෙදෙනාම තමන්ගේම චලනය වන සලකුණ හැකිතාක් මධ්‍යයට ආසන්නව නතර කරති. සෑම උත්සාහයක්ම ලකුණු 100ක් දක්වා උපයයි; ඉහළම මුළු ජයග්රහණ.",
     "versusTextPrecisionLast": "අවසාන උත්සාහය",
     "versusTextPrecisionPoints": "ලකුණු",
     "versusTextPrecisionStop": "නවත්වන්න!",
@@ -65218,8 +65296,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Presnosť",
     "versusTextPrecisionAttempt": "Pokus",
     "versusTextPrecisionInfo":
-      "Obaja hráči zastavia svoju pohyblivú značku čo najbližšie k stredu. Každý máte 3 pokusy a celkovo 15 sekúnd. Za každý pokus získate až 100 bo"
-      "dov; najvyšší súčet vyhráva.",
+      "Obaja hráči zastavia svoju pohyblivú značku čo najbližšie k stredu. Každý máte 3 pokusy. Za každý pokus získate až 100 bodov; najvyšší súčet "
+      "vyhráva.",
     "versusTextPrecisionLast": "Posledný pokus",
     "versusTextPrecisionPoints": "bodov",
     "versusTextPrecisionStop": "ZASTAV!",
@@ -65757,8 +65835,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ٹھیک نشانہ",
     "versusTextPrecisionAttempt": "کوشش",
     "versusTextPrecisionInfo":
-      "دونہاں کھیڈاری آپݨا چلدا نشان وچکار دے جتنا نیڑے تھی سڳے روکن۔ ہر ہک کوں ۳ موقعے تے کل ۱۵ سیکنڈ ملدن۔ ہر کوشش ۱۰۰ تائیں پوائنٹ ݙیندی اے؛ سبھ "
-      "توں ودھ کل پوائنٹ آلا جتسی۔",
+      "دونہاں کھیڈاری آپݨا چلدا نشان وچکار دے جتنا نیڑے تھی سڳے روکن۔ ہر کوشش ۱۰۰ تائیں پوائنٹ ݙیندی اے؛ سبھ توں ودھ کل پوائنٹ آلا جتسی۔",
     "versusTextPrecisionLast": "آخری کوشش",
     "versusTextPrecisionPoints": "پوائنٹ",
     "versusTextPrecisionStop": "روکو!",
@@ -66274,8 +66351,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Natančnost",
     "versusTextPrecisionAttempt": "Poskus",
     "versusTextPrecisionInfo":
-      "Oba igralca ustavita svoj premikajoči se marker čim bližje sredini. Na voljo imate 3 poskuse in skupaj 15 sekund. Vsak poskus prinese do 100 "
-      "točk; največji skupni zmaga.",
+      "Oba igralca ustavita svoj premikajoči se marker čim bližje sredini. Vsak poskus prinese do 100 točk; največji skupni zmaga.",
     "versusTextPrecisionLast": "Zadnji poskus",
     "versusTextPrecisionPoints": "točke",
     "versusTextPrecisionStop": "USTAVI!",
@@ -66823,8 +66899,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Kunanga chaiko",
     "versusTextPrecisionAttempt": "Mukana",
     "versusTextPrecisionInfo":
-      "Vatambi vose vari vaviri vanomisa chiratidzo chavo chinofamba chiri pedyo nepakati sezvavanogona. Mumwe nemumwe ane mikana 3 mumasekonzi 15 o"
-      "se pamwe chete. Mukana umwe neumwe unopa mapoinzi anosvika 100. Ane mapoinzi akawanda ndiye anokunda.",
+      "Vatambi vose vari vaviri vanomisa chiratidzo chavo chinofamba chiri pedyo nepakati sezvavanogona. Mukana umwe neumwe unopa mapoinzi anosvika "
+      "100. Ane mapoinzi akawanda ndiye anokunda.",
     "versusTextPrecisionLast": "Mukana wekupedzisira",
     "versusTextPrecisionPoints": "mapoinzi",
     "versusTextPrecisionStop": "MISA!",
@@ -67359,8 +67435,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Saxnaanta",
     "versusTextPrecisionAttempt": "Isku day",
     "versusTextPrecisionInfo":
-      "Labada ciyaaryahanba waxay joojiyaan calaamadahooda dhaqdhaqaaqa sida ugu dhow xarunta. Waxaad haysataa 3 isku day midkiiba iyo 15 sekan. Isk"
-      "u day kasta wuxuu kasbaday ilaa 100 dhibcood; wadarta guud ee ugu badan ayaa guulaysata.",
+      "Labada ciyaaryahanba waxay joojiyaan calaamadahooda dhaqdhaqaaqa sida ugu dhow xarunta. Isku day kasta wuxuu kasbaday ilaa 100 dhibcood; wada"
+      "rta guud ee ugu badan ayaa guulaysata.",
     "versusTextPrecisionLast": "Isku daygii ugu dambeeyay",
     "versusTextPrecisionPoints": "dhibcood",
     "versusTextPrecisionStop": "JOOJI!",
@@ -67880,8 +67956,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Preciziteti",
     "versusTextPrecisionAttempt": "Përpjekje",
     "versusTextPrecisionInfo":
-      "Të dy lojtarët ndalojnë shenjën e tyre lëvizëse sa më afër qendrës që të jetë e mundur. Ju keni 3 përpjekje secila dhe 15 sekonda në total. Ç"
-      "do përpjekje fiton deri në 100 pikë; fiton totali më i lartë.",
+      "Të dy lojtarët ndalojnë shenjën e tyre lëvizëse sa më afër qendrës që të jetë e mundur. Çdo përpjekje fiton deri në 100 pikë; fiton totali më"
+      " i lartë.",
     "versusTextPrecisionLast": "Përpjekja e fundit",
     "versusTextPrecisionPoints": "pikë",
     "versusTextPrecisionStop": "NDALO!",
@@ -68396,8 +68472,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Прецизност",
     "versusTextPrecisionAttempt": "Покушај",
     "versusTextPrecisionInfo":
-      "Оба играча заустављају свој покретни маркер што ближе центру. Имате по 3 покушаја и укупно 15 секунди. Сваки покушај доноси до 100 поена; нај"
-      "већи укупан број победа.",
+      "Оба играча заустављају свој покретни маркер што ближе центру. Сваки покушај доноси до 100 поена; највећи укупан број победа.",
     "versusTextPrecisionLast": "Последњи покушај",
     "versusTextPrecisionPoints": "бодова",
     "versusTextPrecisionStop": "СТОП!",
@@ -68932,8 +69007,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Kunemba",
     "versusTextPrecisionAttempt": "Umtamo",
     "versusTextPrecisionInfo":
-      "Badlali bobabili bamisa luphawu lwabo lolunyakatako lusondzele kakhulu enkhabeni. Ngamunye unematfuba langu-3, kantsi sikhatsi sonkhe singema"
-      "sekhondi langu-15. Umtamo ngamunye utfola emaphuzu langafika ku-100; lonemaphuzu lamanyenti uyawina.",
+      "Badlali bobabili bamisa luphawu lwabo lolunyakatako lusondzele kakhulu enkhabeni. Umtamo ngamunye utfola emaphuzu langafika ku-100; lonemaphu"
+      "zu lamanyenti uyawina.",
     "versusTextPrecisionLast": "Umtamo wekugcina",
     "versusTextPrecisionPoints": "Emaphuzu",
     "versusTextPrecisionStop": "MISA!",
@@ -69470,8 +69545,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Nepahalo",
     "versusTextPrecisionAttempt": "Teko",
     "versusTextPrecisionInfo":
-      "Libapali ka bobeli li emisa letšoao la tsona le sisinyehang haufi haholo le bohareng. Le na le liteko tse 3 ka motho le metsotsoana e 15 ka k"
-      "akaretso. Teko ka 'ngoe e fumana lintlha tse fihlang ho tse 100; kakaretso e phahameng ea hlōla.",
+      "Libapali ka bobeli li emisa letšoao la tsona le sisinyehang haufi haholo le bohareng. Teko ka 'ngoe e fumana lintlha tse fihlang ho tse 100; "
+      "kakaretso e phahameng ea hlōla.",
     "versusTextPrecisionLast": "Teko ea ho qetela",
     "versusTextPrecisionPoints": "lintlha",
     "versusTextPrecisionStop": "EMISA!",
@@ -69997,8 +70072,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Présisi",
     "versusTextPrecisionAttempt": "Cobaan",
     "versusTextPrecisionInfo":
-      "Unggal pamaén eureunkeun tanda nu obah sacaket-caketna kana tengah. Unggal pamaén meunang 3 kasempetan, waktuna 15 detik sakabéhna. Unggal co"
-      "baan meunang nepi ka 100 poin; nu totalna pangluhurna meunang.",
+      "Unggal pamaén eureunkeun tanda nu obah sacaket-caketna kana tengah. Unggal cobaan meunang nepi ka 100 poin; nu totalna pangluhurna meunang.",
     "versusTextPrecisionLast": "Cobaan pamungkas",
     "versusTextPrecisionPoints": "poin",
     "versusTextPrecisionStop": "EUREUN!",
@@ -70550,8 +70624,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Tinxinyi",
     "versusTextPrecisionAttempt": "Makiili",
     "versusTextPrecisionInfo":
-      "Ɲɛlɛxibaa firin na e xa tɔnxuma xuruxi lɔɛ e nɔma a rabade ɲa tagi makɔrɛ. Wo keren keren xa makiili 3 nun segɔndi 15 birin tagi na. Makiili "
-      "keren na nɔma poin 100 sɔtɔde; poin gbegbe naxan na a xa yi ra na nan nɔma.",
+      "Ɲɛlɛxibaa firin na e xa tɔnxuma xuruxi lɔɛ e nɔma a rabade ɲa tagi makɔrɛ. Makiili keren na nɔma poin 100 sɔtɔde; poin gbegbe naxan na a xa y"
+      "i ra na nan nɔma.",
     "versusTextPrecisionLast": "Makiili dɔnxɔɛ",
     "versusTextPrecisionPoints": "poin",
     "versusTextPrecisionStop": "A LƆ!",
@@ -71064,8 +71138,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Pricksäkerhet",
     "versusTextPrecisionAttempt": "Försök",
     "versusTextPrecisionInfo":
-      "Båda spelarna stoppar sin egen rörliga markör så nära mitten som möjligt. Ni har 3 försök var och totalt 15 sekunder. Varje försök ger upp ti"
-      "ll 100 poäng; högst totalpoäng vinner.",
+      "Båda spelarna stoppar sin egen rörliga markör så nära mitten som möjligt. Ni har 3 försök var. Varje försök ger upp till 100 poäng; högst tot"
+      "alpoäng vinner.",
     "versusTextPrecisionLast": "Sista försöket",
     "versusTextPrecisionPoints": "poäng",
     "versusTextPrecisionStop": "STOPP!",
@@ -71586,8 +71660,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Usahihi",
     "versusTextPrecisionAttempt": "Jaribio",
     "versusTextPrecisionInfo":
-      "Wachezaji wote wawili husimamisha alama zao za kusonga karibu na kituo iwezekanavyo. Una majaribio 3 kila moja na sekunde 15 kwa jumla. Kila "
-      "jaribio hupata hadi pointi 100; ushindi wa juu kabisa.",
+      "Wachezaji wote wawili husimamisha alama zao za kusonga karibu na kituo iwezekanavyo. Kila jaribio hupata hadi pointi 100; ushindi wa juu kabi"
+      "sa.",
     "versusTextPrecisionLast": "Jaribio la mwisho",
     "versusTextPrecisionPoints": "pointi",
     "versusTextPrecisionStop": "SIMAMA!",
@@ -72125,8 +72199,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Précision",
     "versusTextPrecisionAttempt": "Jaribio",
     "versusTextPrecisionInfo":
-      "Wangadzaji wawili wasimamishe marqueur wao unaosogea karibu zaidi na katikati. Muna majaribio 3 kila mmoja na secondes 15 jumla. Kila jaribio"
-      " linatoa mpaka points 100; jumla kubwa zaidi ishinda.",
+      "Wangadzaji wawili wasimamishe marqueur wao unaosogea karibu zaidi na katikati. Kila jaribio linatoa mpaka points 100; jumla kubwa zaidi ishin"
+      "da.",
     "versusTextPrecisionLast": "Jaribio la mwisho",
     "versusTextPrecisionPoints": "points",
     "versusTextPrecisionStop": "SIMAMA!",
@@ -72656,8 +72730,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "துல்லியம்",
     "versusTextPrecisionAttempt": "முயற்சி",
     "versusTextPrecisionInfo":
-      "இரண்டு வீரர்களும் தங்கள் சொந்த நகரும் மார்க்கரை முடிந்தவரை மையத்திற்கு அருகில் நிறுத்துகிறார்கள். உங்களுக்கு தலா 3 முயற்சிகள் மற்றும் மொத்தம்"
-      " 15 வினாடிகள் உள்ளன. ஒவ்வொரு முயற்சியும் 100 புள்ளிகள் வரை பெறுகிறது; அதிகபட்ச மொத்த வெற்றிகள்.",
+      "இரண்டு வீரர்களும் தங்கள் சொந்த நகரும் மார்க்கரை முடிந்தவரை மையத்திற்கு அருகில் நிறுத்துகிறார்கள். ஒவ்வொரு முயற்சியும் 100 புள்ளிகள் வரை பெறுக"
+      "ிறது; அதிகபட்ச மொத்த வெற்றிகள்.",
     "versusTextPrecisionLast": "கடைசி முயற்சி",
     "versusTextPrecisionPoints": "புள்ளிகள்",
     "versusTextPrecisionStop": "நிறுத்து!",
@@ -73178,8 +73252,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ఖచ్చితత్వం",
     "versusTextPrecisionAttempt": "ప్రయత్నం",
     "versusTextPrecisionInfo":
-      "ఇద్దరు ఆటగాళ్ళు తమ స్వంత మూవింగ్ మార్కర్‌ను వీలైనంత దగ్గరగా కేంద్రానికి దగ్గరగా ఆపుతారు. మీకు ఒక్కొక్కటి 3 ప్రయత్నాలు మరియు మొత్తం 15 సెకన్లు"
-      " ఉన్నాయి. ప్రతి ప్రయత్నం 100 పాయింట్ల వరకు సంపాదిస్తుంది; అత్యధిక మొత్తం విజయాలు.",
+      "ఇద్దరు ఆటగాళ్ళు తమ స్వంత మూవింగ్ మార్కర్‌ను వీలైనంత దగ్గరగా కేంద్రానికి దగ్గరగా ఆపుతారు. ప్రతి ప్రయత్నం 100 పాయింట్ల వరకు సంపాదిస్తుంది; అత్య"
+      "ధిక మొత్తం విజయాలు.",
     "versusTextPrecisionLast": "చివరి ప్రయత్నం",
     "versusTextPrecisionPoints": "పాయింట్లు",
     "versusTextPrecisionStop": "ఆపు!",
@@ -73718,8 +73792,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Prezizaun",
     "versusTextPrecisionAttempt": "Tentativa",
     "versusTextPrecisionInfo":
-      "Jogadór rua para ida-idak nia marka ne'ebé book hela besik liu ba sentru. Imi ida-idak iha tentativa 3 no segundu 15 iha totál. Tentativa ida"
-      "-idak fó pontu to'o 100; totál aas liu manaán.",
+      "Jogadór rua para ida-idak nia marka ne'ebé book hela besik liu ba sentru. Tentativa ida-idak fó pontu to'o 100; totál aas liu manaán.",
     "versusTextPrecisionLast": "Tentativa ikus",
     "versusTextPrecisionPoints": "pontu",
     "versusTextPrecisionStop": "PARA!",
@@ -74240,8 +74313,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Дақиқӣ",
     "versusTextPrecisionAttempt": "Кӯшиш",
     "versusTextPrecisionInfo":
-      "Ҳарду бозигар аломати ҳаракаткунандаи худро ба қадри имкон ба марказ наздик мекунанд. Шумо ҳар як 3 кӯшиш ва дар маҷмӯъ 15 сония доред. Ҳар я"
-      "к кӯшиш то 100 хол ба даст меорад; баландтарин умумии бурди.",
+      "Ҳарду бозигар аломати ҳаракаткунандаи худро ба қадри имкон ба марказ наздик мекунанд. Ҳар як кӯшиш то 100 хол ба даст меорад; баландтарин уму"
+      "мии бурди.",
     "versusTextPrecisionLast": "Кӯшиши охирин",
     "versusTextPrecisionPoints": "нуқтаҳои",
     "versusTextPrecisionStop": "бас!",
@@ -74745,8 +74818,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ความแม่นยำ",
     "versusTextPrecisionAttempt": "พยายาม",
     "versusTextPrecisionInfo":
-      "ผู้เล่นทั้งสองคนหยุดเครื่องหมายเคลื่อนที่ของตนเองให้ใกล้กับศูนย์กลางมากที่สุด คุณมีความพยายาม 3 ครั้งในแต่ละครั้ง รวมเวลา 15 วินาที ความพยายา"
-      "มแต่ละครั้งจะได้รับคะแนนสูงสุด 100 คะแนน ชัยชนะรวมสูงสุด",
+      "ผู้เล่นทั้งสองคนหยุดเครื่องหมายเคลื่อนที่ของตนเองให้ใกล้กับศูนย์กลางมากที่สุด คุณมีความพยายามคนละ 3 ครั้ง ความพยายามแต่ละครั้งจะได้รับคะแนนสู"
+      "งสุด 100 คะแนน ชัยชนะรวมสูงสุด",
     "versusTextPrecisionLast": "ความพยายามครั้งสุดท้าย",
     "versusTextPrecisionPoints": "คะแนน",
     "versusTextPrecisionStop": "หยุด!",
@@ -75267,8 +75340,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "हरेक खेलाड़ी मोबाइलके आपन छेउके प्याडल चलावै। पहिले 3 अङ्कवाला जितै।",
     "versusTextPrecision": "सही निसाना",
     "versusTextPrecisionAttempt": "कोसिस",
-    "versusTextPrecisionInfo":
-      "दुनु खेलाड़ी आपन चलते चिन्ह बीचके सबसे नजदीक रोकै। हरेकके 3 कोसिस आ जम्मा 15 सेकेन्ड बा। हरेक कोसिसमे 100 अङ्क तक; सबसे जादा जोड़ जितै।",
+    "versusTextPrecisionInfo": "दुनु खेलाड़ी आपन चलते चिन्ह बीचके सबसे नजदीक रोकै। हरेक कोसिसमे 100 अङ्क तक; सबसे जादा जोड़ जितै।",
     "versusTextPrecisionLast": "आखिरी कोसिस",
     "versusTextPrecisionPoints": "अङ्क",
     "versusTextPrecisionStop": "रोक!",
@@ -75784,8 +75856,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "हर खिलाड़ी मोबाइलके अपने छेउको प्याडल चलावै। पहिले 3 अङ्क बालो जीतैगो।",
     "versusTextPrecision": "सही निसानो",
     "versusTextPrecisionAttempt": "कोसिस",
-    "versusTextPrecisionInfo":
-      "दुईनो खिलाड़ी अपना चलतो चिन्ह बीचके सबसे नजदीक रोकें। हरएककी 3 कोसिस और जम्मा 15 सेकेन्ड हएँ। हर कोसिसमे 100 अङ्क तक; सबसे जादा जोड़ जीतैगो।",
+    "versusTextPrecisionInfo": "दुईनो खिलाड़ी अपना चलतो चिन्ह बीचके सबसे नजदीक रोकें। हर कोसिसमे 100 अङ्क तक; सबसे जादा जोड़ जीतैगो।",
     "versusTextPrecisionLast": "आखिरी कोसिस",
     "versusTextPrecisionPoints": "अङ्क",
     "versusTextPrecisionStop": "रोको!",
@@ -76280,9 +76351,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "ነፍሲ ወከፍ ተጻዋታይ ኣብ ጫፍ ስልኩ ንዝርከብ መቐዝ ይቆጻጸሮ። ቀዳማይ ክሳብ 3 ነጥቢ ዓወት።",
     "versusTextPrecision": "ልክዕነት",
     "versusTextPrecisionAttempt": "ፈተነ",
-    "versusTextPrecisionInfo":
-      "ክልቲኦም ተጻወትቲ ብዝተኻእለ መጠን ናብ ማእከል ቀሪቦም ናይ ገዛእ ርእሶም ምንቅስቓስ ማርከር ደው የብሉ። ነፍሲ ወከፍ 3 ፈተነታት ኣለካ ብድምር ድማ 15 ካልኢት ኣለካ። ነፍሲ ወከፍ ፈተነ ክሳብ 100 ነጥቢ ይረክብ፤ ዝለ"
-      "ዓለ ጠቕላላ ይዕወት።",
+    "versusTextPrecisionInfo": "ክልቲኦም ተጻወትቲ ብዝተኻእለ መጠን ናብ ማእከል ቀሪቦም ናይ ገዛእ ርእሶም ምንቅስቓስ ማርከር ደው የብሉ። ነፍሲ ወከፍ ፈተነ ክሳብ 100 ነጥቢ ይረክብ፤ ዝለዓለ ጠቕላላ ይዕወት።",
     "versusTextPrecisionLast": "ናይ መወዳእታ ፈተነ",
     "versusTextPrecisionPoints": "ነጥቢ",
     "versusTextPrecisionStop": "ደው በል!",
@@ -76794,8 +76863,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "ክል ለዓቢ እት ጎኑ ናይ ቴሌፎን መድረቢሁ ልሐዜ። ለአውል 3 ነጥቢ ለበጽሔ ልስዔር።",
     "versusTextPrecision": "ጽሩይ ዕላማ",
     "versusTextPrecisionAttempt": "ጀረብ",
-    "versusTextPrecisionInfo":
-      "ክልኤ ለዓቢ ለልንቀሳቀስ ምልክቶም ክል ሓደ እት መንጎ አክተር ቀረባ ደው ልበሎ። ክል ሰብ 3 ጀረብ ወ15 ሰከንድ ምስል ህላ ቦም። ክል ጀረብ አስክ 100 ነጥቢ ልሀብ፤ ለዓቢ ድምር ልስዔር።",
+    "versusTextPrecisionInfo": "ክልኤ ለዓቢ ለልንቀሳቀስ ምልክቶም ክል ሓደ እት መንጎ አክተር ቀረባ ደው ልበሎ። ክል ጀረብ አስክ 100 ነጥቢ ልሀብ፤ ለዓቢ ድምር ልስዔር።",
     "versusTextPrecisionLast": "ለአክር ጀረብ",
     "versusTextPrecisionPoints": "ነጥቢ",
     "versusTextPrecisionStop": "ደው!",
@@ -77299,8 +77367,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Takyklyk",
     "versusTextPrecisionAttempt": "Synag",
     "versusTextPrecisionInfo":
-      "Iki oýunçy hem hereket edýän markerini mümkin boldugyça merkeze ýakynlaşdyrýarlar. Her gezek 3 synanyşyk we jemi 15 sekunt bar. Her synanyşyk"
-      " 100 bal gazanýar; Iň köp ýeňiş gazandy.",
+      "Iki oýunçy hem hereket edýän markerini mümkin boldugyça merkeze ýakynlaşdyrýarlar. Her synanyşyk 100 bal gazanýar; Iň köp ýeňiş gazandy.",
     "versusTextPrecisionLast": "Soňky synanyşyk",
     "versusTextPrecisionPoints": "ballar",
     "versusTextPrecisionStop": "SAKLA!",
@@ -77832,8 +77899,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Dəqiqlik",
     "versusTextPrecisionAttempt": "Cəhd",
     "versusTextPrecisionInfo":
-      "Har du oyunçu ıştə hərəkət karde nişanı mərkəzə har çandə nəzik bəzıne dayandə. Har komə 3 cəhd iyən hamədə 15 saniyə heste. Har cəhd 100-ə q"
-      "ədər xal bıdə; ən ziodə cəm qələbə bəka.",
+      "Har du oyunçu ıştə hərəkət karde nişanı mərkəzə har çandə nəzik bəzıne dayandə. Har cəhd 100-ə qədər xal bıdə; ən ziodə cəm qələbə bəka.",
     "versusTextPrecisionLast": "Əvosor cəhd",
     "versusTextPrecisionPoints": "xal",
     "versusTextPrecisionStop": "DAYAN!",
@@ -78373,8 +78439,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Tidət n-əsəḍən",
     "versusTextPrecisionAttempt": "Aram",
     "versusTextPrecisionInfo":
-      "Kul amuddan ad ibəs əššəqəlăn-net ihăzăn ogăr i-ammas. Tălăm 3 irămăn i-kul iyen d 15 segond kul. Kul aram ad igraw har 100 ineqqaḍăn; wa ila"
-      " hullen ogăr ad irbəḥ.",
+      "Kul amuddan ad ibəs əššəqəlăn-net ihăzăn ogăr i-ammas. Kul aram ad igraw har 100 ineqqaḍăn; wa ila hullen ogăr ad irbəḥ.",
     "versusTextPrecisionLast": "Aram aneggaru",
     "versusTextPrecisionPoints": "ineqqaḍăn",
     "versusTextPrecisionStop": "ƏBƏS!",
@@ -78903,8 +78968,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Nepo",
     "versusTextPrecisionAttempt": "Teko",
     "versusTextPrecisionInfo":
-      "Batshameki ka bobedi ba emisa letshwao la bona le le tsamayang gaufi thata le bogare. Lo na le diteko di le 3 mongwe le mongwe le metsotswana"
-      " e le 15 ka palogotlhe. Teko nngwe le nngwe e bona go fitlha go maduo a le 100; palogotlhe e e kwa godimo e a fenya.",
+      "Batshameki ka bobedi ba emisa letshwao la bona le le tsamayang gaufi thata le bogare. Teko nngwe le nngwe e bona go fitlha go maduo a le 100;"
+      " palogotlhe e e kwa godimo e a fenya.",
     "versusTextPrecisionLast": "Teko ya bofelo",
     "versusTextPrecisionPoints": "maduo",
     "versusTextPrecisionStop": "EMISA!",
@@ -79443,8 +79508,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Stret tru",
     "versusTextPrecisionAttempt": "Traim",
     "versusTextPrecisionInfo":
-      "Tupela man bilong pilai i stopim mak bilong em yet i muv klostu tru long namel. Wan wan i gat 3 traim na 15 sekon olgeta. Wan wan traim i giv"
-      "im inap 100 poin; husat i gat moa poin olgeta i win.",
+      "Tupela man bilong pilai i stopim mak bilong em yet i muv klostu tru long namel. Wan wan traim i givim inap 100 poin; husat i gat moa poin olg"
+      "eta i win.",
     "versusTextPrecisionLast": "Laspela traim",
     "versusTextPrecisionPoints": "poin",
     "versusTextPrecisionStop": "STOP!",
@@ -79871,6 +79936,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "Koz",
     "versusTextBriscaShowHand": "Kartlarımı göster",
     "versusTextBriscaNextTrick": "Sonraki el",
+    "versusTextBarrierRace": "Engel yarışı",
+    "versusTextBarrierRaceInfo":
+      "9×9 tahtanın karşı kenarındaki herhangi bir kareye ilk ulaşan kazanır. Sıranda yatay veya dikey bir kare ilerle ya da iki kare uzunluğundaki "
+      "on engelinden birini yerleştir. Engeller üst üste gelemez, kesişemez ve hiçbir oyuncunun tüm yollarını kapatamaz. Bitişik rakibin üzerinden a"
+      "tla; düz atlayış engelliyse boş bir yan kareye atla.",
+    "versusTextBarrierMove": "Hareket et",
+    "versusTextBarrierHorizontal": "Yatay engel",
+    "versusTextBarrierVertical": "Dikey engel",
+    "versusTextBarrierRemaining": "Kalan engeller",
     "versusTextSecretSum": "Gizli toplam",
     "versusTextSecretSumInfo":
       "Herkes gizlice 1–3 arasında bir sayı seçer ve iki sayının toplamını 2–6 arasında tahmin eder. En yakın tahmin kazanır. Eşit uzaklıkta sonuç b"
@@ -79968,8 +80042,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Hassasiyet",
     "versusTextPrecisionAttempt": "deneme",
     "versusTextPrecisionInfo":
-      "Her iki oyuncu da kendi hareketli işaretleyicilerini merkeze mümkün olduğu kadar yakın bir yerde durdurur. Her biri 3 deneme hakkınız var ve "
-      "toplamda 15 saniyeniz var. Her deneme 100 puana kadar kazandırır; en yüksek toplam kazanır.",
+      "Her iki oyuncu da kendi hareketli işaretleyicilerini merkeze mümkün olduğu kadar yakın bir yerde durdurur. Her oyuncunun 3 deneme hakkı var. "
+      "Her deneme 100 puana kadar kazandırır; en yüksek toplam kazanır.",
     "versusTextPrecisionLast": "Son deneme",
     "versusTextPrecisionPoints": "puan",
     "versusTextPrecisionStop": "DUR!",
@@ -80522,8 +80596,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Ku pakanisa",
     "versusTextPrecisionAttempt": "Ku ringeta",
     "versusTextPrecisionInfo":
-      "Vatlangi havambirhi va yimisa mfungho wa vona lowu fambaka ekusuhi swinene ni le xivindzini. Mun'wana ni mun'wana u ni ku ringeta ka 3 ni tis"
-      "ekoni ta 15 hinkwato. Ku ringeta kun'wana ni kun'wana ku tisa ku fika eka tipoyinti ta 100; la nga ni nhlayo yo tala u hlula.",
+      "Vatlangi havambirhi va yimisa mfungho wa vona lowu fambaka ekusuhi swinene ni le xivindzini. Ku ringeta kun'wana ni kun'wana ku tisa ku fika "
+      "eka tipoyinti ta 100; la nga ni nhlayo yo tala u hlula.",
     "versusTextPrecisionLast": "Ku ringeta ko hetelela",
     "versusTextPrecisionPoints": "tipoyinti",
     "versusTextPrecisionStop": "YIMISA!",
@@ -81073,8 +81147,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Denpa reka",
     "versusTextPrecisionAttempt": "Try phi-le",
     "versusTextPrecisionInfo":
-      "Player niktsing-gi rang ga marker dina cha gi barka ga namesame reka changcho. Player jap jap-ga try 3 nang kar cha 15 thamcherang cha. Try j"
-      "ap jap-gi point 100 bar bi-le rebe; dom namesame mangpu cha mi zakpe.",
+      "Player niktsing-gi rang ga marker dina cha gi barka ga namesame reka changcho. Try jap jap-gi point 100 bar bi-le rebe; dom namesame mangpu c"
+      "ha mi zakpe.",
     "versusTextPrecisionLast": "Lok shu try",
     "versusTextPrecisionPoints": "point",
     "versusTextPrecisionStop": "CHANGCHO!",
@@ -81614,8 +81688,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Төгәллек",
     "versusTextPrecisionAttempt": "Омтылыш",
     "versusTextPrecisionInfo":
-      "Ике уенчы да үз хәрәкәт итүче билгесен үзәккә мөмкин кадәр якын туктата. Һәрберегезгә 3 омтылыш һәм барысы бергә 15 секунд бирелә. Һәр омтылы"
-      "ш 100 гә кадәр очко бирә; иң күп очко җыйган җиңә.",
+      "Ике уенчы да үз хәрәкәт итүче билгесен үзәккә мөмкин кадәр якын туктата. Һәр омтылыш 100 гә кадәр очко бирә; иң күп очко җыйган җиңә.",
     "versusTextPrecisionLast": "Соңгы омтылыш",
     "versusTextPrecisionPoints": "очко",
     "versusTextPrecisionStop": "ТУКТАТ!",
@@ -82147,9 +82220,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "Yal amurar ad iḥerrek taɣawsa seg ljih-nns n tilifun. Win iweḍen amezwaru ar 3 n tneqqiḍin ad irbeḥ.",
     "versusTextPrecision": "Taseḥḥit",
     "versusTextPrecisionAttempt": "Tikkelt",
-    "versusTextPrecisionInfo":
-      "Yal amurar ad iḥbes azmul i itḥerriken-nns qrib i lwwest. Ɣur-wen kraḍ tikkal i yal yun d 15 tusnan akk. Yal tikkelt ar 100 n tneqqiḍin; win "
-      "ɣur ugar ad irbeḥ.",
+    "versusTextPrecisionInfo": "Yal amurar ad iḥbes azmul i itḥerriken-nns qrib i lwwest. Yal tikkelt ar 100 n tneqqiḍin; win ɣur ugar ad irbeḥ.",
     "versusTextPrecisionLast": "Tikkelt taneggarut",
     "versusTextPrecisionPoints": "tineqqiḍin",
     "versusTextPrecisionStop": "ḤBES!",
@@ -82693,8 +82764,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "دەللىك",
     "versusTextPrecisionAttempt": "سىناق",
     "versusTextPrecisionInfo":
-      "ھەر ئىككى ئوينىغۇچى ئۆزىنىڭ ھەرىكەت قىلىۋاتقان بەلگىسىنى ئىمكانقەدەر ئوتتۇرىغا يېقىن توختىتىدۇ. ھەر بىرىڭلاردا 3 قېتىم سىناش پۇرسىتى ۋە جەمئى"
-      "ي 15 سېكۇنت بار. ھەر سىناققا 100 گىچە نومۇر بېرىلىدۇ؛ جەمئىي نومۇرى ئەڭ يۇقىرى بولغان ئۇتىدۇ.",
+      "ھەر ئىككى ئوينىغۇچى ئۆزىنىڭ ھەرىكەت قىلىۋاتقان بەلگىسىنى ئىمكانقەدەر ئوتتۇرىغا يېقىن توختىتىدۇ. ھەر سىناققا 100 گىچە نومۇر بېرىلىدۇ؛ جەمئىي ن"
+      "ومۇرى ئەڭ يۇقىرى بولغان ئۇتىدۇ.",
     "versusTextPrecisionLast": "ئاخىرقى سىناق",
     "versusTextPrecisionPoints": "نومۇر",
     "versusTextPrecisionStop": "توختات!",
@@ -83125,6 +83196,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "Козир",
     "versusTextBriscaShowHand": "Показати мої карти",
     "versusTextBriscaNextTrick": "Наступна взятка",
+    "versusTextBarrierRace": "Перегони з перешкодами",
+    "versusTextBarrierRaceInfo":
+      "Першим дістанься будь-якої клітинки протилежного краю дошки 9×9. За хід перемістися на одну клітинку по горизонталі чи вертикалі або встанови"
+      " одну з десяти перешкод завдовжки дві клітинки. Перешкоди не можуть накладатися, перетинатися або перекривати всі шляхи гравця. Перестрибни с"
+      "усіднього суперника; якщо прямий стрибок заблоковано, стрибни на вільну бічну клітинку.",
+    "versusTextBarrierMove": "Хід",
+    "versusTextBarrierHorizontal": "Горизонтальна перешкода",
+    "versusTextBarrierVertical": "Вертикальна перешкода",
+    "versusTextBarrierRemaining": "Залишок перешкод",
     "versusTextSecretSum": "Таємна сума",
     "versusTextSecretSumInfo":
       "Кожен таємно вибирає число від 1 до 3 і вгадує суму обох чисел від 2 до 6. Перемагає найближчий здогад. За однакової різниці — нічия.",
@@ -83221,8 +83301,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Точність",
     "versusTextPrecisionAttempt": "Спроба",
     "versusTextPrecisionInfo":
-      "Обидва гравці зупиняють свій рухомий маркер якомога ближче до центру. У вас є 3 спроби на кожну та 15 секунд загалом. Кожна спроба приносить "
-      "до 100 балів; перемагає найбільша сума.",
+      "Обидва гравці зупиняють свій рухомий маркер якомога ближче до центру. Кожен має 3 спроби. Кожна спроба приносить до 100 балів; перемагає найб"
+      "ільша сума.",
     "versusTextPrecisionLast": "Остання спроба",
     "versusTextPrecisionPoints": "балів",
     "versusTextPrecisionStop": "СТОП!",
@@ -83756,8 +83836,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "صحت سے متعلق",
     "versusTextPrecisionAttempt": "کوشش",
     "versusTextPrecisionInfo":
-      "دونوں کھلاڑی اپنے اپنے متحرک مارکر کو مرکز کے قریب سے روکتے ہیں۔ آپ کے پاس ہر ایک میں 3 کوششیں اور کل 15 سیکنڈز ہیں۔ ہر کوشش 100 پوائنٹس تک ح"
-      "اصل کرتی ہے۔ سب سے زیادہ کل جیت.",
+      "دونوں کھلاڑی اپنے اپنے متحرک مارکر کو مرکز کے قریب سے روکتے ہیں۔ ہر کوشش 100 پوائنٹس تک حاصل کرتی ہے۔ سب سے زیادہ کل جیت.",
     "versusTextPrecisionLast": "آخری کوشش",
     "versusTextPrecisionPoints": "پوائنٹس",
     "versusTextPrecisionStop": "روکو!",
@@ -84281,8 +84360,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Aniqlik",
     "versusTextPrecisionAttempt": "Urinish",
     "versusTextPrecisionInfo":
-      "Ikkala o'yinchi ham o'zlarining harakatlanuvchi markerini iloji boricha markazga yaqinroq to'xtatadilar. Har birida 3 ta urinish va jami 15 s"
-      "oniya bor. Har bir urinish 100 ballgacha oladi; eng yuqori umumiy g'alaba.",
+      "Ikkala o'yinchi ham o'zlarining harakatlanuvchi markerini iloji boricha markazga yaqinroq to'xtatadilar. Har bir urinish 100 ballgacha oladi;"
+      " eng yuqori umumiy g'alaba.",
     "versusTextPrecisionLast": "Oxirgi urinish",
     "versusTextPrecisionPoints": "ball",
     "versusTextPrecisionStop": "TO'XT!",
@@ -84702,6 +84781,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "Chất chủ",
     "versusTextBriscaShowHand": "Xem bài của tôi",
     "versusTextBriscaNextTrick": "Lượt bài tiếp theo",
+    "versusTextBarrierRace": "Đua vượt rào",
+    "versusTextBarrierRaceInfo":
+      "Hãy đến một ô bất kỳ ở mép đối diện của bàn cờ 9×9 trước đối thủ. Mỗi lượt, di chuyển một ô theo chiều ngang hoặc dọc, hoặc đặt một trong mườ"
+      "i rào chắn dài hai ô. Rào không được chồng lên nhau, cắt nhau hay chặn mọi đường đi của bất kỳ người chơi nào. Nhảy qua đối thủ ở ô liền kề; "
+      "nếu đường nhảy thẳng bị chặn, nhảy sang ô bên cạnh còn trống.",
+    "versusTextBarrierMove": "Di chuyển",
+    "versusTextBarrierHorizontal": "Rào ngang",
+    "versusTextBarrierVertical": "Rào dọc",
+    "versusTextBarrierRemaining": "Rào còn lại",
     "versusTextSecretSum": "Tổng bí mật",
     "versusTextSecretSumInfo":
       "Mỗi người bí mật chọn một số từ 1 đến 3 rồi đoán tổng hai số, từ 2 đến 6. Ai đoán gần nhất sẽ thắng. Nếu hai dự đoán cách tổng như nhau thì h"
@@ -84800,8 +84888,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Độ chính xác",
     "versusTextPrecisionAttempt": "Cố gắng",
     "versusTextPrecisionInfo":
-      "Cả hai người chơi đều dừng điểm đánh dấu di chuyển của mình càng gần tâm càng tốt. Bạn có 3 lần thử mỗi lần và tổng cộng 15 giây. Mỗi lần thử"
-      " kiếm được tới 100 điểm; tổng số tiền thắng cao nhất.",
+      "Cả hai người chơi đều dừng điểm đánh dấu di chuyển của mình càng gần tâm càng tốt. Mỗi người có 3 lần thử. Mỗi lần thử kiếm được tới 100 điểm"
+      "; tổng số tiền thắng cao nhất.",
     "versusTextPrecisionLast": "Lần thử cuối cùng",
     "versusTextPrecisionPoints": "điểm",
     "versusTextPrecisionStop": "DỪNG LẠI!",
@@ -85348,8 +85436,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Okhala saana va nipuro",
     "versusTextPrecisionAttempt": "Ekwaha yoowererya",
     "versusTextPrecisionInfo":
-      "Atthu eeli akhoottihe sinal yawe eneeru wa nipuro niri vakhiviru ni variyari. Khula mutthu orina ikwaha 3 soowererya ni sekundu 15 sootheene."
-      " Khula ekwaha enivaha mpaka iponto 100; total yuulupale enixintta.",
+      "Atthu eeli akhoottihe sinal yawe eneeru wa nipuro niri vakhiviru ni variyari. Khula ekwaha enivaha mpaka iponto 100; total yuulupale enixintt"
+      "a.",
     "versusTextPrecisionLast": "Ekwaha yoowererya yoomalela",
     "versusTextPrecisionPoints": "iponto",
     "versusTextPrecisionStop": "MUKHOOTTE!",
@@ -85890,8 +85978,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Njub",
     "versusTextPrecisionAttempt": "Jéem",
     "versusTextPrecisionInfo":
-      "Ñaari fokat yi dinañu taxawal seen màndarga biy dox ci lu gën a jege digg bi. Ku nekk am na ñetti jéem ak 15 segond ci lépp. Jéem bu nekk din"
-      "a may ba 100 poñ; ki am lim bu gën a bari daan.",
+      "Ñaari fokat yi dinañu taxawal seen màndarga biy dox ci lu gën a jege digg bi. Jéem bu nekk dina may ba 100 poñ; ki am lim bu gën a bari daan.",
     "versusTextPrecisionLast": "Jéem bu mujj",
     "versusTextPrecisionPoints": "poñ",
     "versusTextPrecisionStop": "TAXAW!",
@@ -86419,8 +86506,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Ukuchaneka",
     "versusTextPrecisionAttempt": "Ilinge",
     "versusTextPrecisionInfo":
-      "Bobabini abadlali bamisa isalathisi sabo esishukumayo kufutshane neziko kangangoko. Nonke ninamalinge ama-3 umntu ngamnye nemizuzwana eli-15 "
-      "iyonke. Ilinge ngalinye linokunika amanqaku ukuya kwayi-100; onawona manqaku maninzi uyaphumelela.",
+      "Bobabini abadlali bamisa isalathisi sabo esishukumayo kufutshane neziko kangangoko. Ilinge ngalinye linokunika amanqaku ukuya kwayi-100; onaw"
+      "ona manqaku maninzi uyaphumelela.",
     "versusTextPrecisionLast": "Ilinge lokugqibela",
     "versusTextPrecisionPoints": "Amanqaku",
     "versusTextPrecisionStop": "MISA!",
@@ -86947,8 +87034,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Itọkasi",
     "versusTextPrecisionAttempt": "Igbiyanju",
     "versusTextPrecisionInfo":
-      "Awọn oṣere mejeeji da ami gbigbe tiwọn duro bi isunmọ aarin bi o ti ṣee ṣe. O ni awọn igbiyanju 3 kọọkan ati iṣẹju-aaya 15 ni apapọ. Igbiyanj"
-      "u kọọkan n gba awọn aaye 100; ti o ga lapapọ AamiEye .",
+      "Awọn oṣere mejeeji da ami gbigbe tiwọn duro bi isunmọ aarin bi o ti ṣee ṣe. Igbiyanju kọọkan n gba awọn aaye 100; ti o ga lapapọ AamiEye .",
     "versusTextPrecisionLast": "Igbiyanju ikẹhin",
     "versusTextPrecisionPoints": "ojuami",
     "versusTextPrecisionStop": "Duro!",
@@ -87438,7 +87524,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "每個玩家都可以控制手機尾部嘅桨。第一個至 3 分先贏。",
     "versusTextPrecision": "精確度",
     "versusTextPrecisionAttempt": "嘗試",
-    "versusTextPrecisionInfo": "兩個玩家都會喺盡量靠近中心嘅地方停止自己嘅移動標記。你每次有3次嘗試，總共15秒。每次嘗試最多可以獲得100分；總贏數最高",
+    "versusTextPrecisionInfo": "兩個玩家都會喺盡量靠近中心嘅地方停止自己嘅移動標記。每人有 3 次嘗試。每次嘗試最多可以獲得100分；總贏數最高",
     "versusTextPrecisionLast": "最後一次嘗試",
     "versusTextPrecisionPoints": "分",
     "versusTextPrecisionStop": "停啦！",
@@ -87954,8 +88040,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Cinj",
     "versusTextPrecisionAttempt": "Baez",
     "versusTextPrecisionInfo":
-      "Song boux dingz aen geiqhauh doengh bonjfaenh gaenh gyang ceiq ndaej. Moix boux miz sam baez, ciengz 15 miux. Moix baez ndaej ceiq lai 100 fa"
-      "en; boux miz faen ceiq lai ndaej gvaq.",
+      "Song boux dingz aen geiqhauh doengh bonjfaenh gaenh gyang ceiq ndaej. Moix baez ndaej ceiq lai 100 faen; boux miz faen ceiq lai ndaej gvaq.",
     "versusTextPrecisionLast": "Baez cimhlaeng",
     "versusTextPrecisionPoints": "Faen",
     "versusTextPrecisionStop": "DINGZ!",
@@ -88490,8 +88575,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Précision",
     "versusTextPrecisionAttempt": "Jaribio",
     "versusTextPrecisionInfo":
-      "Watshezadji wawili wasimamishe marqueur wao unaosogea karibu zaidi na katikati. Muna majaribio 3 haina mmoja na sekunde 15 jumla. Haina jarib"
-      "io litsha ba pointi 100; jumla kubwa zaidi ishinda.",
+      "Watshezadji wawili wasimamishe marqueur wao unaosogea karibu zaidi na katikati. Haina jaribio litsha ba pointi 100; jumla kubwa zaidi ishinda"
+      ".",
     "versusTextPrecisionLast": "Jaribio la mwisho",
     "versusTextPrecisionPoints": "pointi",
     "versusTextPrecisionStop": "SIMAMA!",
@@ -89023,9 +89108,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "ⵢⴰⵍ ⴰⵎⵓⵔⴰⵔ ⴰⴷ ⵉⵎⵓⵙⵙⵓ ⵜⴰⵖⴰⵡⵙⴰ ⵙⴻⴳ ⵍⵊⵉⵀ ⵏⵏⵙ ⵏ ⵜⵉⵍⵉⵖⵔⵉ. ⵡⵉⵏ ⵉⵡⴻⴹⴻⵏ ⴰⵎⴻⵣⵡⴰⵔⵓ ⵉ 3 ⵏ ⵜⵏⴻⵇⵇⵉⴹⵉⵏ ⴰⴷ ⵉⵔⴱⴻⵃ.",
     "versusTextPrecision": "ⵜⴰⵙⴻⵃⵃⵉⵜ",
     "versusTextPrecisionAttempt": "ⵜⴰⵔⵎⵉⵜ",
-    "versusTextPrecisionInfo":
-      "ⵢⴰⵍ ⴰⵎⵓⵔⴰⵔ ⴰⴷ ⵉⵃⴱⴻⵙ ⴰⵣⵎⵓⵍ ⵏⵏⵙ ⵉⵎⵎⵓⵙⵙⵓⵏ ⵇⵔⵉⴱ ⵉ ⵍⵡⵡⴻⵙⵜ. ⴷⴰⵔⴽⵓⵏ ⴽⵔⴰⴹ ⵏ ⵜⴰⵔⵎⵉⵢⵉⵏ ⵉ ⵢⴰⵍ ⵢⴰⵏ ⴷ 15 ⵜⴰⵙⵉⵏⵉⵏ ⴳ ⵍⵎⵊⵎⵓⵄ. ⵢⴰⵍ ⵜⴰⵔⵎⵉⵜ ⴰⵔ 100 ⵏ ⵜⵏⴻⵇⵇⵉⴹⵉⵏ; "
-      "ⵡⵉⵏ ⴷⴰⵔⴽ ⵓⴳⴰⵔ ⴰⴷ ⵉⵔⴱⴻⵃ.",
+    "versusTextPrecisionInfo": "ⵢⴰⵍ ⴰⵎⵓⵔⴰⵔ ⴰⴷ ⵉⵃⴱⴻⵙ ⴰⵣⵎⵓⵍ ⵏⵏⵙ ⵉⵎⵎⵓⵙⵙⵓⵏ ⵇⵔⵉⴱ ⵉ ⵍⵡⵡⴻⵙⵜ. ⵢⴰⵍ ⵜⴰⵔⵎⵉⵜ ⴰⵔ 100 ⵏ ⵜⵏⴻⵇⵇⵉⴹⵉⵏ; ⵡⵉⵏ ⴷⴰⵔⴽ ⵓⴳⴰⵔ ⴰⴷ ⵉⵔⴱⴻⵃ.",
     "versusTextPrecisionLast": "ⵜⴰⵔⵎⵉⵜ ⵜⴰⵏⴻⴳⴳⴰⵔⵓⵜ",
     "versusTextPrecisionPoints": "ⵜⵉⵏⴻⵇⵇⵉⴹⵉⵏ",
     "versusTextPrecisionStop": "ⵃⴱⴻⵙ!",
@@ -89435,6 +89518,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBriscaTrump": "将牌",
     "versusTextBriscaShowHand": "查看我的手牌",
     "versusTextBriscaNextTrick": "下一墩",
+    "versusTextBarrierRace": "障碍竞速",
+    "versusTextBarrierRaceInfo": "率先到达 9×9 棋盘对边的任意一格。每个回合可横向或纵向移动一格，或放置十道长度为两格的障碍之一。障碍不能重叠、交叉，也不能封死任何玩家的全部路线。对手相邻时可以跳过；若直跳被阻挡，可跳到空闲侧格。",
+    "versusTextBarrierMove": "移动",
+    "versusTextBarrierHorizontal": "横向障碍",
+    "versusTextBarrierVertical": "纵向障碍",
+    "versusTextBarrierRemaining": "剩余障碍",
     "versusTextSecretSum": "秘密求和",
     "versusTextSecretSumInfo": "每人暗选一个 1 至 3 的数字，再猜两数之和（2 至 6）。最接近正确和数的人获胜；差距相同则为平局。",
     "versusTextSecretNumber": "秘密数字",
@@ -89513,7 +89602,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "双方分别控制手机两端的球拍。先得到 3 分的人获胜。",
     "versusTextPrecision": "精准挑战",
     "versusTextPrecisionAttempt": "尝试",
-    "versusTextPrecisionInfo": "双方分别在移动标记尽量靠近中心时停止标记。每人有 3 次机会，总共 15 秒。每次最多获得 100 分，累计分数更高者获胜。",
+    "versusTextPrecisionInfo": "双方分别在移动标记尽量靠近中心时停止标记。每人有 3 次机会。每次最多获得 100 分，累计分数更高者获胜。",
     "versusTextPrecisionLast": "最后一次机会",
     "versusTextPrecisionPoints": "分",
     "versusTextPrecisionStop": "停止！",
@@ -90027,8 +90116,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Ukunemba",
     "versusTextPrecisionAttempt": "Umzamo",
     "versusTextPrecisionInfo":
-      "Bobabili abadlali bamisa owabo umaka onyakazayo eduze nendawo ngangokunokwenzeka. Unemizamo emi-3 ngakunye namasekhondi angu-15 isiyonke. Umz"
-      "amo ngamunye uzuza amaphuzu afinyelela kwangu-100; inani eliphakeme kakhulu eliwinayo.",
+      "Bobabili abadlali bamisa owabo umaka onyakazayo eduze nendawo ngangokunokwenzeka. Umzamo ngamunye uzuza amaphuzu afinyelela kwangu-100; inani"
+      " eliphakeme kakhulu eliwinayo.",
     "versusTextPrecisionLast": "Umzamo wokugcina",
     "versusTextPrecisionPoints": "amaphuzu",
     "versusTextPrecisionStop": "YIMA!",
@@ -90571,8 +90660,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "satik nishaanaa",
     "versusTextPrecisionAttempt": "koshish",
     "versusTextPrecisionInfo":
-      "duno khilaari aapan chalat nishaan ke bich ke jetanaa najadik ho sake otanaa par roka. tin-tin koshish aa kul 15 second ba. har koshish men 1"
-      "00 tak ank mili; sabase besi kul ank waalaa jiti.",
+      "duno khilaari aapan chalat nishaan ke bich ke jetanaa najadik ho sake otanaa par roka. har koshish men 100 tak ank mili; sabase besi kul ank "
+      "waalaa jiti.",
     "versusTextPrecisionLast": "aakhiri koshish",
     "versusTextPrecisionPoints": "ank",
     "versusTextPrecisionStop": "roka!",
@@ -91114,8 +91203,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ߕߌߟߋߣߣߋߣߦߊ",
     "versusTextPrecisionAttempt": "ߖߌߖߊߟߌ",
     "versusTextPrecisionInfo":
-      "ߕߎߟߏߣߞߍߟߊ ߝߌߟߊ ߓߍ ߎ ߦߍߙߍ ߕߊߊߡߊߛߌߦߍߣߣߌߣ ߓߏߟߌߟߋߣ ߘߊߓߌߟߊ ߗߍߡߊߣߗߍ ߞߍߙߍߝߍ ߞߏߛߍߓߍ. ߊߥ ߞߋߟߋߣ ߏ ߞߋߟߋߣ ߓߍ ߝߍߍߙߍ ߃ ߛߐߙߐ ߛߋߜ߭ߏߣߘߋ ߁߅ ߞߐߣߐ ߓߍߍ ߟߊ. ߝߍߍߙߍ "
-      "ߞߋߟߋߣ ߏ ߞߋߟߋߣ ߓߍ ߔߐߦߍߣ ߁߀߀ ߛߐߙߐ ߝߏ; ߡߌߣ ߞߊ ߖߊߕߌ ߓߍߍ ߞߊ ߗߊ ߏ ߓߍ ߛߋ.",
+      "ߕߎߟߏߣߞߍߟߊ ߝߌߟߊ ߓߍ ߎ ߦߍߙߍ ߕߊߊߡߊߛߌߦߍߣߣߌߣ ߓߏߟߌߟߋߣ ߘߊߓߌߟߊ ߗߍߡߊߣߗߍ ߞߍߙߍߝߍ ߞߏߛߍߓߍ. ߝߍߍߙߍ ߞߋߟߋߣ ߏ ߞߋߟߋߣ ߓߍ ߔߐߦߍߣ ߁߀߀ ߛߐߙߐ ߝߏ; ߡߌߣ ߞߊ ߖߊߕߌ ߓߍߍ ߞߊ ߗߊ "
+      "ߏ ߓߍ ߛߋ.",
     "versusTextPrecisionLast": "ߖߌߖߊߟߌ ߟߊߓߊߣ",
     "versusTextPrecisionPoints": "ߔߐߦߍߣ",
     "versusTextPrecisionStop": "ߘߊߓߌߟߊ!",
@@ -91701,9 +91790,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "𞤊𞤭𞤶𞤮𞥅𞤯𞤮 𞤳𞤢𞤤𞤢 𞤯𞤮𞤱𞤢𞤼𞤢 𞤨𞤫𞥅𞤱𞤮𞤤 𞤥𞤵𞤥 𞤺𞤮𞤲𞥆𞤺𞤮𞤤 𞤫 𞤧𞤫𞤪𞤢 𞤼𞤫𞤤𞤫𞤬𞤮𞤲 𞤥𞤵𞤥. 𞤃𞤮 𞤸𞤫𞤩𞤭 𞤼𞤮𞤩𞥆𞤫 𞥓 𞤢𞤣𞤢𞤲 𞤶𞤢𞥄𞤤𞤢𞤼𞤢.",
     "versusTextPrecision": "𞤊𞤫𞥅𞤱𞤢𞤤",
     "versusTextPrecisionAttempt": "𞤉𞤼𞤢𞥄𞤪𞤫",
-    "versusTextPrecisionInfo":
-      "𞤘𞤮𞥅𞤼𞤮 𞤳𞤢𞤤𞤢 𞤣𞤢𞤪𞤼𞤭𞤲𞤢 𞤥𞤢𞥄𞤲𞤼𞤮𞤰𞤫 𞤥𞤢𞥄 𞤩𞤢𞤼𞥆𞤵𞤣𞤫 𞤣𞤮𞤱 𞤸𞤢𞤳𞥆𞤵𞤲𞤣𞤫. 𞤌𞤲 𞤱𞤮𞥅𞤣𞤭 𞤤𞤢𞥄𞤦𞤭 𞤼𞤢𞤼𞤭 𞤺𞤮𞥅𞤼𞤮 𞤳𞤢𞤤𞤢 𞤫 𞤧𞤫𞤳𞤮𞤲𞤣𞤭 𞥑𞥕 𞤬𞤮𞤬. 𞤂𞤢𞥄𞤱𞤮𞤤 𞤳𞤢𞤤𞤢 𞤸𞤫𞤩𞤢𞤼𞤢 𞤸𞤢𞥄 𞤼𞤮𞤩𞥆𞤫 𞥑𞥐𞥐; 𞤥𞤮 𞤩"
-      "𞤵𞤪𞤭 𞤸𞤫𞥅𞤱𞤣𞤫 𞤶𞤢𞥄𞤤𞤢𞤼𞤢.",
+    "versusTextPrecisionInfo": "𞤘𞤮𞥅𞤼𞤮 𞤳𞤢𞤤𞤢 𞤣𞤢𞤪𞤼𞤭𞤲𞤢 𞤥𞤢𞥄𞤲𞤼𞤮𞤰𞤫 𞤥𞤢𞥄 𞤩𞤢𞤼𞥆𞤵𞤣𞤫 𞤣𞤮𞤱 𞤸𞤢𞤳𞥆𞤵𞤲𞤣𞤫. 𞤂𞤢𞥄𞤱𞤮𞤤 𞤳𞤢𞤤𞤢 𞤸𞤫𞤩𞤢𞤼𞤢 𞤸𞤢𞥄 𞤼𞤮𞤩𞥆𞤫 𞥑𞥐𞥐; 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤸𞤫𞥅𞤱𞤣𞤫 𞤶𞤢𞥄𞤤𞤢𞤼𞤢.",
     "versusTextPrecisionLast": "𞤉𞤼𞤢𞥄𞤪𞤫 𞤧𞤢𞤳𞥆𞤭𞤼𞤭𞥅𞤲𞤣𞤫",
     "versusTextPrecisionPoints": "𞤼𞤮𞤩𞥆𞤫",
     "versusTextPrecisionStop": "𞤁𞤀𞤈𞤚𞤌!",
@@ -92255,8 +92342,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "دالدىك",
     "versusTextPrecisionAttempt": "ارەكەت",
     "versusTextPrecisionInfo":
-      "ەكى ويىنشى دا وزدەرىنىڭ قوزغالاتىن ماركەرىن مۇمكىندىگىنشە ورتالىققا جاقىن توقتاتادى. سىزدە ٴارقايسىسىندا 3 ارەكەت جانە بارلىغى 15 سەكۋند بار."
-      " ٴاربىر ارەكەت 100 ۇپايغا دەيىن جينايدى; ەڭ جوغارى جالپى جەڭىس.",
+      "ەكى ويىنشى دا وزدەرىنىڭ قوزغالاتىن ماركەرىن مۇمكىندىگىنشە ورتالىققا جاقىن توقتاتادى. ٴاربىر ارەكەت 100 ۇپايغا دەيىن جينايدى; ەڭ جوغارى جالپى "
+      "جەڭىس.",
     "versusTextPrecisionLast": "سوڭغى ارەكەت",
     "versusTextPrecisionPoints": "ۇپاي",
     "versusTextPrecisionStop": "توقتاڭىز!",
@@ -92848,8 +92935,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "راستارمانجی",
     "versusTextPrecisionAttempt": "هەولدان",
     "versusTextPrecisionInfo":
-      "هەر دو لیستکڤان نیشانا خوە یا د هەرەکەتێ دە هەتا ممکون نێزیکێ ناڤەندێ دسەکنینن. ژ هەر کەسی رە 3 هەولدان ئوو ب تەڤاهی 15 چرکە هەنە. هەر هەولدا"
-      "ن هەتا 100 خالان ددە; کۆمبوونا هەری بلند ب سەر دکەڤە.",
+      "هەر دو لیستکڤان نیشانا خوە یا د هەرەکەتێ دە هەتا ممکون نێزیکێ ناڤەندێ دسەکنینن. هەر هەولدان هەتا 100 خالان ددە; کۆمبوونا هەری بلند ب سەر دکەڤ"
+      "ە.",
     "versusTextPrecisionLast": "هەولدانا داوی",
     "versusTextPrecisionPoints": "خال",
     "versusTextPrecisionStop": "راوەستە!",
@@ -93391,8 +93478,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ߕߌߢߊ ߘߊ",
     "versusTextPrecisionAttempt": "ߞߏߕߏ߯ߓߏ",
     "versusTextPrecisionInfo":
-      "ߕߏߟߏ߲ߠߊ ߝߌ߬ߟߊ߬ ߓߍ߯ ߞߊ߬ ߌ ߟߊ߫ ߕߊ߯ߡߊߞߎߡߊ ߟߐ߬ ߞߊ߬ ߛߌ߫ ߗߋߡߊ ߟߊ߫ ߊ߬ ߓߍ߫ ߛߋ߫ ߗߏߜ߭ߏ ߡߍ߲ ߣߊ. ߊߟߎ߫ ߓߍ߯ ߓߍ߫ ߞߏߕߏ߯ߓߏ ߛߓߊ߬ ߣߌ߫ ߛߋߞߏ߲ߘߌ 15 ߛߐ߬ߘߐ߲߬ ߓߍ߯ ߟߊ߫"
-      ". ߞߏߕߏ߯ߓߏ ߞߋߟߋ߲-ߞߋߟߋ߲ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߔߏߌ߲ߘߌ 100 ߛߐ߬ߘߐ߲߬; ߡߐ߱ ߡߍ߲ ߟߊ߫ ߖߊߕߋ ߞߊ߬ ߗߊ ߓߍ߫ ߛߋ߫ ߛߐߘߐ߲.",
+      "ߕߏߟߏ߲ߠߊ ߝߌ߬ߟߊ߬ ߓߍ߯ ߞߊ߬ ߌ ߟߊ߫ ߕߊ߯ߡߊߞߎߡߊ ߟߐ߬ ߞߊ߬ ߛߌ߫ ߗߋߡߊ ߟߊ߫ ߊ߬ ߓߍ߫ ߛߋ߫ ߗߏߜ߭ߏ ߡߍ߲ ߣߊ. ߞߏߕߏ߯ߓߏ ߞߋߟߋ߲-ߞߋߟߋ߲ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߔߏߌ߲ߘߌ 100 ߛߐ߬ߘߐ߲߬; ߡߐ߱ "
+      "ߡߍ߲ ߟߊ߫ ߖߊߕߋ ߞߊ߬ ߗߊ ߓߍ߫ ߛߋ߫ ߛߐߘߐ߲.",
     "versusTextPrecisionLast": "ߞߏߕߏ߯ߓߏ ߟߊߓߊ߲",
     "versusTextPrecisionPoints": "ߔߏߌ߲ߘߌ",
     "versusTextPrecisionStop": "ߟߐ߬߹",
@@ -93938,8 +94025,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ᠨᠠᠷᠢᠪᠴᠢᠯᠠᠯ",
     "versusTextPrecisionAttempt": "ᠣᠷᠤᠯᠳᠤᠯᠭ᠎ᠠ",
     "versusTextPrecisionInfo":
-      "ᠬᠣᠶᠠᠷ ᠲᠣᠭᠯᠠᠭᠴᠢ ᠬᠣᠶᠠᠭᠤᠯᠠ᠎ᠪᠠᠨ ᠲᠥᠪ ᠤᠷᠤᠭᠤ ᠠᠯᠢ ᠪᠣᠯᠬᠤ ᠣᠢᠷᠠᠬᠠᠨ ᠥᠪᠡᠷ᠎ᠦᠨ ᠬᠥᠳᠡᠯᠭᠡᠭᠡᠨ᠎ᠲᠦ ᠲᠡᠮᠳᠡᠭᠯᠡᠭᠡ᠎ᠶᠢ ᠵᠣᠭᠰᠤᠭᠠᠨ᠎ᠠ. ᠲᠠᠨ᠎ᠳᠤ ᠲᠤᠰ ᠪᠦᠷᠢ 3 ᠣᠷᠤᠯᠳᠤᠯᠭ᠎ᠠ, ᠨᠡᠢᠲᠡ 1"
-      "5 ᠰᠧᠻᠦ᠋ᠨ᠋ᠳ᠋ ᠪᠠᠢᠨ᠎ᠠ. ᠣᠷᠤᠯᠳᠤᠯᠭ᠎ᠠ ᠪᠦᠷᠢ 100 ᠬᠦᠷᠲᠡᠯ᠎ᠡ ᠣᠨᠤᠭ᠎ᠠ ᠠᠪᠳᠠᠭ; ᠬᠠᠮᠤᠭ᠎ᠤᠨ ᠶᠡᠬᠡ ᠨᠡᠢᠲᠡ ᠢᠯᠠᠯᠲᠠ.",
+      "ᠬᠣᠶᠠᠷ ᠲᠣᠭᠯᠠᠭᠴᠢ ᠬᠣᠶᠠᠭᠤᠯᠠ᠎ᠪᠠᠨ ᠲᠥᠪ ᠤᠷᠤᠭᠤ ᠠᠯᠢ ᠪᠣᠯᠬᠤ ᠣᠢᠷᠠᠬᠠᠨ ᠥᠪᠡᠷ᠎ᠦᠨ ᠬᠥᠳᠡᠯᠭᠡᠭᠡᠨ᠎ᠲᠦ ᠲᠡᠮᠳᠡᠭᠯᠡᠭᠡ᠎ᠶᠢ ᠵᠣᠭᠰᠤᠭᠠᠨ᠎ᠠ. ᠣᠷᠤᠯᠳᠤᠯᠭ᠎ᠠ ᠪᠦᠷᠢ 100 ᠬᠦᠷᠲᠡᠯ᠎ᠡ ᠣᠨᠤᠭ᠎ᠠ ᠠ"
+      "ᠪᠳᠠᠭ; ᠬᠠᠮᠤᠭ᠎ᠤᠨ ᠶᠡᠬᠡ ᠨᠡᠢᠲᠡ ᠢᠯᠠᠯᠲᠠ.",
     "versusTextPrecisionLast": "ᠰᠡᠭᠦᠯ᠎ᠦᠨ ᠣᠷᠤᠯᠳᠤᠯᠭ᠎ᠠ",
     "versusTextPrecisionPoints": "ᠣᠨᠤᠭ᠎ᠠ",
     "versusTextPrecisionStop": "ᠵᠣᠭᠰ!",
@@ -94468,8 +94555,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ꯆꯨꯝꯅꯥ ꯇꯧꯕꯥ",
     "versusTextPrecisionAttempt": "ꯍꯣꯠꯅꯕꯥ",
     "versusTextPrecisionInfo":
-      "ꯁꯥꯟꯅꯔꯤꯕꯥ ꯃꯤ ꯑꯅꯤꯃꯛꯅꯥ ꯆꯠꯂꯤꯕꯥ ꯃꯈꯣꯢꯒꯤ ꯃꯥꯔꯀꯔ ꯃꯌꯥꯌꯗꯥ ꯈ꯭ꯋꯥꯢꯗꯒꯤ ꯅꯛꯅꯥ ꯂꯦꯄꯍꯜꯂꯨ꯫ ꯃꯤ ꯑꯃꯃꯝꯅꯥ ꯍꯣꯠꯅꯕꯥ ꯳ꯔꯛ ꯐꯪꯒꯅꯤ ꯑꯝꯁꯨꯡ ꯑꯄꯨꯅꯕꯥ ꯁꯦꯀꯦꯟ꯭ꯗ ꯱꯵ ꯐꯪꯒꯅꯤ꯫ ꯍꯣꯠꯅꯕꯥ ꯑꯝꯗꯥ ꯄ"
-      "ꯣꯏꯟꯠ ꯱꯰꯰ ꯐꯥꯑꯣ ꯐꯪꯒꯅꯤ; ꯑꯄꯨꯅꯕꯥ ꯄꯣꯏꯟꯠ ꯍꯦꯅꯕꯥ ꯃꯤ ꯃꯥꯢ ꯄꯥꯛꯀꯅꯤ꯫",
+      "ꯁꯥꯟꯅꯔꯤꯕꯥ ꯃꯤ ꯑꯅꯤꯃꯛꯅꯥ ꯆꯠꯂꯤꯕꯥ ꯃꯈꯣꯢꯒꯤ ꯃꯥꯔꯀꯔ ꯃꯌꯥꯌꯗꯥ ꯈ꯭ꯋꯥꯢꯗꯒꯤ ꯅꯛꯅꯥ ꯂꯦꯄꯍꯜꯂꯨ꯫ ꯍꯣꯠꯅꯕꯥ ꯑꯝꯗꯥ ꯄꯣꯏꯟꯠ ꯱꯰꯰ ꯐꯥꯑꯣ ꯐꯪꯒꯅꯤ; ꯑꯄꯨꯅꯕꯥ ꯄꯣꯏꯟꯠ ꯍꯦꯅꯕꯥ ꯃꯤ ꯃꯥꯢ ꯄꯥꯛꯀꯅꯤ꯫",
     "versusTextPrecisionLast": "ꯑꯔꯣꯢꯕꯥ ꯍꯣꯠꯅꯕꯥ",
     "versusTextPrecisionPoints": "ꯄꯣꯏꯟꯠ",
     "versusTextPrecisionStop": "ꯂꯦꯞꯂꯨ!",
@@ -94996,8 +95082,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "شدھتا",
     "versusTextPrecisionAttempt": "کوشش",
     "versusTextPrecisionInfo":
-      "دووےں کھڈاری اپنے کھد دے مووںگ مارکر نوں جنا سںبھو ہو سکے کےںدر دے نےڑے روکدے ہن۔ تہاڈے کول 3 کوششاں ہن اتے کل 15 سکںٹ ہن۔ ہر کوشش 100 پآاںٹ "
-      "تک کمااںدی ہے; سبھ توں ودھ کل جتاں۔",
+      "دووےں کھڈاری اپنے کھد دے مووںگ مارکر نوں جنا سںبھو ہو سکے کےںدر دے نےڑے روکدے ہن۔ ہر کوشش 100 پآاںٹ تک کمااںدی ہے; سبھ توں ودھ کل جتاں۔",
     "versusTextPrecisionLast": "آکھری کوشش",
     "versusTextPrecisionPoints": "اںک",
     "versusTextPrecisionStop": "رکو!",
@@ -95621,9 +95706,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "ⴽⵓⵔ ⴰⵎⵓⵔⴰⵔ ⴰⴷ ⵉⵃⴻⵔⵔⴻⴽ ⵜⴰⵖⴰⵡⵙⴰ ⵣⴻⴳ ⵍⵊⵉⵀ ⵏⵏⴻⵙ ⵏ ⵜⴻⵍⴻⵒⵀⵓⵏⴻ. ⵡⴻⵏⵏⵉ ⵉⵡⴻⴹⴻⵏ ⴰⵎⴻⵣⵡⴰⵔⵓ ⵉ 3 ⵏ ⵉⵏⴻⵇⵇⵉⴹⴻⵏ ⴰⴷ ⵉⵔⴱⴻⵃ.",
     "versusTextPrecision": "ⵜⴰⵙⴻⵃⵃⵉⵜ",
     "versusTextPrecisionAttempt": "ⵜⵉⴽⴽⴻⵍⵜ",
-    "versusTextPrecisionInfo":
-      "ⴽⵓⵔ ⴰⵎⵓⵔⴰⵔ ⴰⴷ ⵉⵃⴱⴻⵙ ⵔⵉⵛⴰⵔⴰ ⵉⵜⵃⴻⵔⵔⵉⴽⴻⵏ ⵏⵏⴻⵙ ⵇⵔⵉⴱ ⵉ ⵔⵡⴻⵙⵜ. ⵖⴰⵔⴽⴻⵎ ⴽⵔⴰⴹ ⵏ ⵜⵓⵊⵊⴰⵔ ⵉ ⴽⵓⵔ ⵉⵊⵊⴻⵏ ⵓ 15 ⵏ ⵉⵙⴳⵓⵔⴻⵏ ⵊⵎⵉⵄ. ⴽⵓⵔ ⵜⵉⴽⴽⴻⵍⵜ ⴰⵔ 100 ⵏ ⵉⵏⴻⵇⵇⵉⴹⴻⵏ"
-      "; ⵡⴻⵏⵏⵉ ⵖⴰⵔⴻⵙ ⴽⵜⴻⵕ ⴰⴷ ⵉⵔⴱⴻⵃ.",
+    "versusTextPrecisionInfo": "ⴽⵓⵔ ⴰⵎⵓⵔⴰⵔ ⴰⴷ ⵉⵃⴱⴻⵙ ⵔⵉⵛⴰⵔⴰ ⵉⵜⵃⴻⵔⵔⵉⴽⴻⵏ ⵏⵏⴻⵙ ⵇⵔⵉⴱ ⵉ ⵔⵡⴻⵙⵜ. ⴽⵓⵔ ⵜⵉⴽⴽⴻⵍⵜ ⴰⵔ 100 ⵏ ⵉⵏⴻⵇⵇⵉⴹⴻⵏ; ⵡⴻⵏⵏⵉ ⵖⴰⵔⴻⵙ ⴽⵜⴻⵕ ⴰⴷ ⵉⵔⴱⴻⵃ.",
     "versusTextPrecisionLast": "ⵜⵉⴽⴽⴻⵍⵜ ⵜⴰⵏⴻⴳⴳⴰⵔⵓⵜ",
     "versusTextPrecisionPoints": "ⵏ ⵉⵏⴻⵇⵇⵉⴹⴻⵏ",
     "versusTextPrecisionStop": "ⵃⴱⴻⵙ!",
@@ -96156,8 +96239,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "ख़ातिरी",
     "versusTextPrecisionAttempt": "कोशिश",
     "versusTextPrecisionInfo":
-      "ॿिन्ही रांदीगरनि पंहिंजी हलंदे मार्कर खे रोकियो जीअं त मुमकिन आहे मर्कज़ु जे नज़दीक तवहां वटि 3 कोशिशूं आहिनि हर हिकु ऐं 15 सेकंड कुल में हर "
-      "हिकु कोशिश 100 प्वाइंट ताईं कमाई करे थी ऑलातर कुल जीत",
+      "ॿिन्ही रांदीगरनि पंहिंजी हलंदे मार्कर खे रोकियो जीअं त मुमकिन आहे मर्कज़ु जे नज़दीक तवहां वटि 3 कोशिशूं आहिनि हर हिकु। हर हिकु कोशिश 100 प्वा"
+      "इंट ताईं कमाई करे थी ऑलातर कुल जीत",
     "versusTextPrecisionLast": "आख़िरी कोशिश",
     "versusTextPrecisionPoints": "प्वाइंट",
     "versusTextPrecisionStop": "स्टोप वाइप",
@@ -96679,9 +96762,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "Kullu amurar ad imussu taɣawsa sg ljih nns n tilifun. Win iwḍn amzwaru s 3 tneqqaḍ rad irbḥ.",
     "versusTextPrecision": "Taseḥḥit",
     "versusTextPrecisionAttempt": "Tikklt",
-    "versusTextPrecisionInfo":
-      "Kullu amurar ad iḥbs azmul immussun nns qrib i lwwst. Ɣur-kum kraḍ tikkal i kullu yan d 15 tasinin ɣ lmjmuɛ. Kullu tikklt ar 100 tneqqaḍ; win"
-      " ɣur ugar rad irbḥ.",
+    "versusTextPrecisionInfo": "Kullu amurar ad iḥbs azmul immussun nns qrib i lwwst. Kullu tikklt ar 100 tneqqaḍ; win ɣur ugar rad irbḥ.",
     "versusTextPrecisionLast": "Tikklt tanmggrut",
     "versusTextPrecisionPoints": "tineqqaḍ",
     "versusTextPrecisionStop": "ḤBS!",
@@ -97205,8 +97286,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Preciznost",
     "versusTextPrecisionAttempt": "Pokušaj",
     "versusTextPrecisionInfo":
-      "Oba igrača zaustavljaju svoj pokretni marker što bliže centru. Imate po 3 pokušaja i ukupno 15 sekundi. Svaki pokušaj donosi do 100 poena; na"
-      "jveći ukupan broj pobeda.",
+      "Oba igrača zaustavljaju svoj pokretni marker što bliže centru. Svaki pokušaj donosi do 100 poena; najveći ukupan broj pobeda.",
     "versusTextPrecisionLast": "Poslednji pokušaj",
     "versusTextPrecisionPoints": "bodova",
     "versusTextPrecisionStop": "ZAUSTAVI!",
@@ -97745,8 +97825,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "تاکیکلیک",
     "versusTextPrecisionAttempt": "سیناگ",
     "versusTextPrecisionInfo":
-      "یکی ویۇنچى حېم حېرېکېت ېدیەن مارکېرینی مۈمکین بولدۇگىچا مېرکېزې یاکینلاشدیریارلار. حېر گېزېک 3 سىنانىشىک وې جېمی 15 سېکۇنت بار. حېر سىنانىشىک"
-      " 100 بال گازانیار; یڭ کۆپ یېڭیش گازاندی.",
+      "یکی ویۇنچى حېم حېرېکېت ېدیەن مارکېرینی مۈمکین بولدۇگىچا مېرکېزې یاکینلاشدیریارلار. حېر سىنانىشىک 100 بال گازانیار; یڭ کۆپ یېڭیش گازاندی.",
     "versusTextPrecisionLast": "سوڭکى سىنانىشىک",
     "versusTextPrecisionPoints": "باللار",
     "versusTextPrecisionStop": "ساکلا!",
@@ -98285,8 +98364,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "Дәллик",
     "versusTextPrecisionAttempt": "Синақ",
     "versusTextPrecisionInfo":
-      "Һәр икки ойниғучи өзиниң һәрикәт қиливатқан бәлгисини имканқәдәр оттуриға йеқин тохтитиду. Һәр бириңларда 3 қетим синаш пурсити вә җәмий 15 с"
-      "екунт бар. Һәр синаққа 100 гичә номур берилиду; җәмий номури әң юқири болған утиду.",
+      "Һәр икки ойниғучи өзиниң һәрикәт қиливатқан бәлгисини имканқәдәр оттуриға йеқин тохтитиду. Һәр синаққа 100 гичә номур берилиду; җәмий номури "
+      "әң юқири болған утиду.",
     "versusTextPrecisionLast": "Ахирқи синақ",
     "versusTextPrecisionPoints": "Номур",
     "versusTextPrecisionStop": "Тохтат!",
@@ -98830,8 +98909,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPrecision": "انیقلیک",
     "versusTextPrecisionAttempt": "ورینیش",
     "versusTextPrecisionInfo":
-      "یککالا اۉیینچی هم ۉزلارینینگ هاراکاتلانووچی مارکېرینی یلاجی باریچا مارکازگا یاقینراق تۉختاتادیلار. هر بیریدا 3 تا ورینیش وا جامی 15 سانییا با"
-      "ر. هر بیر ورینیش 100 باللگاچا الادی; ېنگ یوقاری ومومیی غالابا.",
+      "یککالا اۉیینچی هم ۉزلارینینگ هاراکاتلانووچی مارکېرینی یلاجی باریچا مارکازگا یاقینراق تۉختاتادیلار. هر بیر ورینیش 100 باللگاچا الادی; ېنگ یوقا"
+      "ری ومومیی غالابا.",
     "versusTextPrecisionLast": "آخیرگی ورینیش",
     "versusTextPrecisionPoints": "بالل",
     "versusTextPrecisionStop": "تۉخت!",
@@ -99309,7 +99388,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextPongInfo": "雙方分別控制手機兩端的球拍。先得到 3 分的人獲勝。",
     "versusTextPrecision": "精準挑戰",
     "versusTextPrecisionAttempt": "嘗試",
-    "versusTextPrecisionInfo": "雙方分別在移動標記儘量靠近中心時停止標記。每人有 3 次機會，總共 15 秒。每次最多獲得 100 分，累計分數更高者獲勝。",
+    "versusTextPrecisionInfo": "雙方分別在移動標記儘量靠近中心時停止標記。每人有 3 次機會。每次最多獲得 100 分，累計分數更高者獲勝。",
     "versusTextPrecisionLast": "最後一次機會",
     "versusTextPrecisionPoints": "點",
     "versusTextPrecisionStop": "停下來！",
