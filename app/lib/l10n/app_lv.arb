@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Spēles pēc Versus režīma",
   "gameStats_trackingNotice": "Jauno skaitītāju rādījumi tiek reģistrēti no šī atjauninājuma.",
   "gameStats_spins": "Griezieni",
-  "rouletteModeForFun": "Izklaidei"
+  "rouletteModeForFun": "Izklaidei",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Katram spēlētājam ir trīs metieni pa vienādu desmit tukšu virtuālo glāzīšu izkārtojumu. Velc bumbiņu uz augšu: kustības virziens, garums un ātrums nosaka tās lidojumu. Pieejamas arī papildu mērķēšanas un spēka vadības iespējas. Katra trāpītā glāzīte dod vienu punktu un tiek noņemta. Glāzītes atjauno nākamajam spēlētājam. Uzvar lielākais punktu skaits; vienāds skaits nozīmē neizšķirtu.",
+  "versusTextBeerPongAim": "Mērķēšana",
+  "versusTextBeerPongPower": "Spēks",
+  "versusTextBeerPongShoot": "Mest",
+  "versusTextBeerPongCups": "Atlikušās glāzītes"
 }

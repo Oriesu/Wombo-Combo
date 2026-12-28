@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Metshameko ka mofuta wa Tlhabano",
   "gameStats_trackingNotice": "Dipalelo tse disha di kwalwa go simolola mo ntšhafatsong eno.",
   "gameStats_spins": "Go dikolosa",
-  "rouletteModeForFun": "Go itumela"
+  "rouletteModeForFun": "Go itumela",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Motshameki mongwe le mongwe o na le ditšhono tse tharo tsa go latlhela kgwele mo thulaganyong e e tshwanang ya dikopi tse lesome tse di lolea mo motshamekong. Gogela kgwele kwa godimo: kwa o gogang teng, sekgala le lobelo di laola go fofa ga yone. Go na le ditaolo tsa go lebaganya le maatla fa o batla. Kopi nngwe le nngwe e kgwele e tsenang mo go yone e naya ntlha e le nngwe e bo e ntshiwa. Dikopi di rulaganngwa gape gore motshameki yo o latelang a tshameke. Yo o nang le dintlha tse dintsi o a fenya; fa dintlha di lekana, go a lekana.",
+  "versusTextBeerPongAim": "Go lebaganya",
+  "versusTextBeerPongPower": "Maatla",
+  "versusTextBeerPongShoot": "Latlhela",
+  "versusTextBeerPongCups": "Dikopi tse di setseng"
 }

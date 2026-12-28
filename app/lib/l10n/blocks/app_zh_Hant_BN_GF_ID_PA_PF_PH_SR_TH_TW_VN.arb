@@ -536,5 +536,8 @@
   "versusTextCumulativeTimer": "累積秒錶",
   "versusTextCumulativeTimerInfo": "輪流使用同一個隱藏的秒錶。在累計時間超過5秒之前停表，把手機交給對方，下一個回合繼續計時。先超過5秒的玩家輸。",
   "versusTextCumulativeTimerRunning": "累計時間已隱藏。請在超過5秒之前停表。",
-  "versusTextRules": "規則"
+  "versusTextRules": "規則",
+  "versusTextBeerPongInfo": "每位玩家有三次機會向相同排列的十個空虛擬杯投球。向上滑動球即可投出，滑動的方向、距離和速度決定球的飛行軌跡。也可選擇使用瞄準和力度控制。每投中一個杯子得一分，該杯子隨即移除。爲下一位玩家重新擺好杯子。得分較高者獲勝；得分相同時平局。",
+  "versusTextBeerPongAim": "瞄準",
+  "versusTextBeerPongCups": "剩餘杯子"
 }

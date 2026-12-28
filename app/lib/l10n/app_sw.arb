@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Michezo kwa kila hali ya Versus",
   "gameStats_trackingNotice": "Vihesabu vipya vinaanza kurekodi data kuanzia sasisho hili.",
   "gameStats_spins": "Mizunguko",
-  "rouletteModeForFun": "Kwa burudani"
+  "rouletteModeForFun": "Kwa burudani",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Kila mchezaji anatupa mpira mara tatu kuelekea mpangilio uleule wa vikombe kumi pepe vilivyo tupu. Telezesha mpira juu: mwelekeo, umbali na kasi ya mwendo wako huamua njia ya mpira hewani. Kuna vidhibiti vya hiari vya kulenga na nguvu. Kila kikombe ambacho mpira unaingia ndani yake huleta pointi moja na huondolewa. Vikombe hupangwa upya kwa mchezaji anayefuata. Mwenye pointi nyingi zaidi hushinda; zikiwa sawa, ni sare.",
+  "versusTextBeerPongAim": "Kulenga",
+  "versusTextBeerPongPower": "Nguvu",
+  "versusTextBeerPongShoot": "Tupa",
+  "versusTextBeerPongCups": "Vikombe vilivyobaki"
 }

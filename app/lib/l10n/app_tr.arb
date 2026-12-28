@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Versus moduna göre oyunlar",
   "gameStats_trackingNotice": "Yeni sayaçlar bu güncellemeden itibaren veri kaydeder.",
   "gameStats_spins": "Çevirmeler",
-  "rouletteModeForFun": "Eğlencesine"
+  "rouletteModeForFun": "Eğlencesine",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Her oyuncunun aynı dizilimdeki on boş sanal bardağa üç atış hakkı vardır. Topu yukarı kaydır: hareketin yönü, mesafesi ve hızı topun uçuşunu belirler. İsteğe bağlı nişan ve güç kontrolleri bulunur. İsabet edilen her bardak bir puan kazandırır ve kaldırılır. Bardaklar sonraki oyuncu için yeniden dizilir. En çok puanı alan kazanır; eşit puan beraberliktir.",
+  "versusTextBeerPongAim": "Nişan",
+  "versusTextBeerPongPower": "Güç",
+  "versusTextBeerPongShoot": "At",
+  "versusTextBeerPongCups": "Kalan bardaklar"
 }

@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Versus کے موڈ کے مطابق کھیل",
   "gameStats_trackingNotice": "نئے کاؤنٹر اس اپ ڈیٹ سے ڈیٹا ریکارڈ کرنا شروع کرتے ہیں۔",
   "gameStats_spins": "گھماؤ",
-  "rouletteModeForFun": "تفریح کے لیے"
+  "rouletteModeForFun": "تفریح کے لیے",
+  "versusTextBeerPong": "بیئر پونگ",
+  "versusTextBeerPongInfo": "ہر کھلاڑی کو دس خالی ورچوئل کپوں کی ایک جیسی ترتیب پر تین بار گیند پھینکنے کا موقع ملتا ہے۔ گیند کو اوپر کی طرف سوائپ کریں: حرکت کی سمت، فاصلہ اور رفتار اس کا راستہ طے کرتے ہیں۔ نشانہ اور قوت کے اختیاری کنٹرول بھی موجود ہیں۔ ہر نشانے پر آنے والا کپ ایک پوائنٹ دیتا ہے اور ہٹا دیا جاتا ہے۔ اگلے کھلاڑی کے لیے کپ دوبارہ ترتیب دیے جاتے ہیں۔ زیادہ پوائنٹس والا جیتتا ہے؛ برابر پوائنٹس پر مقابلہ برابر رہتا ہے۔",
+  "versusTextBeerPongAim": "نشانہ",
+  "versusTextBeerPongPower": "قوت",
+  "versusTextBeerPongShoot": "پھینکیں",
+  "versusTextBeerPongCups": "باقی کپ"
 }

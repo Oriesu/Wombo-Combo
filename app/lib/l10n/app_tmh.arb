@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Ăddălăn s-kul tănwadit n-Iyen məgal iyen",
   "gameStats_trackingNotice": "Imḍanăn imaynuten ad təwăḥfăḍăn seg amussu wa n-asnas.",
   "gameStats_spins": "Tours n-tăɣrət",
-  "rouletteModeForFun": "Ngam əlhan"
+  "rouletteModeForFun": "Ngam əlhan",
+  "versusTextBeerPong": "Bir pong",
+  "versusTextBeerPongInfo": "Kul amuddan ila kăraḍ n-ijərăn n-tabəluləq i-măraw n-išilkăwăn wăr illen hărăt, s-ăššil wa ittefar daɣ ăddăl. Əjər tabəluləq s-afus-năk ɣur afălla: ăbrid, ăgəggul d-ăzuzəl n-afus-năk ad isăssin ăbrid n-tabəluləq. Kud tărăḍ, ăsəmrəs ăṣṣil n-ăbrid d-tazmert. Kul ăšilkăw wa təkšăm tabəluləq ad igraw ineqqiḍ iyyăn, ad ittwăkkəs. Išilkăwăn ad ăqqəlăn s-ăššil wa i-amuddan ilkămăn. Amuddan wa ila ineqqaḍăn ogăr ad irbəḥ; kud ənmăṣădan, tənəmṣădam.",
+  "versusTextBeerPongAim": "Ăbrid",
+  "versusTextBeerPongPower": "Tazmert",
+  "versusTextBeerPongShoot": "Əjər",
+  "versusTextBeerPongCups": "Išilkăwăn ikfan"
 }

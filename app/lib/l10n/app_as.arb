@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Versus মোড অনুসৰি খেল",
   "gameStats_trackingNotice": "নতুন কাউণ্টাৰবোৰে এই আপডেটৰ পৰা তথ্য লিপিবদ্ধ কৰে।",
   "gameStats_spins": "ঘূৰণ",
-  "rouletteModeForFun": "ধেমালিৰ বাবে"
+  "rouletteModeForFun": "ধেমালিৰ বাবে",
+  "versusTextBeerPong": "বিয়েৰ পং",
+  "versusTextBeerPongInfo": "প্ৰতিজন খেলুৱৈয়ে একে ধৰণে সজোৱা দহটা খালী ভাৰ্চুৱেল কাপলৈ তিনিবাৰ বল দলিয়াব পাৰে। বলটো ওপৰলৈ আঙুলিৰে ঠেলক: আঙুলিৰ গতিৰ দিশ, দূৰত্ব আৰু বেগে বলটোৰ উৰণ নিৰ্ধাৰণ কৰে। ইচ্ছা কৰিলে লক্ষ্য আৰু শক্তি নিয়ন্ত্ৰণ কৰিব পাৰি। বল সোমোৱা প্ৰতিটো কাপে এটা পইণ্ট দিয়ে আৰু কাপটো আঁতৰোৱা হয়। পৰৱৰ্তী খেলুৱৈৰ বাবে কাপবোৰ পুনৰ সজোৱা হয়। বেছি পইণ্ট পোৱাজন জয়ী; সমান পইণ্ট হ'লে ড্ৰ।",
+  "versusTextBeerPongAim": "লক্ষ্য",
+  "versusTextBeerPongPower": "শক্তি",
+  "versusTextBeerPongShoot": "দলিয়াওক",
+  "versusTextBeerPongCups": "বাকী কাপ"
 }

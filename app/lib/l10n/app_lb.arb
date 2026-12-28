@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Spiller pro Versus-Modus",
   "gameStats_trackingNotice": "Nei Zieler ginn eréischt vun dësem Update un erfaasst.",
   "gameStats_spins": "Dréinungen",
-  "rouletteModeForFun": "Fir de Spaass"
+  "rouletteModeForFun": "Fir de Spaass",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "All Spiller huet dräi Wërf op déi selwecht Opstellung vun zéng eidelen virtuelle Becheren. Wësch de Ball no uewen: Richtung, Längt a Vitesse vun der Beweegung bestëmme säi Fluch. Optional Steiere fir Zil a Kraaft sinn disponibel. All getraffene Becher gëtt ee Punkt a gëtt ewechgeholl. D'Bechere ginn fir den nächste Spiller zeréckgesat. Déi meeschte Punkte gewannen; bei gläiche Punkten ass et onentschieden.",
+  "versusTextBeerPongAim": "Zilen",
+  "versusTextBeerPongPower": "Kraaft",
+  "versusTextBeerPongShoot": "Geheien",
+  "versusTextBeerPongCups": "Becheren iwwreg"
 }

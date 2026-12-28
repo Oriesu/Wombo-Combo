@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Versus طریقہٕ مطابق گِنٛدُن",
   "gameStats_trackingNotice": "نَو گنتی چھے یَتھ اپڈیٹہٕ پیٚٹھٕ ریکارڈ گژھان۔",
   "gameStats_spins": "چاک",
-  "rouletteModeForFun": "مَزٕ باپتھ"
+  "rouletteModeForFun": "مَزٕ باپتھ",
+  "versusTextBeerPong": "بیر پونگ",
+  "versusTextBeerPongInfo": "ہر کھلاڑِس چھِ یکساں ترتیبس منز دَہ خٲلی ورچوئل کپَن ہُنٛد طرفہٕ ترٛےٚ پھیٚرِ گیند تھرٛاونُک موقع۔ گیندَس پؠٹھ کنہٕ سوایِپ کٔرِو: سمت، فٲصلہٕ تہٕ رفتار چھِ امِچ اُڈان مقرر کران۔ اگر یژھو، نشانہٕ تہٕ طاقت کنٹرول کٔرِو۔ یتھ کپَس منز گیند پۍیِ، تَتھ چھِ اَکھ پوٚینٛٹ میلان تہٕ کپ ہٹاونہٕ یِوان۔ اگلس کھلاڑِس خٲطرٕ کپ دوبارٕ سجاونہٕ یِوان۔ زیادٕ پوٚینٛٹ وول جیتِ؛ برابر پوٚینٛٹ آسَن تہٕ برابر۔",
+  "versusTextBeerPongAim": "نشانہٕ",
+  "versusTextBeerPongPower": "طاقت",
+  "versusTextBeerPongShoot": "تھرٛٲوِو",
+  "versusTextBeerPongCups": "باقی کپ"
 }

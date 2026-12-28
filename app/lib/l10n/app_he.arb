@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "משחקים לפי מצב Versus",
   "gameStats_trackingNotice": "המונים החדשים מתחילים לתעד נתונים מעדכון זה.",
   "gameStats_spins": "סיבובים",
-  "rouletteModeForFun": "בשביל הכיף"
+  "rouletteModeForFun": "בשביל הכיף",
+  "versusTextBeerPong": "ביר פונג",
+  "versusTextBeerPongInfo": "לכל שחקן יש שלוש זריקות לאותו סידור של עשר כוסות וירטואליות ריקות. החליקו את הכדור כלפי מעלה: הכיוון, המרחק ומהירות התנועה קובעים את מסלולו. אפשר להשתמש גם בכלי כיוון ועוצמה. כל פגיעה בכוס שווה נקודה אחת והכוס מוסרת. הכוסות מוחזרות למקומן עבור השחקן הבא. מי שצובר יותר נקודות מנצח; שוויון בנקודות הוא תיקו.",
+  "versusTextBeerPongAim": "כיוון",
+  "versusTextBeerPongPower": "עוצמה",
+  "versusTextBeerPongShoot": "זריקה",
+  "versusTextBeerPongCups": "כוסות שנותרו"
 }

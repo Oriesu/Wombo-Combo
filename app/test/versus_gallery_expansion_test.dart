@@ -6,6 +6,7 @@ import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/screens/games/games_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_brisca_screen.dart';
+import 'package:wombo_combo_test_target/screens/versus/games/versus_beer_pong_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_cumulative_timer_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_line_games_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_secret_sum_screen.dart';
@@ -24,7 +25,8 @@ void main() {
       ('Sliding tic-tac-toe', VersusChallenge.slidingTicTacToe, VersusLineGamesScreen),
       ('Brisca', VersusChallenge.brisca, VersusBriscaScreen),
       ('Secret sum', VersusChallenge.secretSum, VersusSecretSumScreen),
-      ('Cumulative stopwatch', VersusChallenge.cumulativeTimer, VersusCumulativeTimerScreen)
+      ('Cumulative stopwatch', VersusChallenge.cumulativeTimer, VersusCumulativeTimerScreen),
+      ('Beer pong', VersusChallenge.beerPong, VersusBeerPongScreen)
     ]) {
       final card = find.text(title);
       await tester.ensureVisible(card);

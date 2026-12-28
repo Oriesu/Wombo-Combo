@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Emizannyo okusinziira ku kika ky'Okuvuganya",
   "gameStats_trackingNotice": "Ebipya ebibala bitandika okuwandiikibwa okuva ku kulongoosa kuno.",
   "gameStats_spins": "Okuzingulula",
-  "rouletteModeForFun": "Okusanyuka"
+  "rouletteModeForFun": "Okusanyuka",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Buli muzannyi aweebwa emikisa esatu egy'okusuula omupiira mu bikopo kkumi ebitaliimu kintu, ebitegekeddwa mu ngeri y'emu mu muzannyo. Sika omupiira waggulu n'olugalo: oludda, obuwanvu n'embiro by'okusika bye bisalawo engeri gye gubuuka. Osobola okukozesa ebifuga wolengera n'amaanyi bw'oba oyagala. Buli kikopo omupiira mwe guyingira kiwa obubonero bumu ne kiggyibwawo. Ebikopo bitegekebwa nate ku lw'omuzannyi addako. Alina obubonero obusinga awangula; bwe bwenkana, benkanankana.",
+  "versusTextBeerPongAim": "Okulengera",
+  "versusTextBeerPongPower": "Amaanyi",
+  "versusTextBeerPongShoot": "Suula",
+  "versusTextBeerPongCups": "Ebikopo ebisigadde"
 }

@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "ເກມຕາມໂໝດ Versus",
   "gameStats_trackingNotice": "ຕົວນັບໃໝ່ເລີ່ມບັນທຶກຈາກການອັບເດດນີ້.",
   "gameStats_spins": "ຮອບໝຸນ",
-  "rouletteModeForFun": "ເພື່ອຄວາມມ່ວນ"
+  "rouletteModeForFun": "ເພື່ອຄວາມມ່ວນ",
+  "versusTextBeerPong": "ເບຍປອງ",
+  "versusTextBeerPongInfo": "ຜູ້ຫຼິ້ນແຕ່ລະຄົນມີສາມໂອກາດໂຍນບານໃສ່ຈອກຈຳລອງເປົ່າສິບໃບທີ່ຈັດຄືກັນ. ປັດບານຂຶ້ນເທິງ: ທິດທາງ, ໄລຍະທາງ ແລະຄວາມໄວຂອງການປັດກຳນົດເສັ້ນທາງບານ. ມີຕົວຄວບຄຸມການເລັງ ແລະແຮງໂຍນໃຫ້ເລືອກໃຊ້. ຈອກທີ່ບານລົງແຕ່ລະໃບໄດ້ໜຶ່ງຄະແນນແລະຖືກເອົາອອກ. ຈັດຈອກຄືນໃໝ່ໃຫ້ຜູ້ຫຼິ້ນຄົນຕໍ່ໄປ. ຜູ້ໄດ້ຄະແນນຫຼາຍກວ່າຊະນະ; ຄະແນນເທົ່າກັນແມ່ນສະເໝີ.",
+  "versusTextBeerPongAim": "ການເລັງ",
+  "versusTextBeerPongPower": "ແຮງໂຍນ",
+  "versusTextBeerPongShoot": "ໂຍນ",
+  "versusTextBeerPongCups": "ຈອກທີ່ເຫຼືອ"
 }

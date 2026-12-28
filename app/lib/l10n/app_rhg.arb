@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Mukabelar kisím or kélaa",
   "gameStats_trackingNotice": "Noya counter ókkol ei update ottú cúru gorí leká óibou.",
   "gameStats_spins": "Gúra",
-  "rouletteModeForFun": "Mocza goribolla só"
+  "rouletteModeForFun": "Mocza goribolla só",
+  "versusTextBeerPong": "Biyar pong",
+  "versusTextBeerPongInfo": "Harek kéloyai cómon dáilla doic ta háli bhársuál fiála or dike tin bar bol maribar fursot faibo. Bol ore uore aul diyé táno: aul or dik, durot ar beg e bol or uraibar rasta thik goré. Sara nican ar taqot or kontrol istémal gorí fare. Harek fiála t bol hoile ek point foibo ar fiála yán loizai bo. Baade kéloyai olla fiála guín abar saza bo. Zar besi point hé zitté; point soman óile soman.",
+  "versusTextBeerPongAim": "Nican",
+  "versusTextBeerPongPower": "Taqot",
+  "versusTextBeerPongShoot": "Maro",
+  "versusTextBeerPongCups": "Baki fiála"
 }

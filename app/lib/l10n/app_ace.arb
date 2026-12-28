@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Meu'èn meunurôt mode peulawanan",
   "gameStats_trackingNotice": "Hitungan barô geucatét phon dari pembaruan nyoe.",
   "gameStats_spins": "Putaran",
-  "rouletteModeForFun": "Keu meu senang"
+  "rouletteModeForFun": "Keu meu senang",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Tiëp-tiëp ureuëng meu'èn jeuët jibôh bola lhèë go. Na siploh boh cangkie kosong lam permainan maya nyoe. Cangkie-cangkie nyan geususôn deungon cara nyang saban keu bandua ureuëng meu'èn. Geulumbang jaroe u ateuh ateuh bola. Arah, panyang dan kecepatan gerak jaroe gata nyang peutente jalan bola lam udara. Meunyo gata keuneuk, pakek kontrol tambahan keu pileh arah ngon teunaga nyang teubiet. Meunyo bola ji tamong lam cangkie, ka meuteumeung saboh poin. Cangkie nyan jiteubiet dari permainan. Peuduek mandum siploh boh cangkie nyan bak posisi asli jih keu peumaen selanjut jih. Peumaen nyang leubeh le poin meunang. Meunyo dua droe peumaen nyan na jumlah poin nyang saban, hana nyang meunang.",
+  "versusTextBeerPongAim": "Arah",
+  "versusTextBeerPongPower": "Teunaga",
+  "versusTextBeerPongShoot": "Seumeubiet",
+  "versusTextBeerPongCups": "Geulaih nyang leubèh"
 }

@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Ciyaaraha hab kasta oo Versus ah",
   "gameStats_trackingNotice": "Tiriyeyaasha cusub waxay bilaabaan diiwaangelinta xogta laga bilaabo cusboonaysiintan.",
   "gameStats_spins": "Wareejinno",
-  "rouletteModeForFun": "Madadaalo"
+  "rouletteModeForFun": "Madadaalo",
+  "versusTextBeerPong": "Bir bong",
+  "versusTextBeerPongInfo": "Ciyaaryahan kastaa wuxuu saddex jeer kubbadda ku tuurayaa isla habka loo kala dhigay toban koob oo madhan oo ciyaarta ku jira. Kubbadda kor u jiid: jihada, masaafada iyo xawaaraha jiidistu waxay go'aamiyaan duulimaadkeeda. Waxaa jira xakameyaal ikhtiyaari ah oo lagu hago beegsiga iyo xoogga. Koob kasta oo kubbaddu gasho wuxuu keenayaa hal dhibic waana laga saarayaa. Koobabka dib ayaa loogu habeeyaa ciyaaryahanka xiga. Kan dhibcaha ugu badan hela ayaa guuleysta; dhibco siman waa barbaro.",
+  "versusTextBeerPongAim": "Beegsi",
+  "versusTextBeerPongPower": "Xoog",
+  "versusTextBeerPongShoot": "Tuur",
+  "versusTextBeerPongCups": "Koobabka haray"
 }

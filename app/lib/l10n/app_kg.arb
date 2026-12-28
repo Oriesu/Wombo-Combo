@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Bansaka na mitindu ya Duel",
   "gameStats_trackingNotice": "Bantalu ya mpa ta sonikama banda na nsoba yai kukwenda na ntwala.",
   "gameStats_spins": "Kubalula",
-  "rouletteModeForFun": "Sambu na kuseka"
+  "rouletteModeForFun": "Sambu na kuseka",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Konso muntu ya nsaka kele ti mabaku tatu ya kulosa bale na bakopo kumi ya mpamba ya kuyidika mutindu mosi na nsaka. Benda bale na zulu: nzila, ntama mpi nswalu ya kubenda ta zenga nzila na yo. Nge lenda sadila bisalulu ya kutala kisika mpi ngolo kana nge zola. Konso kopo yina bale me kota ta pesa point mosi mpi bo ta katula yo. Bakopo ta yidikama diaka sambu na muntu ya nsaka ya kulanda. Muntu yina kele ti bapoint mingi ta nunga; kana bapoint kele mutindu mosi, bo me dedakana.",
+  "versusTextBeerPongAim": "Nzila",
+  "versusTextBeerPongPower": "Ngolo",
+  "versusTextBeerPongShoot": "Losa",
+  "versusTextBeerPongCups": "Bakopo yina me bikala"
 }

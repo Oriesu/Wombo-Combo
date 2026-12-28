@@ -674,6 +674,17 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Qusba loowitte a qusboweemik qimbisak kusaanamtek.",
     "gameStats_spins": "Wareeritte",
     "rouletteModeForFun": "Ruffah callih",
+    "versusTextBeerPong": "Biir Pong",
+    "versusTextBeerPongInfo":
+      "Kulli digir abeynit koqso sidiica adda qiddam duddah. tama celsis digirih addat tabna foyyah tan kolbitte tan. kubbayya massowteh inki gital "
+      "namma digirih. isi feera koqsot dagah somboloolocis. afkanaay, deddar kee ku feeraarih angoyyih sissika koqso silaytut elle gexxa gita madqa."
+      " Atu faxxek, ossotinah lowsiisit xoqoysim afkan doortam kee qidimih cayla. koqso kolba addat culta wak, atu inki ximmo geyta. Woo kolba digii"
+      "rik duugumteh. Ciggiila digirih tabna kolbitte inkih aslih aracal daffeesa. mango ximmooma le digir abeynit aysele. namma digir abeeni inki g"
+      "id takke ximmooma yeellek, numuy mayaysa.",
+    "versusTextBeerPongAim": "Gita",
+    "versusTextBeerPongPower": "Cayla",
+    "versusTextBeerPongShoot": "Tabay",
+    "versusTextBeerPongCups": "Cabah tan koobbit",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Uqubah qangara inkih gey.",
     if (includesDrinkingPrompts)
@@ -1230,6 +1241,17 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Hitungan barô geucatét phon dari pembaruan nyoe.",
     "gameStats_spins": "Putaran",
     "rouletteModeForFun": "Keu meu senang",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Tiëp-tiëp ureuëng meu'èn jeuët jibôh bola lhèë go. Na siploh boh cangkie kosong lam permainan maya nyoe. Cangkie-cangkie nyan geususôn deungo"
+      "n cara nyang saban keu bandua ureuëng meu'èn. Geulumbang jaroe u ateuh ateuh bola. Arah, panyang dan kecepatan gerak jaroe gata nyang peutent"
+      "e jalan bola lam udara. Meunyo gata keuneuk, pakek kontrol tambahan keu pileh arah ngon teunaga nyang teubiet. Meunyo bola ji tamong lam cang"
+      "kie, ka meuteumeung saboh poin. Cangkie nyan jiteubiet dari permainan. Peuduek mandum siploh boh cangkie nyan bak posisi asli jih keu peumaen"
+      " selanjut jih. Peumaen nyang leubeh le poin meunang. Meunyo dua droe peumaen nyan na jumlah poin nyang saban, hana nyang meunang.",
+    "versusTextBeerPongAim": "Arah",
+    "versusTextBeerPongPower": "Teunaga",
+    "versusTextBeerPongShoot": "Seumeubiet",
+    "versusTextBeerPongCups": "Geulaih nyang leubèh",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Teumè bandum tantangan jép.",
     if (includesDrinkingPrompts)
@@ -1761,6 +1783,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Nuwe tellers word vanaf hierdie opdatering aangeteken.",
     "gameStats_spins": "Draaie",
     "rouletteModeForFun": "Vir die pret",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Elke speler het drie gooie na dieselfde opstelling van tien leë virtuele bekers. Swiep die bal opwaarts: die rigting, afstand en spoed van di"
+      "e beweging bepaal sy vlug. Opsionele mik- en kragkontroles is beskikbaar. Elke beker wat getref word, tel een punt en word verwyder. Die beke"
+      "rs word vir die volgende speler teruggesit. Die hoogste telling wen; gelyke tellings is ’n gelykopuitslag.",
+    "versusTextBeerPongAim": "Mik",
+    "versusTextBeerPongPower": "Krag",
+    "versusTextBeerPongShoot": "Gooi",
+    "versusTextBeerPongCups": "Oorblywende bekers",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ontdek elke drankopdrag.",
     if (includesDrinkingPrompts)
@@ -2299,6 +2330,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Mfiri foforo a ɛkan no fi nsakrae yi so hyɛ ase kyerɛw nsɛm.",
     "gameStats_spins": "Ntwiri",
     "rouletteModeForFun": "Anigyede nti",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Agodifo biara wɔ hokwan mmiɛnsa a ɔde bɛtow bɔɔl no akɔ nkuruwa du a hwee nni mu a wɔahyehyɛ no pɛpɛɛpɛ wɔ agodie no mu. Fa wo nsateaa pia bɔ"
+      "ɔl no kɔ soro: ɔkwan a wopia, kwan tenten ne ahoɔhare na ɛkyerɛ sɛnea ɛbɛtu. Sɛ wopɛ a wubetumi ahyɛ baabi a wode bɛtow ne ahoɔden no so. Kur"
+      "uwa biara a bɔɔl no kɔ mu ma wo nkontaa baako na woyi fi hɔ. Wɔsan hyehyɛ nkuruwa no ma odifo a odi hɔ no. Nea onya nkontaa pii no na odi nko"
+      "nim; sɛ nkontaa no yɛ pɛ a, obiara nni nkonim.",
+    "versusTextBeerPongAim": "Baabi a wobɛtow",
+    "versusTextBeerPongPower": "Ahoɔden",
+    "versusTextBeerPongShoot": "Tow",
+    "versusTextBeerPongCups": "Nkuruwa a aka",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Hu biribiara a ɛkanyan obi ma ɔnom nsa.",
     if (includesDrinkingPrompts)
@@ -2805,6 +2846,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "አዲሶቹ ቆጣሪዎች ከዚህ ዝማኔ ጀምሮ ይመዘግባሉ።",
     "gameStats_spins": "ማሽከርከሮች",
     "rouletteModeForFun": "ለመዝናናት",
+    "versusTextBeerPong": "ቢር ፖንግ",
+    "versusTextBeerPongInfo":
+      "እያንዳንዱ ተጫዋች አሥር ባዶ ምናባዊ ኩባያዎች በተመሳሳይ አቀማመጥ ላይ ሦስት ጊዜ ኳስ ይወረውራል። ኳሱን ወደ ላይ አንሸራትት፤ የእንቅስቃሴው አቅጣጫ፣ ርቀትና ፍጥነት የኳሱን በረራ ይወስናሉ። አማራጭ የማነጣጠሪያና የኃይል"
+      " መቆጣጠሪያዎች አሉ። ኳስ የገባበት እያንዳንዱ ኩባያ አንድ ነጥብ ይሰጣል እና ይወገዳል። ለሚቀጥለው ተጫዋች ኩባያዎቹ እንደገና ይደረደራሉ። ብዙ ነጥብ ያገኘ ያሸንፋል፤ እኩል ነጥብ ከሆነ አቻ ነው።",
+    "versusTextBeerPongAim": "ማነጣጠር",
+    "versusTextBeerPongPower": "ኃይል",
+    "versusTextBeerPongShoot": "ወርውር",
+    "versusTextBeerPongCups": "ቀሪ ኩባያዎች",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "እያንዳንዱን የመጠጫ ጥያቄ ያግኙ።",
     if (includesDrinkingPrompts)
@@ -3337,6 +3386,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "تبدأ العدادات الجديدة بتسجيل البيانات من هذا التحديث فصاعدًا.",
     "gameStats_spins": "الدورات",
     "rouletteModeForFun": "للمتعة",
+    "versusTextBeerPong": "بير بونغ",
+    "versusTextBeerPongInfo":
+      "لكل لاعب ثلاث رميات نحو الترتيب نفسه من عشرة أكواب افتراضية فارغة. اسحب الكرة إلى أعلى: اتجاه الحركة ومسافتها وسرعتها تحدد مسارها. تتوفر أدوا"
+      "ت اختيارية للتحكم في التصويب والقوة. كل كوب تصيبه يحسب نقطة واحدة ويُزال. تُعاد الأكواب إلى ترتيبها للاعب التالي. يفوز صاحب النقاط الأكثر؛ وع"
+      "ند تساوي النقاط تكون النتيجة تعادلاً.",
+    "versusTextBeerPongAim": "التصويب",
+    "versusTextBeerPongPower": "القوة",
+    "versusTextBeerPongShoot": "ارمِ",
+    "versusTextBeerPongCups": "الأكواب المتبقية",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "اكتشاف كل موجه الشرب.",
     if (includesDrinkingPrompts)
@@ -3891,6 +3949,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "নতুন কাউণ্টাৰবোৰে এই আপডেটৰ পৰা তথ্য লিপিবদ্ধ কৰে।",
     "gameStats_spins": "ঘূৰণ",
     "rouletteModeForFun": "ধেমালিৰ বাবে",
+    "versusTextBeerPong": "বিয়েৰ পং",
+    "versusTextBeerPongInfo":
+      "প্ৰতিজন খেলুৱৈয়ে একে ধৰণে সজোৱা দহটা খালী ভাৰ্চুৱেল কাপলৈ তিনিবাৰ বল দলিয়াব পাৰে। বলটো ওপৰলৈ আঙুলিৰে ঠেলক: আঙুলিৰ গতিৰ দিশ, দূৰত্ব আৰু বেগে"
+      " বলটোৰ উৰণ নিৰ্ধাৰণ কৰে। ইচ্ছা কৰিলে লক্ষ্য আৰু শক্তি নিয়ন্ত্ৰণ কৰিব পাৰি। বল সোমোৱা প্ৰতিটো কাপে এটা পইণ্ট দিয়ে আৰু কাপটো আঁতৰোৱা হয়। পৰৱ"
+      "ৰ্তী খেলুৱৈৰ বাবে কাপবোৰ পুনৰ সজোৱা হয়। বেছি পইণ্ট পোৱাজন জয়ী; সমান পইণ্ট হ'লে ড্ৰ।",
+    "versusTextBeerPongAim": "লক্ষ্য",
+    "versusTextBeerPongPower": "শক্তি",
+    "versusTextBeerPongShoot": "দলিয়াওক",
+    "versusTextBeerPongCups": "বাকী কাপ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "প্ৰতিটো মদ্যপানৰ প্ৰমপ্ট আৱিষ্কাৰ কৰক।",
     if (includesDrinkingPrompts)
@@ -4431,6 +4498,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "नवे काउंटर ई अपडेट से दर्ज होइहैं।",
     "gameStats_spins": "घुमाव",
     "rouletteModeForFun": "मस्ती खातिर",
+    "versusTextBeerPong": "बीयर पोंग",
+    "versusTextBeerPongInfo":
+      "हर खिलाड़ी का दस खाली आभासी कपन की एक जइस गोटाई मा तीन बेर गेंद फेंके का मौका मिलत है। गेंद का ऊपर की ओर सरकावा: चाल की दिसा, दूरी अउर रफ्तार"
+      " ओकर उड़ान तय करत हैं। चाहा तौ निशाना अउर ताकत का अलग से साध सकत हौ। गेंद जउन कप मा गिरै, ओकर एक अंक मिलै अउर उ कप हटाइ दीन जाय। अगिला खिलाड़"
+      "ी खातिर कप फेर लगाइ दीन जायँ। जेकरे ज्यादा अंक होइं उ जीतै; बराबर अंक मा बराबरी।",
+    "versusTextBeerPongAim": "निशाना",
+    "versusTextBeerPongPower": "ताकत",
+    "versusTextBeerPongShoot": "फेंका",
+    "versusTextBeerPongCups": "बचे कप",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीयै के सभै सवाल अउर काम खोजा।",
     if (includesDrinkingPrompts)
@@ -4959,6 +5035,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Yeni sayğaclar bu yeniləmədən etibarən məlumatları qeyd edir.",
     "gameStats_spins": "Fırlatmalar",
     "rouletteModeForFun": "Əyləncə üçün",
+    "versusTextBeerPong": "Bir ponq",
+    "versusTextBeerPongInfo":
+      "Hər oyunçunun eyni düzülüşdəki on boş virtual stəkana üç atış haqqı var. Topu yuxarı sürüşdür: hərəkətin istiqaməti, məsafəsi və sürəti uçuşu"
+      " müəyyən edir. İstəyə bağlı nişan və güc idarələri mövcuddur. Hər vurulan stəkan bir xal qazandırır və götürülür. Stəkanlar növbəti oyunçu üç"
+      "ün yenidən düzülür. Daha çox xal toplayan qalib gəlir; xallar bərabərdirsə, heç-heçədir.",
+    "versusTextBeerPongAim": "Nişan",
+    "versusTextBeerPongPower": "Güc",
+    "versusTextBeerPongShoot": "At",
+    "versusTextBeerPongCups": "Qalan stəkanlar",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Hər içki təklifini kəşf edin.",
     if (includesDrinkingPrompts)
@@ -5508,6 +5593,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "نوکیں شمّار همے آپڈیٹ ءَ چه ثبت بنت.",
     "gameStats_spins": "چرّینگ",
     "rouletteModeForFun": "مستی ءِ هاترا",
+    "versusTextBeerPong": "بیر پونگ",
+    "versusTextBeerPongInfo":
+      "هر بازیکن ءَ ده خالی مجازی کپ ءِ همے بندوک ءَ سئے رند بال جَنَگ ءِ موقع رسیت۔ بال ءَ بورز ءَ بکش: کشگ ءِ روگ، دوری و تُندی ءَ بال ءِ پرواز مق"
+      "رر بیت۔ اگاں لوٹئے، نشانہ و زور ءِ کنٹرول ءَ کارمرز کن۔ هر کپ ءَ کہ بال تہ ءَ رود، یک پوائنٹ رسیت و کپ ہٹائنیت۔ دیم ءِ بازیکن ءِ واستہ کپ دگہ"
+      " رند بندوک بیت۔ کسے کہ بازیں پوائنٹ داریت بردیت؛ پوائنٹ برابر کپاں، برابر انت۔",
+    "versusTextBeerPongAim": "نشانہ",
+    "versusTextBeerPongPower": "زور",
+    "versusTextBeerPongShoot": "بجن",
+    "versusTextBeerPongCups": "بمانتگیں کپ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "نوشگ ءِ سجّهیں سوال و چیلنجان بدار.",
     if (includesDrinkingPrompts)
@@ -6050,6 +6144,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Impendwa impya shalalembwa ukufuma pa kulenga iyi programu iya nomba ukutwalilila.",
     "gameStats_spins": "Ukuposa",
     "rouletteModeForFun": "Pa kusekelela fye",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Cila mubembi wa kusefya ali na mipata itatu iya kuposa bola mu fikopo ikumi ifyabula icili mukati ifyabikwa cimo cine mu kusefya. Tinta bola "
+      "ukuya pa mulu: uko uletinta, umusango wa kutali ne lubilo fyalanga uko bola ileya. Nga walefwaya, wasala ukulanga uko bola ileya no maka. Ici"
+      "kopo conse ico bola yaingilamo cileta ipoindi limo kabili cilefumyapo. Ifikopo filebikwa nakabili pa muntu ukonkapo. Uukwata amapointi ayengi"
+      " eucimfya; nga yalingana, mwalilingana.",
+    "versusTextBeerPongAim": "Ukulanga uko ileya",
+    "versusTextBeerPongPower": "Amaka",
+    "versusTextBeerPongShoot": "Posa",
+    "versusTextBeerPongCups": "Ifikopo ifyashala",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Sanga amashiwi yonse ya kunwa.",
     if (includesDrinkingPrompts)
@@ -6588,6 +6692,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Новите броячи отчитат данни от тази актуализация нататък.",
     "gameStats_spins": "Завъртания",
     "rouletteModeForFun": "За забавление",
+    "versusTextBeerPong": "Биър понг",
+    "versusTextBeerPongInfo":
+      "Всеки играч има три хвърляния към еднаква подредба от десет празни виртуални чаши. Плъзни топчето нагоре: посоката, дължината и скоростта на "
+      "жеста определят полета му. Има допълнителни контроли за прицелване и сила. Всяка уцелена чаша носи една точка и се премахва. Чашите се възста"
+      "новяват за следващия играч. Печели по-високият резултат; при равенство играта е наравно.",
+    "versusTextBeerPongAim": "Прицелване",
+    "versusTextBeerPongPower": "Сила",
+    "versusTextBeerPongShoot": "Хвърли",
+    "versusTextBeerPongCups": "Оставащи чаши",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Открийте всички предизвикателства с пиене.",
     if (includesDrinkingPrompts)
@@ -7130,6 +7243,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "नया गिनती ए अपडेट के बाद से दर्ज होई।",
     "gameStats_spins": "घुमावल",
     "rouletteModeForFun": "मनोरंजन खातिर",
+    "versusTextBeerPong": "बियर पोंग",
+    "versusTextBeerPongInfo":
+      "हर खिलाड़ी के दस गो खाली आभासी कप के एके जइसन सजावट में तीन बेर गेंद फेंके के मौका मिली। गेंद के ऊपर ओर सरकाईं: एह चाल के दिसा, दूरी आ गति ओक"
+      "र उड़ान तय करी। चाहीं त निशाना आ ताकत के नियंत्रण के इस्तेमाल करीं। जवना कप में गेंद गिरी ओकर एक अंक मिली आ ऊ कप हट जाई। अगिला खिलाड़ी खातिर "
+      "कप फेर सजावल जाई। जेकर अंक अधिक होई ऊ जीती; बराबर अंक पर मुकाबला बराबर रही।",
+    "versusTextBeerPongAim": "निशाना",
+    "versusTextBeerPongPower": "ताकत",
+    "versusTextBeerPongShoot": "फेंकीं",
+    "versusTextBeerPongCups": "बाकी कप",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीए के सभे चुनौती खोजऽ।",
     if (includesDrinkingPrompts)
@@ -7691,6 +7813,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Jati kuraw bɛna sɛbɛn ka bɔ kura in na.",
     "gameStats_spins": "Munumunuliw",
     "rouletteModeForFun": "Ɲɛnajɛ kama",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Tulonkɛla kelen-kelen bɛ se ka balon fili siɲɛ saba ka ɲɛsin vɛri tan ma, fɛn tɛ minnu kɔnɔ, minnu labɛnnen bɛ cogo kelen na tulon kɔnɔ. I bo"
+      "lo nɔgɔnin sama balon kan ka taa sanfɛ: a sama sirali, a ka jan ni a ka teli de bɛ balon ka pan sira latigɛ. Ni i b'a fɛ i bɛ se ka balon ka "
+      "sira ni fanga ɲɛnabɔ. Balon bɛ don vɛri min kɔnɔ, o vɛri bɛ point kelen di ani a bɛ bɔ yen. Vɛriw bɛ labɛn kokura tulonkɛla nata ye. Min ka p"
+      "oint caya ni tɔ ta ye o de bɛ se; ni u ka pointw kelen ye, u bɛ bɛn.",
+    "versusTextBeerPongAim": "Sira",
+    "versusTextBeerPongPower": "Fanga",
+    "versusTextBeerPongShoot": "Fili",
+    "versusTextBeerPongCups": "Vɛri minnu tora",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Minni défiw bɛɛ sɔrɔ.",
     if (includesDrinkingPrompts)
@@ -8225,6 +8357,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "নতুন কাউন্টারগুলো এই আপডেট থেকে তথ্য রেকর্ড করে।",
     "gameStats_spins": "স্পিন",
     "rouletteModeForFun": "মজার জন্য",
+    "versusTextBeerPong": "বিয়ার পং",
+    "versusTextBeerPongInfo":
+      "প্রত্যেক খেলোয়াড় দশটি খালি ভার্চুয়াল কাপের একই বিন্যাসে তিনবার বল ছুড়তে পারবে। বলটি ওপরের দিকে সোয়াইপ করুন: অঙ্গভঙ্গির দিক, দূরত্ব ও গতি"
+      " বলের গতিপথ নির্ধারণ করে। লক্ষ্য ও শক্তির ঐচ্ছিক নিয়ন্ত্রণও রয়েছে। প্রতিটি কাপে বল পড়লে এক পয়েন্ট পাওয়া যায় এবং কাপটি সরানো হয়। পরের খ"
+      "েলোয়াড়ের জন্য কাপগুলো আবার সাজানো হয়। বেশি পয়েন্ট পাওয়া খেলোয়াড় জয়ী; সমান পয়েন্ট হলে ড্র।",
+    "versusTextBeerPongAim": "লক্ষ্য",
+    "versusTextBeerPongPower": "শক্তি",
+    "versusTextBeerPongShoot": "ছুড়ুন",
+    "versusTextBeerPongCups": "বাকি কাপ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "প্রতিটি পানীয় প্রম্পট আবিষ্কার করুন.",
     if (includesDrinkingPrompts)
@@ -8769,6 +8910,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "གྲངས་ཀ་གསར་པ་གསར་བརྗེ་འདི་ནས་བཟུང་ཐོ་འགོད་བྱེད།",
     "gameStats_spins": "བསྐོར་ཐེངས།",
     "rouletteModeForFun": "སྤྲོ་སྐྱིད་ཆེད།",
+    "versusTextBeerPong": "བི་ཡར་པོང་།",
+    "versusTextBeerPongInfo":
+      "རྩེད་མོ་བ་རེ་རེས་རྩེད་མོའི་ནང་གི་ཕོར་པ་སྟོང་པ་བཅུ་གོ་རིམ་གཅིག་པར་བསྒྲིགས་པའི་ནང་ལ་སྤོ་ལོ་ཐེངས་གསུམ་འཕེན་ཆོག མཛུབ་མོས་སྤོ་ལོ་གྱེན་དུ་འདྲུད། འད"
+      "ྲུད་པའི་ཁ་ཕྱོགས་དང་རྒྱང་ཚད། མྱུར་ཚད་བཅས་ཀྱིས་སྤོ་ལོའི་འཕུར་ལམ་ཐག་གཅོད། དགོས་ན་དམིགས་ས་དང་ཤུགས་ཚད་ཀྱི་ཚོད་འཛིན་སྤྱོད་ཆོག སྤོ་ལོ་འཛུལ་སའི་ཕོར་པ"
+      "་རེ་ལ་སྐར་མ་གཅིག་ཐོབ་ཅིང་ཕོར་པ་དེ་ཕྱིར་འདོན། རྩེད་མོ་བ་རྗེས་མའི་ཆེད་ཕོར་པ་བསྐྱར་དུ་སྒྲིག སྐར་མ་མང་བ་རྒྱལ། སྐར་མ་མཉམ་ན་མཉམ་འབྲས་ཡིན།",
+    "versusTextBeerPongAim": "དམིགས་ས།",
+    "versusTextBeerPongPower": "ཤུགས་ཚད།",
+    "versusTextBeerPongShoot": "འཕེན།",
+    "versusTextBeerPongCups": "ལྷག་མའི་ཕོར་པ།",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "འཐུང་བའི་འགྲན་སློང་ཚང་མ་རྙེད་པར་བྱ།",
     if (includesDrinkingPrompts)
@@ -9330,6 +9480,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "बे आपडेटनिफ्राय गोदान साननायफोर लिरना दोनजागोन।",
     "gameStats_spins": "बेरायनायफोर",
     "rouletteModeForFun": "खालि रंजानायनि थाखाय",
+    "versusTextBeerPong": "बियार पं",
+    "versusTextBeerPongInfo":
+      "मोनफ्रोम गेलेग्राया गेलेनायनि दहा लांदां भार्चुयेल कपफोरखौ एखे रोखोमै साजायनायाव खेबथाम बल गारनो हायो। बलखौ गोजौथिं सुआयप खालाम: सुआयपनि दिथा"
+      ", गोजानथि आरो गोख्रैथिया बेनि बिरनायनि राहाखौ थि खालामो। लुबैयोब्ला थांखि आरो गोहो कनट्रल बाहायनो हायो। जेराय कपआव बल हाबो, बै कपआ मोनसे पइन्"
+      "ट होयो आरो बोखारनाय जायो। उननि गेलेग्रानि थाखाय कपफोरखौ फिन साजायो। बांसिन पइन्ट मोनग्राया देरहायो; समान पइन्टआ समान जाफुंसार।",
+    "versusTextBeerPongAim": "थांखि",
+    "versusTextBeerPongPower": "गोहो",
+    "versusTextBeerPongShoot": "गार",
+    "versusTextBeerPongCups": "बाकि कपफोर",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "लोंनायनि गासै सोंथि आरो जेंनाफोर दिहुन।",
     if (includesDrinkingPrompts)
@@ -9852,6 +10011,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Els nous comptadors es registren a partir d’aquesta actualització.",
     "gameStats_spins": "Tirades",
     "rouletteModeForFun": "Per diversió",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Cada jugador té tres llançaments contra una mateixa formació de deu gots virtuals buits. Llença la pilota lliscant el dit cap amunt: la direc"
+      "ció, la distància i la velocitat del gest determinen el vol. Hi ha controls opcionals de punteria i força. Cada got encertat suma un punt i e"
+      "s retira. La formació es restableix per al jugador següent. Guanya qui aconsegueixi més punts; si tenen els mateixos punts, empaten.",
+    "versusTextBeerPongAim": "Punteria",
+    "versusTextBeerPongPower": "Força",
+    "versusTextBeerPongShoot": "Llançar",
+    "versusTextBeerPongCups": "Gots restants",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Descobriu cada indicació per beure.",
     if (includesDrinkingPrompts)
@@ -10392,6 +10560,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Ang bag-ong mga ihap sugdan og rekord gikan niining update.",
     "gameStats_spins": "Mga pagtuyok",
     "rouletteModeForFun": "Para sa kalingawan",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Ang matag magdudula adunay tulo ka higayon sa paglabay sa bola ngadto sa parehas nga han-ay sa napulo ka walay sulod nga virtual nga baso. I-"
+      "swipe ang bola pataas: ang direksiyon, gilay-on, ug kapaspas sa lihok maoy magbuot sa paglupad niini. Mahimong gamiton ang mga kontrol sa pag"
+      "tumong ug kusog kon gusto. Matag baso nga masudlan sa bola naghatag og usa ka puntos ug kuhaon. Ipahimutang pag-usab ang mga baso alang sa su"
+      "nod nga magdudula. Ang adunay daghang puntos maoy modaog; tabla kon parehas ang puntos.",
+    "versusTextBeerPongAim": "Pagtumong",
+    "versusTextBeerPongPower": "Kusog",
+    "versusTextBeerPongShoot": "Ilabay",
+    "versusTextBeerPongCups": "Nahibiling mga baso",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Diskobreha ang tanang pahayag sa pag-inom.",
     if (includesDrinkingPrompts)
@@ -10939,6 +11117,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ژمێرە نوێیەکان لەم نوێکردنەوەیە بەدواوە تۆمار دەکرێن.",
     "gameStats_spins": "سووڕاندنەکان",
     "rouletteModeForFun": "بۆ خۆشی",
+    "versusTextBeerPong": "بیر پۆنگ",
+    "versusTextBeerPongInfo":
+      "هەر یاریزانێک سێ فڕێدانی تۆپی هەیە بەرەو هەمان ڕیزبەندی دە پەرداخی مەجازی بەتاڵ. تۆپەکە بەرەو سەرەوە ڕاکێشە: ئاراستە، دووری و خێرایی جووڵەکە "
+      "ڕێڕەوی فڕینی دیاری دەکەن. کۆنترۆڵی ئارەزوومەندانەی نیشانەگرتن و هێز بەردەستن. هەر پەرداخێک تۆپەکەی تێبکەوێت یەک خاڵ دەدات و لادەبرێت. پەرداخە"
+      "کان بۆ یاریزانی دواتر دووبارە ڕیزدەکرێنەوە. ئەوەی خاڵی زیاتر بێت دەباتەوە؛ خاڵی یەکسان واتە یەکسانبوون.",
+    "versusTextBeerPongAim": "نیشانەگرتن",
+    "versusTextBeerPongPower": "هێز",
+    "versusTextBeerPongShoot": "فڕێبدە",
+    "versusTextBeerPongCups": "پەرداخە ماوەکان",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "هەموو ئەرکەکانی خواردنەوە بدۆزەوە.",
     if (includesDrinkingPrompts)
@@ -11488,6 +11675,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Nouvo konter i ganny anrezistre apartir sa mizazour.",
     "gameStats_spins": "Tour",
     "rouletteModeForFun": "Pour anmizman",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Sak zwe i annan trwa lanse ver menm laranzman dis ver vid dan zwe. Glis laboul ver anler: direksyon, distans ek vites mouvman i determinen ki"
+      " mannyer i vole. Ou kapab servi kontrol pour vize ek lafors si ou anvi. Sak ver ki laboul i antre ladan i donn en pwen e i ganny retire. Bann"
+      " ver i ganny remet an plas pour lot zwe. Sa ki annan plis pwen i gannyen; si pwen i egal, i match nil.",
+    "versusTextBeerPongAim": "Vize",
+    "versusTextBeerPongPower": "Lafors",
+    "versusTextBeerPongShoot": "Lanse",
+    "versusTextBeerPongCups": "Ver ki reste",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Dekouver tou bann defi bwar.",
     if (includesDrinkingPrompts)
@@ -12020,6 +12216,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Nová počítadla zaznamenávají údaje od této aktualizace.",
     "gameStats_spins": "Zatočení",
     "rouletteModeForFun": "Pro zábavu",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Každý hráč má tři hody na stejné rozestavení deseti prázdných virtuálních kelímků. Hoď míček tahem vzhůru: směr, délka a rychlost gesta určuj"
+      "í jeho dráhu. K dispozici je volitelné ovládání míření a síly. Každý zasažený kelímek přidá jeden bod a je odstraněn. Pro dalšího hráče se ke"
+      "límky vrátí na místo. Vyhrává vyšší skóre; při rovnosti bodů nastává remíza.",
+    "versusTextBeerPongAim": "Míření",
+    "versusTextBeerPongPower": "Síla",
+    "versusTextBeerPongShoot": "Hodit",
+    "versusTextBeerPongCups": "Zbývající kelímky",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Objevte každou výzvu k pití.",
     if (includesDrinkingPrompts)
@@ -12557,6 +12762,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Nye tællere registreres fra denne opdatering.",
     "gameStats_spins": "Drej",
     "rouletteModeForFun": "For sjov",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Hver spiller har tre kast mod den samme opstilling med ti tomme virtuelle krus. Stryg bolden opad: bevægelsens retning, længde og hastighed b"
+      "estemmer boldens bane. Valgfri sigte- og kraftkontroller er tilgængelige. Hvert krus, der rammes, giver ét point og fjernes. Krusene sættes t"
+      "ilbage til næste spiller. Flest point vinder; lige mange point giver uafgjort.",
+    "versusTextBeerPongAim": "Sigte",
+    "versusTextBeerPongPower": "Kraft",
+    "versusTextBeerPongShoot": "Kast",
+    "versusTextBeerPongCups": "Krus tilbage",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Opdag hver drikkeopfordring.",
     if (includesDrinkingPrompts)
@@ -13085,6 +13299,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Neue Zähler werden ab diesem Update erfasst.",
     "gameStats_spins": "Drehungen",
     "rouletteModeForFun": "Zum Spaß",
+    "versusTextBeerPong": "Beer Pong",
+    "versusTextBeerPongInfo":
+      "Jeder Spieler hat drei Würfe auf dieselbe Anordnung aus zehn leeren virtuellen Bechern. Wische den Ball nach oben: Richtung, Länge und Geschw"
+      "indigkeit der Wischbewegung bestimmen seine Flugbahn. Optionale Ziel- und Kraftregler sind verfügbar. Jeder getroffene Becher zählt einen Pun"
+      "kt und wird entfernt. Für den nächsten Spieler werden die Becher zurückgestellt. Wer mehr Punkte hat, gewinnt; bei Gleichstand endet das Spie"
+      "l unentschieden.",
+    "versusTextBeerPongAim": "Zielen",
+    "versusTextBeerPongPower": "Wurfkraft",
+    "versusTextBeerPongShoot": "Werfen",
+    "versusTextBeerPongCups": "Verbleibende Becher",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Entdecken Sie jede Trinkaufforderung.",
     if (includesDrinkingPrompts)
@@ -13646,6 +13870,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Za taagandiyyan wo ra, kabu taagawey ga hantumandi.",
     "gameStats_spins": "Kuubuyey",
     "rouletteModeForFun": "Gaani se",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Ciyako foo kul ga kware furu cee hinza ka koy kɔpu way kaŋ yaŋ ra hay kulu si, nga henna cere, ciya ra. Kware candi beene: candi fondo, moora"
+      "y nda cahã ga kware dira fondow tabbatandi. Ni ga hin ka goy nda fondow nda gaabo juwaley nda ni ga ba. Kɔpu foo kul kaŋ kware furo a ra ga n"
+      "o point foo, i ga kaa a. Kɔpuyey ga hanse koyne ciyako kaŋ ga kaa se. Bora kaŋ gonda point boobo ga hin; nda i saba, sabama.",
+    "versusTextBeerPongAim": "Fondo",
+    "versusTextBeerPongPower": "Gaabo",
+    "versusTextBeerPongShoot": "Furu",
+    "versusTextBeerPongCups": "Kɔpuyey kaŋ cindi",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Haŋyaŋ goyey kulu du.",
     if (includesDrinkingPrompts)
@@ -14191,6 +14424,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "इस अपडेट शा अग्गें नमें आंकड़े दर्ज होंदे न।",
     "gameStats_spins": "चक्कर",
     "rouletteModeForFun": "मस्ती आस्तै",
+    "versusTextBeerPong": "बीयर पोंग",
+    "versusTextBeerPongInfo":
+      "हर खिलाड़ी गी दस खाली आभासी कपें दी इक्को जनेई सजावट पर त्रै बारी गेंद सुट्टने दा मौका मिलदा ऐ। गेंद गी उप्पर बक्खी स्वाइप करो: चाल दी दिशा, "
+      "दूरी ते रफ्तार ओह्दी उड़ान तय करदी ऐ। जेकर चाहो तां निशाने ते ताकत दे नियंत्रण इस्तेमाल करो। जिस कप च गेंद पौंदी ऐ ओह्दा इक अंक मिलदा ऐ ते कप"
+      " हटाई दित्ता जंदा ऐ। अगले खिलाड़ी आस्तै कप परतियै सजाए जंदे न। मते अंक आला जित्तदा ऐ; बरोबर अंक होन पर बराबरी।",
+    "versusTextBeerPongAim": "निशाना",
+    "versusTextBeerPongPower": "ताकत",
+    "versusTextBeerPongShoot": "सुट्टो",
+    "versusTextBeerPongCups": "बाकी कप",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीने आह्ले सारे कार्ड खोजो।",
     if (includesDrinkingPrompts)
@@ -14752,6 +14994,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "މި އަޕްޑޭޓްގެ ފަހުން އަންނަ ކޮންމެ ފަހަރަކުވެސް، އެދުވަހުން ފެށިގެން އާ ކޭންޓަރުތައް ރެކޯޑްކުރެއެވެ.",
     "gameStats_spins": "އެނބުރުންތައް",
     "rouletteModeForFun": "މަޖާއަށް",
+    "versusTextBeerPong": "ބީއާ ޕޮންގް",
+    "versusTextBeerPongInfo":
+      "ކޮންމެ ކުޅުންތެރިއަކަށް އެއްގޮތަށް ތަރުތީބުކޮށްފައިވާ ހުސް ވާރޗުއަލް ތަށި ދިހައަކަށް ބޯޅަ ތިންފަހަރު އުކާލެވޭނެ. ބޯޅަ މަތިއަށް ސްވައިޕް ކުރޭ:"
+      " ދިމާ، ދުރުމިނާއި ސްޕީޑުން ބޯޅައިގެ ދިމާ ކަނޑައެޅޭނެ. ބޭނުންނަމަ އަމާޒާއި ބާރު ކޮންޓްރޯލް ކުރެވޭނެ. ބޯޅަ ވަން ކޮންމެ ތަށްޓަކަށް އެއް ޕޮއިންޓް"
+      " ލިބި ތަށި ނައްތާލެވޭނެ. ދެން އަންނަ ކުޅުންތެރިއަށް ތަށިތައް އަލުން ތަރުތީބުކުރެވޭނެ. ގިނަ ޕޮއިންޓް ހޯދި މީހާ މޮޅުވާނެ؛ ޕޮއިންޓް ހަމަހަމަނަމަ"
+      " ހަމަހަމަ.",
+    "versusTextBeerPongAim": "އަމާޒު",
+    "versusTextBeerPongPower": "ބާރު",
+    "versusTextBeerPongShoot": "އުކާލާ",
+    "versusTextBeerPongCups": "ބާކީހުރި ތަށިތައް",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ބޯން ޖެހޭ ހުރިހާ ކާޑުތަކެއް ހޯދާ.",
     if (includesDrinkingPrompts)
@@ -15298,6 +15550,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "གྱངས་ཁ་བརྐྱབ་མི་གསརཔ་ཚུ་གིས་དུས་མཐུན་འདི་ལས་ཐོ་བཀོད་འབདཝ་ཨིན།",
     "gameStats_spins": "བསྒྱིར་ཐེངས།",
     "rouletteModeForFun": "སྤྲོ་བའི་དོན་ལུ།",
+    "versusTextBeerPong": "བི་ཡར་པོང་།",
+    "versusTextBeerPongInfo":
+      "རྩེད་འགྲན་པ་རེ་རེ་གིས་ བཱོལ་ཚར་གསུམ་བཏང་ཚུགས། བརྡ་དོན་རྩེད་མོ་འདི་ནང་ ཕོརཔ་སྟོངམ་བཅུ་ཡོདཔ་ཨིན། ཕོརཔ་ཚུ་ རྩེད་འགྲན་པ་གཉིས་ཆ་ར་ལུ་ གཅིག་མཚུངས་ས"
+      "ྦེ་ བཀོད་སྒྲིག་འབད་དེ་ཡོདཔ་ཨིན། ཁྱོད་ཀྱི་མཛུབ་མོ་འདི་ བཱོལ་གུ་ཡར་བཤུད། ཁྱོད་ཀྱི་མཛུབ་མོ་གི་འགུལ་སྐྱོད་ཀྱི་ཕྱོགས་དང་རིང་ཚད་ དེ་ལས་མགྱོགས་ཚད་ཚུ"
+      "་གིས་ རླུང་ནང་ལུ་ བཱོལ་གྱི་ལམ་འདི་ གཏན་འབེབས་བཟོཝ་ཨིན། ཁྱོད་ལུ་དགོ་པ་ཅིན་ ཁ་ཕྱོགས་དང་ བཀོག་ནིའི་ཤུགས་འདི་གདམ་ཁ་རྐྱབ་ནི་ལུ་ ཁ་སྐོང་ཚད་འཛིན་ཚུ་"
+      "ལག་ལེན་འཐབ། བཱོལ་འདི་ཕོརཔ་ནང་ལུ་འགྱོཝ་ད་ སྐུགས་གཅིག་ཐོབ་ཨིན། ཕོརཔ་དེ་རྩེདམོ་ནང་ལས་བཏོན་བཏང་ཡོདཔ་ཨིན། ཤུལ་མམ་གྱི་རྩེད་འགྲན་པ་ཚུ་གི་དོན་ལུ་ ཕོར"
+      "པ་བཅུ་ཆ་ར་ ཁོང་རའི་གནས་རིམ་ངོ་མ་ནང་ ལོག་བཙུགས། སྐུགས་མངམ་ཐོབ་མི་རྩེད་འགྲན་པ་གིས་རྒྱལ་ཁ་ཐོབ་ཨིན། གལ་སྲིད་ རྩེད་འགྲན་པ་གཉིས་ཀྱི་ སྐུགས་གྱངས་ཁ་ག"
+      "ཅིག་མཚུངས་ཡོད་པ་ཅིན་ གཉིས་ཆ་ར་གིས་ རྒྱལ་ཁ་ཐོབ་མི་ཚུགས།",
+    "versusTextBeerPongAim": "དམིགས་གཏད།",
+    "versusTextBeerPongPower": "ནུས་ཤུགས།",
+    "versusTextBeerPongShoot": "བཀོག།",
+    "versusTextBeerPongCups": "ལྷག་ལུས་ཕོརཔ།",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "འཐུང་ཆུའི་བརྡ་སྟོན་རེ་རེ་བཞིན་འཚོལ་ཞིབ་འབད།",
     if (includesDrinkingPrompts)
@@ -15850,6 +16114,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Xexlẽdzesi yeyewo ƒe nudzraɖoɖo adze egɔme tso yeyewɔwɔ sia me.",
     "gameStats_spins": "Ʋuʋuwo",
     "rouletteModeForFun": "Hena dzidzɔkpɔkpɔ",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Fefewɔla ɖe sia ɖe ate ŋu aƒu bɔlu la zi etɔ̃ ɖe kɔpu wui siwo me naneke mele o, siwo woɖo ɖi nenema le fefea me, la me. He bɔlu la yi dzi kp"
+      "le asi: afi si nèhe asitsɔ la yi, didime kple kaba si nèhe wònɔna lae naɖo mɔ si bɔlu la ato. Àte ŋu azã mɔwo atsɔ aɖo afi si wòayi kple ŋusẽ"
+      " ne èdi. Kɔpu ɖe sia ɖe si me bɔlu la ge ɖo la na dzesi ɖeka eye woaɖe kɔpu la ɖa. Woagbugbɔ aɖo kɔpuawo ɖi na fefewɔla si kplɔe ɖo. Ame si x"
+      "ɔ dzesi geɖe wu la aɖu dzi; ne dzesiawo sɔ la, woasɔ.",
+    "versusTextBeerPongAim": "Mɔ Si Wòayi",
+    "versusTextBeerPongPower": "Ŋusẽ",
+    "versusTextBeerPongShoot": "Ƒu",
+    "versusTextBeerPongCups": "Kɔpu Siwo Susɔ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ke ɖe ahanono ƒe nyawo katã dzi.",
     if (includesDrinkingPrompts)
@@ -16392,6 +16666,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Οι νέοι μετρητές καταγράφουν δεδομένα από αυτή την ενημέρωση και μετά.",
     "gameStats_spins": "Περιστροφές",
     "rouletteModeForFun": "Για πλάκα",
+    "versusTextBeerPong": "Μπιρ πονγκ",
+    "versusTextBeerPongInfo":
+      "Κάθε παίκτης έχει τρεις βολές προς την ίδια διάταξη δέκα άδειων εικονικών ποτηριών. Σύρε την μπάλα προς τα πάνω: η κατεύθυνση, η απόσταση και"
+      " η ταχύτητα της κίνησης καθορίζουν την τροχιά της. Υπάρχουν προαιρετικά χειριστήρια στόχευσης και δύναμης. Κάθε ποτήρι που πετυχαίνεις δίνει "
+      "έναν πόντο και αφαιρείται. Τα ποτήρια επαναφέρονται για τον επόμενο παίκτη. Κερδίζει όποιος έχει περισσότερους πόντους· οι ίσοι πόντοι σημαίν"
+      "ουν ισοπαλία.",
+    "versusTextBeerPongAim": "Στόχευση",
+    "versusTextBeerPongPower": "Δύναμη",
+    "versusTextBeerPongShoot": "Ρίψη",
+    "versusTextBeerPongCups": "Ποτήρια που απομένουν",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ανακαλύψτε κάθε προτροπή για κατανάλωση.",
     if (includesDrinkingPrompts)
@@ -16921,6 +17205,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "New counters are recorded from this update onwards.",
     "gameStats_spins": "Spins",
     "rouletteModeForFun": "For fun",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Each player has three throws at the same rack of ten empty virtual cups. Flick the ball upward to throw it: the direction, distance and speed"
+      " of your swipe determine its flight. Optional aim and power controls are available. Each cup hit scores one point and is removed. The rack re"
+      "sets for the next player. The higher score wins; equal scores draw.",
+    "versusTextBeerPongAim": "Aim",
+    "versusTextBeerPongPower": "Power",
+    "versusTextBeerPongShoot": "Throw",
+    "versusTextBeerPongCups": "Cups remaining",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Discover every drinking prompt.",
     if (includesDrinkingPrompts)
@@ -17449,6 +17742,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Los nuevos contadores se registran desde esta actualización.",
     "gameStats_spins": "Tiradas",
     "rouletteModeForFun": "Por diversión",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Cada jugador tiene tres lanzamientos contra la misma formación de diez vasos virtuales vacíos. Lanza la pelota deslizando el dedo hacia arrib"
+      "a: la dirección, la distancia y la velocidad del gesto determinan su vuelo. Hay controles opcionales de puntería y potencia. Cada vaso acerta"
+      "do suma un punto y se retira. La formación se restablece para el siguiente jugador. Gana quien consiga más puntos; si empatan, hay empate.",
+    "versusTextBeerPongAim": "Puntería",
+    "versusTextBeerPongPower": "Potencia",
+    "versusTextBeerPongShoot": "Lanzar",
+    "versusTextBeerPongCups": "Vasos restantes",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Descubre todas las frases de beber.",
     if (includesDrinkingPrompts)
@@ -17978,6 +18280,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Uute loendurite näite salvestatakse alates sellest uuendusest.",
     "gameStats_spins": "Keerutused",
     "rouletteModeForFun": "Lõbu pärast",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Igal mängijal on kolm viset sama kümnest tühjast virtuaalsest topsist koosneva asetuse pihta. Libista palli ülespoole: viipe suund, pikkus ja"
+      " kiirus määravad lennutrajektoori. Soovi korral saab kasutada sihtimise ja viskejõu juhtnuppe. Iga tabatud tops annab ühe punkti ja eemaldata"
+      "kse. Järgmise mängija jaoks pannakse topsid tagasi. Suurim punktisumma võidab; võrdsed punktid annavad viigi.",
+    "versusTextBeerPongAim": "Sihtimine",
+    "versusTextBeerPongPower": "Viskejõud",
+    "versusTextBeerPongShoot": "Viska",
+    "versusTextBeerPongCups": "Topse alles",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Avastage iga joogisoovi.",
     if (includesDrinkingPrompts)
@@ -18508,6 +18819,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "شمارنده‌های جدید از این به‌روزرسانی به بعد داده‌ها را ثبت می‌کنند.",
     "gameStats_spins": "چرخش‌ها",
     "rouletteModeForFun": "برای سرگرمی",
+    "versusTextBeerPong": "بیر پونگ",
+    "versusTextBeerPongInfo":
+      "هر بازیکن سه پرتاب به چیدمان یکسانی از ده لیوان مجازی خالی دارد. توپ را به بالا بکشید: جهت، طول و سرعت حرکت مسیر پرواز آن را تعیین می‌کند. کن"
+      "ترل‌های اختیاری نشانه‌گیری و قدرت هم وجود دارند. هر لیوانی که توپ به آن برسد یک امتیاز دارد و حذف می‌شود. لیوان‌ها برای نفر بعد دوباره چیده م"
+      "ی‌شوند. امتیاز بیشتر برنده است و امتیاز برابر به معنی مساوی است.",
+    "versusTextBeerPongAim": "نشانه‌گیری",
+    "versusTextBeerPongPower": "قدرت",
+    "versusTextBeerPongShoot": "پرتاب",
+    "versusTextBeerPongCups": "لیوان‌های باقی‌مانده",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "هر دستور نوشیدن را کشف کنید.",
     if (includesDrinkingPrompts)
@@ -19056,6 +19376,17 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Limtirɗe kesɗe danndetee gila kesɗitinal ngal.",
     "gameStats_spins": "Yiltugol",
     "rouletteModeForFun": "Ngam weltaare",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Kala jolfo ina waawi werlaade bal laabi tati. Koppiiji sappo ɗi ngalaa hay huunde ina ngoodi e ndeeɗoo fijo virtuel. Koppe ɗee ina njuɓɓinee "
+      "hono wootere wonande fiyooɓe ɗiɗo ɓee fof. Siftor junngo maa dow e dow bal. Tiimngal, njuuteendi e njaaweeki dille junngo maa ina kollita laa"
+      "wol bal e nder weeyo. So aɗa yiɗi, huutoro kuutorɗe ɓeydooje ngam suɓaade feere e doole werlaaji ɗii. So bal naatii e nder koppi, aɗa heɓa to"
+      "ɓɓere wootere. Nden koppuru ina ittaa e pijirlooji ɗii. Waɗde koppiiji sappo ɗii fof ngartiraa e nokkuuji mum en gadani ngam joloowo garoowo "
+      "oo. Ko jogiiɗo toɓɓe ɓurɗe heewde oo heɓata. So tawii fulɓe ɗiɗo ɓee ina njogii toɓɓe goote, hay gooto e maɓɓe heɓataa.",
+    "versusTextBeerPongAim": "Laawol",
+    "versusTextBeerPongPower": "Semmbe",
+    "versusTextBeerPongShoot": "Weddu",
+    "versusTextBeerPongCups": "Koppuuji heddiiɗi",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Yiytu haalaaji yarude fof.",
     if (includesDrinkingPrompts)
@@ -19588,6 +19919,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Uusia laskureita seurataan tästä päivityksestä alkaen.",
     "gameStats_spins": "Pyöräytykset",
     "rouletteModeForFun": "Huvin vuoksi",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Jokaisella pelaajalla on kolme heittoa samaan kymmenen tyhjän virtuaalimukin asetelmaan. Pyyhkäise palloa ylöspäin: eleen suunta, pituus ja n"
+      "opeus määräävät lentoradan. Tähtäystä ja voimaa voi säätää myös erillisillä säätimillä. Jokainen osuttu muki antaa pisteen ja poistetaan. Muk"
+      "it palautetaan seuraavaa pelaajaa varten. Eniten pisteitä saanut voittaa; tasapisteillä peli päättyy tasan.",
+    "versusTextBeerPongAim": "Tähtäys",
+    "versusTextBeerPongPower": "Voima",
+    "versusTextBeerPongShoot": "Heitä",
+    "versusTextBeerPongCups": "Mukeja jäljellä",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Tutustu kaikkiin juomiskehotuksiin.",
     if (includesDrinkingPrompts)
@@ -20136,6 +20476,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Mula sa update na ito magsisimulang magtala ang mga bagong counter.",
     "gameStats_spins": "Mga ikot",
     "rouletteModeForFun": "Para sa saya",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Bawat manlalaro ay may tatlong tira sa magkakaparehong ayos ng sampung walang lamang virtual na baso. I-swipe ang bola paitaas: ang direksiyo"
+      "n, layo at bilis ng galaw ang magtatakda ng lipad nito. May opsiyonal na kontrol sa pagtutok at lakas. Ang bawat basong natamaan ay katumbas "
+      "ng isang puntos at inaalis. Ibinabalik ang mga baso sa ayos para sa susunod na manlalaro. Panalo ang may pinakamaraming puntos; tabla kung pa"
+      "reho.",
+    "versusTextBeerPongAim": "Tutok",
+    "versusTextBeerPongPower": "Lakas",
+    "versusTextBeerPongShoot": "Ihagis",
+    "versusTextBeerPongCups": "Natitirang baso",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Tuklasin ang bawat hamon sa pag-inom.",
     if (includesDrinkingPrompts)
@@ -20669,6 +21019,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Nýggir teljarar verða skrásettir frá hesi dagføringini.",
     "gameStats_spins": "Snaringar",
     "rouletteModeForFun": "Til stuttleika",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Hvør spælari hevur trý køst móti somu uppstilling av tíggju tómum sýndarkoppum. Strúka bóltin uppeftir: kósin, longdin og ferðin á rørsluni a"
+      "vgera flogið. Tú kanst eisini nýta stillingar fyri mið og megi. Hvør koppur, sum verður raktur, gevur eitt stig og verður tikin burtur. Koppa"
+      "rnir verða settir upp aftur til næsta spælara. Flest stig vinna; líka nógv stig geva javnleik.",
+    "versusTextBeerPongAim": "Miða",
+    "versusTextBeerPongPower": "Megi",
+    "versusTextBeerPongShoot": "Kasta",
+    "versusTextBeerPongCups": "Koppar eftir",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Uppliv hvørja drekkiboð.",
     if (includesDrinkingPrompts)
@@ -21226,6 +21585,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Xexlẽ yɔyɔ lɛ tɔn hinhɛn do na jɛ́ gɔmɛ sín trɔtrɔ́ é mɛ.",
     "gameStats_spins": "Trɔtrɔ́ lɛ",
     "rouletteModeForFun": "Nú ayajɛ",
+    "versusTextBeerPong": "Biya pong",
+    "versusTextBeerPongInfo":
+      "Ayihunmlimlixotɔ ɖokpo ɖokpo sixu nyi bɔlu ɔ azɔn atɔn. Acíví vɔ̌tɔ́ wǒ wɛ ɖò ayihun virtuel elɔ mɛ. È nɔ tò kɔfu lɛ ɖò ali ɖokpo ɔ nu nú ayi"
+      "hunmlimlixotɔ́ wè lɛ bǐ. Sɔ́ alɔví towe dó jǐ ɖò bɔlu ɔ jí. Ali e nu alɔví towe nɔ yì é, ga tɔn kpo wezun e é nɔ kán é kpo wɛ nɔ xlɛ́ ali e b"
+      "ɔlu ɔ na gbɔn ɖò jɔhɔn mɛ é. Enyi a jló hǔn, zán nǔ e è gɔ́ na lɛ é dó cyan ali e è na nyì bɔlu ɔ gbɔn é kpo hlɔnhlɔn e è na sɔ́ dó nyì é kpo"
+      ". Nú bɔlu ɔ byɔ kɔfu ɖé mɛ ɔ, a nɔ mɔ point ɖokpo. È nɔ ɖè kɔfu enɛ sín ayihun ɔ mɛ. Sɔ́ kɔfu wǒ lɛ bǐ ɖó tɛn yetɔn nukɔntɔn lɛ mɛ nú ayihunm"
+      "limlixotɔ́ e bɔ d’ewu é. Mɛ e ɖó point gègě é wɛ nɔ ɖu ɖò ayihun ɔ jí. Enyi ayihunmlimlixotɔ́ wè lɛ ɖó point susɔ ɖokpo ɔ ɔ, ye mɛ ɖě nɔ ɖu ɖ"
+      "ò yeɖée jí ǎ.",
+    "versusTextBeerPongAim": "Ali",
+    "versusTextBeerPongPower": "Hlɔnhlɔn",
+    "versusTextBeerPongShoot": "Nyì",
+    "versusTextBeerPongCups": "Kɔ́fu e kpò lɛ é",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Mɔ ahan nunu tɔn tẹ́nkpɔ́n lɛ bǐ.",
     if (includesDrinkingPrompts)
@@ -21753,6 +22124,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Les nouveaux compteurs sont enregistrés à partir de cette mise à jour.",
     "gameStats_spins": "Tours",
     "rouletteModeForFun": "Pour le plaisir",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Chaque joueur dispose de trois lancers sur la même disposition de dix gobelets virtuels vides. Faites glisser la balle vers le haut : la dire"
+      "ction, la distance et la vitesse du geste déterminent sa trajectoire. Des commandes de visée et de puissance sont disponibles en option. Chaq"
+      "ue gobelet atteint rapporte un point et est retiré. Les gobelets sont remis en place pour le joueur suivant. Le plus grand score gagne ; à ég"
+      "alité, match nul.",
+    "versusTextBeerPongAim": "Visée",
+    "versusTextBeerPongPower": "Puissance",
+    "versusTextBeerPongShoot": "Lancer",
+    "versusTextBeerPongCups": "Gobelets restants",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Découvrez chaque invite à boire.",
     if (includesDrinkingPrompts)
@@ -22283,6 +22664,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Umi contador pyahu oñeñongatúta ko actualización guive.",
     "gameStats_spins": "Jere",
     "rouletteModeForFun": "Vy'arã",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Peteĩteĩ oñembosaráiva ikatu omombo pe pelota mbohapy jey umi pa váso nandi oñemohendáva peteĩcha ñembosaráipe. Embosyry pe pelota yvate goty"
+      "o: moõ gotyopa, mombyrykue ha pya’ekue ombohape ijevy. Ikatu reiporu avei moõpa rembota ha mbarete ñangareko. Peteĩteĩ váso pe pelota oikéva "
+      "ome’ẽ peteĩ kyta ha ojepe’a. Umi váso oñemohenda jey pe oñembosaráiva upeiguápe g̃uarã. Heta kytave oguerekóva ogana; ojoja ramo, ndaipóri og"
+      "anáva.",
+    "versusTextBeerPongAim": "Jehupyty",
+    "versusTextBeerPongPower": "Mbarete",
+    "versusTextBeerPongShoot": "Emombo",
+    "versusTextBeerPongCups": "Váso hembýva",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Eikuaa opa ñe'ẽjoaju bebida je'u rehegua.",
     if (includesDrinkingPrompts)
@@ -22809,6 +23200,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "નવા કાઉન્ટર આ અપડેટથી ડેટા નોંધે છે.",
     "gameStats_spins": "ફેરા",
     "rouletteModeForFun": "મજા માટે",
+    "versusTextBeerPong": "બિયર પોંગ",
+    "versusTextBeerPongInfo":
+      "દરેક ખેલાડીને દસ ખાલી વર્ચ્યુઅલ કપની એકસરખી ગોઠવણી પર ત્રણ વાર બોલ ફેંકવાની તક મળે છે. બોલને ઉપર તરફ સ્વાઇપ કરો: હલનચલનની દિશા, અંતર અને ઝડપ "
+      "તેનો માર્ગ નક્કી કરે છે. નિશાન અને બળ માટે વૈકલ્પિક નિયંત્રણો પણ છે. દરેક કપમાં બોલ પડતાં એક અંક મળે છે અને તે કપ દૂર થાય છે. આગામી ખેલાડી મા"
+      "ટે કપ ફરી ગોઠવાય છે. વધુ અંક મેળવનાર જીતે છે; સમાન અંક હોય તો ડ્રો.",
+    "versusTextBeerPongAim": "નિશાન",
+    "versusTextBeerPongPower": "બળ",
+    "versusTextBeerPongShoot": "ફેંકો",
+    "versusTextBeerPongCups": "બાકી કપ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "દરેક પીવાના પ્રોમ્પ્ટ શોધો.",
     if (includesDrinkingPrompts)
@@ -23344,6 +23744,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Sabbin na’urorin ƙidaya suna fara rubuta bayanai daga wannan sabuntawa.",
     "gameStats_spins": "Juyawa",
     "rouletteModeForFun": "Don nishaɗi",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Kowane ɗan wasa yana da damar jefa ƙwallo sau uku zuwa ga kofi goma marasa komai da aka jera iri ɗaya a wasan. Ja ƙwallon sama da yatsa: alki"
+      "bla, nisa da saurin motsin suna ƙayyade tafiyarta. Akwai zaɓin sarrafa nufi da ƙarfi. Duk kofin da ƙwallon ta shiga yana ba da maki ɗaya kuma"
+      " a cire shi. Ana sake jera kofuna ga ɗan wasa na gaba. Mai maki mafi yawa ya yi nasara; idan maki sun yi daidai an tashi kunnen doki.",
+    "versusTextBeerPongAim": "Nufi",
+    "versusTextBeerPongPower": "Ƙarfi",
+    "versusTextBeerPongShoot": "Jefa",
+    "versusTextBeerPongCups": "Kofunan da suka rage",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Gano kowane abin sha.",
     if (includesDrinkingPrompts)
@@ -23854,6 +24263,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "המונים החדשים מתחילים לתעד נתונים מעדכון זה.",
     "gameStats_spins": "סיבובים",
     "rouletteModeForFun": "בשביל הכיף",
+    "versusTextBeerPong": "ביר פונג",
+    "versusTextBeerPongInfo":
+      "לכל שחקן יש שלוש זריקות לאותו סידור של עשר כוסות וירטואליות ריקות. החליקו את הכדור כלפי מעלה: הכיוון, המרחק ומהירות התנועה קובעים את מסלולו. "
+      "אפשר להשתמש גם בכלי כיוון ועוצמה. כל פגיעה בכוס שווה נקודה אחת והכוס מוסרת. הכוסות מוחזרות למקומן עבור השחקן הבא. מי שצובר יותר נקודות מנצח; "
+      "שוויון בנקודות הוא תיקו.",
+    "versusTextBeerPongAim": "כיוון",
+    "versusTextBeerPongPower": "עוצמה",
+    "versusTextBeerPongShoot": "זריקה",
+    "versusTextBeerPongCups": "כוסות שנותרו",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "גלה כל הנחיה לשתייה.",
     if (includesDrinkingPrompts)
@@ -24395,6 +24813,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "नए काउंटर इस अपडेट से डेटा दर्ज करना शुरू करते हैं।",
     "gameStats_spins": "स्पिन",
     "rouletteModeForFun": "मज़े के लिए",
+    "versusTextBeerPong": "बियर पोंग",
+    "versusTextBeerPongInfo":
+      "हर खिलाड़ी को दस खाली वर्चुअल कपों की एक जैसी सजावट पर तीन बार गेंद फेंकने का मौका मिलता है। गेंद को ऊपर की ओर स्वाइप करें: इशारे की दिशा, दू"
+      "री और गति उसकी उड़ान तय करती हैं। निशाने और ताकत के वैकल्पिक नियंत्रण उपलब्ध हैं। हर कप पर निशाना लगने से एक अंक मिलता है और कप हट जाता है। अ"
+      "गले खिलाड़ी के लिए कप फिर से सजाए जाते हैं। अधिक अंक वाला जीतता है; बराबर अंक पर मुकाबला बराबर रहता है।",
+    "versusTextBeerPongAim": "निशाना",
+    "versusTextBeerPongPower": "ताकत",
+    "versusTextBeerPongShoot": "फेंकें",
+    "versusTextBeerPongCups": "बचे हुए कप",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीने के हर संकेत का पता लगाएं।",
     if (includesDrinkingPrompts)
@@ -24923,6 +25350,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Novi brojači bilježe podatke od ovog ažuriranja.",
     "gameStats_spins": "Vrtnje",
     "rouletteModeForFun": "Za zabavu",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Svaki igrač ima tri bacanja na isti raspored deset praznih virtualnih čaša. Povuci lopticu prema gore: smjer, duljina i brzina pokreta određu"
+      "ju njezin let. Dostupne su opcionalne kontrole ciljanja i snage. Svaka pogođena čaša donosi jedan bod i uklanja se. Čaše se vraćaju za sljede"
+      "ćeg igrača. Pobjeđuje veći broj bodova; isti broj znači neriješeno.",
+    "versusTextBeerPongAim": "Ciljanje",
+    "versusTextBeerPongPower": "Snaga",
+    "versusTextBeerPongShoot": "Baci",
+    "versusTextBeerPongCups": "Preostale čaše",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Otkrijte svaki upit za piće.",
     if (includesDrinkingPrompts)
@@ -25451,6 +25887,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Nouvo kontè yo kòmanse anrejistre done depi mizajou sa a.",
     "gameStats_spins": "Tou",
     "rouletteModeForFun": "Pou plezi",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Chak jwè gen twa kout boul sou menm aranjman dis gode vityèl vid. Glise boul la anlè: direksyon, distans ak vitès mouvman an detèmine trajè l"
+      "i. Gen kontwòl opsyonèl pou vize ak fòs. Chak gode boul la antre ladan l bay yon pwen epi yo retire l. Yo remete gode yo pou pwochen jwè a. M"
+      "oun ki genyen plis pwen an genyen; si pwen yo egal, se match nil.",
+    "versusTextBeerPongAim": "Vize",
+    "versusTextBeerPongPower": "Fòs",
+    "versusTextBeerPongShoot": "Voye",
+    "versusTextBeerPongCups": "Gode ki rete",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Dekouvri chak èd memwa pou bwè.",
     if (includesDrinkingPrompts)
@@ -25989,6 +26434,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Az új számlálók ettől a frissítéstől kezdve rögzítik az adatokat.",
     "gameStats_spins": "Pörgetések",
     "rouletteModeForFun": "Szórakozásból",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Minden játékos háromszor dobhat ugyanarra a tíz üres virtuális pohárból álló elrendezésre. Húzd felfelé a labdát: a mozdulat iránya, hossza é"
+      "s sebessége határozza meg a röppályát. Opcionális célzás- és erőszabályozók is elérhetők. Minden eltalált pohár egy pontot ér és eltűnik. A k"
+      "övetkező játékosnak visszaállnak a poharak. A több pontot szerző nyer; azonos pontszámnál döntetlen.",
+    "versusTextBeerPongAim": "Célzás",
+    "versusTextBeerPongPower": "Erő",
+    "versusTextBeerPongShoot": "Dobás",
+    "versusTextBeerPongCups": "Maradék poharak",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Fedezzen fel minden ivásra vonatkozó javaslatot.",
     if (includesDrinkingPrompts)
@@ -26525,6 +26979,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Նոր հաշվիչները տվյալներ են գրանցում այս թարմացումից սկսած։",
     "gameStats_spins": "Պտույտներ",
     "rouletteModeForFun": "Զվարճանքի համար",
+    "versusTextBeerPong": "Բիր պոնգ",
+    "versusTextBeerPongInfo":
+      "Յուրաքանչյուր խաղացող երեք նետում ունի նույն ձևով դասավորված տասը դատարկ վիրտուալ բաժակների ուղղությամբ։ Սահեցրու գնդակը դեպի վեր. շարժման ու"
+      "ղղությունը, հեռավորությունն ու արագությունը որոշում են նրա թռիչքը։ Կան նաև նշանառության և ուժի ընտրովի կարգավորիչներ։ Յուրաքանչյուր բաժակ, որ"
+      "ի մեջ գնդակն ընկնում է, տալիս է մեկ միավոր և հեռացվում է։ Բաժակները վերադասավորվում են հաջորդ խաղացողի համար։ Հաղթում է ավելի շատ միավոր հավա"
+      "քողը, հավասար միավորների դեպքում՝ ոչ-ոքի։",
+    "versusTextBeerPongAim": "Նշանառություն",
+    "versusTextBeerPongPower": "Ուժ",
+    "versusTextBeerPongShoot": "Նետել",
+    "versusTextBeerPongCups": "Մնացած բաժակներ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Բացահայտեք խմելու յուրաքանչյուր հուշում:",
     if (includesDrinkingPrompts)
@@ -27063,6 +27527,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Penghitung baru mulai mencatat data sejak pembaruan ini.",
     "gameStats_spins": "Putaran",
     "rouletteModeForFun": "Untuk bersenang-senang",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Setiap pemain mendapat tiga lemparan ke susunan yang sama berisi sepuluh gelas virtual kosong. Usap bola ke atas: arah, jarak, dan kecepatan "
+      "usapan menentukan lintasannya. Kontrol bidikan dan tenaga tersedia sebagai pilihan. Setiap gelas yang terkena bola memberi satu poin dan disi"
+      "ngkirkan. Gelas ditata ulang untuk pemain berikutnya. Poin terbanyak menang; jika poin sama, hasilnya seri.",
+    "versusTextBeerPongAim": "Bidikan",
+    "versusTextBeerPongPower": "Tenaga",
+    "versusTextBeerPongShoot": "Lempar",
+    "versusTextBeerPongCups": "Gelas tersisa",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Temukan setiap perintah minum.",
     if (includesDrinkingPrompts)
@@ -27598,6 +28071,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Ihe ngụ ọhụrụ na-amalite idekọ data site na mmelite a.",
     "gameStats_spins": "Ntụgharị",
     "rouletteModeForFun": "Maka ntụrụndụ",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Onye egwuregwu ọ bụla nwere ohere ịtụ bọọlụ ugboro atọ n'otu nhazi iko efu iri dị n'egwuregwu. Sịgharịa bọọlụ ahụ elu: ntụziaka, ogologo na ọ"
+      "sọ mmegharị ahụ na-ekpebi ụzọ ọ ga-esi fee. Enwere njikwa ebumnuche na ike ma ọ bụrụ na ịchọrọ. Iko ọ bụla bọọlụ batara na-enye otu akara, a "
+      "na-ewepụkwa ya. A na-ahazi iko ndị ahụ ọzọ maka onye egwuregwu na-esote. Onye nwere akara karịa na-emeri; ọ bụrụ na akara ha hà nhata, ọ bụ e"
+      "gwuregwu nhata.",
+    "versusTextBeerPongAim": "Ịgbado anya",
+    "versusTextBeerPongPower": "Ike",
+    "versusTextBeerPongShoot": "Tụa",
+    "versusTextBeerPongCups": "Iko fọdụrụ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Chọpụta ngwa ngwa mmanya ọ bụla.",
     if (includesDrinkingPrompts)
@@ -28116,6 +28599,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ꌗꄻꅍꀊꏀꌠꆏꋋꃢꄺꀱꈭꐨꄉꇬꇯꄉꄀꄉ。",
     "gameStats_spins": "ꏮꈴꃷꁨ",
     "rouletteModeForFun": "ꈩꌒꄟꉻ",
+    "versusTextBeerPong": "ꀞꍗꑭꈩꀜ",
+    "versusTextBeerPongInfo":
+      "ꈩꀜꊿꂱꑱ ꈩꀜꇬꀞꍗꇤꀠꀠꌠꊰꂷꋍꃢꃅꄻꄉ ꄐꌕꄐꑭꇵꎭꄎ。ꇇꏸꌌꑭꀊꎒꏭꋌꐛ：ꇇꏸꋌꐛꌠꈜ、ꈜꑌꇀꌠꌋꆀꇽꃅꌠꑭꐚꌠꈜꄻꑟ。ꆏꏾꄉꑭꇵꌠꈜꌋꆀꊈꌠꊨꏦꃅꄎ。ꑭꀞꍗꋍꂷꇬꇵꎭꆏꁧꋍꁧꊌꄉꀞꍗꋋꂷꄻꀐ。ꉻꈩꀜꊿꈩꀜꄮꀞꍗꊰꂷꀱꃅꄻ。ꁧꊌꌠꀊꂥꌠꊋ，ꁧꊌꌠꐋꃅꆏꋒꃅ。",
+    "versusTextBeerPongAim": "ꈜ",
+    "versusTextBeerPongPower": "ꊈꌠ",
+    "versusTextBeerPongShoot": "ꇵ",
+    "versusTextBeerPongCups": "ꀞꍗꇤꌠꄷ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ꎧꅝꌠꅇꂷꋍꂷꋌꇫꅐꇁ。",
     if (includesDrinkingPrompts)
@@ -28646,6 +29136,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Nýir teljarar eru skráðir frá og með þessari uppfærslu.",
     "gameStats_spins": "Snúningar",
     "rouletteModeForFun": "Til gamans",
+    "versusTextBeerPong": "Bjórpong",
+    "versusTextBeerPongInfo":
+      "Hver leikmaður fær þrjú köst á sömu uppstillingu tíu tómra sýndarglasa. Strjúktu boltanum upp: stefna, lengd og hraði hreyfingarinnar ráða fl"
+      "ugferlinum. Einnig er hægt að nota stillingar fyrir miðun og kraft. Hvert glas sem hitt er gefur eitt stig og er fjarlægt. Glösin eru sett af"
+      "tur upp fyrir næsta leikmann. Flest stig vinna; jöfn stig þýða jafntefli.",
+    "versusTextBeerPongAim": "Miðun",
+    "versusTextBeerPongPower": "Kraftur",
+    "versusTextBeerPongShoot": "Kasta",
+    "versusTextBeerPongCups": "Glös eftir",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Uppgötvaðu hverja drykkjuboð.",
     if (includesDrinkingPrompts)
@@ -29172,6 +29671,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "I nuovi contatori vengono registrati da questo aggiornamento.",
     "gameStats_spins": "Giri",
     "rouletteModeForFun": "Per divertimento",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Ogni giocatore ha tre tiri contro la stessa formazione di dieci bicchieri virtuali vuoti. Lancia la pallina con uno scorrimento verso l’alto:"
+      " direzione, distanza e velocità del gesto ne determinano la traiettoria. Sono disponibili controlli opzionali di mira e potenza. Ogni bicchie"
+      "re centrato vale un punto e viene rimosso. I bicchieri vengono ripristinati per il giocatore successivo. Vince chi ha più punti; a pari punti"
+      " è pareggio.",
+    "versusTextBeerPongAim": "Mira",
+    "versusTextBeerPongPower": "Potenza",
+    "versusTextBeerPongShoot": "Lancia",
+    "versusTextBeerPongCups": "Bicchieri rimasti",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Scopri ogni suggerimento per bere.",
     if (includesDrinkingPrompts)
@@ -29666,6 +30175,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "新しい項目は今回のアップデートから記録されます。",
     "gameStats_spins": "スピン数",
     "rouletteModeForFun": "お楽しみ",
+    "versusTextBeerPong": "ビアポン",
+    "versusTextBeerPongInfo":
+      "各プレイヤーは同じ配置の空の仮想カップ10個に向けて3回投げます。ボールを上にスワイプして投げてください。スワイプの方向、距離、速さでボールの軌道が決まります。照準と投げる強さは任意の操作でも調整できます。入ったカップ1個につき1点を獲得し、そのカップは取り除かれます。次のプレイヤ"
+      "ーのためにカップを元の配置に戻します。得点が多い方が勝ち、同点なら引き分けです。",
+    "versusTextBeerPongAim": "照準",
+    "versusTextBeerPongPower": "強さ",
+    "versusTextBeerPongShoot": "投げる",
+    "versusTextBeerPongCups": "残りのカップ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "あらゆる飲酒のプロンプトを発見してください。",
     if (includesDrinkingPrompts)
@@ -30196,6 +30713,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Itungan anyar wiwit dicathet saka pembaruan iki.",
     "gameStats_spins": "Puteran",
     "rouletteModeForFun": "Kanggo seneng-seneng",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Saben pemain nduwèni telung kesempatan nguncalaké bal menyang susunan sepuluh gelas virtual kosong sing padha. Geser bal munggah: arah, jarak"
+      ", lan bantere usapan nemtokaké lintasané. Ana pilihan kontrol arah sasaran lan daya. Saben gelas sing kemasukan bal ngasilaké siji poin lan d"
+      "isingkiraké. Gelas ditata manèh kanggo pemain sabanjuré. Sing éntuk poin luwih akèh menang; yèn poiné padha, seri.",
+    "versusTextBeerPongAim": "Sasaran",
+    "versusTextBeerPongPower": "Daya",
+    "versusTextBeerPongShoot": "Uncalaké",
+    "versusTextBeerPongCups": "Gelas sing isih ana",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Temokna kabeh ukara ngombe.",
     if (includesDrinkingPrompts)
@@ -30731,6 +31257,17 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ახალი მთვლელები მონაცემებს ამ განახლებიდან აღრიცხავს.",
     "gameStats_spins": "დატრიალებები",
     "rouletteModeForFun": "გასართობად",
+    "versusTextBeerPong": "ბირ პონგი",
+    "versusTextBeerPongInfo":
+      "თითოეულ მოთამაშეს შეუძლია ბურთი სამჯერ გადააგდოს. ამ ვირტუალურ თამაშში ათი ცარიელი ჭიქაა. თასები ორივე მოთამაშისთვის ერთნაირადაა მოწყობილი. გ"
+      "აასრიალეთ თითი ზემოთ ბურთზე. თქვენი თითის მოძრაობის მიმართულება, სიგრძე და სიჩქარე განსაზღვრავს ბურთის გზას ჰაერში. თუ გსურთ, გამოიყენეთ დამა"
+      "ტებითი კონტროლი სროლის მიმართულებისა და ძალის ასარჩევად. როდესაც ბურთი თასში შედის, თქვენ იღებთ ერთ ქულას. ეს თასი ამოღებულია თამაშიდან. დააბ"
+      "რუნეთ ათივე ჭიქა თავდაპირველ პოზიციებზე შემდეგი მოთამაშისთვის. მეტი ქულის მქონე მოთამაშე იმარჯვებს. თუ ორ მოთამაშეს აქვს ქულების ერთნაირი რაო"
+      "დენობა, არცერთი არ იგებს.",
+    "versusTextBeerPongAim": "დამიზნება",
+    "versusTextBeerPongPower": "ძალა",
+    "versusTextBeerPongShoot": "ისროლე",
+    "versusTextBeerPongCups": "დარჩენილი ჭიქები",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "აღმოაჩინეთ ყველა სასმელის მოთხოვნა.",
     if (includesDrinkingPrompts)
@@ -31288,6 +31825,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Bul jańalanıwdan baslap jańa sanlar jazılıp barıladı.",
     "gameStats_spins": "Aylandırıwlar",
     "rouletteModeForFun": "Kewil ashıw ushın",
+    "versusTextBeerPong": "Bir pong",
+    "versusTextBeerPongInfo":
+      "Hár bir oyınshı birdey dizilgen on bos virtual stakanǵa úsh márte top ılaqtıradı. Toptı joqarıǵa sıypır: hárekettiń baǵıtı, aralıǵı hám tezli"
+      "gi onıń ushıw jolın belgileydi. Qáleseń, nıshanǵa alıw hám kúsh basqarıwların paydalan. Top túsken hár stakan bir ball beredi hám alıp taslan"
+      "adı. Keyingi oyınshı ushın stakanlar qaytadan diziledi. Kóp ball toplaǵan jeńedi; ballar teń bolsa, teńlesiw.",
+    "versusTextBeerPongAim": "Nıshanǵa alıw",
+    "versusTextBeerPongPower": "Kúsh",
+    "versusTextBeerPongShoot": "Ílaqtır",
+    "versusTextBeerPongCups": "Qalǵan stakanlar",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ishiw haqqında barlıq tapsırmalardı tap.",
     if (includesDrinkingPrompts)
@@ -31846,6 +32392,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Imḍanen imaynuten ad ttwarun seg usnifel-a ar zdat.",
     "gameStats_spins": "Tuzzya",
     "rouletteModeForFun": "I tmeɣra",
+    "versusTextBeerPong": "Bir pung",
+    "versusTextBeerPongInfo":
+      "Yal amurar yesɛa kraḍ n tikal iḍegger-d takurt ɣer mraw n yikisan ilemmen deg wurar, ttusbadun s yiwen n ṣṣenf. Sluḍ takurt ɣer ufella: tanil"
+      "a, tafrant n umussu d tɣawla n umussu ara d-yesbadun amek ara tufeg. Tzemreḍ ad tesqedceḍ isenqaden n yiswi d tezmert ma tebɣiḍ. Yal akis iɣe"
+      "r ara tekcem tkurt ad d-yefk yiwen n wagaz yerna ad yettwakkes. Ad ttwasbedden yikisan i umurar i d-iteddun. Win yesɛan ugar n wagazen ad yer"
+      "beḥ; ma ɛedlen, d tagdazalt.",
+    "versusTextBeerPongAim": "Iswi",
+    "versusTextBeerPongPower": "Tazmert",
+    "versusTextBeerPongShoot": "Ḍegger",
+    "versusTextBeerPongCups": "Ikisan i d-yeqqimen",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Af-d akk tirmitin n ccṛab.",
     if (includesDrinkingPrompts)
@@ -32416,6 +32972,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Ndai nnan galai ai kaw na hpang hkan hti nnan ni hpe da na.",
     "gameStats_spins": "Ding ai lam ni",
     "rouletteModeForFun": "Ngwi ai lam hta",
+    "versusTextBeerPong": "Biya pong",
+    "versusTextBeerPongInfo":
+      "Ginsup ai wa shagu nga ai nsen hte sha jahkrat da ai digital mija shi hpe lang masum bawng kabai lu na. Bawng hpe ntsa de lakung hte namai u:"
+      " namai ai lam, shadawn ai htuk hte kaji ai hku gaw bawng pyen ai lam hpe shagrin nga ai. Myit ra yang shangai masat ai lam hte gumhpraw htuk "
+      "hpe matut lu ai. Bawng shang ai mija shagu point langai jaw nna mija hpe yeng kau na. Hpang ginsup ai wa a matu mija ni bai jahkrat na. Point"
+      " grau law ai wa awng na; point bung ai rai yang bung sai.",
+    "versusTextBeerPongAim": "Masat",
+    "versusTextBeerPongPower": "Gumhpraw",
+    "versusTextBeerPongShoot": "Kabai",
+    "versusTextBeerPongCups": "Mija nga ai ni",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Lu na ga ni yawng hpe tam mu u.",
     if (includesDrinkingPrompts)
@@ -32963,6 +33529,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Kontadór novu ta kumesa rejista dadu a partir di es atualizason.",
     "gameStats_spins": "Jirada",
     "rouletteModeForFun": "Só pa diverti",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Kada jogador ten três lançamentu pa mesmu arranjo di dez kopu virtual bazi. Dzliza bola pa riba: direson, distánsia y velosidadi di movimentu"
+      " ta determina se trajétoria. Ten kontrolu opsional di pontaria y força. Kada kopu ki bola entra ta da un pontu y ta tiradu. Kopus ta ser repo"
+      "sto pa próximu jugador. Kel ki ten más pontu ta ganha; si pontus igual, é empati.",
+    "versusTextBeerPongAim": "Pontaria",
+    "versusTextBeerPongPower": "Força",
+    "versusTextBeerPongShoot": "Lança",
+    "versusTextBeerPongCups": "Kopus ki resta",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Diskubri tudu frazi di bebi.",
     if (includesDrinkingPrompts)
@@ -33534,6 +34109,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Bantalu ya mpa ta sonikama banda na nsoba yai kukwenda na ntwala.",
     "gameStats_spins": "Kubalula",
     "rouletteModeForFun": "Sambu na kuseka",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Konso muntu ya nsaka kele ti mabaku tatu ya kulosa bale na bakopo kumi ya mpamba ya kuyidika mutindu mosi na nsaka. Benda bale na zulu: nzila"
+      ", ntama mpi nswalu ya kubenda ta zenga nzila na yo. Nge lenda sadila bisalulu ya kutala kisika mpi ngolo kana nge zola. Konso kopo yina bale "
+      "me kota ta pesa point mosi mpi bo ta katula yo. Bakopo ta yidikama diaka sambu na muntu ya nsaka ya kulanda. Muntu yina kele ti bapoint mingi"
+      " ta nunga; kana bapoint kele mutindu mosi, bo me dedakana.",
+    "versusTextBeerPongAim": "Nzila",
+    "versusTextBeerPongPower": "Ngolo",
+    "versusTextBeerPongShoot": "Losa",
+    "versusTextBeerPongCups": "Bakopo yina me bikala",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Mona bamambu yonso ya kunwa malafu.",
     if (includesDrinkingPrompts)
@@ -34066,6 +34651,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Жаңа санауыштар осы жаңартудан бастап деректерді тіркейді.",
     "gameStats_spins": "Айналдырулар",
     "rouletteModeForFun": "Көңіл көтеру үшін",
+    "versusTextBeerPong": "Бир понг",
+    "versusTextBeerPongInfo":
+      "Әр ойыншы бірдей орналасқан он бос виртуалды стақанға допты үш рет лақтырады. Допты жоғары қарай сырғыт: қимылдың бағыты, ұзындығы мен жылдам"
+      "дығы оның ұшу жолын анықтайды. Қосымша көздеу және күш басқару тетіктері бар. Доп түскен әр стақан бір ұпай береді де, алынып тасталады. Келе"
+      "сі ойыншы үшін стақандар қайта қойылады. Көп ұпай жинаған жеңеді; ұпайлар тең болса, тең ойын.",
+    "versusTextBeerPongAim": "Көздеу",
+    "versusTextBeerPongPower": "Күш",
+    "versusTextBeerPongShoot": "Лақтыр",
+    "versusTextBeerPongCups": "Қалған стақандар",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Әрбір ішімдікті табыңыз.",
     if (includesDrinkingPrompts)
@@ -34620,6 +35214,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Kisitsissutit nutaat nutarterinermit matumannga nalunaarsuillutik aallartipput.",
     "gameStats_spins": "Kaavititsinerit",
     "rouletteModeForFun": "Nuannisarnissamut",
+    "versusTextBeerPong": "Bier pong",
+    "versusTextBeerPongInfo":
+      "Arsaattartut ataasiakkaat pingasoriarlutik arsamik eqqaasinnaapput. Virtuelle spillernermi tassani kuppit qulit imaqanngitsutipput. Kuppit ar"
+      "saattartunut marlunnut taamatut aaqqissuunneqarput. Kuultip tungaanut inussat qummut ikkukkit. Inussat ingerlaarnerisa suussusaa, sivisussusa"
+      "a aamma sukkassusaa aalajangissavaat kuultip silaannarmi ingerlaarnissaa. Piumagukku, aqutsisut allat atorlugit kassinerup suunera aamma nuki"
+      "nganut toqqaasinnaavutit. Kuulti kuppip iluani ingerlaqqippat pointimik ataatsimik pissarsisarputit. Kuppi taanna spillernermit peerneqarpoq."
+      " Kuppit qulit tamarmik arsaattartumut tullermut inissisimaffimminnut utertikkit. Arsartoq pointinik amerlanerusunik pissarsisoq ajugaasarpoq."
+      " Arsaattartut marluk assigiimmik pointeqarpata, naligiipput.",
+    "versusTextBeerPongAim": "Sammivik",
+    "versusTextBeerPongPower": "Nukik",
+    "versusTextBeerPongShoot": "Igiguk",
+    "versusTextBeerPongCups": "Koppit sinneruttut",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Imigassartornissamut piumasaqaatit tamarmik nassaariuk.",
     if (includesDrinkingPrompts)
@@ -35149,6 +35755,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ឧបករណ៍រាប់ថ្មីចាប់ផ្តើមកត់ត្រាពីការអាប់ដេតនេះ។",
     "gameStats_spins": "ការបង្វិល",
     "rouletteModeForFun": "ដើម្បីកម្សាន្ត",
+    "versusTextBeerPong": "បៀរផុង",
+    "versusTextBeerPongInfo":
+      "អ្នកលេងម្នាក់ៗមានឱកាសបោះបាល់បីដងទៅកាន់ពែងនិម្មិតទទេចំនួនដប់ដែលរៀបដូចគ្នា។ អូសបាល់ឡើងលើ៖ ទិស ចម្ងាយ និងល្បឿននៃចលនាកំណត់គន្លងបាល់។ អាចជ្រើសប្រើ"
+      "ឧបករណ៍បញ្ជាគោលដៅ និងកម្លាំងបាន។ ពែងនីមួយៗដែលបាល់ចូលផ្តល់មួយពិន្ទុ ហើយពែងនោះត្រូវដកចេញ។ ពែងត្រូវរៀបឡើងវិញសម្រាប់អ្នកលេងបន្ទាប់។ អ្នកបានពិន្ទុច"
+      "្រើនជាងឈ្នះ ហើយពិន្ទុស្មើគ្នាមានន័យថាស្មើ។",
+    "versusTextBeerPongAim": "តម្រង់គោលដៅ",
+    "versusTextBeerPongPower": "កម្លាំង",
+    "versusTextBeerPongShoot": "បោះ",
+    "versusTextBeerPongCups": "ពែងនៅសល់",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ស្វែងយល់ពីរាល់ការជម្រុញការផឹក។",
     if (includesDrinkingPrompts)
@@ -35687,6 +36302,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ಹೊಸ ಕೌಂಟರ್‌ಗಳು ಈ ಅಪ್‌ಡೇಟ್‌ನಿಂದ ಡೇಟಾ ದಾಖಲಿಸುತ್ತವೆ.",
     "gameStats_spins": "ಸುತ್ತುಗಳು",
     "rouletteModeForFun": "ಮೋಜಿಗಾಗಿ",
+    "versusTextBeerPong": "ಬಿಯರ್ ಪಾಂಗ್",
+    "versusTextBeerPongInfo":
+      "ಪ್ರತಿ ಆಟಗಾರನಿಗೆ ಹತ್ತು ಖಾಲಿ ವರ್ಚುವಲ್ ಕಪ್‌ಗಳ ಒಂದೇ ಜೋಡಣೆಯ ಮೇಲೆ ಚೆಂಡನ್ನು ಮೂರು ಬಾರಿ ಎಸೆಯುವ ಅವಕಾಶವಿದೆ. ಚೆಂಡನ್ನು ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ: ಚಲನೆಯ ದಿಕ್ಕು, "
+      "ದೂರ ಮತ್ತು ವೇಗ ಅದರ ಹಾರಾಟವನ್ನು ನಿರ್ಧರಿಸುತ್ತವೆ. ಐಚ್ಛಿಕ ಗುರಿ ಮತ್ತು ಬಲ ನಿಯಂತ್ರಣಗಳಿವೆ. ಚೆಂಡು ಬಿದ್ದ ಪ್ರತಿ ಕಪ್‌ಗೆ ಒಂದು ಅಂಕ ಸಿಗುತ್ತದೆ ಮತ್ತು ಆ ಕಪ್ ತೆಗೆ"
+      "ದುಹಾಕಲಾಗುತ್ತದೆ. ಮುಂದಿನ ಆಟಗಾರನಿಗಾಗಿ ಕಪ್‌ಗಳನ್ನು ಮರುಜೋಡಿಸಲಾಗುತ್ತದೆ. ಹೆಚ್ಚು ಅಂಕ ಪಡೆದವರು ಗೆಲ್ಲುತ್ತಾರೆ; ಸಮಾನ ಅಂಕಗಳು ಬಂದರೆ ಸಮಬಲ.",
+    "versusTextBeerPongAim": "ಗುರಿ",
+    "versusTextBeerPongPower": "ಬಲ",
+    "versusTextBeerPongShoot": "ಎಸೆಯಿರಿ",
+    "versusTextBeerPongCups": "ಉಳಿದ ಕಪ್‌ಗಳು",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ಪ್ರತಿ ಕುಡಿಯುವ ಪ್ರಾಂಪ್ಟ್ ಅನ್ನು ಅನ್ವೇಷಿಸಿ.",
     if (includesDrinkingPrompts)
@@ -36184,6 +36808,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "새 항목은 이번 업데이트부터 기록됩니다.",
     "gameStats_spins": "회전 횟수",
     "rouletteModeForFun": "재미로 하기",
+    "versusTextBeerPong": "비어퐁",
+    "versusTextBeerPongInfo":
+      "각 플레이어는 똑같이 배치된 빈 가상 컵 열 개를 향해 세 번 공을 던집니다. 공을 위쪽으로 스와이프하세요. 제스처의 방향, 거리, 속도가 공의 궤적을 결정합니다. 선택적으로 조준과 힘을 조절할 수도 있습니다. 공이 들어간 컵마다 1점을 얻고 그 컵은 "
+      "제거됩니다. 다음 플레이어를 위해 컵을 다시 배치합니다. 더 높은 점수를 얻으면 승리하며, 점수가 같으면 무승부입니다.",
+    "versusTextBeerPongAim": "조준",
+    "versusTextBeerPongPower": "힘",
+    "versusTextBeerPongShoot": "던지기",
+    "versusTextBeerPongCups": "남은 컵",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "모든 음주 관련 메시지를 알아보세요.",
     if (includesDrinkingPrompts)
@@ -36711,6 +37343,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "नवे काउंटर ह्या अपडेटासावन नोंद दवरतात.",
     "gameStats_spins": "भोंवडी",
     "rouletteModeForFun": "मजे खातीर",
+    "versusTextBeerPong": "बियर पोंग",
+    "versusTextBeerPongInfo":
+      "दरेक खेळगड्याक धा रिकाम्या आभासी कपांच्या सारक्या मांडणेचेर तीन फावटी बॉल उडोवपाक मेळटा. बॉल वयर व्हरपाक बोट सरकयात: हालचालीची दिशा, अंतर आनी"
+      " वेग बॉलाचो मार्ग थारायता. जाय जाल्यार नेम आनी ताकदीची नियंत्रणां वापरात. बॉल पडपी दरेक कपाक एक गुण मेळटा आनी तो कप काडून उडयतात. फुडल्या खेळ"
+      "गड्या खातीर कप परत मांडटात. चड गुण मेळोवपी जैतिवंत जाता; सारके गुण आसल्यार पितारप.",
+    "versusTextBeerPongAim": "नेम",
+    "versusTextBeerPongPower": "ताकद",
+    "versusTextBeerPongShoot": "उडयात",
+    "versusTextBeerPongCups": "उरिल्ले कप",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "दरेक पिवपाचो संकेत सोदून काडात.",
     if (includesDrinkingPrompts)
@@ -37252,6 +37893,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Kɛta nina-ŋai a la tɔɔ gbei nina ma nɔ fɛlɛ.",
     "gameStats_spins": "Gɛi kɛi-ŋai",
     "rouletteModeForFun": "Seka pɔɔ",
+    "versusTextBeerPong": "Biya pong",
+    "versusTextBeerPongInfo":
+      "Pɛlɛ-nuu kele-kele a pɛ́li baloŋ pǐli hǎaɓa kpèlekɔɠɔ hwóɠolo pǒu-ŋai su, dî laa ŋwɔnɔ fe kelen pɛlɛ su. E yéekpuô ma baloŋ a tɛ́ zù pǐli: ba"
+      "loŋ pèle, pɔɔn ma mǎahwúlo e tɛlaaŋ a kɛ́ ɓe a laa maa. E pɛ́li baloŋ pèle ma hwǎŋa maa kɛ́, nɔ e wɛ́li. Kpèlekɔɠɔ kele ɓe baloŋ a hû, point "
+      "tɔnɔ lu a, da kǔlo. Pɛlɛ-nuu laa ma ɓe kpèlekɔɠɔ-ŋai ŋwɔnɔ laa. Nuu ɓe a point ɓuri a pata; nɔ point-ŋai kɛta tɔnɔ, kɛta tɔnɔ.",
+    "versusTextBeerPongAim": "Pèle",
+    "versusTextBeerPongPower": "Hwǎŋa",
+    "versusTextBeerPongShoot": "Pǐli",
+    "versusTextBeerPongCups": "Kpèlekɔɠɔ-ŋai ɓe a lɛɛ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Kpele-woo kɛlee ɲa.",
     if (includesDrinkingPrompts)
@@ -37780,6 +38430,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Stat frɔm dis ɔpdet, di ap de kɔnt ɛn sev di nyu nambo dɛn.",
     "gameStats_spins": "Spin dɛn",
     "rouletteModeForFun": "Fɔ ɛnjɔy nɔmɔ",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Ɛvri pleya gɛt tri chans fɔ trow di bɔl go na di sem we aw dɛn arenj tɛn ɛmti kɔp na di gem. Swipe di bɔl go ɔp: di dairekshɔn, distans ɛn sp"
+      "id ɔf di muv na in go disayd aw di bɔl go flay. Yu kin yuz kontrol fɔ em ɛn pawa if yu want. Ɛni kɔp we di bɔl go insay gi yu wan pɔynt ɛn dɛ"
+      "n go pul am. Dɛn go put di kɔp dɛn bak fɔ di neks pleya. Di pɔsin we gɛt mɔ pɔynt dɛn win; if dɛn ikwal, na drɔ.",
+    "versusTextBeerPongAim": "Em",
+    "versusTextBeerPongPower": "Pawa",
+    "versusTextBeerPongShoot": "Trow",
+    "versusTextBeerPongCups": "Kɔp dɛn we lɛf",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Fɛn ɔl di tok fɔ drin.",
     if (includesDrinkingPrompts)
@@ -38321,6 +38980,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "نَو گنتی چھے یَتھ اپڈیٹہٕ پیٚٹھٕ ریکارڈ گژھان۔",
     "gameStats_spins": "چاک",
     "rouletteModeForFun": "مَزٕ باپتھ",
+    "versusTextBeerPong": "بیر پونگ",
+    "versusTextBeerPongInfo":
+      "ہر کھلاڑِس چھِ یکساں ترتیبس منز دَہ خٲلی ورچوئل کپَن ہُنٛد طرفہٕ ترٛےٚ پھیٚرِ گیند تھرٛاونُک موقع۔ گیندَس پؠٹھ کنہٕ سوایِپ کٔرِو: سمت، فٲصلہٕ"
+      " تہٕ رفتار چھِ امِچ اُڈان مقرر کران۔ اگر یژھو، نشانہٕ تہٕ طاقت کنٹرول کٔرِو۔ یتھ کپَس منز گیند پۍیِ، تَتھ چھِ اَکھ پوٚینٛٹ میلان تہٕ کپ ہٹاون"
+      "ہٕ یِوان۔ اگلس کھلاڑِس خٲطرٕ کپ دوبارٕ سجاونہٕ یِوان۔ زیادٕ پوٚینٛٹ وول جیتِ؛ برابر پوٚینٛٹ آسَن تہٕ برابر۔",
+    "versusTextBeerPongAim": "نشانہٕ",
+    "versusTextBeerPongPower": "طاقت",
+    "versusTextBeerPongShoot": "تھرٛٲوِو",
+    "versusTextBeerPongCups": "باقی کپ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "پیٚنٕکۍ سارِے چیلنج دریافت کَر۔",
     if (includesDrinkingPrompts)
@@ -38875,6 +39543,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Jimartinên nû ji vê nûkirinê û pê ve tên tomarkirin.",
     "gameStats_spins": "Zivirandin",
     "rouletteModeForFun": "Ji bo kêfê",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Her lîstikvan sê caran topê ber bi heman rêza deh qedehên vala yên mecazî davêje. Topê ber bi jor ve bikişîne: alî, dirêjahî û leza tevgerê f"
+      "irîna wê diyar dikin. Kontrolên bijarte yên armancgirtin û hêzê hene. Her qedeha ku top dikeve navê yek xal dide û tê rakirin. Qedeh ji bo lî"
+      "stikvanê din ji nû ve tên danîn. Yê ku xalên zêdetir bi dest dixe bi ser dikeve; xalên wekhev tê wateya wekhevî.",
+    "versusTextBeerPongAim": "Armancgirtin",
+    "versusTextBeerPongPower": "Hêz",
+    "versusTextBeerPongShoot": "Bavêje",
+    "versusTextBeerPongCups": "Qedehên mayî",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Hemû peywirên vexwarinê keşf bike.",
     if (includesDrinkingPrompts)
@@ -39408,6 +40085,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Жаңы эсептегичтер ушул жаңыртуудан баштап маалыматтарды жазат.",
     "gameStats_spins": "Айлантуулар",
     "rouletteModeForFun": "Көңүл ачуу үчүн",
+    "versusTextBeerPong": "Бир понг",
+    "versusTextBeerPongInfo":
+      "Ар бир оюнчу бирдей тизилген он бош виртуалдык стаканга үч жолу топ ыргытат. Топту өйдө сүр: кыймылдын багыты, аралыгы жана ылдамдыгы анын уч"
+      "ушун аныктайт. Кааласаң, мээлөө жана күч жөндөөлөрүн колдон. Топ түшкөн ар бир стакан бир упай берет жана алынып салынат. Кийинки оюнчу үчүн "
+      "стакандар кайра тизилет. Көп упай топтогон жеңет; упайлары тең болсо, тең чыгат.",
+    "versusTextBeerPongAim": "Мээлөө",
+    "versusTextBeerPongPower": "Күч",
+    "versusTextBeerPongShoot": "Ыргыт",
+    "versusTextBeerPongCups": "Калган стакандар",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ар бир ичимдикти табыңыз.",
     if (includesDrinkingPrompts)
@@ -39965,6 +40651,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Nei Zieler ginn eréischt vun dësem Update un erfaasst.",
     "gameStats_spins": "Dréinungen",
     "rouletteModeForFun": "Fir de Spaass",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "All Spiller huet dräi Wërf op déi selwecht Opstellung vun zéng eidelen virtuelle Becheren. Wësch de Ball no uewen: Richtung, Längt a Vitesse "
+      "vun der Beweegung bestëmme säi Fluch. Optional Steiere fir Zil a Kraaft sinn disponibel. All getraffene Becher gëtt ee Punkt a gëtt ewechgeho"
+      "ll. D'Bechere ginn fir den nächste Spiller zeréckgesat. Déi meeschte Punkte gewannen; bei gläiche Punkten ass et onentschieden.",
+    "versusTextBeerPongAim": "Zilen",
+    "versusTextBeerPongPower": "Kraaft",
+    "versusTextBeerPongShoot": "Geheien",
+    "versusTextBeerPongCups": "Becheren iwwreg",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Entdeck all d'Drénkaufgaben.",
     if (includesDrinkingPrompts)
@@ -40503,6 +41198,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Ebipya ebibala bitandika okuwandiikibwa okuva ku kulongoosa kuno.",
     "gameStats_spins": "Okuzingulula",
     "rouletteModeForFun": "Okusanyuka",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Buli muzannyi aweebwa emikisa esatu egy'okusuula omupiira mu bikopo kkumi ebitaliimu kintu, ebitegekeddwa mu ngeri y'emu mu muzannyo. Sika om"
+      "upiira waggulu n'olugalo: oludda, obuwanvu n'embiro by'okusika bye bisalawo engeri gye gubuuka. Osobola okukozesa ebifuga wolengera n'amaanyi"
+      " bw'oba oyagala. Buli kikopo omupiira mwe guyingira kiwa obubonero bumu ne kiggyibwawo. Ebikopo bitegekebwa nate ku lw'omuzannyi addako. Alin"
+      "a obubonero obusinga awangula; bwe bwenkana, benkanankana.",
+    "versusTextBeerPongAim": "Okulengera",
+    "versusTextBeerPongPower": "Amaanyi",
+    "versusTextBeerPongShoot": "Suula",
+    "versusTextBeerPongCups": "Ebikopo ebisigadde",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Zuula ebigambo byonna eby'okunywa.",
     if (includesDrinkingPrompts)
@@ -41059,6 +41764,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Bacomptage ya sika ebombamaka kobanda na mise à jour oyo.",
     "gameStats_spins": "Ba tours",
     "rouletteModeForFun": "Mpo na esengo",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Mosani nyonso azali na mabaku misato ya kobwaka ndembo na bakɔpɔ zomi ya mpamba oyo ebongisami ndenge moko na lisano. Bendá ndembo likoló na "
+      "mosapi: nzela, ntaka mpe lombangu ya kobenda nde ekatá ndenge ekopumbwa. Okoki kosalela bilekeli mpo na kotala esika ya kobwaka mpe nguya sok"
+      "i olingi. Kɔpɔ nyonso oyo ndembo ekɔti epesi pɔɛ moko mpe elongolami. Bakɔpɔ ebongisami lisusu mpo na mosani oyo alandi. Oyo azwi bapɔɛ mingi"
+      " aleki; soki bapɔɛ ekokani, bazali ndenge moko.",
+    "versusTextBeerPongAim": "Kotála esika",
+    "versusTextBeerPongPower": "Nguya",
+    "versusTextBeerPongShoot": "Bwaká",
+    "versusTextBeerPongCups": "Bakɔpɔ oyo etikali",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Mona mimekano nyonso ya komɛla.",
     if (includesDrinkingPrompts)
@@ -41578,6 +42293,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ຕົວນັບໃໝ່ເລີ່ມບັນທຶກຈາກການອັບເດດນີ້.",
     "gameStats_spins": "ຮອບໝຸນ",
     "rouletteModeForFun": "ເພື່ອຄວາມມ່ວນ",
+    "versusTextBeerPong": "ເບຍປອງ",
+    "versusTextBeerPongInfo":
+      "ຜູ້ຫຼິ້ນແຕ່ລະຄົນມີສາມໂອກາດໂຍນບານໃສ່ຈອກຈຳລອງເປົ່າສິບໃບທີ່ຈັດຄືກັນ. ປັດບານຂຶ້ນເທິງ: ທິດທາງ, ໄລຍະທາງ ແລະຄວາມໄວຂອງການປັດກຳນົດເສັ້ນທາງບານ. ມີຕົວຄວ"
+      "ບຄຸມການເລັງ ແລະແຮງໂຍນໃຫ້ເລືອກໃຊ້. ຈອກທີ່ບານລົງແຕ່ລະໃບໄດ້ໜຶ່ງຄະແນນແລະຖືກເອົາອອກ. ຈັດຈອກຄືນໃໝ່ໃຫ້ຜູ້ຫຼິ້ນຄົນຕໍ່ໄປ. ຜູ້ໄດ້ຄະແນນຫຼາຍກວ່າຊະນະ; ຄະແ"
+      "ນນເທົ່າກັນແມ່ນສະເໝີ.",
+    "versusTextBeerPongAim": "ການເລັງ",
+    "versusTextBeerPongPower": "ແຮງໂຍນ",
+    "versusTextBeerPongShoot": "ໂຍນ",
+    "versusTextBeerPongCups": "ຈອກທີ່ເຫຼືອ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ຄົ້ນພົບທຸກໆການກະຕຸ້ນການດື່ມ.",
     if (includesDrinkingPrompts)
@@ -42114,6 +42838,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Naujų skaitiklių rodmenys įrašomi nuo šio atnaujinimo.",
     "gameStats_spins": "Sukimai",
     "rouletteModeForFun": "Pramogai",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Kiekvienas žaidėjas turi tris metimus į tą pačią dešimties tuščių virtualių puodelių rikiuotę. Brauk kamuoliuką aukštyn: gesto kryptis, ilgis"
+      " ir greitis lemia jo skrydį. Galima naudoti papildomus taikymo ir jėgos valdiklius. Kiekvienas pataikytas puodelis duoda vieną tašką ir pašal"
+      "inamas. Puodeliai atstatomi kitam žaidėjui. Laimi surinkęs daugiau taškų; vienodas rezultatas reiškia lygiąsias.",
+    "versusTextBeerPongAim": "Taikymas",
+    "versusTextBeerPongPower": "Jėga",
+    "versusTextBeerPongShoot": "Mesti",
+    "versusTextBeerPongCups": "Likę puodeliai",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Atraskite kiekvieną raginimą gerti.",
     if (includesDrinkingPrompts)
@@ -42680,6 +43413,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Bipimo bipya bilamwa tamba pa mise à jour uno ne kwenda kumpala.",
     "gameStats_spins": "Kujokolola",
     "rouletteModeForFun": "Mwanda wa kuseka",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Cila mushani udi na mipata isatu ya kukandula bola ku bikopo dikumi byabula kintu, byatekwa mu musango umo mu mashano. Tshina bola mulu: nzil"
+      "a, butali ne lubilo lwa kutshina bileta nzila ya bola. Udi na kusala ne bintu bya kutala kwikwata ne bukole kana usaka. Cikopo cimo ne cimo m"
+      "udi bola eingila cipeta kipimo kimo, ne bo bacifumyapo. Bikopo bitekwa kabidi ku mushani ukonka. Udi na bipimo bingi ukonsha; kana bikokene, "
+      "kukokana.",
+    "versusTextBeerPongAim": "Kutala kwikwata",
+    "versusTextBeerPongPower": "Bukole",
+    "versusTextBeerPongShoot": "Kandula",
+    "versusTextBeerPongCups": "Bikopo byashala",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Peta milimo yonso ya kutoma.",
     if (includesDrinkingPrompts)
@@ -43248,6 +43991,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Mibalu mipiamipia ifundibua kufumina ku mise à jour eu.",
     "gameStats_spins": "Misangu ya kujijulula",
     "rouletteModeForFun": "Anu bua disanka",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Munayi yonso udi ne mishindu isatu ya kusela bola mu bikopo dikumi bidi bitupu, biteke mu mushindu umue mu dinayi. Sela munwe ku bola wenda m"
+      "uulu: njila, bule ne lubilu lwa disela bidi bitua bola njila. Udi mua kusungula bintu bia kulongesha ditua dia bola ne bukole. Tshikopo tshio"
+      "nso tshidi bola wingilamu tshipesha point umue ne tshifumishibua. Bikopo bitekeshibua kabidi bua munayi udi ukonka. Udi ne ba point bungi ush"
+      "imuna; ba point bu bakokangana, adi makokangana.",
+    "versusTextBeerPongAim": "Kulongesha ditua",
+    "versusTextBeerPongPower": "Bukole",
+    "versusTextBeerPongShoot": "Sela",
+    "versusTextBeerPongCups": "Bikopo bishala",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Mona nkonko yonso ya kunua.",
     if (includesDrinkingPrompts)
@@ -43781,6 +44534,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Jauno skaitītāju rādījumi tiek reģistrēti no šī atjauninājuma.",
     "gameStats_spins": "Griezieni",
     "rouletteModeForFun": "Izklaidei",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Katram spēlētājam ir trīs metieni pa vienādu desmit tukšu virtuālo glāzīšu izkārtojumu. Velc bumbiņu uz augšu: kustības virziens, garums un ā"
+      "trums nosaka tās lidojumu. Pieejamas arī papildu mērķēšanas un spēka vadības iespējas. Katra trāpītā glāzīte dod vienu punktu un tiek noņemta"
+      ". Glāzītes atjauno nākamajam spēlētājam. Uzvar lielākais punktu skaits; vienāds skaits nozīmē neizšķirtu.",
+    "versusTextBeerPongAim": "Mērķēšana",
+    "versusTextBeerPongPower": "Spēks",
+    "versusTextBeerPongShoot": "Mest",
+    "versusTextBeerPongCups": "Atlikušās glāzītes",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Atklājiet katru dzeršanas aicinājumu.",
     if (includesDrinkingPrompts)
@@ -44320,6 +45082,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "नया काउंटर ई अपडेट से दर्ज होतइ।",
     "gameStats_spins": "घुमाव",
     "rouletteModeForFun": "मस्ती खातिर",
+    "versusTextBeerPong": "बियर पोंग",
+    "versusTextBeerPongInfo":
+      "हर खिलाड़ी के दस गो खाली आभासी कप के एक जइसन सजावट पर तीन बेर गेंद फेंके के मौका मिलऽ हे। गेंद के ऊपर तरफ सरकावऽ: चाल के दिसा, दूरी आउ गति ओक"
+      "र उड़ान तय करऽ हे। चाहऽ त निशाना आउ ताकत के नियंत्रण इस्तेमाल कर सकऽ हऽ। जे कप में गेंद गिरऽ हे ओकर एक अंक मिलऽ हे आउ ऊ कप हट जा हे। अगिला खि"
+      "लाड़ी खातिर कप फेर सजावल जा हे। अधिक अंक वाला जीतऽ हे; बराबर अंक पर मुकाबला बराबर।",
+    "versusTextBeerPongAim": "निशाना",
+    "versusTextBeerPongPower": "ताकत",
+    "versusTextBeerPongShoot": "फेंकऽ",
+    "versusTextBeerPongCups": "बाकी कप",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीए के सब सवाल आउर काम खोजऽ।",
     if (includesDrinkingPrompts)
@@ -44857,6 +45628,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "नव काउंटर एहि अपडेट सँ दर्ज होयत।",
     "gameStats_spins": "घुमाव",
     "rouletteModeForFun": "मस्ती लेल",
+    "versusTextBeerPong": "बीयर पोंग",
+    "versusTextBeerPongInfo":
+      "प्रत्येक खेलाड़ीके दसटा खाली आभासी कपक एके सन सजाओट दिस तीन बेर गेंद फेकबाक मौका भेटैत अछि। गेंदके ऊपर दिस सरकाउ: चालिक दिशा, दूरी आ गति ओकर "
+      "उड़ान तय करैत अछि। चाही तँ निशाना आ शक्तिक नियंत्रण उपयोग करू। जाहि कपमे गेंद पड़ैत अछि तकर एक अंक भेटैत अछि आ कप हटा देल जाइत अछि। अगिला खेल"
+      "ाड़ी लेल कप फेर सजाओल जाइत अछि। बेसी अंक बला जीतत; बराबर अंक होइ तँ बराबरी।",
+    "versusTextBeerPongAim": "निशाना",
+    "versusTextBeerPongPower": "शक्ति",
+    "versusTextBeerPongShoot": "फेकू",
+    "versusTextBeerPongCups": "बाँचल कप",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीबाक सभ प्रश्न आ चुनौती खोजू।",
     if (includesDrinkingPrompts)
@@ -45417,6 +46197,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Jate kutoolu be safee la kurayaa nin ñato.",
     "gameStats_spins": "Wulili",
     "rouletteModeForFun": "Ñaakoyi koson",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Tuloŋkeelaa kiliŋ-kiliŋ be se ka baloŋo fili siiñaa saba ka a lafaŋ ka taa weru taŋ ma, feeŋ te miŋolu kono, miŋolu be labenne cogo kiliŋ na "
+      "tuloo kono. I bulu sama baloŋo kan ka taa saŋfe: sama sila, a jaŋyaa ni a teliyaa le be baloŋo ka taa sila latige. Ni i b'a fe, i be se ka a "
+      "sila ni a faŋka ñaafo. Weru miŋ kono baloŋo be don, wo be poindi kiliŋ di, a be bo je. Weruolu be laben koteke tuloŋkeela nata ye. Moo miŋ la"
+      " poindiolu ka ca, a le be no; ni poindiolu ye kiliŋ ye, a be kiliŋ.",
+    "versusTextBeerPongAim": "Sila",
+    "versusTextBeerPongPower": "Faŋka",
+    "versusTextBeerPongShoot": "Fili",
+    "versusTextBeerPongCups": "Weruolu miŋolu to",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Minni kumaalu bee ñini ka a soto.",
     if (includesDrinkingPrompts)
@@ -45960,6 +46750,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Bann nouvo konter pou anrezistre depi sa mizazour-la.",
     "gameStats_spins": "Tour",
     "rouletteModeForFun": "Zis pou amize",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Sak zwer gagn trwa sans pou zet boul dan mem dispozision dis goble virtiel vid. Glis boul-la ver lao: direksion, distans ek vites mouvman-la "
+      "determinn so trase. Ena kontrol opsionel pou vize ek lafors. Sak goble ki boul rant ladan donn enn pwin ek retire li. Remet bann goble pou pr"
+      "osin zwer. Seki gagn plis pwin gagne; si pwin egal, match nil.",
+    "versusTextBeerPongAim": "Vize",
+    "versusTextBeerPongPower": "Lafors",
+    "versusTextBeerPongShoot": "Zete",
+    "versusTextBeerPongCups": "Goble ki reste",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Dekouver tou bann fraz lor bwar.",
     if (includesDrinkingPrompts)
@@ -46532,6 +47331,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Voarakitra manomboka amin’ity fanavaozana ity ny fanisana vaovao.",
     "gameStats_spins": "Fihodinana",
     "rouletteModeForFun": "Fialamboly",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Samy manana fanipazana baolina intelo amin'ilay firafitry ny kaopy virtoaly folo tsy misy na inona na inona ny mpilalao tsirairay. Sintomy mi"
+      "akatra ny baolina: ny lalana, halavirana ary hafainganam-pandehan'ny fihetsika no mamaritra ny fandehany. Misy fanaraha-maso azo isafidianana"
+      " ho an'ny fitifirana sy ny hery. Ny kaopy tsirairay idiran'ny baolina dia manome isa iray ary esorina. Averina apetraka ny kaopy ho an'ny mpi"
+      "lalao manaraka. Izay manana isa betsaka kokoa no mandresy; raha mitovy dia ady sahala.",
+    "versusTextBeerPongAim": "Fikendrena",
+    "versusTextBeerPongPower": "Hery",
+    "versusTextBeerPongShoot": "Atsipazo",
+    "versusTextBeerPongCups": "Kaopy sisa",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Fantaro ny toromarika rehetra momba ny fisotroana.",
     if (includesDrinkingPrompts)
@@ -47063,6 +47872,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Новите бројачи бележат податоци од ова ажурирање.",
     "gameStats_spins": "Вртења",
     "rouletteModeForFun": "За забава",
+    "versusTextBeerPong": "Бир понг",
+    "versusTextBeerPongInfo":
+      "Секој играч има три фрлања кон ист распоред од десет празни виртуелни чаши. Повлечи го топчето нагоре: насоката, должината и брзината на движ"
+      "ењето го одредуваат летот. Има и изборни контроли за нишанење и сила. Секоја погодена чаша носи еден поен и се отстранува. Чашите се враќаат "
+      "за следниот играч. Победува повисокиот резултат; еднакви поени значат нерешено.",
+    "versusTextBeerPongAim": "Нишанење",
+    "versusTextBeerPongPower": "Сила",
+    "versusTextBeerPongShoot": "Фрли",
+    "versusTextBeerPongCups": "Преостанати чаши",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Откријте го секое барање за пиење.",
     if (includesDrinkingPrompts)
@@ -47605,6 +48423,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "പുതിയ കൗണ്ടറുകൾ ഈ അപ്‌ഡേറ്റ് മുതൽ വിവരങ്ങൾ രേഖപ്പെടുത്തും.",
     "gameStats_spins": "കറക്കങ്ങൾ",
     "rouletteModeForFun": "വിനോദത്തിന്",
+    "versusTextBeerPong": "ബിയർ പോങ്",
+    "versusTextBeerPongInfo":
+      "ഓരോ കളിക്കാരനും പത്ത് കാലി വെർച്വൽ കപ്പുകളുടെ ഒരേ ക്രമീകരണത്തിലേക്ക് മൂന്ന് എറികൾ ലഭിക്കും. പന്ത് മുകളിലേക്ക് സ്വൈപ്പ് ചെയ്യുക: ചലനത്തിന്റെ ദ"
+      "ിശയും ദൂരവും വേഗവും പന്തിന്റെ സഞ്ചാരം നിർണയിക്കും. ലക്ഷ്യവും ശക്തിയും ക്രമീകരിക്കാൻ ഐച്ഛിക നിയന്ത്രണങ്ങളുണ്ട്. പന്ത് പതിക്കുന്ന ഓരോ കപ്പിനും "
+      "ഒരു പോയിന്റ് ലഭിക്കും; ആ കപ്പ് നീക്കം ചെയ്യും. അടുത്ത കളിക്കാരനായി കപ്പുകൾ വീണ്ടും ക്രമീകരിക്കും. കൂടുതൽ പോയിന്റ് നേടുന്നയാൾ ജയിക്കും; തുല്യ "
+      "പോയിന്റ് വന്നാൽ സമനില.",
+    "versusTextBeerPongAim": "ലക്ഷ്യം",
+    "versusTextBeerPongPower": "ശക്തി",
+    "versusTextBeerPongShoot": "എറിയുക",
+    "versusTextBeerPongCups": "ബാക്കിയുള്ള കപ്പുകൾ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "എല്ലാ മദ്യപാന നിർദ്ദേശങ്ങളും കണ്ടെത്തുക.",
     if (includesDrinkingPrompts)
@@ -48137,6 +48965,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Шинэ тоолуурууд энэ шинэчлэлтээс эхлэн бүртгэнэ.",
     "gameStats_spins": "Эргэлт",
     "rouletteModeForFun": "Зугаацах",
+    "versusTextBeerPong": "Бир понг",
+    "versusTextBeerPongInfo":
+      "Тоглогч бүр адилхан байрлуулсан арван хоосон виртуал аяганд бөмбөгийг гурван удаа шиднэ. Бөмбөгийг дээш шудар: хөдөлгөөний чиглэл, зай, хурд "
+      "нь нисэх замыг тодорхойлно. Хүсвэл онилох болон хүч тохируулах удирдлага ашиглаж болно. Бөмбөг орсон аяга бүр нэг оноо өгч, хасагдана. Дарааг"
+      "ийн тоглогчид зориулж аягануудыг дахин байрлуулна. Илүү оноотой нь хожно; оноо тэнцвэл тэнцээ.",
+    "versusTextBeerPongAim": "Онилох",
+    "versusTextBeerPongPower": "Хүч",
+    "versusTextBeerPongShoot": "Шидэх",
+    "versusTextBeerPongCups": "Үлдсэн аяга",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Архи уух бүх цагийг олж мэдээрэй.",
     if (includesDrinkingPrompts)
@@ -48686,6 +49523,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "আপদেত অসিদগী হৌদুনা অনৌবা মশীং থিবশিং রেকোর্দ তৌগনি।",
     "gameStats_spins": "খোয়বা",
     "rouletteModeForFun": "নুংঙাইনবগীদমক",
+    "versusTextBeerPong": "বিয়র পোং",
+    "versusTextBeerPongInfo":
+      "শান্নরিবা মী খুদিংমক্না অমসুং মান্নবা মওংদা থম্লিবা অহাংবা ভর্চুয়েল কপ তরা অসিদা বল অহুমলক তাংথকপা য়াই। বল অদু মথক্তা আঙুলনা চিংখৎলো: চিংবগ"
+      "ী মফম, লাপ্পা অমসুং থৌনা অদুনা বলগী পায়বা মায়কৈ লেপশিনগনি। পাম্লবদি তাকপগী অমসুং পাঙ্গল কন্ট্রোল শীজিন্নবিয়ু। বল চঙলিবা কপ অমমমদা পোইন্ত অ"
+      "মা ফংগনি অমসুং কপ অদু লৌথক্কনি। মথংগী শান্নরিবা মীদা কপশিং অমুক থমগনি। পোইন্ত হেনবা মী মায় পাক্কনি; পোইন্ত মান্নবদি মান্নরে।",
+    "versusTextBeerPongAim": "তাকপা",
+    "versusTextBeerPongPower": "পাঙ্গল",
+    "versusTextBeerPongShoot": "তাংথকউ",
+    "versusTextBeerPongCups": "লৈহৌরিবা কপশিং",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "য়ু থকপগী ৱাফম পুম্নমক খংদোকউ।",
     if (includesDrinkingPrompts)
@@ -49224,6 +50070,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "နူအခိၚ်ပလေဝ်တၟိဏံစတုဲ လၟိဟ်တၟိတံ ဒးစၟတ်သမ္တီလဝ်။",
     "gameStats_spins": "ပ္ဂၚ်",
     "rouletteModeForFun": "သွက်မိပ်စိုတ်",
+    "versusTextBeerPong": "ဗဳယျာပံင်",
+    "versusTextBeerPongInfo":
+      "ညးဝေၚ်တၠညးတၠ ဂွံအခေါၚ် ပန်ဘော ပိအလန် နကဵုသၞောဝ်ခွက် ၁၀ မသၟးသၟး မစုတ်လဝ်တုပ်ညးသ္ကံ ပ္ဍဲဂိမ်း။ ပကတ်ဘော ကဵုတ္ၚေက်ဂးလ္တူ၊ တၚ်တရဴ၊ သ္ၚောဲ၊ ဂၠိၚ်မြ"
+      "က် မပကတ်ဂှ် ပိုၚ်ခြာတရဴဘော။ ယဝ်မိက်ဂွံပ သုၚ်စောဲကိရိယာ မထိၚ်ဒက်တရဴ ကေုာံဇြဟတ်ဂွံ။ ခွက်မဘောလုပ်လ္ပာ်ဂှ် ဇၟာပ်ခွက်ဂွံမွဲစၟတ် တုဲပတိတ်ခွက်ဂှ်။ က"
+      "လေၚ်စုတ်ခွက်တံ ပွမံၚ်ညးဝေၚ်မဂတ။ ညးဂွံစၟတ်ဂၠိုၚ်ဂှ် အံၚ်ဇၞး၊ စၟတ်တုပ်ညးသ္ကံဂှ် တုပ်ညးသ္ကံ။",
+    "versusTextBeerPongAim": "တရဴ",
+    "versusTextBeerPongPower": "ဇြဟတ်",
+    "versusTextBeerPongShoot": "ပန်ဘော",
+    "versusTextBeerPongCups": "ခွက်မသှ်ေ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ဂၠာဲဆဵု တၚ်သၟာန်သုၚ်အရက်အိုတ်သီု။",
     if (includesDrinkingPrompts)
@@ -49774,6 +50629,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "B na n gʋls sõor paalse sɩng lebgr paalg kãnga taoore.",
     "gameStats_spins": "Gilgre",
     "rouletteModeForFun": "Reem yĩnga",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Reemda fãa tara sor a tãabo n lob balã n paam gɔbse piiga sẽn ka tar bũmb n yãmbag n maan a yembr yẽgr pʋgẽ. Rɩk a zug n fɩl balã wã: fɩlgr s"
+      "or, zĩigã yʋʋg ne tao-tao n wɩlga balã sẽn na n yẽg taaba. Tõne n yãk sor la pãngã sã n dat. Gɔbga fãa balã sẽn kẽ a pʋgẽ maanda põẽ a yembr,"
+      " la b yãkda gɔbgã. B lebg n gãna gɔbsã sã n na n kõ reemda sẽn watã. Ned sẽn tar põẽ sẽn yɩɩd tõogda; sã n zem ne taaba, b zem ne taaba.",
+    "versusTextBeerPongAim": "Sor",
+    "versusTextBeerPongPower": "Pãnga",
+    "versusTextBeerPongShoot": "Lob",
+    "versusTextBeerPongCups": "Gɔbs sẽn ket",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Yã yũud-bũmb goam fãa.",
     if (includesDrinkingPrompts)
@@ -50304,6 +51168,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "नवीन काउंटर या अपडेटपासून नोंद ठेवतात.",
     "gameStats_spins": "फिरक्या",
     "rouletteModeForFun": "मजेसाठी",
+    "versusTextBeerPong": "बिअर पाँग",
+    "versusTextBeerPongInfo":
+      "प्रत्येक खेळाडूला दहा रिकाम्या आभासी कपांच्या सारख्या मांडणीकडे तीन वेळा चेंडू फेकता येतो. चेंडू वरच्या दिशेने स्वाइप करा: हालचालीची दिशा, अं"
+      "तर आणि वेग त्याचा उड्डाणमार्ग ठरवतात. नेम आणि ताकद यांसाठी ऐच्छिक नियंत्रणे आहेत. प्रत्येक कपात चेंडू पडल्यास एक गुण मिळतो आणि तो कप काढला जा"
+      "तो. पुढच्या खेळाडूसाठी कप पुन्हा मांडले जातात. जास्त गुण मिळवणारा जिंकतो; समान गुण असल्यास बरोबरी.",
+    "versusTextBeerPongAim": "नेम",
+    "versusTextBeerPongPower": "ताकद",
+    "versusTextBeerPongShoot": "फेका",
+    "versusTextBeerPongCups": "उरलेले कप",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पिण्याचे प्रत्येक प्रॉम्प्ट शोधा.",
     if (includesDrinkingPrompts)
@@ -50841,6 +51714,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Kaunter baharu mula merekod data sejak kemas kini ini.",
     "gameStats_spins": "Putaran",
     "rouletteModeForFun": "Suka-suka",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Setiap pemain mendapat tiga balingan ke susunan yang sama bagi sepuluh cawan maya kosong. Leret bola ke atas: arah, jarak dan kelajuan lereta"
+      "n menentukan lintasannya. Kawalan sasaran dan daya turut tersedia sebagai pilihan. Setiap cawan yang terkena bola memberikan satu mata dan di"
+      "keluarkan. Cawan disusun semula untuk pemain seterusnya. Mata tertinggi menang; mata yang sama bermakna seri.",
+    "versusTextBeerPongAim": "Sasaran",
+    "versusTextBeerPongPower": "Daya",
+    "versusTextBeerPongShoot": "Baling",
+    "versusTextBeerPongCups": "Baki cawan",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Temui setiap gesaan minum.",
     if (includesDrinkingPrompts)
@@ -51376,6 +52258,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Il-counters il-ġodda jirreġistraw id-data minn dan l-aġġornament ’il quddiem.",
     "gameStats_spins": "Dawriet",
     "rouletteModeForFun": "Għall-gost",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Kull plejer għandu tliet tefgħat lejn l-istess tqassim ta' għaxar tazzi virtwali vojta. Iżżerżaq il-ballun 'il fuq: id-direzzjoni, id-distanz"
+      "a u l-veloċità tal-moviment jiddeterminaw it-trajettorja tiegħu. Hemm kontrolli fakultattivi għall-mira u l-qawwa. Kull tazza milquta tagħti "
+      "punt u titneħħa. It-tazzi jerġgħu jitqiegħdu għall-plejer li jmiss. Jirbaħ min jikseb l-aktar punti; jekk il-punti jkunu ndaqs, tiġi draw.",
+    "versusTextBeerPongAim": "Mira",
+    "versusTextBeerPongPower": "Qawwa",
+    "versusTextBeerPongShoot": "Itfa'",
+    "versusTextBeerPongCups": "Tazzi li fadal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Skopri kull pront tax-xorb.",
     if (includesDrinkingPrompts)
@@ -51918,6 +52809,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ယခုအပ်ဒိတ်မှစ၍ ကောင်တာအသစ်များက မှတ်တမ်းတင်ပါမည်။",
     "gameStats_spins": "လှည့်ကြိမ်များ",
     "rouletteModeForFun": "အပျော်ကစားရန်",
+    "versusTextBeerPong": "ဘီယာပေါင်",
+    "versusTextBeerPongInfo":
+      "ကစားသမားတစ်ဦးစီသည် အလွတ် ဒစ်ဂျစ်တယ်ခွက် ဆယ်ခွက် တူညီစွာစီထားသည့်နေရာသို့ ဘောလုံး သုံးကြိမ် ပစ်နိုင်သည်။ ဘောလုံးကို အပေါ်သို့ ပွတ်ဆွဲပါ။ လက်လှ"
+      "ုပ်ရှားမှု၏ ဦးတည်ချက်၊ အကွာအဝေးနှင့် အမြန်နှုန်းက ဘောလုံးလမ်းကြောင်းကို ဆုံးဖြတ်သည်။ လိုအပ်ပါက ချိန်ရွယ်မှုနှင့် အားကို ထိန်းညှိနိုင်သည်။ ဘော"
+      "လုံးဝင်သည့် ခွက်တိုင်း တစ်မှတ်ရပြီး ထိုခွက်ကို ဖယ်ရှားသည်။ နောက်ကစားသမားအတွက် ခွက်များကို ပြန်စီပေးသည်။ အမှတ်ပိုများသူ အနိုင်ရပြီး အမှတ်တူလျှ"
+      "င် သရေဖြစ်သည်။",
+    "versusTextBeerPongAim": "ချိန်ရွယ်မှု",
+    "versusTextBeerPongPower": "အား",
+    "versusTextBeerPongShoot": "ပစ်ပါ",
+    "versusTextBeerPongCups": "ကျန်ခွက်များ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "သောက်သုံးရန် အချက်တိုင်းကို ရှာဖွေပါ။",
     if (includesDrinkingPrompts)
@@ -52448,6 +53349,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Nye tellere registreres fra denne oppdateringen.",
     "gameStats_spins": "Spinn",
     "rouletteModeForFun": "For moro skyld",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Hver spiller har tre kast mot samme oppstilling med ti tomme virtuelle kopper. Sveip ballen oppover: retningen, lengden og hastigheten på sve"
+      "ipet bestemmer ballbanen. Du kan også bruke sikte- og kraftkontroller. Hver kopp du treffer gir ett poeng og fjernes. Koppene settes tilbake "
+      "til neste spiller. Høyest poengsum vinner; lik poengsum gir uavgjort.",
+    "versusTextBeerPongAim": "Sikte",
+    "versusTextBeerPongPower": "Kraft",
+    "versusTextBeerPongShoot": "Kast",
+    "versusTextBeerPongCups": "Kopper igjen",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Oppdag hver drikking.",
     if (includesDrinkingPrompts)
@@ -53011,6 +53921,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Kuverengwa kutsva kunonyorwa kubvira pakuvandudzwa uku kuenda mberi.",
     "gameStats_spins": "Kutenderedza",
     "rouletteModeForFun": "Kutamba basi",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Mutambi umwe ngaumwe unoposha bhora rutatu mumakapu gumi asina chiro akarongedzwa zvakafanana mumutambo. Kwesha bhora kuenda mudenga: kwarino"
+      "enda, mumango nokukasira kwekukwesha zvinopangidza kubhururuka kwaro. Pane zvekudzora kunanga nesimba kudai wechida. Kapu imwe ngaimwe inopin"
+      "da bhora inopa poindi rimwe yobviswa. Makapu anorongedzwazve kumutambi unoteera. Une mapoinzi akawanda unonyisa; kudai akaedzana, zvinoedzana"
+      ".",
+    "versusTextBeerPongAim": "Kunanga",
+    "versusTextBeerPongPower": "Simba",
+    "versusTextBeerPongShoot": "Posha",
+    "versusTextBeerPongCups": "Makapu asara",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Wana mirairo yeshe yokumwa.",
     if (includesDrinkingPrompts)
@@ -53540,6 +54460,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "नयाँ काउन्टरहरूले यो अपडेटदेखि डेटा रेकर्ड गर्छन्।",
     "gameStats_spins": "घुमाइ",
     "rouletteModeForFun": "रमाइलोका लागि",
+    "versusTextBeerPong": "बियर पङ",
+    "versusTextBeerPongInfo":
+      "प्रत्येक खेलाडीले दसवटा खाली भर्चुअल कपको उही सजावटतर्फ तीन पटक बल फ्याँक्न पाउँछ। बललाई माथितिर स्वाइप गर्नुहोस्: चालको दिशा, दूरी र गतिले त"
+      "्यसको उडान तय गर्छ। निशाना र शक्तिका वैकल्पिक नियन्त्रण पनि छन्। बल परेको प्रत्येक कपबाट एक अङ्क मिल्छ र त्यो कप हटाइन्छ। अर्को खेलाडीका लागि"
+      " कपहरू फेरि सजाइन्छन्। धेरै अङ्क ल्याउनेले जित्छ; बराबर अङ्कमा बराबरी हुन्छ।",
+    "versusTextBeerPongAim": "निशाना",
+    "versusTextBeerPongPower": "शक्ति",
+    "versusTextBeerPongShoot": "फ्याँक्नुहोस्",
+    "versusTextBeerPongCups": "बाँकी कप",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "प्रत्येक पेय प्रम्प्ट पत्ता लगाउनुहोस्।",
     if (includesDrinkingPrompts)
@@ -54082,6 +55011,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "न्हु गणना थ्व अपडेटनिसें च्वनी।",
     "gameStats_spins": "घुराइ",
     "rouletteModeForFun": "मजाया निंतिं",
+    "versusTextBeerPong": "बियर पङ",
+    "versusTextBeerPongInfo":
+      "हरेक खेलाडीं उही तरिकां सजाःगु दथुमे लाःगु ध्वखाःगु दस भर्चुअल कपय् स्वखः बल फयेत दइ। बलया स्वाइप यासे च्वय् यानादिसँ: दिशा, दूरी व गतिकं बलय"
+      "ा लँ निर्धारण याइ। इच्छा दइसा निशाना व शक्तिया नियन्त्रण प्रयोग याये फइ। बल दुहां वंगु हरेक कपं छगू अङ्क बी व कप ल्हुय्‌काइ। लिपाया खेलाडीया "
+      "निम्तिं कप हे तःइ। दकले अप्वः अङ्क कयेम्हं जित याइ; अङ्क बराबर जुयःसा बराबर जुइ।",
+    "versusTextBeerPongAim": "निशाना",
+    "versusTextBeerPongPower": "शक्ति",
+    "versusTextBeerPongShoot": "फयादिसँ",
+    "versusTextBeerPongCups": "बाँकी कप",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "त्वनेगु फुक्क चुनौती म्हसीका।",
     if (includesDrinkingPrompts)
@@ -54614,6 +55552,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Nieuwe tellers worden vanaf deze update bijgehouden.",
     "gameStats_spins": "Draaien",
     "rouletteModeForFun": "Voor de lol",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Elke speler mag drie keer gooien op dezelfde opstelling van tien lege virtuele bekers. Veeg de bal omhoog: de richting, lengte en snelheid va"
+      "n de beweging bepalen de vlucht. Optionele bediening voor richting en kracht is beschikbaar. Elke geraakte beker levert één punt op en verdwi"
+      "jnt. Voor de volgende speler worden de bekers teruggezet. De hoogste score wint; bij gelijke scores is het gelijkspel.",
+    "versusTextBeerPongAim": "Richten",
+    "versusTextBeerPongPower": "Kracht",
+    "versusTextBeerPongShoot": "Gooien",
+    "versusTextBeerPongCups": "Resterende bekers",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ontdek elke drinkprompt.",
     if (includesDrinkingPrompts)
@@ -55178,6 +56125,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Ziwerengero zatsopano ziyamba kulembedwa kuyambira pomwe zasinthidwa izi.",
     "gameStats_spins": "Kuzungulira",
     "rouletteModeForFun": "Zoseweretsa",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Wosewera aliyense ali ndi mipata itatu yoponya mpira ku makapu khumi opanda kanthu okonzedwa mofanana mumasewerawa. Kokerani mpirawo m'mwamba"
+      ": njira, kutalika ndi liwiro la kayendedwe kanu n’zimene zimatsimikiza mmene mpira ukuulukira. Pali zowongolera zolunjika ndi mphamvu ngati m"
+      "ukufuna. Kapu iliyonse imene mpira walowamo imapereka mfundo imodzi ndipo imachotsedwa. Makapu amakonzedwanso kwa wosewera wotsatira. Wopeza "
+      "mfundo zambiri amapambana; mfundo zikafanana zimakhala chikoka.",
+    "versusTextBeerPongAim": "Kulunjika",
+    "versusTextBeerPongPower": "Mphamvu",
+    "versusTextBeerPongShoot": "Ponya",
+    "versusTextBeerPongCups": "Makapu otsala",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Pezani malangizo onse a kumwa.",
     if (includesDrinkingPrompts)
@@ -55747,6 +56704,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Lakkoofsi haaraan haaromsa kana irraa eegalee galmaa'a.",
     "gameStats_spins": "Naannessuu",
     "rouletteModeForFun": "Bohaartiif",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Taphataan hundi kubbaa yeroo sadii gara kooppiiwwan duwwaa kudhan walfakkaatanii tapha keessatti qindaa'aniitti darbata. Kubbaa ol harkisi: k"
+      "allattiin, fageenyi fi saffisni sochii balaliinsa isaa murteessu. To'annoo xiyyeeffannoo fi humnaa yoo barbaadde fayyadamuu dandeessa. Kooppi"
+      "in kubbaan keessa seente hundi qabxii tokko kenna; achiis ni haqama. Kooppiiwwan taphataa itti aanuuf deebi'anii qindaa'u. Qabxii caalaa kan "
+      "qabu mo'a; qabxiin walqixa yoo ta'e walqixa xumurama.",
+    "versusTextBeerPongAim": "Xiyyeeffannoo",
+    "versusTextBeerPongPower": "Humna",
+    "versusTextBeerPongShoot": "Darbi",
+    "versusTextBeerPongCups": "Kooppiiwwan hafan",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Qajeelfama dhugaatii hunda argadhu.",
     if (includesDrinkingPrompts)
@@ -56277,6 +57244,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ନୂଆ କାଉଣ୍ଟର ଏହି ଅପଡେଟ୍‌ରୁ ତଥ୍ୟ ରେକର୍ଡ କରେ।",
     "gameStats_spins": "ଘୂର୍ଣ୍ଣନ",
     "rouletteModeForFun": "ମଜା ପାଇଁ",
+    "versusTextBeerPong": "ବିୟର ପଙ୍ଗ",
+    "versusTextBeerPongInfo":
+      "ପ୍ରତ୍ୟେକ ଖେଳାଳି ସମାନ ଭାବରେ ସଜାଯାଇଥିବା ଦଶଟି ଖାଲି ଭର୍ଚୁଆଲ୍ କପ୍‌ ଆଡ଼କୁ ତିନିଥର ବଲ୍ ଫିଙ୍ଗିପାରିବେ। ବଲ୍‌କୁ ଉପରକୁ ସ୍ୱାଇପ୍ କରନ୍ତୁ: ଗତିର ଦିଗ, ଦୂରତା ଓ ବ"
+      "େଗ ଏହାର ଉଡ଼ାଣ ନିର୍ଦ୍ଧାରଣ କରେ। ଇଚ୍ଛା କଲେ ଲକ୍ଷ୍ୟ ଓ ଶକ୍ତି ନିୟନ୍ତ୍ରଣ କରିପାରିବେ। ବଲ୍ ପଡ଼ିଥିବା ପ୍ରତି କପ୍‌ରୁ ଏକ ପଏଣ୍ଟ ମିଳେ ଓ ତାହା ହଟାଯାଏ। ପରବର୍ତ୍ତୀ "
+      "ଖେଳାଳିଙ୍କ ପାଇଁ କପ୍‌ଗୁଡ଼ିକ ପୁଣି ସଜାଯାଏ। ଅଧିକ ପଏଣ୍ଟ ପାଇଥିବା ଖେଳାଳି ଜିତନ୍ତି; ସମାନ ପଏଣ୍ଟ ହେଲେ ଡ୍ର।",
+    "versusTextBeerPongAim": "ଲକ୍ଷ୍ୟ",
+    "versusTextBeerPongPower": "ଶକ୍ତି",
+    "versusTextBeerPongShoot": "ଫିଙ୍ଗନ୍ତୁ",
+    "versusTextBeerPongCups": "ବାକି କପ୍",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ପ୍ରତ୍ୟେକ ପାନୀୟ ପ୍ରମ୍ପ୍ଟ ଆବିଷ୍କାର କରନ୍ତୁ |",
     if (includesDrinkingPrompts)
@@ -56805,6 +57781,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ਨਵੇਂ ਕਾਊਂਟਰ ਇਸ ਅੱਪਡੇਟ ਤੋਂ ਡਾਟਾ ਦਰਜ ਕਰਦੇ ਹਨ।",
     "gameStats_spins": "ਘੁੰਮਣੀਆਂ",
     "rouletteModeForFun": "ਮਜ਼ੇ ਲਈ",
+    "versusTextBeerPong": "ਬੀਅਰ ਪੌਂਗ",
+    "versusTextBeerPongInfo":
+      "ਹਰ ਖਿਡਾਰੀ ਨੂੰ ਦਸ ਖਾਲੀ ਵਰਚੁਅਲ ਕੱਪਾਂ ਦੀ ਇੱਕੋ ਜਿਹੀ ਸਜਾਵਟ ਵੱਲ ਤਿੰਨ ਵਾਰ ਗੇਂਦ ਸੁੱਟਣ ਦਾ ਮੌਕਾ ਮਿਲਦਾ ਹੈ। ਗੇਂਦ ਨੂੰ ਉੱਪਰ ਵੱਲ ਸਵਾਈਪ ਕਰੋ: ਹਰਕਤ ਦੀ ਦਿਸ਼ਾ, ਦ"
+      "ੂਰੀ ਅਤੇ ਰਫ਼ਤਾਰ ਉਸ ਦੀ ਉਡਾਣ ਤੈਅ ਕਰਦੇ ਹਨ। ਨਿਸ਼ਾਨੇ ਅਤੇ ਤਾਕਤ ਦੇ ਵਿਕਲਪਿਕ ਕੰਟਰੋਲ ਵੀ ਹਨ। ਜਿਸ ਕੱਪ ਵਿੱਚ ਗੇਂਦ ਪੈਂਦੀ ਹੈ, ਉਸ ਦਾ ਇੱਕ ਅੰਕ ਮਿਲਦਾ ਹੈ ਅਤੇ ਕੱਪ ਹ"
+      "ਟਾ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਅਗਲੇ ਖਿਡਾਰੀ ਲਈ ਕੱਪ ਫਿਰ ਸਜਾਏ ਜਾਂਦੇ ਹਨ। ਵੱਧ ਅੰਕ ਵਾਲਾ ਜਿੱਤਦਾ ਹੈ; ਬਰਾਬਰ ਅੰਕ ਹੋਣ 'ਤੇ ਡਰਾਅ ਹੈ।",
+    "versusTextBeerPongAim": "ਨਿਸ਼ਾਨਾ",
+    "versusTextBeerPongPower": "ਤਾਕਤ",
+    "versusTextBeerPongShoot": "ਸੁੱਟੋ",
+    "versusTextBeerPongCups": "ਬਾਕੀ ਕੱਪ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ਪੀਣ ਦੇ ਹਰ ਪ੍ਰੋਂਪਟ ਦੀ ਖੋਜ ਕਰੋ।",
     if (includesDrinkingPrompts)
@@ -57336,6 +58321,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Di new counters go start to dey record from dis update.",
     "gameStats_spins": "Spins dem",
     "rouletteModeForFun": "Na for fun",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Every player get three chances to throw ball for di same arrangement of ten empty virtual cups. Swipe di ball go up; di direction, distance a"
+      "nd speed of your swipe go decide how di ball fly. You fit use aim and power controls if you want. Anytime ball enter one cup, you get one poi"
+      "nt and dem go remove di cup. Dem go arrange all di cups again for di next player. Person wey get more points win; if points equal, na draw.",
+    "versusTextBeerPongAim": "Aim",
+    "versusTextBeerPongPower": "Power",
+    "versusTextBeerPongShoot": "Throw",
+    "versusTextBeerPongCups": "Cups wey remain",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "See all di drinking tasks.",
     if (includesDrinkingPrompts)
@@ -57876,6 +58870,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Nowe liczniki działają od tej aktualizacji.",
     "gameStats_spins": "Zakręcenia",
     "rouletteModeForFun": "Dla zabawy",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Każdy gracz ma trzy rzuty do takiego samego ustawienia dziesięciu pustych wirtualnych kubków. Przesuń piłeczkę w górę: kierunek, długość i sz"
+      "ybkość gestu wyznaczają jej tor lotu. Dostępne są opcjonalne ustawienia celowania i siły. Każdy trafiony kubek daje jeden punkt i zostaje usu"
+      "nięty. Kubki wracają na miejsce przed turą następnego gracza. Wygrywa gracz z większą liczbą punktów; równa liczba oznacza remis.",
+    "versusTextBeerPongAim": "Celowanie",
+    "versusTextBeerPongPower": "Siła",
+    "versusTextBeerPongShoot": "Rzuć",
+    "versusTextBeerPongCups": "Pozostałe kubki",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Odkryj wszystkie podpowiedzi związane z piciem.",
     if (includesDrinkingPrompts)
@@ -58414,6 +59417,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "نوي شمېرونکي له دې اوسمهالولو څخه معلومات ثبتوي.",
     "gameStats_spins": "څرخونه",
     "rouletteModeForFun": "د ساتېرۍ لپاره",
+    "versusTextBeerPong": "بیر پونګ",
+    "versusTextBeerPongInfo":
+      "هر لوبغاړی د لسو تشو مجازي ګیلاسونو یوې شان ترتیب ته درې ځلې توپ غورځوي. توپ پورته خوا ته کش کړئ: د حرکت لوری، واټن او سرعت د توپ الوتنه ټاکي"
+      ". د نښه کولو او ځواک اختیاري کنټرولونه هم شته. هر ګیلاس چې توپ ورننوځي یو امتیاز ورکوي او لرې کېږي. د راتلونکي لوبغاړي لپاره ګیلاسونه بیا اېښ"
+      "ودل کېږي. د ډېرو امتیازونو لرونکی ګټي؛ برابر امتیازونه مساوي پایله ده.",
+    "versusTextBeerPongAim": "نښه",
+    "versusTextBeerPongPower": "ځواک",
+    "versusTextBeerPongShoot": "وغورځوئ",
+    "versusTextBeerPongCups": "پاتې ګیلاسونه",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "د څښاک هر وړاندیز ومومئ.",
     if (includesDrinkingPrompts)
@@ -58937,6 +59949,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Os novos contadores são registados a partir desta atualização.",
     "gameStats_spins": "Giros",
     "rouletteModeForFun": "Por diversão",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Cada jogador tem três lançamentos contra a mesma formação de dez copos virtuais vazios. Deslize a bola para cima: a direção, a distância e a "
+      "velocidade do gesto determinam a trajetória. Há ajustes opcionais de mira e força. Cada copo acertado vale um ponto e é retirado. Os copos sã"
+      "o repostos para o jogador seguinte. Ganha quem tiver mais pontos; se forem iguais, há empate.",
+    "versusTextBeerPongAim": "Mira",
+    "versusTextBeerPongPower": "Força",
+    "versusTextBeerPongShoot": "Lançar",
+    "versusTextBeerPongCups": "Copos restantes",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Descubra todas as instruções para beber.",
     if (includesDrinkingPrompts)
@@ -59474,6 +60495,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "नवी गिणती ई अपडेट सूं दर्ज होवैला।",
     "gameStats_spins": "घुमाव",
     "rouletteModeForFun": "मौज खातर",
+    "versusTextBeerPong": "बियर पोंग",
+    "versusTextBeerPongInfo":
+      "हर खिलाड़ी नै दस खाली आभासी कपां री एक जैसी सजावट पर तीन बेर गेंद फेंकण रो मौका मिलै। गेंद नै ऊपर री ओर सरकावो: चाल री दिशा, दूरी अर रफ्तार उ"
+      "णरी उड़ान तय करै। चाहो तो निशाणो अर ताकत रा नियंत्रण काम ले सको। जिण कप में गेंद जावै उणरो एक अंक मिलै अर ओ कप हट जावै। आगला खिलाड़ी खातर कप "
+      "फेर सजाया जावै। जिणरा अंक ज्यादा होवै ओ जीतै; बराबर अंक होवै तो बराबरी।",
+    "versusTextBeerPongAim": "निशाणो",
+    "versusTextBeerPongPower": "ताकत",
+    "versusTextBeerPongShoot": "फेंको",
+    "versusTextBeerPongCups": "बच्या कप",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीवण री सगळी बातां खोलो।",
     if (includesDrinkingPrompts)
@@ -60028,6 +61058,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Noya counter ókkol ei update ottú cúru gorí leká óibou.",
     "gameStats_spins": "Gúra",
     "rouletteModeForFun": "Mocza goribolla só",
+    "versusTextBeerPong": "Biyar pong",
+    "versusTextBeerPongInfo":
+      "Harek kéloyai cómon dáilla doic ta háli bhársuál fiála or dike tin bar bol maribar fursot faibo. Bol ore uore aul diyé táno: aul or dik, duro"
+      "t ar beg e bol or uraibar rasta thik goré. Sara nican ar taqot or kontrol istémal gorí fare. Harek fiála t bol hoile ek point foibo ar fiála "
+      "yán loizai bo. Baade kéloyai olla fiála guín abar saza bo. Zar besi point hé zitté; point soman óile soman.",
+    "versusTextBeerPongAim": "Nican",
+    "versusTextBeerPongPower": "Taqot",
+    "versusTextBeerPongShoot": "Maro",
+    "versusTextBeerPongCups": "Baki fiála",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Beggún mot háar célenj tuaí bar goró.",
     if (includesDrinkingPrompts)
@@ -60576,6 +61615,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Řḥisabat imaynuten ad ttwarin zi lbdel-a u d.",
     "gameStats_spins": "Ddurat n tarra",
     "rouletteModeForFun": "I řemɛecra",
+    "versusTextBeerPong": "Bir pung",
+    "versusTextBeerPongInfo":
+      "Kuř amurar ɣares kraḍ n tikkal ad yeḍger takurt ɣar mraw n yikisan xawin deg wurar, yettwasebded s yiwet n tariqa. Sluḍ takurt ɣar ufella: ta"
+      "nila, lbeɛd d tɣawla n usluḍ ad sbedden amek ara tufeg. Ma texsed, zemred ad tesqedced lḥukm n yiswi d jjehd. Kuř akis i deg tekcem tkurt ad "
+      "yefk yiwen n uneqqiḍ u ad yettwakkes. Ikisan ad d-ttwarran i umurar i d-iteddun. Wenni ɣares kteṛ n ineqqiḍen ad irbeḥ; ma ɛden, d teqqaddem.",
+    "versusTextBeerPongAim": "Iswi",
+    "versusTextBeerPongPower": "Jjehd",
+    "versusTextBeerPongShoot": "Ḍger",
+    "versusTextBeerPongCups": "Ikisan iqqimen",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Af meṛṛa ttaḥddiyat n ccṛab.",
     if (includesDrinkingPrompts)
@@ -61118,6 +62166,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Ibiharuro bishasha bitangura kubikwa kuva kuri iri vugururwa.",
     "gameStats_spins": "Incuro zo kuzungurutsa",
     "rouletteModeForFun": "Kwinezereza",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Umukinyi wese afise amahirwe atatu yo gutera umupira ku bikombe cumi bigaragara mu rukino, bigaragara ubusa kandi bitondetse kumwe. Nyereza u"
+      "mupira uwudugije hejuru: aho werekeza, intera n'umuvuduko w'urugendo ni vyo bigena uko uguruka. Hari uburyo bwo guhitamwo intumbero n'inguvu "
+      "ushaka. Igikombe cose umupira winjiyemwo gitanga inota rimwe kigaca gikurwa. Ibikombe bisubizwa ku rutonde ku mukinyi akurikira. Uwufise aman"
+      "ota menshi aratsinda; amanota angana ni ukunganya.",
+    "versusTextBeerPongAim": "Intumbero",
+    "versusTextBeerPongPower": "Inguvu",
+    "versusTextBeerPongShoot": "Tera",
+    "versusTextBeerPongCups": "Ibikombe bisigaye",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Vumbura ibibazo vyose vyo kunywa.",
     if (includesDrinkingPrompts)
@@ -61655,6 +62713,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Noile contoare înregistrează date începând cu această actualizare.",
     "gameStats_spins": "Rotiri",
     "rouletteModeForFun": "De distracție",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Fiecare jucător are trei aruncări către aceeași formație de zece pahare virtuale goale. Glisează mingea în sus: direcția, distanța și viteza "
+      "gestului îi determină traiectoria. Sunt disponibile comenzi opționale de țintire și putere. Fiecare pahar nimerit valorează un punct și este "
+      "eliminat. Paharele sunt repuse pentru următorul jucător. Câștigă cel cu mai multe puncte; punctajele egale înseamnă remiză.",
+    "versusTextBeerPongAim": "Țintire",
+    "versusTextBeerPongPower": "Putere",
+    "versusTextBeerPongShoot": "Aruncă",
+    "versusTextBeerPongCups": "Pahare rămase",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Descoperiți fiecare sugestie de băut.",
     if (includesDrinkingPrompts)
@@ -62204,6 +63271,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Новые счётчики ведут учёт с этого обновления.",
     "gameStats_spins": "Вращения",
     "rouletteModeForFun": "Для развлечения",
+    "versusTextBeerPong": "Бирпонг",
+    "versusTextBeerPongInfo":
+      "У каждого игрока три броска по одинаковой расстановке из десяти пустых виртуальных стаканов. Смахни мячик вверх: направление, длина и скорост"
+      "ь жеста определяют его полёт. При желании можно использовать настройки прицеливания и силы. Каждый стакан, в который попал мячик, приносит од"
+      "но очко и убирается. Для следующего игрока стаканы восстанавливаются. Побеждает набравший больше очков; при равном счёте — ничья.",
+    "versusTextBeerPongAim": "Прицеливание",
+    "versusTextBeerPongPower": "Сила броска",
+    "versusTextBeerPongShoot": "Бросить",
+    "versusTextBeerPongCups": "Осталось стаканов",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Откройте для себя все подсказки о питье.",
     if (includesDrinkingPrompts)
@@ -62753,6 +63829,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Mubazi nshya zitangira kubika amakuru guhera kuri iri vugurura.",
     "gameStats_spins": "Kuzungurutsa",
     "rouletteModeForFun": "Kwinezeza",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Buri mukinnyi afite amahirwe atatu yo gutera umupira mu bikombe icumi birimo ubusa bitondetse kimwe mu mukino. Sunika umupira hejuru ukoreshe"
+      "je urutoki: icyerekezo, intera n'umuvuduko w'uko uwusunika bigena uko uguruka. Ushobora gukoresha uburyo bwo kugena aho utera n'imbaraga. Bur"
+      "i gikombe umupira uguyemo gitanga inota rimwe kigakurwaho. Ibikombe bisubizwa ku murongo ku mukinnyi ukurikira. Ufite amanota menshi aratsind"
+      "a; amanota angana bivuga kunganya.",
+    "versusTextBeerPongAim": "Kugena aho utera",
+    "versusTextBeerPongPower": "Imbaraga",
+    "versusTextBeerPongShoot": "Tera",
+    "versusTextBeerPongCups": "Ibikombe bisigaye",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Menya buri kibazo cyo kunywa.",
     if (includesDrinkingPrompts)
@@ -63304,6 +64390,17 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ᱱᱟᱶᱟ ᱞᱮᱠᱷᱟ ᱱᱚᱶᱟ ᱟᱯᱰᱮᱴ ᱠᱷᱚᱱ ᱚᱞᱚᱜᱼᱟ᱾",
     "gameStats_spins": "ᱟᱹᱪᱩᱨ",
     "rouletteModeForFun": "ᱨᱟᱹᱥᱠᱟᱹ ᱞᱟᱹᱜᱤᱫ",
+    "versusTextBeerPong": "ᱵᱤᱭᱟᱨ ᱯᱚᱝ",
+    "versusTextBeerPongInfo":
+      "ᱡᱷᱚᱛᱚ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱯᱮ ᱫᱷᱟᱣ ᱵᱚᱞ ᱠᱚ ᱪᱟᱯᱟᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾ ᱱᱚᱣᱟ ᱵᱷᱟᱨᱪᱩᱣᱟᱞ ᱠᱷᱮᱞ ᱨᱮ ᱜᱮᱞ ᱠᱷᱟᱹᱞᱤ ᱠᱟᱯ ᱢᱮᱱᱟᱜᱼᱟ ᱾ ᱵᱟᱱᱟᱨ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱞᱟᱹᱜᱤᱫ ᱠᱟᱯ ᱫᱚ ᱢᱤᱫ ᱞᱮᱠᱟ ᱥᱟᱯᱲ"
+      "ᱟᱣ ᱢᱮᱱᱟᱜᱼᱟ ᱾ ᱵᱚᱞ ᱨᱮ ᱟᱢᱟᱜ ᱠᱟᱹᱴᱩᱵ ᱪᱮᱛᱟᱱ ᱥᱮᱡ ᱥᱞᱟᱭᱤᱰ ᱢᱮ ᱾ ᱟᱢᱟᱜ ᱠᱟᱹᱴᱩᱵ ᱪᱟᱞᱟᱣ ᱨᱮᱭᱟᱜ ᱫᱤᱥᱟᱹ, ᱡᱮᱞᱮᱝ ᱟᱨ ᱥᱯᱤᱰ ᱦᱚᱭ ᱨᱮ ᱵᱚᱞ ᱨᱮᱭᱟᱜ ᱰᱟᱦᱟᱨ ᱴᱷᱟᱹᱣᱠᱟᱹᱭᱟ ᱾ ᱡᱩᱫᱤ ᱟ"
+      "ᱢ ᱢᱚᱱᱮ ᱞᱮᱠᱟ, ᱵᱟᱹᱲᱛᱤ ᱠᱚᱱᱴᱨᱚᱞ ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱫᱤᱥᱟᱹ ᱟᱨ ᱪᱟᱯ ᱨᱮᱭᱟᱜ ᱫᱟᱲᱮ ᱵᱟᱪᱷᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱾ ᱛᱤᱱ ᱨᱮ ᱵᱚᱞ ᱠᱟᱯ ᱵᱷᱤᱛᱨᱭ ᱨᱮ ᱪᱟᱞᱟᱜᱼᱟ, ᱟᱢ ᱢᱤᱫ ᱯᱚᱭᱮᱱᱴ ᱧᱟᱢᱟᱢ ᱾ ᱚᱱᱟ ᱠᱟᱯ"
+      " ᱫᱚ ᱠᱷᱮᱞ ᱠᱷᱚᱱ ᱚᱰᱚᱠ ᱮᱱᱟ ᱾ ᱫᱚᱥᱟᱨ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱱᱟᱢ ᱜᱮᱞ ᱠᱟᱯ ᱟᱠᱚᱣᱟᱜ ᱟᱥᱚᱞ ᱴᱷᱟᱶ ᱨᱮ ᱫᱚᱦᱚ ᱠᱟᱜ ᱢᱮ ᱾ ᱡᱟᱦᱟᱸᱭ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱵᱟᱹᱲᱛᱤ ᱯᱚᱭᱮᱱᱴ ᱛᱟᱦᱮᱱᱟᱭ ᱩᱱᱤ "
+      "ᱡᱤᱛᱠᱟᱹᱨᱚᱜᱼᱟᱭ ᱾ ᱡᱩᱫᱤ ᱵᱟᱨᱭᱟ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱴᱷᱮᱱ ᱥᱚᱢᱟᱱ ᱯᱚᱭᱮᱱᱴ ᱛᱟᱦᱮᱸᱱ ᱠᱷᱟᱱ, ᱵᱟᱠᱤᱱ ᱡᱤᱛᱠᱟᱹᱨᱚᱜᱼᱟ ᱾",
+    "versusTextBeerPongAim": "ᱱᱤᱥᱟᱱ",
+    "versusTextBeerPongPower": "ᱵᱚᱞ",
+    "versusTextBeerPongShoot": "ᱩᱦᱩᱭ",
+    "versusTextBeerPongCups": "ᱵᱟᱹᱠᱤ ᱠᱟᱯ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ᱧᱩ ᱨᱮᱭᱟᱜ ᱡᱚᱛᱚ ᱨᱚᱲ ᱧᱟᱢ ᱢᱮ᱾",
     if (includesDrinkingPrompts)
@@ -63829,6 +64926,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "نوان ڳڻپيندڙ هن اپڊيٽ کان ڊيٽا درج ڪندا.",
     "gameStats_spins": "ڦيرا",
     "rouletteModeForFun": "وندر لاءِ",
+    "versusTextBeerPong": "بيئر پونگ",
+    "versusTextBeerPongInfo":
+      "هر رانديگر کي ڏهن خالي ورچوئل ڪوپن جي ساڳي ترتيب ڏانهن ٽي ڀيرا بال اڇلائڻ جو موقعو ملي ٿو. بال کي مٿي طرف سوائپ ڪريو: حرڪت جو رخ، فاصلو ۽ رفت"
+      "ار ان جي اڏام طئي ڪن ٿا. نشاني ۽ طاقت جا اختياري ڪنٽرول موجود آهن. هر ڪوپ جنهن ۾ بال پوي ٿو، هڪ پوائنٽ ڏئي ٿو ۽ هٽايو وڃي ٿو. ايندڙ رانديگر ل"
+      "اءِ ڪوپ ٻيهر ترتيب ڏنا وڃن ٿا. وڌيڪ پوائنٽون رکندڙ کٽي ٿو؛ برابر پوائنٽن تي مقابلو برابر آهي.",
+    "versusTextBeerPongAim": "نشانو",
+    "versusTextBeerPongPower": "طاقت",
+    "versusTextBeerPongShoot": "اڇلايو",
+    "versusTextBeerPongCups": "باقي ڪوپ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "هر پيئڻ جي تڪليف کي دريافت ڪريو.",
     if (includesDrinkingPrompts)
@@ -64386,6 +65492,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Ođđa rehkenastit čállet dán ođasmahttima rájes.",
     "gameStats_spins": "Jorat",
     "rouletteModeForFun": "Dušše suohtastallat",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Juohke speallis leat golbma balddusluvema seamma láhkai ordnejuvvon logi guorus virtuála gohpu vuostá. Sárgge spáppa bajás: lihkadeami guovlu"
+      ", guhkkodat ja leaktu mearridit man láhkai dat girdá. Sáhtát válljet maid čuohcahihttin- ja fápmudáhkkálemiid. Juohke gohppu masa spábba mann"
+      "á addá ovtta čuoggá ja váldojuvvo eret. Gohput ordnejuvvojit ođđasit boahtte speallái. Eanemus čuoggá oažžu vuoitá; seamma čuoggát leat dásse"
+      "árvu.",
+    "versusTextBeerPongAim": "Čuohcahihttin",
+    "versusTextBeerPongPower": "Fápmu",
+    "versusTextBeerPongShoot": "Bálkes",
+    "versusTextBeerPongCups": "Báhcán gohput",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Gávnna buot juhkanbargobihtáid.",
     if (includesDrinkingPrompts)
@@ -64947,6 +66063,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "I diko anombre fini tongo na ndjoni version so gue na gigi.",
     "gameStats_spins": "Avûnga",
     "rouletteModeForFun": "Ndali ti sara ngia",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Joueur oko oko alingbi alɛkɛ boule mbage otâ na ndo verre bale-okô so ayeke na ye pëpe, asarani nzoni tongana oko na yâ ti ngia. Tïri boule n"
+      "a li: ndo, ndûndo na hio ti tïringo ayeke fa lege ti boule. Mo lingbi sara na moyen ti fa ndo na ngangu wala pepe. Verre oko oko so boule alï"
+      " na yâ ni amû point oko na zo so alɛkɛ boule, na ala longola verre ni. Ala lɛkɛ verre sô na pekô ti joueur so alondo na pekô. Zo so amû point"
+      " mingi agagne; tongana point alingbi, ala lingbi.",
+    "versusTextBeerPongAim": "Fa ndo",
+    "versusTextBeerPongPower": "Ngangu",
+    "versusTextBeerPongShoot": "Lɛkɛ",
+    "versusTextBeerPongCups": "Verre so ayeke na pekô",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ga na atene ti nyon sâmba kwe.",
     if (includesDrinkingPrompts)
@@ -65489,6 +66615,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ⵉⵎⴹⴰⵏⵏ ⵉⵎⴰⵢⵏⵓⵏ ⵔⴰⴷ ⵜⵜⵡⴰⵃⴼⴰⴹⵏ ⵙⴳ ⵓⵙⵙⵎⴰⵢⵏⵓ ⴰⴷ.",
     "gameStats_spins": "ⴷⴷⵓⵔⴰⵜ ⵏ ⵜⴰⵔⵔⴰ",
     "rouletteModeForFun": "ⵉ ⵣⵣⵀⵡ",
+    "versusTextBeerPong": "ⴱⵉⵔ ⵒⵓⵏⴳ",
+    "versusTextBeerPongInfo":
+      "ⴽⵓⵍⵍⵓ ⴰⵎⵓⵔⴰⵔ ⵖⵓⵔ-ⵙ ⴽⵔⴰⴹ ⵏ ⵜⵉⴽⴽⴰⵍ ⴰⴷ ⵉⴹⴳⴻⵔ ⵜⴰⴽⵓⵔⵜ ⵖ ⵎⵔⴰⵡ ⵏ ⵢⵉⴽⵉⵙⴰⵏ ⵅⴰⵡⵉⵏ, ⵎⵎⵓⴳⴳⴰⵔ ⵙ ⵢⴰⵏ ⵏ ⵍⵙⵟⴻⵔ ⵖ ⵡⵓⵔⴰⵔ. ⵙⵍⵓⴹ ⵜⴰⴽⵓⵔⵜ ⵙ ⵓⴼⵍⵍⴰ: ⵜⴰⵏⵉⵍⴰ, ⵜⴰⴳⴳⵓⴳⵜ "
+      "ⴷ ⵜⵖⴰⵡⵍⴰ ⵏ ⵓⵙⵍⵓⴹ ⴰⵔ ⵙⵙⴱⴻⴷⴷⴻⵏ ⴰⴱⵔⵉⴷ ⵏ ⵜⴽⵓⵔⵜ. ⵜⵣⵎⵔⵜ ⴰⴷ ⵜⵙⴽⵔⵜ ⵍⵃⴽⴻⵎ ⵏ ⵢⵉⵙⵡⵉ ⴷ ⵊⵊⴻⵀⴷ ⵎⴰ ⵜⵔⵉⵜ. ⴽⵓⵍⵍⵓ ⴰⴽⵉⵙ ⵉ ⵖ ⵜⴽⵛⵎ ⵜⴽⵓⵔⵜ ⴰⵔ ⵉⴼⴽⴰ ⵢⴰⵏ ⵓⵏⴻⵇⵇⴰⴹ, ⴰⵔ ⵉ"
+      "ⵜⵜⵡⴰⴽⴽⴰⵙ. ⵉⴽⵉⵙⴰⵏ ⵔⴰⴷ ⵜⵜⵡⴰⵙⵔⵙⵏ ⴷⴰⵖ ⵉ ⵓⵎⵓⵔⴰⵔ ⵉ ⴷ ⵉⵜⵜⴷⴷⵓ. ⵡⵉⵏ ⵖⵓⵔ ⵓⴳⴰⵔ ⵏ ⵜⵏⴻⵇⵇⴰⴹ ⵔⴰⴷ ⵉⵔⴱⵃ; ⵎⴰ ⵎⵚⴰⴷⴰⵏ, ⴷ ⵜⵇⴰⴷⴷⴰⵎ.",
+    "versusTextBeerPongAim": "ⵉⵙⵡⵉ",
+    "versusTextBeerPongPower": "ⵊⵊⴻⵀⴷ",
+    "versusTextBeerPongShoot": "ⴹⴳⴻⵔ",
+    "versusTextBeerPongCups": "ⵉⴽⵉⵙⴰⵏ ⵉⵇⵇⵉⵎⵏ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ⴰⴼ ⵉⵔⵎⴰⵏ ⵏ ⵛⵛⵔⴰⴱ ⴽⵓⵍⵍⵓ.",
     if (includesDrinkingPrompts)
@@ -66026,6 +67161,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "တူဝ်ၼပ်ႉမႂ်ႇတႄႇမၢႆတွင်းတီႈၵၢၼ်မႄးမႂ်ႇၼႆႉ။",
     "gameStats_spins": "ပွၵ်ႈပၼ်ႇ",
     "rouletteModeForFun": "တႃႇမူၼ်ႈသိူဝ်း",
+    "versusTextBeerPong": "ပႃႇပွင်ႇ",
+    "versusTextBeerPongInfo":
+      "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ မီးသုၼ်ႇထိုမ်ႈမၢၵ်ႇၸူးႁူဝ်ၵွၵ်းပဝ်ႇတုမ်ႉၼႂ်းၵဵမ်းသိပ်းဢၼ် ဢၼ်ၸႅၼ်ႇမိူၼ်ၵၼ် သၢမ်ပွၵ်ႈ။ ထတ်ႈမၢၵ်ႇၶိုၼ်ႈတၢင်းၼိူဝ်၊ တၢင်း ဢၼ်ယၢဝ"
+      "်းလႄႈ လွင်ႈဝႆးၶွင်ၵၢၼ်ထတ်ႈ မၵ်းမၼ်ႈတၢင်းမၢၵ်ႇၽိူဝ်ႇ။ သင်ၶႂ်ႈၸႂ်ႉ မီးတူဝ်ၵုမ်းထိင်းတႃႇယိူင်းလႄႈႁႅင်း။ ၵွၵ်းဢၼ်မၢၵ်ႇတူၵ်းၶဝ်ႈ လႆႈတႅမ်ႈၼိုင်ႈ သေ"
+      "ဢဝ်ၵွၵ်းၼၼ်ႉဢွၵ်ႇ။ ၸႅၼ်ႇၵွၵ်းၶိုၼ်းတွၼ်ႈတႃႇၽူႈလဵၼ်ႈထႅင်ႈၵေႃႉ။ ၵေႃႉလႆႈတႅမ်ႈၼမ်သုတ်းၵေႃႉပေႉ၊ တႅမ်ႈမိူၼ်ၵၼ်သေတႅမ်ႈႁၢင်ႊ။",
+    "versusTextBeerPongAim": "ယိူင်း",
+    "versusTextBeerPongPower": "ႁႅင်း",
+    "versusTextBeerPongShoot": "ထိုမ်ႈ",
+    "versusTextBeerPongCups": "ၵွၵ်းဢၼ်ၵိုတ်း",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ၶူၼ်ႉႁႃ ၶေႃႈသင်ႇၵိၼ်ၵူႈဢၼ်။",
     if (includesDrinkingPrompts)
@@ -66559,6 +67703,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "නව ගණක මෙම යාවත්කාලීනයේ සිට දත්ත සටහන් කරයි.",
     "gameStats_spins": "කැරකුම්",
     "rouletteModeForFun": "විනෝදයට",
+    "versusTextBeerPong": "බියර් පොං",
+    "versusTextBeerPongInfo":
+      "සෑම ක්‍රීඩකයෙකුටම හිස් අතථ්‍ය කෝප්ප දහයක එකම සැකැස්මට පන්දුව තුන් වරක් විසි කළ හැක. පන්දුව ඉහළට ස්වයිප් කරන්න: චලනයේ දිශාව, දුර හා වේගය එහි ග"
+      "මන් මාර්ගය තීරණය කරයි. ඉලක්කය සහ බලය සකස් කිරීමට විකල්ප පාලක තිබේ. පන්දුව වැටෙන සෑම කෝප්පයකටම එක් ලකුණක් ලැබෙන අතර එය ඉවත් කෙරේ. ඊළඟ ක්‍රීඩකය"
+      "ා සඳහා කෝප්ප යළි සකස් කරයි. වැඩිම ලකුණු ලබන ක්‍රීඩකයා ජය ගනී; සමාන ලකුණු නම් ජය පරාජයක් නැත.",
+    "versusTextBeerPongAim": "ඉලක්කය",
+    "versusTextBeerPongPower": "බලය",
+    "versusTextBeerPongShoot": "විසි කරන්න",
+    "versusTextBeerPongCups": "ඉතිරි කෝප්ප",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "සෑම බීම ප්‍රමාදයක්ම සොයා ගන්න.",
     if (includesDrinkingPrompts)
@@ -67089,6 +68242,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Nové počítadlá zaznamenávajú údaje od tejto aktualizácie.",
     "gameStats_spins": "Zatočenia",
     "rouletteModeForFun": "Pre zábavu",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Každý hráč má tri hody na rovnaké rozostavenie desiatich prázdnych virtuálnych pohárikov. Hoď loptičku potiahnutím nahor: smer, dĺžka a rýchl"
+      "osť gesta určujú jej dráhu. Dostupné sú voliteľné ovládače mierenia a sily. Každý zasiahnutý pohárik pridá jeden bod a odstráni sa. Poháriky "
+      "sa obnovia pre ďalšieho hráča. Vyhráva vyššie skóre; pri rovnosti bodov je remíza.",
+    "versusTextBeerPongAim": "Mierenie",
+    "versusTextBeerPongPower": "Sila",
+    "versusTextBeerPongShoot": "Hodiť",
+    "versusTextBeerPongCups": "Zostávajúce poháriky",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Objavte každú výzvu na pitie.",
     if (includesDrinkingPrompts)
@@ -67638,6 +68800,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "نویں کاؤنٹر ایں اپڈیٹ توں درج تھیسن۔",
     "gameStats_spins": "گھماؤ",
     "rouletteModeForFun": "موج مستی لئی",
+    "versusTextBeerPong": "بیئر پونگ",
+    "versusTextBeerPongInfo":
+      "ہر کھڈاری کوں دس خالی ورچوئل کپاں دی ہکّو جہی ترتیب ول تِن واری گیند سُٹن دا موقع ملدا اے۔ گیند کوں اُتے ول سوائپ کرو: حرکت دی سمت، وِتھ تے ر"
+      "فتار اوہدی اُڈاری طے کریندی ہن۔ نشانے تے طاقت دے اختیاری کنٹرول وی ہن۔ جیڑھے کپ وچ گیند پویندی اے، اوہدا ہک پوائنٹ ملدا اے تے کپ ہٹا دِتا وین"
+      "دا اے۔ اگلے کھڈاری کیتے کپ ول ترتیب دِتے ویندن۔ ودھ پوائنٹ آلا جتدا اے؛ برابر پوائنٹ تے برابر مقابلہ۔",
+    "versusTextBeerPongAim": "نشانہ",
+    "versusTextBeerPongPower": "طاقت",
+    "versusTextBeerPongShoot": "سُٹو",
+    "versusTextBeerPongCups": "باقی کپ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "پیوݨ دے سارے سوال تے چیلنج لبھو۔",
     if (includesDrinkingPrompts)
@@ -68172,6 +69343,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Novi števci beležijo podatke od te posodobitve dalje.",
     "gameStats_spins": "Vrtljaji",
     "rouletteModeForFun": "Za zabavo",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Vsak igralec ima tri mete proti enaki postavitvi desetih praznih virtualnih lončkov. Povleci žogico navzgor: smer, dolžina in hitrost poteze "
+      "določijo njen let. Na voljo so tudi izbirni nadzor merjenja in moči. Vsak zadet lonček prinese eno točko in se odstrani. Lončki se postavijo "
+      "nazaj za naslednjega igralca. Zmaga večje število točk; enako število pomeni neodločen izid.",
+    "versusTextBeerPongAim": "Merjenje",
+    "versusTextBeerPongPower": "Moč",
+    "versusTextBeerPongShoot": "Vrzi",
+    "versusTextBeerPongCups": "Preostali lončki",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Odkrijte vsak poziv za pitje.",
     if (includesDrinkingPrompts)
@@ -68741,6 +69921,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Nhamba dzekutamba itsva dzinochengetwa kubva pakuvandudzwa uku zvichienda mberi.",
     "gameStats_spins": "Kutenderedza",
     "rouletteModeForFun": "Zvekufara",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Mutambi mumwe nemumwe anokanda bhora katatu kumakapu gumi asina chinhu akarongwa zvakafanana mumutambo. Svetera bhora uchikwidza: kwarinoenda"
+      ", chinhambwe nekumhanya kwekufambisa ndizvo zvinotara mafambiro aro. Pane zvinodzora kunanga nesimba kana uchida kuzvishandisa. Kapu yega yeg"
+      "a inopindwa nebhora inopa poindi imwe yobviswa. Makapu anodzorerwa kumutambi anotevera. Ane mapoinzi akawanda anokunda; akaenzana mutambo uno"
+      "pera musina anokunda.",
+    "versusTextBeerPongAim": "Kunanga",
+    "versusTextBeerPongPower": "Simba",
+    "versusTextBeerPongShoot": "Kanda",
+    "versusTextBeerPongCups": "Makapu asara",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ziva mibvunzo nedenho dzose dzekunwa.",
     if (includesDrinkingPrompts)
@@ -69294,6 +70484,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Tiriyeyaasha cusub waxay bilaabaan diiwaangelinta xogta laga bilaabo cusboonaysiintan.",
     "gameStats_spins": "Wareejinno",
     "rouletteModeForFun": "Madadaalo",
+    "versusTextBeerPong": "Bir bong",
+    "versusTextBeerPongInfo":
+      "Ciyaaryahan kastaa wuxuu saddex jeer kubbadda ku tuurayaa isla habka loo kala dhigay toban koob oo madhan oo ciyaarta ku jira. Kubbadda kor u"
+      " jiid: jihada, masaafada iyo xawaaraha jiidistu waxay go'aamiyaan duulimaadkeeda. Waxaa jira xakameyaal ikhtiyaari ah oo lagu hago beegsiga i"
+      "yo xoogga. Koob kasta oo kubbaddu gasho wuxuu keenayaa hal dhibic waana laga saarayaa. Koobabka dib ayaa loogu habeeyaa ciyaaryahanka xiga. K"
+      "an dhibcaha ugu badan hela ayaa guuleysta; dhibco siman waa barbaro.",
+    "versusTextBeerPongAim": "Beegsi",
+    "versusTextBeerPongPower": "Xoog",
+    "versusTextBeerPongShoot": "Tuur",
+    "versusTextBeerPongCups": "Koobabka haray",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Soo ogow degdeg kasta oo cabitaan ah.",
     if (includesDrinkingPrompts)
@@ -69827,6 +71027,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Numëruesit e rinj regjistrojnë të dhëna nga ky përditësim e tutje.",
     "gameStats_spins": "Rrotullime",
     "rouletteModeForFun": "Për argëtim",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Çdo lojtar ka tre gjuajtje drejt së njëjtës renditje me dhjetë gota virtuale bosh. Rrëshqite topin lart: drejtimi, largësia dhe shpejtësia e "
+      "lëvizjes përcaktojnë fluturimin. Ka edhe kontrolle opsionale për shënjestrën dhe forcën. Çdo gotë e goditur jep një pikë dhe hiqet. Gotat riv"
+      "endosen për lojtarin tjetër. Fiton ai me më shumë pikë; pikët e barabarta japin barazim.",
+    "versusTextBeerPongAim": "Shënjestra",
+    "versusTextBeerPongPower": "Forca",
+    "versusTextBeerPongShoot": "Hidh",
+    "versusTextBeerPongCups": "Gotat e mbetura",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Zbuloni çdo kërkesë për pije.",
     if (includesDrinkingPrompts)
@@ -70355,6 +71564,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Нови бројачи бележе податке од овог ажурирања.",
     "gameStats_spins": "Окретања",
     "rouletteModeForFun": "За забаву",
+    "versusTextBeerPong": "Бир понг",
+    "versusTextBeerPongInfo":
+      "Сваки играч има три бацања на исти распоред десет празних виртуелних чаша. Превуци лоптицу нагоре: смер, дужина и брзина покрета одређују њен"
+      " лет. Доступне су опционе контроле циљања и снаге. Свака погођена чаша доноси један поен и уклања се. Чаше се враћају за следећег играча. Поб"
+      "еђује већи број поена; једнак број значи нерешено.",
+    "versusTextBeerPongAim": "Циљање",
+    "versusTextBeerPongPower": "Снага",
+    "versusTextBeerPongShoot": "Баци",
+    "versusTextBeerPongCups": "Преостале чаше",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Откријте сваки упит за пиће.",
     if (includesDrinkingPrompts)
@@ -70909,6 +72127,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Tibali letinsha ticala kugcina lwati kusukela kulesibuyeketo.",
     "gameStats_spins": "Kujikiswa",
     "rouletteModeForFun": "Kutijabulisa",
+    "versusTextBeerPong": "I-Beer pong",
+    "versusTextBeerPongInfo":
+      "Umdlali ngamunye unemathuba lamatsatfu ekuphonsa ibhola etinkomishini letilishumi letingenalutfo letihlelwe ngalokufanako emdlalweni. Swayiph"
+      "ela ibhola etulu: indlela, libanga nesivinini sekunyakata kuncuma indlela lendiza ngayo. Kukhona kulawula kucondzisa nemandla uma ufuna. Inko"
+      "mishi ngayinye ibhola lelingena kuyo inika liphuzu linye bese iyasuswa. Tinkomishi tibuyiselwa endzaweni yato kumdlali lolandzelako. Lonemaph"
+      "uzu lamanyenti uyancoba; emaphuzu lalinganako asho kulingana.",
+    "versusTextBeerPongAim": "Kucondzisa",
+    "versusTextBeerPongPower": "Emandla",
+    "versusTextBeerPongShoot": "Phonsa",
+    "versusTextBeerPongCups": "Tinkomishi letisele",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Tfola yonkhe imisho yekunatsa.",
     if (includesDrinkingPrompts)
@@ -71465,6 +72693,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Libali tse ncha li tlalehoa ho tloha ntlafatsong ena ho ea pele.",
     "gameStats_spins": "Lipotoloho",
     "rouletteModeForFun": "Ho ithabisa",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Sebapali ka seng se lahlela bolo hararo likoping tse leshome tse se nang letho tse hlophisitsoeng ka tsela e tšoanang papaling. Hulela bolo h"
+      "olimo: tsela, sebaka le lebelo la motsamao li etsa qeto ea tsela eo e fofang ka eona. Ho na le likonopo tseo u ka khethang ho li sebelisa bak"
+      "eng sa ho shebisa le matla. Kopi e 'ngoe le e 'ngoe eo bolo e kenang ho eona e fana ka ntlha e le 'ngoe ebe ea tlosoa. Likopi li khutlisetsoa"
+      " bakeng sa sebapali se latelang. Ea nang le lintlha tse ngata oa hlola; lintlha tse lekanang ke papali e lekanang.",
+    "versusTextBeerPongAim": "Ho shebisa",
+    "versusTextBeerPongPower": "Matla",
+    "versusTextBeerPongShoot": "Lahlela",
+    "versusTextBeerPongCups": "Likopi tse setseng",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Fumana lipolelo tsohle tsa ho noa.",
     if (includesDrinkingPrompts)
@@ -72002,6 +73240,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Itungan anyar mimiti dicatet ti apdét ieu jeung saterusna.",
     "gameStats_spins": "Puteran",
     "rouletteModeForFun": "Keur senang-senang",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Unggal pamaén boga tilu kasempetan ngalungkeun bal kana susunan anu sarua tina sapuluh gelas maya kosong. Geser bal ka luhur: arah, jarak jeu"
+      "ng laju gerakan nangtukeun lalampahan bal. Aya kontrol pilihan pikeun ngarahkeun bal jeung kakuatan. Unggal gelas anu diasupan bal méré hiji "
+      "poin sarta dipiceun. Gelas disusun deui keur pamaén saterusna. Anu panglobana poin meunang; lamun poinna sarua, imbang.",
+    "versusTextBeerPongAim": "Sasaran",
+    "versusTextBeerPongPower": "Kakuatan",
+    "versusTextBeerPongShoot": "Alungkeun",
+    "versusTextBeerPongCups": "Gelas anu nyésa",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Panggihan sakabéh kalimah nginum.",
     if (includesDrinkingPrompts)
@@ -72573,6 +73820,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Xasabi nɛɛnɛe sɛbɛma masaranyi yi keli yakɔsi ma siga a ra.",
     "gameStats_spins": "Igirinyi",
     "rouletteModeForFun": "Ɲɛlɛxi xa fe tun",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Ɲɛlɛxibaa birin birin na nɔma balon woli amasɔxɔɲa saxan, kasan fu naxan kui sese mu na, e birin nu e tixi ki keren na ɲɛlɛxɛ kui. Balon nasɛ"
+      "ni kore ma: a kira, a kuye nun a xɔrɛxɔrɛya nan fama a kira yitade. I wama, i nɔma nɔde kira nun sɛnbɛ ra. Balon so kasan naxan kui, a poin k"
+      "eren sɔtɔma, kasan ba. Kasan nafalama a ki koroxi ɲɛlɛxibaa naxan na fafe bɛ. Poin gbegbe naxan sɔtɔ, na nan nɔma; xa e lan, ɲa lanxin.",
+    "versusTextBeerPongAim": "Kira",
+    "versusTextBeerPongPower": "Sɛnbɛ",
+    "versusTextBeerPongShoot": "Woli",
+    "versusTextBeerPongCups": "Kasan naxan luxi",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Minni xa falɛ birin to.",
     if (includesDrinkingPrompts)
@@ -73098,6 +74354,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Nya räknare registreras från och med den här uppdateringen.",
     "gameStats_spins": "Snurr",
     "rouletteModeForFun": "På skoj",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Varje spelare har tre kast mot samma uppställning med tio tomma virtuella muggar. Svep bollen uppåt: svepets riktning, längd och hastighet be"
+      "stämmer dess bana. Det finns valfria reglage för sikte och kraft. Varje träffad mugg ger en poäng och tas bort. Muggarna återställs inför näs"
+      "ta spelare. Flest poäng vinner; lika poäng ger oavgjort.",
+    "versusTextBeerPongAim": "Sikte",
+    "versusTextBeerPongPower": "Kraft",
+    "versusTextBeerPongShoot": "Kasta",
+    "versusTextBeerPongCups": "Muggar kvar",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Upptäck varje dricksuppmaning.",
     if (includesDrinkingPrompts)
@@ -73636,6 +74901,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Vihesabu vipya vinaanza kurekodi data kuanzia sasisho hili.",
     "gameStats_spins": "Mizunguko",
     "rouletteModeForFun": "Kwa burudani",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Kila mchezaji anatupa mpira mara tatu kuelekea mpangilio uleule wa vikombe kumi pepe vilivyo tupu. Telezesha mpira juu: mwelekeo, umbali na k"
+      "asi ya mwendo wako huamua njia ya mpira hewani. Kuna vidhibiti vya hiari vya kulenga na nguvu. Kila kikombe ambacho mpira unaingia ndani yake"
+      " huleta pointi moja na huondolewa. Vikombe hupangwa upya kwa mchezaji anayefuata. Mwenye pointi nyingi zaidi hushinda; zikiwa sawa, ni sare.",
+    "versusTextBeerPongAim": "Kulenga",
+    "versusTextBeerPongPower": "Nguvu",
+    "versusTextBeerPongShoot": "Tupa",
+    "versusTextBeerPongCups": "Vikombe vilivyobaki",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Gundua kila ombi la kunywa.",
     if (includesDrinkingPrompts)
@@ -74189,6 +75463,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Compteurs mpya zinaandikwa kuanzia mise à jour hii.",
     "gameStats_spins": "Tours",
     "rouletteModeForFun": "Kwa furaha",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Kila mngadzaji ana nafasi ndatu za kuponya mpira mrumbo wa vikombe kumi vitupu ndani ya mchezo, vipangwa sawa. Kokota mpira juu: upande, umba"
+      "li na haraka ya harakati zinaamua njia ya mpira. Zina vidhibiti vya kulenga na nguvu kama wahitaji. Kila kikombe mpira wingia ndani kina poin"
+      "ti moja, kisha kinaondolewa. Vikombe vipangwa tena kwa mngadzaji anayefuata. Aliye na pointi nyingi ashinda; zikiwa sawa, ni sare.",
+    "versusTextBeerPongAim": "Kulenga",
+    "versusTextBeerPongPower": "Nguvu",
+    "versusTextBeerPongShoot": "Ponya",
+    "versusTextBeerPongCups": "Vikombe vilivyobaki",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Para défis piya za kunwa.",
     if (includesDrinkingPrompts)
@@ -74738,6 +76021,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "புதிய எண்ணிகள் இந்தப் புதுப்பிப்பிலிருந்து தரவைப் பதிவு செய்கின்றன.",
     "gameStats_spins": "சுழற்சிகள்",
     "rouletteModeForFun": "பொழுதுபோக்காக",
+    "versusTextBeerPong": "பீர் பாங்",
+    "versusTextBeerPongInfo":
+      "ஒவ்வொரு வீரருக்கும் பத்து காலியான மெய்நிகர் கோப்பைகள் கொண்ட ஒரே அமைப்பை நோக்கி மூன்று முறை பந்தை வீச வாய்ப்பு உண்டு. பந்தை மேல்நோக்கி விரலால்"
+      " தேய்த்து வீசுங்கள்: அசைவின் திசை, தூரம், வேகம் ஆகியவை அதன் பாதையைத் தீர்மானிக்கும். விருப்பமான குறி மற்றும் வலிமைக் கட்டுப்பாடுகளும் உள்ளன. "
+      "பந்து விழும் ஒவ்வொரு கோப்பைக்கும் ஒரு புள்ளி கிடைக்கும்; அந்தக் கோப்பை அகற்றப்படும். அடுத்த வீரருக்காக கோப்பைகள் மீண்டும் அமைக்கப்படும். அதிக"
+      " புள்ளிகள் பெறுபவர் வெல்வார்; சம புள்ளிகள் என்றால் சமநிலை.",
+    "versusTextBeerPongAim": "குறி",
+    "versusTextBeerPongPower": "வலிமை",
+    "versusTextBeerPongShoot": "வீசு",
+    "versusTextBeerPongCups": "மீதமுள்ள கோப்பைகள்",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ஒவ்வொரு குடிப்பழக்கத்தையும் கண்டறியவும்.",
     if (includesDrinkingPrompts)
@@ -75274,6 +76567,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "కొత్త కౌంటర్లు ఈ అప్‌డేట్ నుంచి డేటాను నమోదు చేస్తాయి.",
     "gameStats_spins": "స్పిన్‌లు",
     "rouletteModeForFun": "సరదా కోసం",
+    "versusTextBeerPong": "బీర్ పాంగ్",
+    "versusTextBeerPongInfo":
+      "ప్రతి ఆటగాడికి పది ఖాళీ వర్చువల్ కప్పుల ఒకే అమరికపై మూడు విసిరే అవకాశాలు ఉంటాయి. బంతిని పైకి స్వైప్ చేయండి: కదలిక దిశ, దూరం, వేగం దాని ప్రయాణ"
+      "ాన్ని నిర్ణయిస్తాయి. ఐచ్ఛిక లక్ష్యం, బలం నియంత్రణలు అందుబాటులో ఉన్నాయి. బంతి పడిన ప్రతి కప్పుకు ఒక పాయింట్ వచ్చి ఆ కప్పు తొలగించబడుతుంది. తదు"
+      "పరి ఆటగాడి కోసం కప్పులను మళ్లీ అమరుస్తారు. ఎక్కువ పాయింట్లు ఉన్నవారు గెలుస్తారు; సమాన పాయింట్లు ఉంటే డ్రా.",
+    "versusTextBeerPongAim": "లక్ష్యం",
+    "versusTextBeerPongPower": "బలం",
+    "versusTextBeerPongShoot": "విసరండి",
+    "versusTextBeerPongCups": "మిగిలిన కప్పులు",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ప్రతి మద్యపాన ప్రాంప్ట్‌ను కనుగొనండి.",
     if (includesDrinkingPrompts)
@@ -75826,6 +77128,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Rejista kontadór foun husi atualizasaun ida-ne'e ba oin.",
     "gameStats_spins": "Rotasaun",
     "rouletteModeForFun": "Atu diverte",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Jogadór ida-idak iha oportunidade atu soe bola dala tolu ba kopu virtuál mamuk sanulu ne'ebé tau ho arranju hanesan. Dada bola ba leten: dire"
+      "saun, distánsia no velocidade movimentu mak determina bola nia dalan. Iha kontrolu opsionál ba pontaria no forsa. Kopu ida-idak ne'ebé bola t"
+      "ama ba laran fó pontu ida no sei hasai. Kopu sira tau fali ba jogadór tuirmai. Ema ho pontu barak liu mak manán; se pontu hanesan, empata.",
+    "versusTextBeerPongAim": "Pontaria",
+    "versusTextBeerPongPower": "Forsa",
+    "versusTextBeerPongShoot": "Soe",
+    "versusTextBeerPongCups": "Kopu ne'ebé hela",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Deskobre dezafiu hemu hotu.",
     if (includesDrinkingPrompts)
@@ -76365,6 +77676,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Ҳисобкунакҳои нав аз ин навсозӣ маълумотро сабт мекунанд.",
     "gameStats_spins": "Чархишҳо",
     "rouletteModeForFun": "Барои фароғат",
+    "versusTextBeerPong": "Бир понг",
+    "versusTextBeerPongInfo":
+      "Ҳар бозигар ба як тартиби даҳ пиёлаи виртуалии холӣ се бор тӯб мепартояд. Тӯбро ба боло лағжонед: самт, масофа ва суръати ҳаракат парвози онр"
+      "о муайян мекунанд. Идораҳои ихтиёрии нишонгирӣ ва қувва низ ҳастанд. Ҳар пиёлае, ки тӯб ба он медарояд, як хол медиҳад ва хориҷ мешавад. Баро"
+      "и бозигари навбатӣ пиёлаҳо аз нав гузошта мешаванд. Касе, ки холҳои бештар дорад, мебарад; холҳои баробар мусовӣ аст.",
+    "versusTextBeerPongAim": "Нишонгирӣ",
+    "versusTextBeerPongPower": "Қувва",
+    "versusTextBeerPongShoot": "Партофтан",
+    "versusTextBeerPongCups": "Пиёлаҳои боқимонда",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ҳар як пешниҳоди нӯшокиро кашф кунед.",
     if (includesDrinkingPrompts)
@@ -76884,6 +78204,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ตัวนับใหม่เริ่มบันทึกข้อมูลตั้งแต่การอัปเดตนี้",
     "gameStats_spins": "จำนวนครั้งที่หมุน",
     "rouletteModeForFun": "เล่นสนุก ๆ",
+    "versusTextBeerPong": "เบียร์ปอง",
+    "versusTextBeerPongInfo":
+      "ผู้เล่นแต่ละคนมีสิทธิ์โยนลูกสามครั้งไปยังแก้วเสมือนเปล่าสิบใบที่จัดเรียงแบบเดียวกัน ปัดลูกบอลขึ้นด้านบน ทิศทาง ระยะทาง และความเร็วของการปัดจะ"
+      "กำหนดวิถีลูกบอล มีตัวควบคุมการเล็งและแรงโยนให้เลือกใช้ แก้วที่โยนลงได้แต่ละใบให้หนึ่งคะแนนและถูกนำออก จัดแก้วใหม่สำหรับผู้เล่นคนถัดไป ผู้ที่ไ"
+      "ด้คะแนนมากกว่าชนะ คะแนนเท่ากันถือว่าเสมอ",
+    "versusTextBeerPongAim": "การเล็ง",
+    "versusTextBeerPongPower": "แรงโยน",
+    "versusTextBeerPongShoot": "โยน",
+    "versusTextBeerPongCups": "แก้วที่เหลือ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ค้นพบทุกเครื่องดื่ม",
     if (includesDrinkingPrompts)
@@ -77413,6 +78742,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "नयाँ गिनती एही अपडेटसे लेखल जाई।",
     "gameStats_spins": "घुमाउ",
     "rouletteModeForFun": "मजाके खातिर",
+    "versusTextBeerPong": "बियर पोंग",
+    "versusTextBeerPongInfo":
+      "हरेक खेलाड़ी दस खाली आभासी कपके उहे सजावटमे तीन बेर गेंद फेंक सकै। गेंद ऊपर दिस सरकाऊ: चालके दिसा, दूरी आ गति ओकर उड़ान तय करै। चाहला पर निसा"
+      "ना आ ताकतके नियन्त्रण काम ले सकै। जौन कपमे गेंद परै ओकर एक अङ्क मिलै आ उ कप हटाइ देल जाइ। दोसर खेलाड़ी बर कप फेर सजाएल जाइ। जकर बेसी अङ्क से "
+      "जितै; बराबर अङ्कमे बराबरी।",
+    "versusTextBeerPongAim": "निसाना",
+    "versusTextBeerPongPower": "ताकत",
+    "versusTextBeerPongShoot": "फेंकु",
+    "versusTextBeerPongCups": "बाकी कप",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पियेके सब चुनौती खोज।",
     if (includesDrinkingPrompts)
@@ -77947,6 +79285,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "नई गिनती जा अपडेटसे लिखी जाइगी।",
     "gameStats_spins": "घुमान",
     "rouletteModeForFun": "मजाके ताहीँ",
+    "versusTextBeerPong": "बियर पोंग",
+    "versusTextBeerPongInfo":
+      "हर खेलाड़ीक दस खाली आभासी कपनकी एक जैसी सजावटमे तीन बेर गेंद फेंकन पावै। गेंद ऊपरतिर सरकाओ: चालकी दिशा, दूरी अर गति ओकी उड़ान तय करै। चाहे तो"
+      " निशाना अर ताकतका नियन्त्रण चलाओ। जौन कपमे गेंद गिरै ओको एक अङ्क मिलै अर ओ कप हटै। अगला खेलाड़ी खाँ कप फेर सजाऐ जाँ। जाका ज्यादा अङ्क वा जीतै"
+      "; बराबर अङ्कमे बराबरी।",
+    "versusTextBeerPongAim": "निशाना",
+    "versusTextBeerPongPower": "ताकत",
+    "versusTextBeerPongShoot": "फेंको",
+    "versusTextBeerPongCups": "बचे कप",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीनकी सब चुनौतियाँ खोजो।",
     if (includesDrinkingPrompts)
@@ -78454,6 +79801,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "እቶም ሓደስቲ ቆጸርቲ ካብዚ ምሕዳስ ጀሚሮም ይምዝግቡ።",
     "gameStats_spins": "ምዝዋራት",
     "rouletteModeForFun": "ንመዘናግዒ",
+    "versusTextBeerPong": "ቢር ፖንግ",
+    "versusTextBeerPongInfo":
+      "ነፍሲ ወከፍ ተጻዋታይ ናብ ዓሰርተ ባዶ ቨርቹዋል ኩባያታት ብተመሳሳሊ ስርዓት ዝተሰርዑ ሰለስተ ግዜ ኩዕሶ ክድርቢ ይኽእል። ነታ ኩዕሶ ናብ ላዕሊ ምሰጋ፤ ኣንፈት፣ ርሕቀትን ፍጥነትን ናይቲ ምንቅስቓስ ኣንፈት በረራኣ ይውስኑ።"
+      " እንተደሊኻ መቆጻጸሪ ዕላማን ሓይልን ተጠቐም። ኩዕሶ ዝኣተወቶ ኩባያ ሓደ ነጥቢ ትህብ እሞ ትእለ። ንቐጻላይ ተጻዋታይ ኩባያታት ዳግማይ ይስርዑ። ዝያዳ ነጥቢ ዘለዎ ይስዕር፤ ነጥብታት እንተማዕሪዮም ማዕረ እዩ።",
+    "versusTextBeerPongAim": "ዕላማ",
+    "versusTextBeerPongPower": "ሓይሊ",
+    "versusTextBeerPongShoot": "ደርቢ",
+    "versusTextBeerPongCups": "ዝተረፉ ኩባያታት",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ነፍሲ ወከፍ ናይ መስተ ምልክት ርኸብ።",
     if (includesDrinkingPrompts)
@@ -78976,6 +80331,14 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ሓዲስ ሕሳባት ምን እሊ ሐዲስ አፕ ወቅዱም ልትጸሐፎ።",
     "gameStats_spins": "ምደውር",
     "rouletteModeForFun": "እግል ፈርሓት",
+    "versusTextBeerPong": "ቢር ፖንግ",
+    "versusTextBeerPongInfo":
+      "ክል ሓደ ለዓቢ ሰለስ ጀረብ ቆሾ ልድርበ ምስል ዓሰር ባዶ ቨርቹዋል ኩባያት እት ማዕረ ስርዓት ለሰረዓ። ለቆሾ እግል ላዕሊ ስሓብ፤ ኣንፈትን ርሕቀትን ፍጥነትን ለምንቅስቃስ ኣንፈት በረራ ልፍረ። እግል ትፈቅር ዕላማ ወሓይል "
+      "ትቆፃፀር። ክል ኩባያ ቆሾ ለኣተያ ሓደ ነጥቢ ልሃብ ወልእል። እግል ለዓቢ ለትለ ኩባያት እከፍ ልሰረዓ። ለዓቢ ነጥቢ ኣክተር ልስዔር፤ ነጥቢ ማዕረ እተ ኣከ ማዕረ።",
+    "versusTextBeerPongAim": "ዕላማ",
+    "versusTextBeerPongPower": "ሓይል",
+    "versusTextBeerPongShoot": "ደርብ",
+    "versusTextBeerPongCups": "ኩባያት ለተረፋ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ክሎም ናይ ምስታይ ፈተነታት ርአ።",
     if (includesDrinkingPrompts)
@@ -79502,6 +80865,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Täze hasaplaýjylar şu täzelenmeden başlap maglumatlary ýazga alýar.",
     "gameStats_spins": "Aýlawlar",
     "rouletteModeForFun": "Güýmenje üçin",
+    "versusTextBeerPong": "Bir pong",
+    "versusTextBeerPongInfo":
+      "Her oýunçy birmeňzeş düzülen on sany boş wirtual stakana üç gezek top zyňýar. Topy ýokary süýşür: hereketiň ugry, aralygy we tizligi onuň uçu"
+      "şyny kesgitleýär. Islege görä nyşana alma we güýç dolandyryşlary bar. Top düşen her stakan bir utuk berýär we aýrylýar. Indiki oýunçy üçin st"
+      "akanlar täzeden düzülýär. Köp utuk alan ýeňýär; utuklar deň bolsa, deňlik.",
+    "versusTextBeerPongAim": "Nyşana alma",
+    "versusTextBeerPongPower": "Güýç",
+    "versusTextBeerPongShoot": "Zyň",
+    "versusTextBeerPongCups": "Galan stakanlar",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Her içgi islegini öwreniň.",
     if (includesDrinkingPrompts)
@@ -80049,6 +81421,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Tojə hesablər imi təzə versiyədən qeyd bəbe.",
     "gameStats_spins": "Çərxon",
     "rouletteModeForFun": "Əyləncə ro ancaq",
+    "versusTextBeerPong": "Bir pong",
+    "versusTextBeerPongInfo":
+      "Har oyunçu da boş virtual stakanə eyni qaydaədə se kərə top atdə. Topi jurə tərəf bıkəş: kəşəsti səmt, məsafə və surət topi pərvazi təyin kar"
+      "de. İstəsə, nişon və quvvə kontrolonə istifadə bəkə. Har stakani ki top ə içi deşdə, i xal bədə və bedə kardedə. Bə dıjə oyunçu stakanon təzə"
+      "dən düzüledən. Kə ziodə xal ıştə, qələbə bəkə; xalon bərabər bi, bərabəri.",
+    "versusTextBeerPongAim": "Nişon",
+    "versusTextBeerPongPower": "Quvvə",
+    "versusTextBeerPongShoot": "At",
+    "versusTextBeerPongCups": "Boəmandə stakanon",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Hamə içə tapşırığon peydo bıkə.",
     if (includesDrinkingPrompts)
@@ -80602,6 +81983,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Imḍanăn imaynuten ad təwăḥfăḍăn seg amussu wa n-asnas.",
     "gameStats_spins": "Tours n-tăɣrət",
     "rouletteModeForFun": "Ngam əlhan",
+    "versusTextBeerPong": "Bir pong",
+    "versusTextBeerPongInfo":
+      "Kul amuddan ila kăraḍ n-ijərăn n-tabəluləq i-măraw n-išilkăwăn wăr illen hărăt, s-ăššil wa ittefar daɣ ăddăl. Əjər tabəluləq s-afus-năk ɣur a"
+      "fălla: ăbrid, ăgəggul d-ăzuzəl n-afus-năk ad isăssin ăbrid n-tabəluləq. Kud tărăḍ, ăsəmrəs ăṣṣil n-ăbrid d-tazmert. Kul ăšilkăw wa təkšăm tab"
+      "əluləq ad igraw ineqqiḍ iyyăn, ad ittwăkkəs. Išilkăwăn ad ăqqəlăn s-ăššil wa i-amuddan ilkămăn. Amuddan wa ila ineqqaḍăn ogăr ad irbəḥ; kud ə"
+      "nmăṣădan, tənəmṣădam.",
+    "versusTextBeerPongAim": "Ăbrid",
+    "versusTextBeerPongPower": "Tazmert",
+    "versusTextBeerPongShoot": "Əjər",
+    "versusTextBeerPongCups": "Išilkăwăn ikfan",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ănhəy tənnawen kul n-əšwu.",
     if (includesDrinkingPrompts)
@@ -81157,6 +82548,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Dipalelo tse disha di kwalwa go simolola mo ntšhafatsong eno.",
     "gameStats_spins": "Go dikolosa",
     "rouletteModeForFun": "Go itumela",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Motshameki mongwe le mongwe o na le ditšhono tse tharo tsa go latlhela kgwele mo thulaganyong e e tshwanang ya dikopi tse lesome tse di lolea"
+      " mo motshamekong. Gogela kgwele kwa godimo: kwa o gogang teng, sekgala le lobelo di laola go fofa ga yone. Go na le ditaolo tsa go lebaganya "
+      "le maatla fa o batla. Kopi nngwe le nngwe e kgwele e tsenang mo go yone e naya ntlha e le nngwe e bo e ntshiwa. Dikopi di rulaganngwa gape go"
+      "re motshameki yo o latelang a tshameke. Yo o nang le dintlha tse dintsi o a fenya; fa dintlha di lekana, go a lekana.",
+    "versusTextBeerPongAim": "Go lebaganya",
+    "versusTextBeerPongPower": "Maatla",
+    "versusTextBeerPongShoot": "Latlhela",
+    "versusTextBeerPongCups": "Dikopi tse di setseng",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Sibolola dipolelo tsotlhe tsa go nwa.",
     if (includesDrinkingPrompts)
@@ -81708,6 +83109,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Stat long dispela apdet, ap i rekodim ol nupela namba.",
     "gameStats_spins": "Ol spinnim",
     "rouletteModeForFun": "Bilong amamas tasol",
+    "versusTextBeerPong": "Bia pong",
+    "versusTextBeerPongInfo":
+      "Olgeta man bilong pilai i gat tripela taim bilong tromoi bal i go long wankain lain bilong tenpela kap nating insait long gem. Pulim bal i go"
+      " antap wantaim pinga: rot, longpela bilong muv na spid bilong muv i makim rot bilong bal. Sapos yu laik, yu ken makim we bal bai go na strong"
+      " bilong tromoi long ol kontrol. Wanpela kap bal i go insait long en i givim wanpela poin na ol bai rausim. Ol i putim ol kap bek bilong narap"
+      "ela man bilong pilai. Man i kisim planti poin moa i win; sapos poin i wankain, i dro.",
+    "versusTextBeerPongAim": "Makim rot",
+    "versusTextBeerPongPower": "Strong",
+    "versusTextBeerPongShoot": "Tromoi",
+    "versusTextBeerPongCups": "Ol kap i stap yet",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Painim olgeta tok pilai bilong dring.",
     if (includesDrinkingPrompts)
@@ -82246,6 +83657,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Yeni sayaçlar bu güncellemeden itibaren veri kaydeder.",
     "gameStats_spins": "Çevirmeler",
     "rouletteModeForFun": "Eğlencesine",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Her oyuncunun aynı dizilimdeki on boş sanal bardağa üç atış hakkı vardır. Topu yukarı kaydır: hareketin yönü, mesafesi ve hızı topun uçuşunu "
+      "belirler. İsteğe bağlı nişan ve güç kontrolleri bulunur. İsabet edilen her bardak bir puan kazandırır ve kaldırılır. Bardaklar sonraki oyuncu"
+      " için yeniden dizilir. En çok puanı alan kazanır; eşit puan beraberliktir.",
+    "versusTextBeerPongAim": "Nişan",
+    "versusTextBeerPongPower": "Güç",
+    "versusTextBeerPongShoot": "At",
+    "versusTextBeerPongCups": "Kalan bardaklar",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Her içme isteğini keşfedin.",
     if (includesDrinkingPrompts)
@@ -82819,6 +84239,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Tinhlayo letintshwa ti rhekhodiwa ku sukela eka mpfuxeto lowu.",
     "gameStats_spins": "Ku rhendzeleta",
     "rouletteModeForFun": "Ku tiphina ntsena",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Mutlangi un'wana ni un'wana u ni minkarhi yinharhu yo hoxa bolo eka malunghiselelo lama fanaka ya khume ra tikhapu leti nga riki na chinhu en"
+      "tlangwini. Kokela bolo ehenhla: tlhelo, mpfhuka ni rivilo ra ku koka swi lawula ndlela leyi yi hahaka ha yona. U nga tirhisa swilawuri swa ku"
+      " kongomisa ni ntamu loko u swi lava. Khapu yin'wana ni yin'wana leyi bolo yi nghenaka eka yona yi nyika yinhla yin'we kutani yi susiwa. Tikha"
+      "pu ti tlhela ti lulamisiwa eka mutlangi la landzelaka. Loyi a nga ni tinhla to tala u hlula; loko ti ringana, va ringana.",
+    "versusTextBeerPongAim": "Ku kongomisa",
+    "versusTextBeerPongPower": "Ntamu",
+    "versusTextBeerPongShoot": "Hoxa",
+    "versusTextBeerPongCups": "Tikhapu leti saleke",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Kuma mintlhontlho hinkwato yo nwa.",
     if (includesDrinkingPrompts)
@@ -83384,6 +84814,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Imi update gai dom singma brispe go-tsukpe.",
     "gameStats_spins": "Kor-wa",
     "rouletteModeForFun": "Ga-le ga thursho",
+    "versusTextBeerPong": "Biyer pong",
+    "versusTextBeerPongInfo":
+      "Player jap jap-gi 10 thu cup khali virtual cha ga namesame chizum ga ball thur sem sum-gi zang rebe. Ball ogde swipe chu: swipe gi lam, ringb"
+      "u dang gyokpu-gi ball zang lam thag rebe. Gai wole ga aim dang shed khyongne cha rebe. Cup jap jap ga ball shongna point thur cha bi-le cup h"
+      "em shongma chu rebe. Player jiminang ga cup hem dahu cha ga thau rebe. Point mangpu cha mi zakpe; point thurpu auna thurpu.",
+    "versusTextBeerPongAim": "Zang ga lam",
+    "versusTextBeerPongPower": "Shed",
+    "versusTextBeerPongShoot": "Zang",
+    "versusTextBeerPongCups": "Cup gang ga cha",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Jamme ga dur thamcherang thopcho.",
     if (includesDrinkingPrompts)
@@ -83936,6 +85375,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Яңа санагычлар бу яңартудан башлап теркәлә.",
     "gameStats_spins": "Әйләндерүләр",
     "rouletteModeForFun": "Күңел ачу өчен",
+    "versusTextBeerPong": "Бир понг",
+    "versusTextBeerPongInfo":
+      "Һәр уенчы бер үк тәртиптә тезелгән ун буш виртуаль стаканга өч тапкыр туп ыргыта. Тупны өскә таба шудыр: хәрәкәтнең юнәлеше, ераклыгы һәм тиз"
+      "леге аның очышын билгели. Теләсәң, төбәү һәм көч көйләүләрен куллана аласың. Туп кергән һәр стакан бер очко бирә һәм алып куела. Киләсе уенчы"
+      " өчен стаканнар яңадан тезелә. Күбрәк очко җыйган җиңә; очколар тигез булса, тигез исәп.",
+    "versusTextBeerPongAim": "Төбәү",
+    "versusTextBeerPongPower": "Көч",
+    "versusTextBeerPongShoot": "Ыргыт",
+    "versusTextBeerPongCups": "Калган стаканнар",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Барлык эчү биремнәрен ач.",
     if (includesDrinkingPrompts)
@@ -84482,6 +85930,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Imḍanen imaynuten ad ttwaḥfaḍen sg lbeddel-a u d.",
     "gameStats_spins": "Ddurat n tarra",
     "rouletteModeForFun": "I zzhu",
+    "versusTextBeerPong": "Bir pung",
+    "versusTextBeerPongInfo":
+      "Yal amurar ɣur-s kraḍ n tikkal ad iḍger takurt ɣer mraw n yikisan xawin, ittwasbedden s yiwet n tarrayt deg wurar. Sluḍ takurt ɣer ufella: ta"
+      "nila, tajjart n umussu d tɣawla n usluḍ ad sbedden amek ad tufeg. Tzmrd ad tskerd lḥkem n yiswi d jjehd ma trid. Yal akis i deg tkcm tkurt ad"
+      " ifk yiwn n uneqqiḍ u ad ittwakkes. Ikisan ad ttwasbedden daɣ i umurar i d iteddun. Win ɣur ugar n tneqqiḍin ad irbeḥ; ma ɛedlen, d tqaddem.",
+    "versusTextBeerPongAim": "Iswi",
+    "versusTextBeerPongPower": "Jjehd",
+    "versusTextBeerPongShoot": "Ḍger",
+    "versusTextBeerPongCups": "Ikisan iqqimen",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Af tiḥudda akk n ccrab.",
     if (includesDrinkingPrompts)
@@ -85045,6 +86502,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "يېڭى ھېسابلاشلار بۇ يېڭىلىنىشتىن باشلاپ خاتىرىلىنىدۇ.",
     "gameStats_spins": "ئايلاندۇرۇشلار",
     "rouletteModeForFun": "كۆڭۈل ئېچىش ئۈچۈن",
+    "versusTextBeerPong": "بىئېر پوڭ",
+    "versusTextBeerPongInfo":
+      "ھەر بىر ئويۇنچى ئوخشاش تىزىلغان ئون دانە قۇرۇق مەۋھۇم ئىستاكانغا توپنى ئۈچ قېتىم ئاتالايدۇ. توپنى يۇقىرىغا سۈركەڭ: ھەرىكەتنىڭ يۆنىلىشى، ئارىل"
+      "ىقى ۋە سۈرئىتى ئۇنىڭ ئۇچۇش يولىنى بەلگىلەيدۇ. خالىسىڭىز نىشان ۋە كۈچ تەڭشىگۈچلىرىنى ئىشلىتەلەيسىز. توپ چۈشكەن ھەر بىر ئىستاكان بىر نومۇر بېرى"
+      "دۇ ۋە ئېلىۋېتىلىدۇ. كېيىنكى ئويۇنچى ئۈچۈن ئىستاكانلار قايتا تىزىلىدۇ. كۆپ نومۇر ئالغان غەلىبە قىلىدۇ؛ نومۇر تەڭ بولسا تەڭلىشىدۇ.",
+    "versusTextBeerPongAim": "نىشان",
+    "versusTextBeerPongPower": "كۈچ",
+    "versusTextBeerPongShoot": "ئات",
+    "versusTextBeerPongCups": "قالغان ئىستاكانلار",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ھاراق ئىچىشكە دائىر بارلىق تاپشۇرۇقلارنى بايقا.",
     if (includesDrinkingPrompts)
@@ -85587,6 +87053,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Нові лічильники ведуть облік із цього оновлення.",
     "gameStats_spins": "Обертання",
     "rouletteModeForFun": "Для розваги",
+    "versusTextBeerPong": "Бірпонг",
+    "versusTextBeerPongInfo":
+      "Кожен гравець має три кидки в однакову розстановку десяти порожніх віртуальних стаканчиків. Проведи м'ячиком угору: напрямок, довжина й швидк"
+      "ість жесту визначають його політ. Є додаткові засоби прицілювання й регулювання сили. Кожне влучання дає одне очко, а стаканчик прибирається."
+      " Для наступного гравця стаканчики відновлюються. Перемагає той, хто набрав більше очок; за рівного рахунку — нічия.",
+    "versusTextBeerPongAim": "Прицілювання",
+    "versusTextBeerPongPower": "Сила",
+    "versusTextBeerPongShoot": "Кинути",
+    "versusTextBeerPongCups": "Залишилося стаканчиків",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Відкрийте для себе кожну підказку щодо випивки.",
     if (includesDrinkingPrompts)
@@ -86136,6 +87611,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "نئے کاؤنٹر اس اپ ڈیٹ سے ڈیٹا ریکارڈ کرنا شروع کرتے ہیں۔",
     "gameStats_spins": "گھماؤ",
     "rouletteModeForFun": "تفریح کے لیے",
+    "versusTextBeerPong": "بیئر پونگ",
+    "versusTextBeerPongInfo":
+      "ہر کھلاڑی کو دس خالی ورچوئل کپوں کی ایک جیسی ترتیب پر تین بار گیند پھینکنے کا موقع ملتا ہے۔ گیند کو اوپر کی طرف سوائپ کریں: حرکت کی سمت، فاصل"
+      "ہ اور رفتار اس کا راستہ طے کرتے ہیں۔ نشانہ اور قوت کے اختیاری کنٹرول بھی موجود ہیں۔ ہر نشانے پر آنے والا کپ ایک پوائنٹ دیتا ہے اور ہٹا دیا جا"
+      "تا ہے۔ اگلے کھلاڑی کے لیے کپ دوبارہ ترتیب دیے جاتے ہیں۔ زیادہ پوائنٹس والا جیتتا ہے؛ برابر پوائنٹس پر مقابلہ برابر رہتا ہے۔",
+    "versusTextBeerPongAim": "نشانہ",
+    "versusTextBeerPongPower": "قوت",
+    "versusTextBeerPongShoot": "پھینکیں",
+    "versusTextBeerPongCups": "باقی کپ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ہر پینے کا اشارہ دریافت کریں۔",
     if (includesDrinkingPrompts)
@@ -86678,6 +88162,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Yangi hisoblagichlar ushbu yangilanishdan boshlab ma’lumotlarni qayd etadi.",
     "gameStats_spins": "Aylantirishlar",
     "rouletteModeForFun": "Ko‘ngil uchun",
+    "versusTextBeerPong": "Bir pong",
+    "versusTextBeerPongInfo":
+      "Har bir o‘yinchi bir xil joylashtirilgan o‘nta bo‘sh virtual stakanga uch marta to‘p uloqtiradi. To‘pni yuqoriga suring: harakat yo‘nalishi, "
+      "masofasi va tezligi uning uchish yo‘lini belgilaydi. Ixtiyoriy nishon va kuch boshqaruvlari bor. To‘p tushgan har bir stakan bir ochko beradi"
+      " va olib tashlanadi. Keyingi o‘yinchi uchun stakanlar qaytadan joylashtiriladi. Ko‘proq ochko olgan yutadi; ochkolar teng bo‘lsa, durang.",
+    "versusTextBeerPongAim": "Nishon",
+    "versusTextBeerPongPower": "Kuch",
+    "versusTextBeerPongShoot": "Uloqtirish",
+    "versusTextBeerPongCups": "Qolgan stakanlar",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Har bir ichimlik taklifini bilib oling.",
     if (includesDrinkingPrompts)
@@ -87210,6 +88703,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Các bộ đếm mới bắt đầu ghi dữ liệu từ bản cập nhật này.",
     "gameStats_spins": "Lượt quay",
     "rouletteModeForFun": "Chơi cho vui",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Mỗi người chơi có ba lượt ném vào cùng một cách xếp gồm mười cốc ảo rỗng. Vuốt bóng lên trên: hướng, độ dài và tốc độ vuốt quyết định quỹ đạo"
+      ". Có thể dùng thêm bộ điều khiển ngắm và lực. Mỗi cốc trúng được một điểm và bị bỏ đi. Các cốc được xếp lại cho người chơi tiếp theo. Ai có n"
+      "hiều điểm hơn sẽ thắng; điểm bằng nhau thì hòa.",
+    "versusTextBeerPongAim": "Ngắm",
+    "versusTextBeerPongPower": "Lực ném",
+    "versusTextBeerPongShoot": "Ném",
+    "versusTextBeerPongCups": "Số cốc còn lại",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Khám phá mọi lời nhắc uống rượu.",
     if (includesDrinkingPrompts)
@@ -87776,6 +89278,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Inamero sisya sinilepiwa okhuma mu atualização ola.",
     "gameStats_spins": "Marukunuxo",
     "rouletteModeForFun": "Mwaha wa otthokelela paahi",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Mutthu khula enikhalana mikwaha miraru yo othaka bola mu ikopo khumi ikhanle tthiri, ipakiwe ntakhwani molikana. Kuruxa bola osulu: ephiro, o"
+      "takataka ni waakuveya wa okuruxa sinitthara ephiro ya bola. Munanwerya othawula ephiro ni ikuru mwattuna. Khula ekopo bola enikhwela enivaha "
+      "eponto emosa ni ekopo enikhumiheriwa. Ikopo sinipakiwa nave mutthu onittharelana. Onikhalana iponto sincipale onixintta; akhala solikana, oli"
+      "kana.",
+    "versusTextBeerPongAim": "Ephiro",
+    "versusTextBeerPongPower": "Ikuru",
+    "versusTextBeerPongShoot": "Thaka",
+    "versusTextBeerPongCups": "Ikopo sikhalevo",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Mphwanye mikoho sootheene sa owurya.",
     if (includesDrinkingPrompts)
@@ -88331,6 +89843,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Limu po yu bees dañuy bind li dale ci yeesal bii.",
     "gameStats_spins": "Wëlbati",
     "rouletteModeForFun": "Ngir fo rekk",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Bépp way-fowe am na ñetti yoon yu mu man a sànni bal bi ci fukk kaas yu ñu dëfal benn niir te nekkul dara ci biir, ci po mi. Sikkal bal bi jë"
+      "m kaw: fi say loxo jëm, soriwaay ak gaawaay ñoo di dogal ni bal bi di naaw. Soo bëggee, man nga jëfandikoo jumtukaay yi ngay jubale ak doole."
+      " Kaas bu bal bi dugg ci biir jox na benn poñ te ñu dindi ko. Ñu delloo kaas yi ci seen bérab ngir way-fowe wi ci topp. Ki am poñ yi gën a bar"
+      "e mooy daan; su ñu yamalee, kenn daanul.",
+    "versusTextBeerPongAim": "Jubale",
+    "versusTextBeerPongPower": "Doole",
+    "versusTextBeerPongShoot": "Sànni",
+    "versusTextBeerPongCups": "Kaas yi des",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Gisal ndigal yu naan yépp.",
     if (includesDrinkingPrompts)
@@ -88879,6 +90401,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Izibali ezitsha ziqala ukugcina idatha ukususela kolu hlaziyo.",
     "gameStats_spins": "Ukujikelezisa",
     "rouletteModeForFun": "Ukuzonwabisa",
+    "versusTextBeerPong": "I-Beer pong",
+    "versusTextBeerPongInfo":
+      "Umdlali ngamnye unamathuba amathathu okuphosa ibhola kwiikomityi ezilishumi ezingenanto ezihlelwe ngokufanayo kumdlalo. Tyibilikisa ibhola ph"
+      "ezulu: indlela, umgama nesantya sentshukumo ziqinisekisa indlela ebhabha ngayo. Zikho izilawuli ozikhethelayo zokujolisa namandla. Ikomityi n"
+      "ganye ibhola engena kuyo inika inqaku elinye ize isuswe. Iikomityi zibekelwa kwakhona umdlali olandelayo. Onamanqaku amaninzi uyaphumelela; u"
+      "kuba ayalingana umdlalo uphela ngokulingana.",
+    "versusTextBeerPongAim": "Ukujolisa",
+    "versusTextBeerPongPower": "Amandla",
+    "versusTextBeerPongShoot": "Phosa",
+    "versusTextBeerPongCups": "Iikomityi eziseleyo",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Fumana yonke imiyalezo yokusela.",
     if (includesDrinkingPrompts)
@@ -89417,6 +90949,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Àwọn ẹ̀rọ ìkà tuntun bẹ̀rẹ̀ sí í kọ dátà sílẹ̀ láti ìmúdójúìwọ̀n yìí.",
     "gameStats_spins": "Àwọn ìyípo",
     "rouletteModeForFun": "Fún ìgbádùn",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Olùṣeré kọ̀ọ̀kan ní ìgbà mẹ́ta láti ju bọ́ọ̀lù sí ìṣètò kan náà ti ife mẹ́wàá tí kò ní nǹkan nínú eré. Fa bọ́ọ̀lù sókè: ìtọ́sọ́nà, ìjìnnà àti"
+      " iyára ìṣípò rẹ ló ń pinnu bí bọ́ọ̀lù ṣe fò. O lè lo ìdarí ìfojúsùn àti agbára bí o bá fẹ́. Ife kọ̀ọ̀kan tí bọ́ọ̀lù bá wọ̀ ń fúnni ní àmì kan"
+      ", a sì yọ ọ́ kúrò. A tún ṣètò àwọn ife fún olùṣeré tó tẹ̀ lé. Ẹni tó ní àmì púpọ̀ jù ló ṣẹ́gun; bí àmì bá dọ́gba, kò sí ẹni tó ṣẹ́gun.",
+    "versusTextBeerPongAim": "Ìfojúsùn",
+    "versusTextBeerPongPower": "Agbára",
+    "versusTextBeerPongShoot": "Ju u",
+    "versusTextBeerPongCups": "Àwọn ife tó kù",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Iwari gbogbo mimu tọ.",
     if (includesDrinkingPrompts)
@@ -89911,6 +91452,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "新計數器由今次更新開始記錄。",
     "gameStats_spins": "轉盤次數",
     "rouletteModeForFun": "玩吓啫",
+    "versusTextBeerPong": "啤酒乒乓",
+    "versusTextBeerPongInfo":
+      "每位玩家有三次機會，向相同排列嘅十個空虛擬杯掟波。向上撥個波就可以掟出，手勢嘅方向、距離同速度決定個波嘅飛行路線。亦可以選擇用瞄準同力度控制。每掟中一個杯就有一分，嗰個杯會移走。到下一位玩家時，啲杯會重新擺好。分數高嗰位贏；同分就打和。",
+    "versusTextBeerPongAim": "瞄準",
+    "versusTextBeerPongPower": "力度",
+    "versusTextBeerPongShoot": "掟波",
+    "versusTextBeerPongCups": "剩低嘅杯",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "發掘每個飲酒提示。",
     if (includesDrinkingPrompts)
@@ -90449,6 +91997,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Gij gih soq moq daj mbat gaijmoq neix haij sij roengz.",
     "gameStats_spins": "Baenq",
     "rouletteModeForFun": "Guh'angq gaenh",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Moix boux guh youz miz sam baez daenj boq bae daih doengh cib aen boi hungq virtual hongj caenh caenh baenz yiengh doengz. Liz boq hwnj gwnz:"
+      " fanghyangq, gyanghlaiz caeuq soudoj gouz gyoet dingh boq feih hungq youq daih. Miz congzgaq daiz canh fanghyangq caeuq rengz danq aeu. Moix "
+      "aen boi boq haeuj ndei ndaej it faen, caemh yiengh aeu boi naengh ok. Boi dawz dauq boux gonq doengj laeng. Boux miz faen ceiq lai ndaej gvaq"
+      "; faen bingz couh bingz.",
+    "versusTextBeerPongAim": "Fanghyangq",
+    "versusTextBeerPongPower": "Rengz",
+    "versusTextBeerPongShoot": "Daenj",
+    "versusTextBeerPongCups": "Boi youq youh",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Yawj daengz gij cam gwn laeuj.",
     if (includesDrinkingPrompts)
@@ -91000,6 +92558,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Compteurs mpya zinaandikwa kuanzia mise à jour inu.",
     "gameStats_spins": "Zamu",
     "rouletteModeForFun": "Kwa raha",
+    "versusTextBeerPong": "Beer pong",
+    "versusTextBeerPongInfo":
+      "Haina mtshezadji ana fursa ndatu za kupvosa mpira kwenye vikombe kumi vitupu vya mchezo vipangwa sawa. Kokota mpira djuu: upande, umbali na h"
+      "araka ya mwendo hufanya nzira ya mpira. Kuna vidhibiti vya kulenga na nguvu ukitaka. Kila kikombe ambacho mpira ungia ndani upata pointi moja"
+      " na kitolewa. Vikombe vipangwa tena kwa mtshezadji wa nyuma. Mwenza ana pointi nyingi ashinda; zikiwa sawa, ni sawa.",
+    "versusTextBeerPongAim": "Kulenga",
+    "versusTextBeerPongPower": "Nguvu",
+    "versusTextBeerPongShoot": "Pvosa",
+    "versusTextBeerPongCups": "Vikombe vibakia",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Para matereo yontsi ya unwa.",
     if (includesDrinkingPrompts)
@@ -91545,6 +93112,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ⵉⵎⴹⴰⵏⴻⵏ ⵉⵎⴰⵢⵏⵓⵜⴻⵏ ⴰⴷ ⵜⵜⵡⴰⵃⴼⴰⴹⴻⵏ ⵙⴻⴳ ⵓⵙⵙⵎⴰⵢⵏⵓ ⴰⴷ.",
     "gameStats_spins": "ⴷⴷⵓⵔⴰⵜ ⵏ ⵜⴰⵔⵔⴰ",
     "rouletteModeForFun": "ⵉ ⵣⵣⵀⵓ",
+    "versusTextBeerPong": "ⴱⵉⵔ ⵒⵓⵏⴳ",
+    "versusTextBeerPongInfo":
+      "ⵢⴰⵍ ⴰⵎⵓⵔⴰⵔ ⵖⵓⵔ-ⵙ ⴽⵔⴰⴹ ⵏ ⵜⵉⴽⴽⴰⵍ ⴰⴷ ⵉⴹⴳⴻⵔ ⵜⴰⴽⵓⵔⵜ ⵖⴻⵔ ⵎⵔⴰⵡ ⵏ ⵢⵉⴽⵉⵙⴰⵏ ⵉⵅⵡⴰⵏ, ⵉⵜⵜⵡⴰⵙⴱⴻⴷⴷⴻⵏ ⵙ ⵢⵉⵡⴻⵜ ⵏ ⵜⴰⵔⵔⴰⵢⵜ ⴳ ⵡⵓⵔⴰⵔ. ⵙⵍⵓⴹ ⵜⴰⴽⵓⵔⵜ ⵙ ⵓⴼⴻⵍⵍⴰ: ⵜⴰⵏⵉⵍⴰ"
+      ", ⵜⴰⴳⴳⵓⴳⵜ ⴷ ⵜⵖⴰⵡⵍⴰ ⵏ ⵓⵙⵍⵓⴹ ⴰⴷ ⵙⴱⴻⴷⴷⴻⵏ ⴰⵎⴻⴽ ⴰⴷ ⵜⵓⴼⴻⴳ. ⵜⵣⵎⴻⵔⵜ ⴰⴷ ⵜⵙⴽⴻⵔⵜ ⵍⵃⴽⴻⵎ ⵏ ⵢⵉⵙⵡⵉ ⴷ ⵜⵣⵎⴻⵔⵜ ⵎⴰ ⵜⵔⵉⴷ. ⵢⴰⵍ ⴰⴽⵉⵙ ⵉ ⴷⴻⴳ ⵜⴽⵛⵎ ⵜⴽⵓⵔⵜ ⴰⴷ ⵉⴼⴽ ⵢⴰⵏ ⵏ "
+      "ⵓⵏⴻⵇⵇⵉⴹ, ⴰⴷ ⵉⵜⵜⵡⴰⴽⴽⴻⵙ. ⵉⴽⵉⵙⴰⵏ ⴰⴷ ⵜⵜⵡⴰⵙⴱⴻⴷⴷⴻⵏ ⴷⴰⵖ ⵉ ⵓⵎⵓⵔⴰⵔ ⵉ ⴷ ⵉⵜⴻⴷⴷⵓⵏ. ⵡⵉⵏ ⵖⵓⵔ ⵓⴳⴰⵔ ⵏ ⵜⵏⴻⵇⵇⵉⴹⵉⵏ ⴰⴷ ⵉⵔⴱⴻⵃ; ⵎⴰ ⵎⵚⴰⴷⴰⵏ, ⴷ ⵜⵇⴰⴷⴷⴻⵎ.",
+    "versusTextBeerPongAim": "ⵉⵙⵡⵉ",
+    "versusTextBeerPongPower": "ⵜⴰⵣⵎⴻⵔⵜ",
+    "versusTextBeerPongShoot": "ⴹⴳⴻⵔ",
+    "versusTextBeerPongCups": "ⵉⴽⵉⵙⴰⵏ ⵉⵇⵇⵉⵎⴻⵏ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ⴰⴼ ⵜⵉⵎⵙⵉⵣⵣⵉⵔⵉⵏ ⵏ ⵜⵉⵙⵙⵉⵜ ⵏ ⵛⵛⵔⴰⴱ ⴰⴽⴽⵯ.",
     if (includesDrinkingPrompts)
@@ -92038,6 +93614,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "新增的计数器从本次更新起开始记录。",
     "gameStats_spins": "转动次数",
     "rouletteModeForFun": "娱乐模式",
+    "versusTextBeerPong": "啤酒乒乓",
+    "versusTextBeerPongInfo": "每位玩家有三次机会向相同排列的十个空虚拟杯投球。向上滑动球即可投出，滑动的方向、距离和速度决定球的飞行轨迹。也可选择使用瞄准和力度控制。每投中一个杯子得一分，该杯子随即移除。为下一位玩家重新摆好杯子。得分较高者获胜；得分相同时平局。",
+    "versusTextBeerPongAim": "瞄准",
+    "versusTextBeerPongPower": "力度",
+    "versusTextBeerPongShoot": "投球",
+    "versusTextBeerPongCups": "剩余杯子",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "发现每一个饮酒提示。",
     if (includesDrinkingPrompts)
@@ -92578,6 +94160,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Izibali ezintsha ziqala ukurekhoda idatha kulesi sibuyekezo.",
     "gameStats_spins": "Ukuphendukisa",
     "rouletteModeForFun": "Ukuzijabulisa",
+    "versusTextBeerPong": "I-Beer pong",
+    "versusTextBeerPongInfo":
+      "Umdlali ngamunye unamathuba amathathu okuphonsa ibhola ezinkomishini eziyishumi ezingenalutho ezihlelwe ngendlela efanayo emdlalweni. Swayiph"
+      "ela ibhola phezulu: indlela, ibanga nesivinini somnyakazo kunquma indlela elindiza ngayo. Izilawuli zokuqondisa namandla ziyatholakala uma uz"
+      "ifuna. Inkomishi ngayinye ibhola elingena kuyo inika iphuzu elilodwa bese iyasuswa. Izinkomishi zibuyiselwa endaweni yazo kumdlali olandelayo"
+      ". Othola amaphuzu amaningi uyawina; amaphuzu alinganayo asho ukulingana.",
+    "versusTextBeerPongAim": "Ukuqondisa",
+    "versusTextBeerPongPower": "Amandla",
+    "versusTextBeerPongShoot": "Phonsa",
+    "versusTextBeerPongCups": "Izinkomishi ezisele",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Zitholele zonke iziyalezo zokuphuza.",
     if (includesDrinkingPrompts)
@@ -93135,6 +94727,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "nayaa ginti e update ke baad se darj hoi.",
     "gameStats_spins": "ghumaawal",
     "rouletteModeForFun": "manoranjan khatir",
+    "versusTextBeerPong": "biyara ponga",
+    "versusTextBeerPongInfo":
+      "hara khilari ke dasa go khali abhasi kapa ke eke jaisana sajavata men tina bera genda phenke ke mauka mili| genda ke upara ora sarakain: eha "
+      "cala ke disa, duri a gati okara urana taya kari| cahin ta nishana a takata ke niyantrana ke istemala karin| javana kapa men genda giri okara "
+      "eka anka mili a u kapa hata jai| agila khilari khatira kapa phera sajavala jai| jekara anka adhika hoi u jiti; barabara anka para mukabala ba"
+      "rabara rahi|",
+    "versusTextBeerPongAim": "nishana",
+    "versusTextBeerPongPower": "takata",
+    "versusTextBeerPongShoot": "phenkin",
+    "versusTextBeerPongCups": "baki kapa",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "pie ke sabhe chunauti khoja.",
     if (includesDrinkingPrompts)
@@ -93693,6 +95295,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ߖߊߕߌ ߞߎߙߊߥ ߓߍߣߊ ߛߍߓߍߣ ߞߊ ߓߐ ߞߎߙߊ ߌߣ ߣߊ.",
     "gameStats_spins": "ߡߎߣߎߡߎߣߎߟߌߥ",
     "rouletteModeForFun": "ߢߍߣߊߖߍ ߞߊߡߊ",
+    "versusTextBeerPong": "ߓߋߙ ߔߏߒ",
+    "versusTextBeerPongInfo":
+      "ߕߎߟߏߣߞߍߟߊ ߞߋߟߋߣ-ߞߋߟߋߣ ߓߍ ߛߋ ߞߊ ߓߊߟߏߣ ߝߌߟߌ ߛߌߢߍ ߛߊߓߊ ߞߊ ߢߍߛߌߣ ߥߍߙߌ ߕߊߣ ߡߊ, ߝߍߣ ߕߍ ߡߌߣߣߎ ߞߐߣߐ, ߡߌߣߣߎ ߟߊߓߍߣߣߋߣ ߓߍ ߗߏߜߏ ߞߋߟߋߣ ߣߊ ߕߎߟߏߣ ߞߐߣߐ. ߌ ߓߏ"
+      "ߟߏ ߣߐߜߐߣߌߣ ߛߊߡߊ ߓߊߟߏߣ ߞߊߣ ߞߊ ߕߊ ߛߊߣߝߍ: ߊ ߛߊߡߊ ߛߌߙߊߟߌ, ߊ ߞߊ ߖߊߣ ߣߌ ߊ ߞߊ ߕߋߟߌ ߘߋ ߓߍ ߓߊߟߏߣ ߞߊ ߔߊߣ ߛߌߙߊ ߟߊߕߌߜߍ. ߣߌ ߌ ߓ'ߊ ߝߍ ߌ ߓߍ ߛߋ ߞߊ ߓߊߟߏߣ ߞߊ ߛ"
+      "ߌߙߊ ߣߌ ߝߊߒߊ ߢߍߣߊߓߐ. ߓߊߟߏߣ ߓߍ ߘߏߣ ߥߍߙߌ ߡߌߣ ߞߐߣߐ, ߏ ߥߍߙߌ ߓߍ ߔߏߌߣߕ ߞߋߟߋߣ ߘߌ ߊߣߌ ߊ ߓߍ ߓߐ ߦߋߣ. ߥߍߙߌߥ ߓߍ ߟߊߓߍߣ ߞߏߞߎߙߊ ߕߎߟߏߣߞߍߟߊ ߣߊߕߊ ߦߋ. ߡߌߣ ߞߊ ߔߏߌ"
+      "ߣߕ ߗߊߦߊ ߣߌ ߕߐ ߕߊ ߦߋ ߏ ߘߋ ߓߍ ߛߋ; ߣߌ ߎ ߞߊ ߔߏߌߣߕߥ ߞߋߟߋߣ ߦߋ, ߎ ߓߍ ߓߍߣ.",
+    "versusTextBeerPongAim": "ߛߌߙߊ",
+    "versusTextBeerPongPower": "ߝߊߒߊ",
+    "versusTextBeerPongShoot": "ߝߌߟߌ",
+    "versusTextBeerPongCups": "ߥߍߙߌ ߡߌߣߣߎ ߕߏߙߊ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ߡߌߣߣߌ ߘߋߝߌߥ ߓߍߍ ߛߐߙߐ.",
     if (includesDrinkingPrompts)
@@ -94292,6 +95904,17 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "𞤂𞤭𞤥𞤼𞤭𞤪𞤯𞤫 𞤳𞤫𞤧𞤯𞤫 𞤣𞤢𞤲𞥆𞤣𞤫𞤼𞤫𞥅 𞤺𞤭𞤤𞤢 𞤳𞤫𞤧𞤯𞤭𞤼𞤭𞤲𞤢𞤤 𞤲𞤺𞤢𞤤.",
     "gameStats_spins": "𞤒𞤭𞤤𞤼𞤵𞤺𞤮𞤤",
     "rouletteModeForFun": "𞤐𞤺𞤢𞤥 𞤱𞤫𞤤𞤼𞤢𞥄𞤪𞤫",
+    "versusTextBeerPong": "𞤦𞤫𞥄𞤪 𞤨𞤮𞤲𞤺",
+    "versusTextBeerPongInfo":
+      "𞤳𞤢𞤤𞤢 𞤶𞤮𞤤𞤬𞤮 𞤭𞤲𞤢 𞤱𞤢𞥄𞤱𞤭 𞤱𞤫𞤪𞤤𞤢𞥄𞤣𞤫 𞤦𞤢𞤤 𞤤𞤢𞥄𞤦𞤭 𞤼𞤢𞤼𞤭. 𞤳𞤮𞤨𞥆𞤭𞥄𞤶𞤭 𞤧𞤢𞤨𞥆𞤮 𞤯𞤭 𞤲𞤺𞤢𞤤𞤢𞥄 𞤸𞤢𞤴 𞤸𞤵𞥄𞤲𞤣𞤫 𞤭𞤲𞤢 𞤲𞤺𞤮𞥄𞤣𞤭 𞤫 𞤲𞤣𞤫𞥄𞤯𞤮𞥄 𞤬𞤭𞤶𞤮 𞤾𞤭𞤪𞤼𞤵𞤫𞤤. 𞤳𞤮𞤨𞥆𞤫 𞤯𞤫𞥄 𞤭𞤲𞤢 𞤲𞤶𞤵𞤩𞤩𞤭𞤲𞤫𞥄 "
+      "𞤸𞤮𞤲𞤮 𞤱𞤮𞥄𞤼𞤫𞤪𞤫 𞤱𞤮𞤲𞤢𞤲𞤣𞤫 𞤬𞤭𞤴𞤮𞥄𞤩𞤫 𞤯𞤭𞤯𞤮 𞤩𞤫𞥄 𞤬𞤮𞤬. 𞤧𞤭𞤬𞤼𞤮𞤪 𞤶𞤵𞤲𞥆𞤺𞤮 𞤥𞤢𞥄 𞤣𞤮𞤱 𞤫 𞤣𞤮𞤱 𞤦𞤢𞤤. 𞤼𞤭𞥄𞤥𞤲𞤺𞤢𞤤, 𞤲𞤶𞤵𞥄𞤼𞤫𞥄𞤲𞤣𞤭 𞤫 𞤲𞤶𞤢𞥄𞤱𞤫𞥄𞤳𞤭 𞤣𞤭𞤤𞥆𞤫 𞤶𞤵𞤲𞥆𞤺𞤮 𞤥𞤢𞥄 𞤭𞤲𞤢 𞤳𞤮𞤤𞥆𞤭𞤼𞤢 𞤤𞤢𞥄"
+      "𞤱𞤮𞤤 𞤦𞤢𞤤 𞤫 𞤲𞤣𞤫𞤪 𞤱𞤫𞥄𞤴𞤮. 𞤧𞤮 𞤢𞤯𞤢 𞤴𞤭𞤯𞤭, 𞤸𞤵𞥄𞤼𞤮𞤪𞤮 𞤳𞤵𞥄𞤼𞤮𞤪𞤯𞤫 𞤩𞤫𞤴𞤣𞤮𞥄𞤶𞤫 𞤲𞤺𞤢𞤥 𞤧𞤵𞤩𞤢𞥄𞤣𞤫 𞤬𞤫𞥄𞤪𞤫 𞤫 𞤣𞤮𞥄𞤤𞤫 𞤱𞤫𞤪𞤤𞤢𞥄𞤶𞤭 𞤯𞤭𞥄. 𞤧𞤮 𞤦𞤢𞤤 𞤲𞤢𞥄𞤼𞤭𞥄 𞤫 𞤲𞤣𞤫𞤪 𞤳𞤮𞤨𞥆𞤭, 𞤢𞤯𞤢 𞤸𞤫𞤩𞤢 𞤼𞤮"
+      "𞤩𞤩𞤫𞤪𞤫 𞤱𞤮𞥄𞤼𞤫𞤪𞤫. 𞤲𞤣𞤫𞤲 𞤳𞤮𞤨𞥆𞤵𞤪𞤵 𞤭𞤲𞤢 𞤭𞤼𞥆𞤢𞥄 𞤫 𞤨𞤭𞤶𞤭𞤪𞤤𞤮𞥄𞤶𞤭 𞤯𞤭𞥄. 𞤱𞤢𞤯𞤣𞤫 𞤳𞤮𞤨𞥆𞤭𞥄𞤶𞤭 𞤧𞤢𞤨𞥆𞤮 𞤯𞤭𞥄 𞤬𞤮𞤬 𞤲𞤺𞤢𞤪𞤼𞤭𞤪𞤢𞥄 𞤫 𞤲𞤮𞤳𞥆𞤵𞥄𞤶𞤭 𞤥𞤵𞤥 𞤫𞤲 𞤺𞤢𞤣𞤢𞤲𞤭 𞤲𞤺𞤢𞤥 𞤶𞤮𞤤𞤮𞥄𞤱𞤮 𞤺𞤢𞤪𞤮𞥄𞤱𞤮 "
+      "𞤮𞥄. 𞤳𞤮 𞤶𞤮𞤺𞤭𞥄𞤯𞤮 𞤼𞤮𞤩𞤩𞤫 𞤩𞤵𞤪𞤯𞤫 𞤸𞤫𞥄𞤱𞤣𞤫 𞤮𞥄 𞤸𞤫𞤩𞤢𞤼𞤢. 𞤧𞤮 𞤼𞤢𞤱𞤭𞥄 𞤬𞤵𞤤𞤩𞤫 𞤯𞤭𞤯𞤮 𞤩𞤫𞥄 𞤭𞤲𞤢 𞤲𞤶𞤮𞤺𞤭𞥄 𞤼𞤮𞤩𞤩𞤫 𞤺𞤮𞥄𞤼𞤫, 𞤸𞤢𞤴 𞤺𞤮𞥄𞤼𞤮 𞤫 𞤥𞤢𞤩𞤩𞤫 𞤸𞤫𞤩𞤢𞤼𞤢𞥄.",
+    "versusTextBeerPongAim": "𞤤𞤢𞥄𞤱𞤮𞤤",
+    "versusTextBeerPongPower": "𞤧𞤫𞤥𞥆𞤦𞤫",
+    "versusTextBeerPongShoot": "𞤱𞤫𞤣𞥆𞤵",
+    "versusTextBeerPongCups": "𞤳𞤮𞤨𞥆𞤵𞥄𞤶𞤭 𞤸𞤫𞤣𞥆𞤭𞥄𞤯𞤭",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "𞤒𞤭𞤴𞤼𞤵 𞤸𞤢𞥄𞤤𞤢𞥄𞤶𞤭 𞤴𞤢𞤪𞤵𞤣𞤫 𞤬𞤮𞤬.",
     if (includesDrinkingPrompts)
@@ -94862,6 +96485,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "جاڭا ساناۋىشتار وسى جاڭارتۋدان باستاپ دەرەكتەردى تىركەيدى.",
     "gameStats_spins": "اينالدىرۋلار",
     "rouletteModeForFun": "كوڭىل كوتەرۋ ٴۇشىن",
+    "versusTextBeerPong": "بير پونگ",
+    "versusTextBeerPongInfo":
+      "ٵر ويىنشى بٸردەي ورنالاسقان ون بوس ۋيرتۋالدى ستاقانعا دوپتى ٷش رەت لاقتىرادى. دوپتى جوعارى قاراي سىرعىت: قيمىلدىڭ باعىتى, ۇزىندىعى مەن جىلدام"
+      "دىعى ونىڭ ۇشۋ جولىن انىقتايدى. قوسىمشا كۅزدەۋ جٵنە كٷش باسقارۋ تەتٸكتەرٸ بار. دوپ تٷسكەن ٵر ستاقان بٸر ۇپاي بەرەدٸ دە, الىنىپ تاستالادى. كەلە"
+      "سٸ ويىنشى ٷشٸن ستاقاندار قايتا قويىلادى. كۅپ ۇپاي جيناعان جەڭەدٸ; ۇپايلار تەڭ بولسا, تەڭ ويىن.",
+    "versusTextBeerPongAim": "كۅزدەۋ",
+    "versusTextBeerPongPower": "كٷش",
+    "versusTextBeerPongShoot": "لاقتىر",
+    "versusTextBeerPongCups": "قالعان ستاقاندار",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ٴاربىر ىشىمدىكتى تابىڭىز.",
     if (includesDrinkingPrompts)
@@ -95467,6 +97099,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ژمارتنێن نوو ژ ڤێ نووکرنێ ئوو پێ ڤە تێن تۆمارکرن.",
     "gameStats_spins": "زڤراندن",
     "rouletteModeForFun": "ژ بۆ کێفێ",
+    "versusTextBeerPong": "بەەر پۆنگ",
+    "versusTextBeerPongInfo":
+      "ھەر لیستیکڤان سێ جاران تۆپێ بەر بی ھەمان رێزا دەھ قەدەھێن ڤالا یێن مەجازی داڤێژە. تۆپێ بەر بی ژۆر ڤە بیکیشینە: الی, دیرێژاھی وو لەزا تەڤگەرێ "
+      "فیرینا وێ دییار دیکین. کۆنترۆلێن بیژارتە یێن ارمانجگیرتین وو ھێزێ ھەنە. ھەر قەدەھا کو تۆپ دیکەڤە ناڤێ یەک خال دیدە وو تێ راکیرین. قەدەھ ژی بۆ"
+      " لیستیکڤانێ دین ژی نوو ڤە تێن دانین. یێ کو خالێن زێدەتیر بی دەست دیخە بی سەر دیکەڤە; خالێن وەکھەڤ تێ واتەیا وەکھەڤی.",
+    "versusTextBeerPongAim": "ارمانجگیرتین",
+    "versusTextBeerPongPower": "ھێز",
+    "versusTextBeerPongShoot": "باڤێژە",
+    "versusTextBeerPongCups": "قەدەھێن مایی",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "هەموو پەیورێن ڤەخوارنێ کەشف بکە.",
     if (includesDrinkingPrompts)
@@ -96029,6 +97670,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ߖߊߕߋ ߞߎߕߏ߯ߟߎ ߓߍ߫ ߛߊߝߋ߯ ߟߊ߫ ߞߎߙߊߦߊ߯ ߣߌ߲ ߢߊߕߏ.",
     "gameStats_spins": "ߥߎߟߌߟߌ",
     "rouletteModeForFun": "ߢߊ߯ߞߏߦߌ ߞߏߛߏ߲",
+    "versusTextBeerPong": "ߓߋߙ ߔߏߒ",
+    "versusTextBeerPongInfo":
+      "ߕߎߟߏߒߞߋߟߊ ߞߌߟߌߒ-ߞߌߟߌߒ ߓߋ ߛߋ ߞߊ ߓߊߟߏߒߏ ߝߌߟߌ ߛߌߢߊ ߛߊߓߊ ߞߊ ߊ ߟߊߝߊߒ ߞߊ ߕߊ ߥߋߙߎ ߕߊߒ ߡߊ, ߝߋߒ ߕߋ ߡߌߒߏߟߎ ߞߏߣߏ, ߡߌߒߏߟߎ ߓߋ ߟߊߓߋߣߣߋ ߗߏߜߏ ߞߌߟߌߒ ߣߊ ߕߎߟߏ ߞ"
+      "ߏߣߏ. ߌ ߓߎߟߎ ߛߊߡߊ ߓߊߟߏߒߏ ߞߊߣ ߞߊ ߕߊ ߛߊߒߝߋ: ߛߊߡߊ ߛߌߟߊ, ߊ ߖߊߒߦߊ ߣߌ ߊ ߕߋߟߌߦߊ ߟߋ ߓߋ ߓߊߟߏߒߏ ߞߊ ߕߊ ߛߌߟߊ ߟߊߕߌߜߋ. ߣߌ ߌ ߓ'ߊ ߝߋ, ߌ ߓߋ ߛߋ ߞߊ ߊ ߛߌߟߊ ߣߌ ߊ ߝ"
+      "ߊߒߞߊ ߢߊߝߏ. ߥߋߙߎ ߡߌߒ ߞߏߣߏ ߓߊߟߏߒߏ ߓߋ ߘߏߣ, ߥߏ ߓߋ ߔߏߌߣߘߌ ߞߌߟߌߒ ߘߌ, ߊ ߓߋ ߓߏ ߖߋ. ߥߋߙߎߏߟߎ ߓߋ ߟߊߓߋߣ ߞߏߕߋߞߋ ߕߎߟߏߒߞߋߟߊ ߣߊߕߊ ߦߋ. ߡߏ ߡߌߒ ߟߊ ߔߏߌߣߘߌߏߟߎ ߞߊ "
+      "ߗߊ, ߊ ߟߋ ߓߋ ߣߏ; ߣߌ ߔߏߌߣߘߌߏߟߎ ߦߋ ߞߌߟߌߒ ߦߋ, ߊ ߓߋ ߞߌߟߌߒ.",
+    "versusTextBeerPongAim": "ߛߌߟߊ",
+    "versusTextBeerPongPower": "ߝߊߒߞߊ",
+    "versusTextBeerPongShoot": "ߝߌߟߌ",
+    "versusTextBeerPongCups": "ߥߋߙߎߏߟߎ ߡߌߒߏߟߎ ߕߏ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ߡߌ߲߬ߠߌ߲ ߞߎߡߊ ߟߎ߬ ߓߍ߯ ߢߌߣߌ ߞߊ߬ ߊ߬ ߛߐ߬ߘߐ߲߬.",
     if (includesDrinkingPrompts)
@@ -96592,6 +98243,16 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ᠡᠭᠡᠯᠵᠢ ᠳᠦ ᠳᠡᠬᠢᠨ ᠦᠷᠭᠦᠯᠵᠢᠯᠡᠭᠦᠯ᠃ ᠲᠠᠪᠤᠨ ᠰᠧᠻᠦᠨᠳ᠋ ᠡᠴᠡ ᠲᠡᠷᠢᠭᠦᠨ ᠬᠡᠲᠦᠷᠡᠭᠰᠡᠨ ᠨᠢ ᠢᠯᠠᠭᠳᠠᠨ᠎ᠠ᠃",
     "versusTextCumulativeTimerRunning": "ᠨᠡᠶᠢᠲᠡ ᠴᠠᠭ ᠳᠠᠯᠳᠠ᠃ ᠲᠠᠪᠤᠨ ᠰᠧᠻᠦᠨᠳ᠋ ᠡᠴᠡ ᠬᠡᠲᠦᠷᠡᠬᠦ ᠡᠴᠡ ᠡᠮᠦᠨ᠎ᠡ ᠵᠣᠭᠰᠣᠭᠠ᠃",
     "versusTextRules": "ᠳᠦᠷᠢᠮ",
+    "versusTextBeerPong": "ᠪᠢᠷ ᠫᠣᠩᠭ",
+    "versusTextBeerPongInfo":
+      "ᠲᠣᠭᠯᠠᠭᠴᠢ ᠪᠦᠷᠢ ᠠᠳᠠᠯᠢᠬᠠᠨ ᠪᠠᠢᠷᠢᠯᠠᠭᠤᠯᠤᠭᠰᠠᠨ ᠠᠷᠪᠠᠨ ᠬᠣᠭᠤᠰᠤᠨ ᠸᠢᠷᠲᠤᠠᠯ ᠠᠶᠠᠭᠠᠨ᠎ᠳᠤ ᠪᠥᠮᠪᠦᠭᠡ᠎ᠶᠢ ᠭᠤᠷᠪᠠᠨ ᠤᠳᠠᠭ᠎ᠠ ᠰᠢᠳᠡᠨ᠎ᠡ. ᠪᠥᠮᠪᠦᠭᠡ᠎ᠶᠢ ᠳᠡᠭᠡᠭᠰᠢ ᠱᠤᠳᠠᠷ: ᠬᠥᠳᠡᠯᠭᠡᠭᠡᠨ"
+      "᠎ᠦ ᠴᠢᠭᠯᠡᠯ, ᠵᠠᠢ, ᠬᠤᠷᠳᠤ ᠨᠢ ᠨᠢᠰᠬᠦ ᠵᠠᠮ᠎ᠢ ᠲᠣᠳᠤᠷᠬᠠᠢᠯᠠᠨ᠎ᠠ. ᠬᠦᠰᠡᠪᠡᠯ ᠣᠨᠢᠯᠠᠬᠤ ᠪᠣᠯᠤᠨ ᠬᠦᠴᠦ ᠲᠣᠬᠢᠷᠠᠭᠤᠯᠬᠤ ᠤᠳᠤᠷᠢᠳᠤᠯᠭ᠎ᠠ ᠠᠰᠢᠭᠯᠠᠵᠤ ᠪᠣᠯᠤᠨ᠎ᠠ. ᠪᠥᠮᠪᠦᠭᠡ ᠣᠷᠤᠭᠰᠠᠨ ᠠᠶᠠᠭ"
+      "᠎ᠠ ᠪᠦᠷᠢ ᠨᠢᠭᠡᠨ ᠣᠨᠤᠭ᠎ᠠ ᠥᠭᠴᠦ, ᠬᠠᠰᠠᠭᠳᠠᠨᠠ. ᠳᠠᠷᠠᠭ᠎ᠠ᠎ᠶᠢᠨ ᠲᠣᠭᠯᠠᠭᠴᠢ᠎ᠳᠤ ᠵᠣᠷᠢᠭᠤᠯᠵᠤ ᠠᠶᠠᠭ᠎ᠠ᠎ᠨᠤᠭᠤᠳ᠎ᠢ ᠳᠠᠬᠢᠨ ᠪᠠᠢᠷᠢᠯᠠᠭᠤᠯᠤᠨ᠎ᠠ. ᠢᠯᠡᠭᠦᠦ ᠣᠨᠤᠭᠠᠲᠠᠢ ᠨᠢ ᠬᠣᠵᠨᠤ; ᠣᠨᠤᠭ᠎ᠠ"
+      " ᠲᠡᠩᠴᠡᠪᠡᠯ ᠲᠡᠩᠴᠡᠭᠡ.",
+    "versusTextBeerPongAim": "ᠣᠨᠢᠯᠠᠬᠤ",
+    "versusTextBeerPongPower": "ᠬᠦᠴᠦ",
+    "versusTextBeerPongShoot": "ᠰᠢᠳᠡᠬᠦ",
+    "versusTextBeerPongCups": "ᠦᠯᠡᠳᠡᠭᠰᠡᠨ ᠠᠶᠠᠭ᠎ᠠ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ᠠᠷᠢᠬᠢ ᠤᠭᠤᠬᠤ ᠪᠦᠬᠦ ᠴᠠᠭ᠎ᠢ ᠣᠯᠵᠤ ᠮᠡᠳᠡᠷᠡᠢ.",
     if (includesDrinkingPrompts)
@@ -97131,6 +98792,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ꯑꯥꯄꯗꯦꯠ ꯑꯁꯤꯗꯒꯤ ꯍꯧꯗꯨꯅꯥ ꯑꯅꯧꯕꯥ ꯃꯁꯤꯡ ꯊꯤꯕꯁꯤꯡ ꯔꯦꯀꯣꯔ꯭ꯗ ꯇꯧꯒꯅꯤ꯫",
     "gameStats_spins": "ꯈꯣꯌꯕꯥ",
     "rouletteModeForFun": "ꯅꯨꯡꯉꯥꯏꯅꯕꯒꯤꯗꯃꯛ",
+    "versusTextBeerPong": "ꯕꯤꯌ়ꯔ ꯄꯣꯪ",
+    "versusTextBeerPongInfo":
+      "ꯁꯟꯅꯔꯤꯕ ꯃꯤ ꯈꯨꯗꯤꯪꯃꯛꯅ ꯑꯃꯁꯨꯪ ꯃꯟꯅꯕ ꯃꯑꯣꯪꯗ ꯊꯝꯂꯤꯕ ꯑꯍꯪꯕ ꯚꯔ꯭ꯆꯨꯌ়ꯦꯜ ꯀꯞ ꯇꯔ ꯑꯁꯤꯗ ꯕꯜ ꯑꯍꯨꯃꯂꯛ ꯇꯪꯊꯀꯄ ꯌ়ꯏ꯫ ꯕꯜ ꯑꯗꯨ ꯃꯊꯛꯇ ꯑꯉꯨꯂꯅ ꯆꯤꯪꯈৎꯂꯣ: ꯆꯤꯪꯕꯒꯤ ꯃꯐꯝ, ꯂꯞꯄ ꯑꯃꯁꯨꯪ ꯊꯧꯅ"
+      " ꯑꯗꯨꯅ ꯕꯂꯒꯤ ꯄꯌ়ꯕ ꯃꯌ়ꯀꯩ ꯂꯦꯄꯁꯤꯅꯒꯅꯤ꯫ ꯄꯝꯂꯕꯗꯤ ꯇꯀꯄꯒꯤ ꯑꯃꯁꯨꯪ ꯄꯡꯒꯜ ꯀꯟꯠꯔꯣꯜ ꯁꯤꯖꯤꯟꯅꯕꯤꯌ়ꯨ꯫ ꯕꯜ ꯆꯉꯂꯤꯕ ꯀꯞ ꯑꯃꯃꯃꯗ ꯄꯣꯏꯟꯠ ꯑꯃ ꯐꯪꯒꯅꯤ ꯑꯃꯁꯨꯪ ꯀꯞ ꯑꯗꯨ ꯂꯧꯊꯛꯀꯅꯤ꯫ ꯃꯊꯪꯒꯤ ꯁꯟꯅ"
+      "ꯔꯤꯕ ꯃꯤꯗ ꯀꯄꯁꯤꯪ ꯑꯃꯨꯛ ꯊꯃꯒꯅꯤ꯫ ꯄꯣꯏꯟꯠ ꯍꯦꯅꯕ ꯃꯤ ꯃꯌ় ꯄꯛꯀꯅꯤ; ꯄꯣꯏꯟꯠ ꯃꯟꯅꯕꯗꯤ ꯃꯟꯅꯔꯦ꯫",
+    "versusTextBeerPongAim": "ꯇꯀꯄ",
+    "versusTextBeerPongPower": "ꯄꯡꯒꯜ",
+    "versusTextBeerPongShoot": "ꯇꯪꯊꯀꯎ",
+    "versusTextBeerPongCups": "ꯂꯩꯍꯧꯔꯤꯕ ꯀꯄꯁꯤꯪ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ꯌꯨ ꯊꯀꯞꯒꯤ ꯋꯥꯐꯝ ꯄꯨꯝꯅꯃꯛ ꯈꯪꯗꯣꯛꯎ꯫",
     if (includesDrinkingPrompts)
@@ -97676,6 +99346,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ہلاں پنج سیکنڈ پار کرے گا اوہ ہارے گا۔",
     "versusTextCumulativeTimerRunning": "کل سما لکیا ہویا اے۔ پنج سیکنڈ پار کرن توں پہلاں روکو۔",
     "versusTextRules": "اصول",
+    "versusTextBeerPong": "بیئر پونگ",
+    "versusTextBeerPongInfo":
+      "ہر کھڈاری نوں دس خالی ورچوئل کپاں دی اکّو جہی سجاوٹ ول تن واری گیند سُٹن دا موقع ملدا اے۔ گیند نوں اُتے ول سوائپ کرو: حرکت دی دِشا، وِتھ تے ر"
+      "فتار اوہدی اُڈاری طے کردے نیں۔ نشانے تے طاقت دے اختیاری کنٹرول وی نیں۔ جس کپ وچ گیند پیندی اے، اوہدا اک پوائنٹ ملدا اے تے کپ ہٹا دِتا جاندا ا"
+      "ے۔ اگلے کھڈاری لئی کپ فیر سجائے جاندے نیں۔ ودھ پوائنٹ آلا جتدا اے؛ برابر پوائنٹ ہون تے ڈرا۔",
+    "versusTextBeerPongAim": "نشانہ",
+    "versusTextBeerPongPower": "طاقت",
+    "versusTextBeerPongShoot": "سُٹو",
+    "versusTextBeerPongCups": "باقی کپ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "پین دے ہر پروںپٹ دی کھوج کرو۔",
     if (includesDrinkingPrompts)
@@ -98312,6 +99991,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "ⵔⵃⵉⵙⴰⴱⴰⵜ ⵉⵎⴰⵢⵏⵓⵜⴻⵏ ⴰⴷ ⵜⵜⵡⴰⵔⵉⵏ ⵣⵉ ⵍⴱⴷⴻⵍ-ⴰ ⵓ ⴷ.",
     "gameStats_spins": "ⴷⴷⵓⵔⴰⵜ ⵏ ⵜⴰⵔⵔⴰ",
     "rouletteModeForFun": "ⵉ ⵔⴻⵎⵄⴻⵛⵔⴰ",
+    "versusTextBeerPong": "ⴱⵉⵔ ⵒⵓⵏⴳ",
+    "versusTextBeerPongInfo":
+      "ⴽⵓⵔ ⴰⵎⵓⵔⴰⵔ ⵖⴰⵔⴻⵙ ⴽⵔⴰⴹ ⵏ ⵜⵉⴽⴽⴰⵍ ⴰⴷ ⵢⴻⴹⴳⴻⵔ ⵜⴰⴽⵓⵔⵜ ⵖⴰⵔ ⵎⵔⴰⵡ ⵏ ⵢⵉⴽⵉⵙⴰⵏ ⵅⴰⵡⵉⵏ ⴷⴻⴳ ⵡⵓⵔⴰⵔ, ⵢⴻⵜⵜⵡⴰⵙⴻⴱⴷⴻⴷ ⵙ ⵢⵉⵡⴻⵜ ⵏ ⵜⴰⵔⵉⵇⴰ. ⵙⵍⵓⴹ ⵜⴰⴽⵓⵔⵜ ⵖⴰⵔ ⵓⴼⴻⵍⵍⴰ: ⵜⴰ"
+      "ⵏⵉⵍⴰ, ⵍⴱⴻⵄⴷ ⴷ ⵜⵖⴰⵡⵍⴰ ⵏ ⵓⵙⵍⵓⴹ ⴰⴷ ⵙⴱⴻⴷⴷⴻⵏ ⴰⵎⴻⴽ ⴰⵔⴰ ⵜⵓⴼⴻⴳ. ⵎⴰ ⵜⴻⵅⵙⴻⴷ, ⵣⴻⵎⵔⴻⴷ ⴰⴷ ⵜⴻⵙⵇⴻⴷⵛⴻⴷ ⵍⵃⵓⴽⵎ ⵏ ⵢⵉⵙⵡⵉ ⴷ ⵊⵊⴻⵀⴷ. ⴽⵓⵔ ⴰⴽⵉⵙ ⵉ ⴷⴻⴳ ⵜⴻⴽⵛⴻⵎ ⵜⴽⵓⵔⵜ ⴰⴷ "
+      "ⵢⴻⴼⴽ ⵢⵉⵡⴻⵏ ⵏ ⵓⵏⴻⵇⵇⵉⴹ ⵓ ⴰⴷ ⵢⴻⵜⵜⵡⴰⴽⴽⴻⵙ. ⵉⴽⵉⵙⴰⵏ ⴰⴷ ⴷ-ⵜⵜⵡⴰⵔⵔⴰⵏ ⵉ ⵓⵎⵓⵔⴰⵔ ⵉ ⴷ-ⵉⵜⴻⴷⴷⵓⵏ. ⵡⴻⵏⵏⵉ ⵖⴰⵔⴻⵙ ⴽⵜⴻⵕ ⵏ ⵉⵏⴻⵇⵇⵉⴹⴻⵏ ⴰⴷ ⵉⵔⴱⴻⵃ; ⵎⴰ ⵄⴷⴻⵏ, ⴷ ⵜⴻⵇⵇⴰⴷⴷⴻⵎ.",
+    "versusTextBeerPongAim": "ⵉⵙⵡⵉ",
+    "versusTextBeerPongPower": "ⵊⵊⴻⵀⴷ",
+    "versusTextBeerPongShoot": "ⴹⴳⴻⵔ",
+    "versusTextBeerPongCups": "ⵉⴽⵉⵙⴰⵏ ⵉⵇⵇⵉⵎⴻⵏ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ⴰⴼ ⵎⴻⵕⵕⴰ ⵜⵜⴰⵃⴷⴷⵉⵢⴰⵜ ⵏ ⵛⵛⵕⴰⴱ.",
     if (includesDrinkingPrompts)
@@ -98864,6 +100552,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "ो। जेको पहिरियां पंज सेकंडनि खां वधे सो हाराईंदो।",
     "versusTextCumulativeTimerRunning": "कुल वक़्त लिकल आहे। पंज सेकंडनि खां वधण खां पहिरियां रोको।",
     "versusTextRules": "क़ाइदा",
+    "versusTextBeerPong": "बियर पोंग",
+    "versusTextBeerPongInfo":
+      "हर रांदीगर खे ॾह खाली वर्चुअल कपनि जी साई तरतीब ॾांहं टे भेरा बाल उछलाइण जो मौको मिले थो। बाल खे मथे तरफ़ स्वाइप करियो: हरकत जो रुख़, फ़ासिलो"
+      " ऐं रफ़्तार उन जी उड़ाम तय कनि था। निशाने ऐं ताक़त जा इख़्तियारी कंट्रोल मौजूद आहिनि। हर कप जंहिं में बाल पवे थो, हिकु पॉइंट ॾे थो ऐं हटायो व"
+      "ञे थो। अॻिले रांदीगर लाइ कप वरी तरतीब ॾिना वञनि था। वधीक पॉइंट वठण वारो खटे थो; बराबर पॉइंटनि ते मुक़ाबलो बराबर आहे।",
+    "versusTextBeerPongAim": "निशानो",
+    "versusTextBeerPongPower": "ताक़त",
+    "versusTextBeerPongShoot": "उछलायो",
+    "versusTextBeerPongCups": "बाक़ी कप",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "हर पींदे प्रॉम्प्ट खे खोजो",
     if (includesDrinkingPrompts)
@@ -99396,6 +101093,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Imḍann imaynun rad ttwaḥfaḍn sg ussmaynu ad.",
     "gameStats_spins": "Ddurat n tarra",
     "rouletteModeForFun": "I zzhw",
+    "versusTextBeerPong": "Bir pung",
+    "versusTextBeerPongInfo":
+      "Kullu amurar ɣur-s kraḍ n tikkal ad iḍger takurt ɣ mraw n yikisan xawin, mmuggar s yan n lsṭer ɣ wurar. Sluḍ takurt s uflla: tanila, taggugt "
+      "d tɣawla n usluḍ ar ssbedden abrid n tkurt. Tzmrt ad tskrt lḥkem n yiswi d jjehd ma trit. Kullu akis i ɣ tkcm tkurt ar ifka yan uneqqaḍ, ar i"
+      "ttwakkas. Ikisan rad ttwasrsn daɣ i umurar i d ittddu. Win ɣur ugar n tneqqaḍ rad irbḥ; ma mṣadan, d tqaddam.",
+    "versusTextBeerPongAim": "Iswi",
+    "versusTextBeerPongPower": "Jjehd",
+    "versusTextBeerPongShoot": "Ḍger",
+    "versusTextBeerPongCups": "Ikisan iqqimn",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Af irman n ccrab kullu.",
     if (includesDrinkingPrompts)
@@ -99942,6 +101648,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteModeForFun": "Za zabavu",
     "achievementDescription_impostor_role_master": "U igri Uljez pobedi istim igračem kao civil, uljez i tajni agent.",
     "achievementTitle_impostor_role_master": "Majstor svih uloga",
+    "versusTextBeerPong": "Bir pong",
+    "versusTextBeerPongInfo":
+      "Svaki igrač ima tri bacanja na isti raspored deset praznih virtuelnih čaša. Prevuci lopticu nagore: smer, dužina i brzina pokreta određuju nj"
+      "en let. Dostupne su opcione kontrole ciljanja i snage. Svaka pogođena čaša donosi jedan poen i uklanja se. Čaše se vraćaju za sledećeg igrača"
+      ". Pobeđuje veći broj poena; jednak broj znači nerešeno.",
+    "versusTextBeerPongAim": "Ciljanje",
+    "versusTextBeerPongPower": "Snaga",
+    "versusTextBeerPongShoot": "Baci",
+    "versusTextBeerPongCups": "Preostale čaše",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Otkrijte svaki upit za piće.",
     if (includesDrinkingPrompts)
@@ -100494,6 +102209,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "تەزې حاساپلایجیلار شۇ تەزېلېنمېدېن باشلاپ ماگلۇماتلاری یازگا الیار.",
     "gameStats_spins": "ایلاولار",
     "rouletteModeForFun": "گۈیمېنجې ۈچین",
+    "versusTextBeerPong": "بیر پونگ",
+    "versusTextBeerPongInfo":
+      "ھەر ویۇنچی بیرمەڭزەش دۈزۈلەن ون سانی بوش ویرتۇال ستاكانا ۈچ گەزەك توپ زیڭیار. توپی یوكاری سۈیشۈر: ھەرەكەتیڭ ۇگری, ارالیگی وە تیزلیگی ونۇڭ ۇچۇ"
+      "شینی كەسگیتلەیأر. یسلەگە گؤرأ نیشانا الما وە گۈیچ دولاندیریشلاری بار. توپ دۈشەن ھەر ستاكان بیر ۇتۇك بەریأر وە ایریلیار. یندیكی ویۇنچی ۈچین ست"
+      "اكانلار تأزەدەن دۈزۈلیأر. كؤپ ۇتۇك الان یەڭیأر; ۇتۇكلار دەڭ بولسا, دەڭلیك.",
+    "versusTextBeerPongAim": "نیشانا الما",
+    "versusTextBeerPongPower": "گۈیچ",
+    "versusTextBeerPongShoot": "زیڭ",
+    "versusTextBeerPongCups": "گالان ستاكانلار",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "حېر یچگی یسلېگینی ۆورېنیڭ.",
     if (includesDrinkingPrompts)
@@ -101049,6 +102773,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "Йеңи һесаблашлар бу йеңилиништин башлап хатирилиниду.",
     "gameStats_spins": "Айландурушлар",
     "rouletteModeForFun": "Көңүл ечиш үчүн",
+    "versusTextBeerPong": "биер поң",
+    "versusTextBeerPongInfo":
+      "һәр бир ойунчи охшаш тизилған он данә қуруқ мәвһум истаканға топни үч қетим аталайду. топни йуқириға сүркәң: һәрикәтниң йөнилиши, арилиқи вә "
+      "сүрити униң учуш йолини бәлгиләйду. халисиңиз нишан вә күч тәңшигүчлирини ишлитәләйсиз. топ чүшкән һәр бир истакан бир номур бериду вә еливет"
+      "илиду. кейинки ойунчи үчүн истаканлар қайта тизилиду. көп номур алған ғәлибә қилиду; номур тәң болса тәңлишиду.",
+    "versusTextBeerPongAim": "нишан",
+    "versusTextBeerPongPower": "күч",
+    "versusTextBeerPongShoot": "ат",
+    "versusTextBeerPongCups": "қалған истаканлар",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Һарақ ичишкә даир барлиқ тапшуруқларни байқа.",
     if (includesDrinkingPrompts)
@@ -101610,6 +103343,15 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_trackingNotice": "یانگی هیسابلاگیچلار وشبو یانگیلانیشدان باشلاب ما'لوماتلارنی قاید ېتادی.",
     "gameStats_spins": "ایلانتیریشلار",
     "rouletteModeForFun": "کۉنگیل اوچون",
+    "versusTextBeerPong": "بیر پانگ",
+    "versusTextBeerPongInfo":
+      "هار بیر و̈یینچی بیر خیل جایلاشتیریلگان و̈نتا بو̈ش ۋیرتۇال ستاکانگا ۇچ مارتا تو̈پ ۇلاقتیرادی. تو̈پنی یۇقاریگا سۇرینگ: هاراکات یو̈نالیشی, ماساف"
+      "اسی ۋا تەزلیگی ۇنینگ ۇچیش یو̈لینی بەلگیلایدی. یختییاریی نیشان ۋا کۇچ باشقارۇۋلاری بار. تو̈پ تۇشگان هار بیر ستاکان بیر اچکا بەرادی ۋا الیب تاش"
+      "لانادی. کەیینگی و̈یینچی ۇچۇن ستاکانلار قایتادان جایلاشتیریلادی. کو̈پراق اچکا الگان یۇتادی; اچکالار تەنگ بو̈لسا, دۇرانگ.",
+    "versusTextBeerPongAim": "نیشان",
+    "versusTextBeerPongPower": "کۇچ",
+    "versusTextBeerPongShoot": "ۇلاقتیریش",
+    "versusTextBeerPongCups": "قالگان ستاکانلار",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "هر بیر ایچملیک تاکلیفینی بیلیب الینگ.",
     if (includesDrinkingPrompts)
@@ -102089,6 +103831,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextCumulativeTimerInfo": "輪流使用同一個隱藏的秒錶。在累計時間超過5秒之前停表，把手機交給對方，下一個回合繼續計時。先超過5秒的玩家輸。",
     "versusTextCumulativeTimerRunning": "累計時間已隱藏。請在超過5秒之前停表。",
     "versusTextRules": "規則",
+    "versusTextBeerPongInfo": "每位玩家有三次機會向相同排列的十個空虛擬杯投球。向上滑動球即可投出，滑動的方向、距離和速度決定球的飛行軌跡。也可選擇使用瞄準和力度控制。每投中一個杯子得一分，該杯子隨即移除。爲下一位玩家重新擺好杯子。得分較高者獲勝；得分相同時平局。",
+    "versusTextBeerPongAim": "瞄準",
+    "versusTextBeerPongCups": "剩餘杯子",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "發現每一個飲酒提示。",
     if (includesDrinkingPrompts)

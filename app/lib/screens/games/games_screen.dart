@@ -37,6 +37,7 @@ class GamesScreen extends StatelessWidget {
     VersusChallenge.trafficLight => 'ui_traffic.webp',
     VersusChallenge.perfectTimer => 'minigame_perfect_timer.svg',
     VersusChallenge.cumulativeTimer => 'minigame_cumulative_timer.svg',
+    VersusChallenge.beerPong => 'minigame_beer_pong.svg',
     VersusChallenge.higherLower => 'ui_trending_up.webp',
     VersusChallenge.cardMatch => 'minigame_card_match.svg',
     VersusChallenge.precision => 'ui_gps_fixed.webp',

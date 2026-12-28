@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "مقابلے دے موڈ دے حساب نال کھیڈاں",
   "gameStats_trackingNotice": "نویں کاؤنٹر ایں اپڈیٹ توں درج تھیسن۔",
   "gameStats_spins": "گھماؤ",
-  "rouletteModeForFun": "موج مستی لئی"
+  "rouletteModeForFun": "موج مستی لئی",
+  "versusTextBeerPong": "بیئر پونگ",
+  "versusTextBeerPongInfo": "ہر کھڈاری کوں دس خالی ورچوئل کپاں دی ہکّو جہی ترتیب ول تِن واری گیند سُٹن دا موقع ملدا اے۔ گیند کوں اُتے ول سوائپ کرو: حرکت دی سمت، وِتھ تے رفتار اوہدی اُڈاری طے کریندی ہن۔ نشانے تے طاقت دے اختیاری کنٹرول وی ہن۔ جیڑھے کپ وچ گیند پویندی اے، اوہدا ہک پوائنٹ ملدا اے تے کپ ہٹا دِتا ویندا اے۔ اگلے کھڈاری کیتے کپ ول ترتیب دِتے ویندن۔ ودھ پوائنٹ آلا جتدا اے؛ برابر پوائنٹ تے برابر مقابلہ۔",
+  "versusTextBeerPongAim": "نشانہ",
+  "versusTextBeerPongPower": "طاقت",
+  "versusTextBeerPongShoot": "سُٹو",
+  "versusTextBeerPongCups": "باقی کپ"
 }

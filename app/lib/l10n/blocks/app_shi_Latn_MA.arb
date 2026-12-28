@@ -559,5 +559,11 @@
   },
   "@rouletteGreen": {
     "description": "Color verde de la ruleta"
-  }
+  },
+  "versusTextBeerPong": "Bir pung",
+  "versusTextBeerPongInfo": "Kullu amurar ɣur-s kraḍ n tikkal ad iḍger takurt ɣ mraw n yikisan xawin, mmuggar s yan n lsṭer ɣ wurar. Sluḍ takurt s uflla: tanila, taggugt d tɣawla n usluḍ ar ssbedden abrid n tkurt. Tzmrt ad tskrt lḥkem n yiswi d jjehd ma trit. Kullu akis i ɣ tkcm tkurt ar ifka yan uneqqaḍ, ar ittwakkas. Ikisan rad ttwasrsn daɣ i umurar i d ittddu. Win ɣur ugar n tneqqaḍ rad irbḥ; ma mṣadan, d tqaddam.",
+  "versusTextBeerPongAim": "Iswi",
+  "versusTextBeerPongPower": "Jjehd",
+  "versusTextBeerPongShoot": "Ḍger",
+  "versusTextBeerPongCups": "Ikisan iqqimn"
 }

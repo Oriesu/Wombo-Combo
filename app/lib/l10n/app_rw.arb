@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Imikino kuri buri buryo bwa Versus",
   "gameStats_trackingNotice": "Mubazi nshya zitangira kubika amakuru guhera kuri iri vugurura.",
   "gameStats_spins": "Kuzungurutsa",
-  "rouletteModeForFun": "Kwinezeza"
+  "rouletteModeForFun": "Kwinezeza",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Buri mukinnyi afite amahirwe atatu yo gutera umupira mu bikombe icumi birimo ubusa bitondetse kimwe mu mukino. Sunika umupira hejuru ukoresheje urutoki: icyerekezo, intera n'umuvuduko w'uko uwusunika bigena uko uguruka. Ushobora gukoresha uburyo bwo kugena aho utera n'imbaraga. Buri gikombe umupira uguyemo gitanga inota rimwe kigakurwaho. Ibikombe bisubizwa ku murongo ku mukinnyi ukurikira. Ufite amanota menshi aratsinda; amanota angana bivuga kunganya.",
+  "versusTextBeerPongAim": "Kugena aho utera",
+  "versusTextBeerPongPower": "Imbaraga",
+  "versusTextBeerPongShoot": "Tera",
+  "versusTextBeerPongCups": "Ibikombe bisigaye"
 }

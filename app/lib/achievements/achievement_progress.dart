@@ -19,9 +19,11 @@ const expandedLegacyGalleryGames = <String>{
   ...originalGalleryGames, 'connectFour', 'slidingTicTacToe', 'brisca', 'secretSum'
 };
 const barrierLegacyGalleryGames = <String>{...expandedLegacyGalleryGames, 'barrierRace'};
+const timerLegacyGalleryGames = <String>{...barrierLegacyGalleryGames, 'cumulativeTimer'};
 const galleryCatalogMigrationKey = 'achievement_gallery_catalog_migrated_v1';
 const galleryBarrierMigrationKey = 'achievement_gallery_catalog_migrated_v2';
 const galleryTimerMigrationKey = 'achievement_gallery_catalog_migrated_v3';
+const galleryBeerPongMigrationKey = 'achievement_gallery_catalog_migrated_v4';
 
 Future<bool> preserveGalleryCompletion(SharedPreferences prefs) async {
   final saved = prefs.getBool(legacyGalleryKey);
@@ -30,9 +32,11 @@ Future<bool> preserveGalleryCompletion(SharedPreferences prefs) async {
   final migrated = prefs.getBool(galleryCatalogMigrationKey) == true;
   final barrierMigrated = prefs.getBool(galleryBarrierMigrationKey) == true;
   final timerMigrated = prefs.getBool(galleryTimerMigrationKey) == true;
+  final beerPongMigrated = prefs.getBool(galleryBeerPongMigrationKey) == true;
   final earned = (saved == null && played.containsAll(originalGalleryGames)) ||
       ((!migrated || !barrierMigrated) && played.containsAll(expandedLegacyGalleryGames)) ||
       (!timerMigrated && played.containsAll(barrierLegacyGalleryGames)) ||
+      (!beerPongMigrated && played.containsAll(timerLegacyGalleryGames)) ||
       (galleryAchievementGames.isNotEmpty && played.containsAll(galleryAchievementGames));
   if (!migrated && !await prefs.setBool(galleryCatalogMigrationKey, true)) {
     throw StateError('Could not save gallery catalog migration');
@@ -42,6 +46,9 @@ Future<bool> preserveGalleryCompletion(SharedPreferences prefs) async {
   }
   if (!timerMigrated && !await prefs.setBool(galleryTimerMigrationKey, true)) {
     throw StateError('Could not save gallery timer migration');
+  }
+  if (!beerPongMigrated && !await prefs.setBool(galleryBeerPongMigrationKey, true)) {
+    throw StateError('Could not save gallery Beer Pong migration');
   }
   if (saved != earned && !await prefs.setBool(legacyGalleryKey, earned)) {
     throw StateError('Could not save gallery achievement migration');

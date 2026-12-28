@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Tuloŋlu ñaa kafoo suuqaa la",
   "gameStats_trackingNotice": "Jate kutoolu be safee la kurayaa nin ñato.",
   "gameStats_spins": "Wulili",
-  "rouletteModeForFun": "Ñaakoyi koson"
+  "rouletteModeForFun": "Ñaakoyi koson",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Tuloŋkeelaa kiliŋ-kiliŋ be se ka baloŋo fili siiñaa saba ka a lafaŋ ka taa weru taŋ ma, feeŋ te miŋolu kono, miŋolu be labenne cogo kiliŋ na tuloo kono. I bulu sama baloŋo kan ka taa saŋfe: sama sila, a jaŋyaa ni a teliyaa le be baloŋo ka taa sila latige. Ni i b'a fe, i be se ka a sila ni a faŋka ñaafo. Weru miŋ kono baloŋo be don, wo be poindi kiliŋ di, a be bo je. Weruolu be laben koteke tuloŋkeela nata ye. Moo miŋ la poindiolu ka ca, a le be no; ni poindiolu ye kiliŋ ye, a be kiliŋ.",
+  "versusTextBeerPongAim": "Sila",
+  "versusTextBeerPongPower": "Faŋka",
+  "versusTextBeerPongShoot": "Fili",
+  "versusTextBeerPongCups": "Weruolu miŋolu to"
 }

@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Versus प्रकारा प्रमाण खेळ",
   "gameStats_trackingNotice": "नवे काउंटर ह्या अपडेटासावन नोंद दवरतात.",
   "gameStats_spins": "भोंवडी",
-  "rouletteModeForFun": "मजे खातीर"
+  "rouletteModeForFun": "मजे खातीर",
+  "versusTextBeerPong": "बियर पोंग",
+  "versusTextBeerPongInfo": "दरेक खेळगड्याक धा रिकाम्या आभासी कपांच्या सारक्या मांडणेचेर तीन फावटी बॉल उडोवपाक मेळटा. बॉल वयर व्हरपाक बोट सरकयात: हालचालीची दिशा, अंतर आनी वेग बॉलाचो मार्ग थारायता. जाय जाल्यार नेम आनी ताकदीची नियंत्रणां वापरात. बॉल पडपी दरेक कपाक एक गुण मेळटा आनी तो कप काडून उडयतात. फुडल्या खेळगड्या खातीर कप परत मांडटात. चड गुण मेळोवपी जैतिवंत जाता; सारके गुण आसल्यार पितारप.",
+  "versusTextBeerPongAim": "नेम",
+  "versusTextBeerPongPower": "ताकद",
+  "versusTextBeerPongShoot": "उडयात",
+  "versusTextBeerPongCups": "उरिल्ले कप"
 }

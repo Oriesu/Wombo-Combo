@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Wasanni bisa yanayin Versus",
   "gameStats_trackingNotice": "Sabbin na’urorin ƙidaya suna fara rubuta bayanai daga wannan sabuntawa.",
   "gameStats_spins": "Juyawa",
-  "rouletteModeForFun": "Don nishaɗi"
+  "rouletteModeForFun": "Don nishaɗi",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Kowane ɗan wasa yana da damar jefa ƙwallo sau uku zuwa ga kofi goma marasa komai da aka jera iri ɗaya a wasan. Ja ƙwallon sama da yatsa: alkibla, nisa da saurin motsin suna ƙayyade tafiyarta. Akwai zaɓin sarrafa nufi da ƙarfi. Duk kofin da ƙwallon ta shiga yana ba da maki ɗaya kuma a cire shi. Ana sake jera kofuna ga ɗan wasa na gaba. Mai maki mafi yawa ya yi nasara; idan maki sun yi daidai an tashi kunnen doki.",
+  "versusTextBeerPongAim": "Nufi",
+  "versusTextBeerPongPower": "Ƙarfi",
+  "versusTextBeerPongShoot": "Jefa",
+  "versusTextBeerPongCups": "Kofunan da suka rage"
 }

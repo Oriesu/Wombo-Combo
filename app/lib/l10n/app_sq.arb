@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Lojërat sipas mënyrës Versus",
   "gameStats_trackingNotice": "Numëruesit e rinj regjistrojnë të dhëna nga ky përditësim e tutje.",
   "gameStats_spins": "Rrotullime",
-  "rouletteModeForFun": "Për argëtim"
+  "rouletteModeForFun": "Për argëtim",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Çdo lojtar ka tre gjuajtje drejt së njëjtës renditje me dhjetë gota virtuale bosh. Rrëshqite topin lart: drejtimi, largësia dhe shpejtësia e lëvizjes përcaktojnë fluturimin. Ka edhe kontrolle opsionale për shënjestrën dhe forcën. Çdo gotë e goditur jep një pikë dhe hiqet. Gotat rivendosen për lojtarin tjetër. Fiton ai me më shumë pikë; pikët e barabarta japin barazim.",
+  "versusTextBeerPongAim": "Shënjestra",
+  "versusTextBeerPongPower": "Forca",
+  "versusTextBeerPongShoot": "Hidh",
+  "versusTextBeerPongCups": "Gotat e mbetura"
 }

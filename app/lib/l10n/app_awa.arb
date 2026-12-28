@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "मुकाबला मोड के हिसाब से गेम",
   "gameStats_trackingNotice": "नवे काउंटर ई अपडेट से दर्ज होइहैं।",
   "gameStats_spins": "घुमाव",
-  "rouletteModeForFun": "मस्ती खातिर"
+  "rouletteModeForFun": "मस्ती खातिर",
+  "versusTextBeerPong": "बीयर पोंग",
+  "versusTextBeerPongInfo": "हर खिलाड़ी का दस खाली आभासी कपन की एक जइस गोटाई मा तीन बेर गेंद फेंके का मौका मिलत है। गेंद का ऊपर की ओर सरकावा: चाल की दिसा, दूरी अउर रफ्तार ओकर उड़ान तय करत हैं। चाहा तौ निशाना अउर ताकत का अलग से साध सकत हौ। गेंद जउन कप मा गिरै, ओकर एक अंक मिलै अउर उ कप हटाइ दीन जाय। अगिला खिलाड़ी खातिर कप फेर लगाइ दीन जायँ। जेकरे ज्यादा अंक होइं उ जीतै; बराबर अंक मा बराबरी।",
+  "versusTextBeerPongAim": "निशाना",
+  "versusTextBeerPongPower": "ताकत",
+  "versusTextBeerPongShoot": "फेंका",
+  "versusTextBeerPongCups": "बचे कप"
 }

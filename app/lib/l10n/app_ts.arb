@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Mitlangu hi muxaka wa mphikizano",
   "gameStats_trackingNotice": "Tinhlayo letintshwa ti rhekhodiwa ku sukela eka mpfuxeto lowu.",
   "gameStats_spins": "Ku rhendzeleta",
-  "rouletteModeForFun": "Ku tiphina ntsena"
+  "rouletteModeForFun": "Ku tiphina ntsena",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Mutlangi un'wana ni un'wana u ni minkarhi yinharhu yo hoxa bolo eka malunghiselelo lama fanaka ya khume ra tikhapu leti nga riki na chinhu entlangwini. Kokela bolo ehenhla: tlhelo, mpfhuka ni rivilo ra ku koka swi lawula ndlela leyi yi hahaka ha yona. U nga tirhisa swilawuri swa ku kongomisa ni ntamu loko u swi lava. Khapu yin'wana ni yin'wana leyi bolo yi nghenaka eka yona yi nyika yinhla yin'we kutani yi susiwa. Tikhapu ti tlhela ti lulamisiwa eka mutlangi la landzelaka. Loyi a nga ni tinhla to tala u hlula; loko ti ringana, va ringana.",
+  "versusTextBeerPongAim": "Ku kongomisa",
+  "versusTextBeerPongPower": "Ntamu",
+  "versusTextBeerPongShoot": "Hoxa",
+  "versusTextBeerPongCups": "Tikhapu leti saleke"
 }

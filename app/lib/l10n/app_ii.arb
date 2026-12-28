@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "ꈁꄸꈁꄸꌠꉻꑫꈩꅉꃷꁨ",
   "gameStats_trackingNotice": "ꌗꄻꅍꀊꏀꌠꆏꋋꃢꄺꀱꈭꐨꄉꇬꇯꄉꄀꄉ。",
   "gameStats_spins": "ꏮꈴꃷꁨ",
-  "rouletteModeForFun": "ꈩꌒꄟꉻ"
+  "rouletteModeForFun": "ꈩꌒꄟꉻ",
+  "versusTextBeerPong": "ꀞꍗꑭꈩꀜ",
+  "versusTextBeerPongInfo": "ꈩꀜꊿꂱꑱ ꈩꀜꇬꀞꍗꇤꀠꀠꌠꊰꂷꋍꃢꃅꄻꄉ ꄐꌕꄐꑭꇵꎭꄎ。ꇇꏸꌌꑭꀊꎒꏭꋌꐛ：ꇇꏸꋌꐛꌠꈜ、ꈜꑌꇀꌠꌋꆀꇽꃅꌠꑭꐚꌠꈜꄻꑟ。ꆏꏾꄉꑭꇵꌠꈜꌋꆀꊈꌠꊨꏦꃅꄎ。ꑭꀞꍗꋍꂷꇬꇵꎭꆏꁧꋍꁧꊌꄉꀞꍗꋋꂷꄻꀐ。ꉻꈩꀜꊿꈩꀜꄮꀞꍗꊰꂷꀱꃅꄻ。ꁧꊌꌠꀊꂥꌠꊋ，ꁧꊌꌠꐋꃅꆏꋒꃅ。",
+  "versusTextBeerPongAim": "ꈜ",
+  "versusTextBeerPongPower": "ꊈꌠ",
+  "versusTextBeerPongShoot": "ꇵ",
+  "versusTextBeerPongCups": "ꀞꍗꇤꌠꄷ"
 }

@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Permainan per mode Versus",
   "gameStats_trackingNotice": "Penghitung baru mulai mencatat data sejak pembaruan ini.",
   "gameStats_spins": "Putaran",
-  "rouletteModeForFun": "Untuk bersenang-senang"
+  "rouletteModeForFun": "Untuk bersenang-senang",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Setiap pemain mendapat tiga lemparan ke susunan yang sama berisi sepuluh gelas virtual kosong. Usap bola ke atas: arah, jarak, dan kecepatan usapan menentukan lintasannya. Kontrol bidikan dan tenaga tersedia sebagai pilihan. Setiap gelas yang terkena bola memberi satu poin dan disingkirkan. Gelas ditata ulang untuk pemain berikutnya. Poin terbanyak menang; jika poin sama, hasilnya seri.",
+  "versusTextBeerPongAim": "Bidikan",
+  "versusTextBeerPongPower": "Tenaga",
+  "versusTextBeerPongShoot": "Lempar",
+  "versusTextBeerPongCups": "Gelas tersisa"
 }

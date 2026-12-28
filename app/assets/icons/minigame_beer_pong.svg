@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <path d="M6 30 C6 24 30 24 30 30 L27 54 Q18 60 9 54 Z M10 30 A8 3 0 1 0 26 30 A8 3 0 1 0 10 30Z" fill="#fff" fill-rule="evenodd"/>
+  <path d="M34 30 C34 24 58 24 58 30 L55 54 Q46 60 37 54 Z M38 30 A8 3 0 1 0 54 30 A8 3 0 1 0 38 30Z" fill="#fff" fill-rule="evenodd"/>
+  <circle cx="32" cy="12" r="7" fill="#fff"/>
+</svg>

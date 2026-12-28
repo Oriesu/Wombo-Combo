@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Versus मोडअनुसार खेलहरू",
   "gameStats_trackingNotice": "नयाँ काउन्टरहरूले यो अपडेटदेखि डेटा रेकर्ड गर्छन्।",
   "gameStats_spins": "घुमाइ",
-  "rouletteModeForFun": "रमाइलोका लागि"
+  "rouletteModeForFun": "रमाइलोका लागि",
+  "versusTextBeerPong": "बियर पङ",
+  "versusTextBeerPongInfo": "प्रत्येक खेलाडीले दसवटा खाली भर्चुअल कपको उही सजावटतर्फ तीन पटक बल फ्याँक्न पाउँछ। बललाई माथितिर स्वाइप गर्नुहोस्: चालको दिशा, दूरी र गतिले त्यसको उडान तय गर्छ। निशाना र शक्तिका वैकल्पिक नियन्त्रण पनि छन्। बल परेको प्रत्येक कपबाट एक अङ्क मिल्छ र त्यो कप हटाइन्छ। अर्को खेलाडीका लागि कपहरू फेरि सजाइन्छन्। धेरै अङ्क ल्याउनेले जित्छ; बराबर अङ्कमा बराबरी हुन्छ।",
+  "versusTextBeerPongAim": "निशाना",
+  "versusTextBeerPongPower": "शक्ति",
+  "versusTextBeerPongShoot": "फ्याँक्नुहोस्",
+  "versusTextBeerPongCups": "बाँकी कप"
 }

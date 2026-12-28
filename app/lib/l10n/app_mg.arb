@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Lalao isaky ny fomba fifanandrinana",
   "gameStats_trackingNotice": "Voarakitra manomboka amin’ity fanavaozana ity ny fanisana vaovao.",
   "gameStats_spins": "Fihodinana",
-  "rouletteModeForFun": "Fialamboly"
+  "rouletteModeForFun": "Fialamboly",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Samy manana fanipazana baolina intelo amin'ilay firafitry ny kaopy virtoaly folo tsy misy na inona na inona ny mpilalao tsirairay. Sintomy miakatra ny baolina: ny lalana, halavirana ary hafainganam-pandehan'ny fihetsika no mamaritra ny fandehany. Misy fanaraha-maso azo isafidianana ho an'ny fitifirana sy ny hery. Ny kaopy tsirairay idiran'ny baolina dia manome isa iray ary esorina. Averina apetraka ny kaopy ho an'ny mpilalao manaraka. Izay manana isa betsaka kokoa no mandresy; raha mitovy dia ady sahala.",
+  "versusTextBeerPongAim": "Fikendrena",
+  "versusTextBeerPongPower": "Hery",
+  "versusTextBeerPongShoot": "Atsipazo",
+  "versusTextBeerPongCups": "Kaopy sisa"
 }

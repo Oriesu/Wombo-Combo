@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Ubwangalo ukulingana ne misango ya Kulwisha",
   "gameStats_trackingNotice": "Impendwa impya shalalembwa ukufuma pa kulenga iyi programu iya nomba ukutwalilila.",
   "gameStats_spins": "Ukuposa",
-  "rouletteModeForFun": "Pa kusekelela fye"
+  "rouletteModeForFun": "Pa kusekelela fye",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Cila mubembi wa kusefya ali na mipata itatu iya kuposa bola mu fikopo ikumi ifyabula icili mukati ifyabikwa cimo cine mu kusefya. Tinta bola ukuya pa mulu: uko uletinta, umusango wa kutali ne lubilo fyalanga uko bola ileya. Nga walefwaya, wasala ukulanga uko bola ileya no maka. Icikopo conse ico bola yaingilamo cileta ipoindi limo kabili cilefumyapo. Ifikopo filebikwa nakabili pa muntu ukonkapo. Uukwata amapointi ayengi eucimfya; nga yalingana, mwalilingana.",
+  "versusTextBeerPongAim": "Ukulanga uko ileya",
+  "versusTextBeerPongPower": "Amaka",
+  "versusTextBeerPongShoot": "Posa",
+  "versusTextBeerPongCups": "Ifikopo ifyashala"
 }

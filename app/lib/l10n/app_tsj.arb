@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Dropa ga tshul da game",
   "gameStats_trackingNotice": "Imi update gai dom singma brispe go-tsukpe.",
   "gameStats_spins": "Kor-wa",
-  "rouletteModeForFun": "Ga-le ga thursho"
+  "rouletteModeForFun": "Ga-le ga thursho",
+  "versusTextBeerPong": "Biyer pong",
+  "versusTextBeerPongInfo": "Player jap jap-gi 10 thu cup khali virtual cha ga namesame chizum ga ball thur sem sum-gi zang rebe. Ball ogde swipe chu: swipe gi lam, ringbu dang gyokpu-gi ball zang lam thag rebe. Gai wole ga aim dang shed khyongne cha rebe. Cup jap jap ga ball shongna point thur cha bi-le cup hem shongma chu rebe. Player jiminang ga cup hem dahu cha ga thau rebe. Point mangpu cha mi zakpe; point thurpu auna thurpu.",
+  "versusTextBeerPongAim": "Zang ga lam",
+  "versusTextBeerPongPower": "Shed",
+  "versusTextBeerPongShoot": "Zang",
+  "versusTextBeerPongCups": "Cup gang ga cha"
 }

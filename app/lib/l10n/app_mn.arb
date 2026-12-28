@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Versus горим тус бүрийн тоглолт",
   "gameStats_trackingNotice": "Шинэ тоолуурууд энэ шинэчлэлтээс эхлэн бүртгэнэ.",
   "gameStats_spins": "Эргэлт",
-  "rouletteModeForFun": "Зугаацах"
+  "rouletteModeForFun": "Зугаацах",
+  "versusTextBeerPong": "Бир понг",
+  "versusTextBeerPongInfo": "Тоглогч бүр адилхан байрлуулсан арван хоосон виртуал аяганд бөмбөгийг гурван удаа шиднэ. Бөмбөгийг дээш шудар: хөдөлгөөний чиглэл, зай, хурд нь нисэх замыг тодорхойлно. Хүсвэл онилох болон хүч тохируулах удирдлага ашиглаж болно. Бөмбөг орсон аяга бүр нэг оноо өгч, хасагдана. Дараагийн тоглогчид зориулж аягануудыг дахин байрлуулна. Илүү оноотой нь хожно; оноо тэнцвэл тэнцээ.",
+  "versusTextBeerPongAim": "Онилох",
+  "versusTextBeerPongPower": "Хүч",
+  "versusTextBeerPongShoot": "Шидэх",
+  "versusTextBeerPongCups": "Үлдсэн аяга"
 }
