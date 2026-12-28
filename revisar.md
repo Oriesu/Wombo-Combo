@@ -2,7 +2,7 @@
 
 Este archivo es una lista de trabajo, no un historial. El avance de los bloques se controla en `last.md`; las correcciones y comprobaciones ya realizadas constan en Git. Eliminar cada duda cuando se resuelva. No añadir listados de textos revisados, inventarios completos de Impostor ni avisos genéricos de que falta una revisión nativa. Registrar únicamente un problema concreto que pueda cambiar el contenido, la mecánica o la jugabilidad. Si hay un bloque activo, conservar mientras dure su información de reanudación.
 
-Los índices son base cero. Salvo indicación contraria, comprobar las dos plataformas por separado contra sus referencias.
+Los índices son base cero. Salvo indicación contraria, comprobar las dos plataformas por separado contra sus referencias. Las referencias históricas a `equipos` anteriores a la plantilla única se consultan según la conversión de [criterios.md](criterios.md).
 
 Las decisiones de traducción y localización ya acordadas son vinculantes y se mantienen en [criterios.md](criterios.md); los criterios de naturalidad y detección de interferencias, en [codeswitching.md](codeswitching.md).
 

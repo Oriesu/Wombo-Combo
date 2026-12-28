@@ -4,6 +4,8 @@ Este documento recoge decisiones estables de contenido, localización y jugabili
 
 ## Fidelidad semántica y mecánica
 
+- En Equipos se guarda una única plantilla de duelo por idioma en la clave textual `equiposVersus`, con exactamente un marcador `****`. `equipos` contiene solo las otras cartas (81 iOS, 96 non_ios); el relevo final sigue al final. El runtime genera un duelo por modo Versus registrado. Las referencias históricas a Equipos anteriores a esta estructura son índices base cero: iOS 14–46 y non_ios 18–50 corresponden a la plantilla única; los índices posteriores restan 33 al buscar en los JSON actuales. Conservar los demás índices, listas y mecánicas.
+
 - Comparar cada carta con `es_AD_BR_DE_ES_FR_GI_MA_PH_PT_RO` y `en_world`, atendiendo a su intención y a la versión iOS/non_ios. Mantener quién realiza el reto, quién bebe, cantidades, negaciones, condiciones, duración y marcadores `----`, `####`, `****`. No trasladar penalizaciones alcohólicas de non_ios a iOS.
 - «Tiracañas» (ligón): persona que liga, no camarero ni alguien que sirve cañas. «Pasarse a la otra acera»: referencia a la homosexualidad, no cruzar literalmente una calle. Preservar el sentido de salir con una persona del mismo sexo.
 - En el reto de dibujar a otro jugador, si se reconoce el dibujo **bebe el jugador dibujado**; si nadie lo reconoce, bebe quien lo dibujó (non_ios). En el reto de las cachetadas, bebe o hace una sentadilla **el jugador al que le toca el reto**, por cada otro jugador; no los demás. Aplicar las mecánicas específicas de cada plataforma según las referencias vigentes.
