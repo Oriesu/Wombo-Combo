@@ -1,48 +1,61 @@
-# Diagnóstico V2 — prueba nueva sin correcciones
+# Diagnóstico V2 — contraste profundo sin correcciones
 
-Actualizar este archivo y [diagnostico-v2.json](diagnostico-v2.json). No crear informes nuevos. [criterios.md](criterios.md) contiene decisiones vinculantes; [revisar.md](revisar.md), dudas operativas.
+Actualizar este archivo y [diagnostico-v2.json](diagnostico-v2.json). No crear informes adicionales. [criterios.md](criterios.md) contiene decisiones vinculantes; [revisar.md](revisar.md), dudas operativas.
 
-## Separación de fases
+**Estado:** 249 bloques / 498 JSON / 1.329.411 cadenas. Catálogos congelados en [3c598f7](https://github.com/Oriesu/Wombo-Combo/commit/3c598f78a3588415ebc0e0199d40e921ed103bd7). No se ha modificado ninguna carta. Se excluyen naturalidad y tono juvenil de esta prueba; los 35 casos anteriores quedan separados para V2 y no cuentan como incidencias. No confundir anglicismos asentados con traducciones incompletas.
 
-**Fase 1, correcciones de pendientes:** [`3c598f7`](https://github.com/Oriesu/Wombo-Combo/commit/3c598f78a3588415ebc0e0199d40e921ed103bd7), 40 cadenas en 22 JSON de 11 bloques. Se verificaron los 379 cambios previos realmente aplicados. De 60 registros anteriores, 44 incidencias cerradas por contraste semántico (35 Nuosu + 9 Kpelle); los 16 casos de traducción parcial confirmada de Kpelle se reformularon íntegramente, con sintaxis/ortografía aún provisionales. De las 110 alertas vectoriales anteriores, 102 justificadas, 5 errores corregidos y 3 reformulaciones provisionales. Quedan **19 registros provisionales** de la fase anterior; ninguno de ellos constituye una cláusula inglesa pendiente confirmada por aquella muestra.
+## Dilema deportivo: 249 bloques contrastados
 
-**Fase 2, diagnóstico independiente:** prueba efectuada sobre los catálogos congelados en `3c598f78a3588415ebc0e0199d40e921ed103bd7`. **0 modificaciones de catálogos en esta fase.** 249 bloques / 498 JSON / 1.329.411 cadenas. `main` intacta. Las nuevas incidencias se documentan sin aplicar cambios ni soluciones.
+Se han comparado las parejas iOS [59]/non_ios [63] en la versión anterior, main y la versión congelada. Las 249 conservan equivalencia entre plataformas. Hubo 54 cambios anteriores: dos merecen reconsideración por haber sustituido hipótesis más amplias que ya funcionaban; los demás no requieren revertirse por ese criterio.
 
-## Cobertura de la prueba
+- México está justificado, igual que las variantes de eliminación futura o hipotética de selecciones sin título. Este criterio no exige que un país haya ganado el Mundial.
+- Nuosu y comorense oriental: el sentido anterior era que el rival ganase los grandes campeonatos; el sentido actual es más específico. No era necesario alterar el dilema para corregir interferencias; ambas versiones pueden jugarse.
+- Tayiko: intercambio Messi/CR7 sin que haya victoria, derrota ni perjuicio deportivo, desviación de sentido confirmada.
+- Cingalés y eslovaco: el deportista escogido no participó en el torneo indicado, según ICC e IIHF. Sospechas de anclaje deportivo, no errores históricos automáticamente (son hipótesis). Coreano de China mezcla deportes, y diez bloques multinacionales merecen contraste de alcance, sin defecto demostrado.
+- Wolof y saraiki: las nuevas hipótesis mejoran el anclaje en acontecimientos y deportistas reales.
+- 74 referencias universales; 55 con deportista/selección favorita sin año; 44 alternativas de pérdida, eliminación, victoria rival u otras sin jugador concreto; 76 referencias concretas de deportista, equipo o competición.
 
-| Prueba | Resultado |
-|---|---|
-| Barrido completo | 1.329.411 cadenas, 1.030.611 narrativas y 298.800 etiquetas Impostor. 0 fallos de estructura, tamaños, marcadores o paridad; 249/249 bloques con 300 pares y 600 etiquetas únicas. 6 colisiones casi redundantes de origen. |
-| Mecánicas | 3.237 textos (9 cartas non_ios y 4 equivalentes iOS por bloque). 29 incidencias dirigidas: 11 semánticas confirmadas, 11 traducciones parciales y 7 sospechas. 943/996 equivalentes iOS idénticos y 53 variantes equivalentes. |
-| Cultura | 1.992 cartas (8 nuevas anclas por bloque): 737 adaptadas/pertinentes, 1.238 neutrales/exceptuadas, 5 sospechosas y 12 inciertas. Matriz por idioma y fuentes en el JSON. |
-| Mercados | 8.217 cadenas examinadas; 1.386 focales en 42 bloques con potenciales restricciones. 38 alertas de alcance (22 probables, 16 inciertas), no bloqueos universales ni errores demostrados. |
-| Interferencia / lenguas de pocos recursos | 564 textos de Kpelle, Nuosu, Tamasheq, Fon, Tshangla, Bodo, Mon y Tigre; barrido complementario de 134 señales de ≥3 tokens ingleses, distinguiendo títulos y préstamos. |
-| Tono juvenil | 150 textos es_MX y catalán (40 cartas por variante non_ios + 35 iOS equivalentes). 35 oportunidades de mejora de registro y dos entradas con desviación semántica. |
-| Vectorial | 15.438 muestras nuevas: 13.446 narrativas, 1.992 etiquetas Impostor. e5-small ONNX cuantizado, semilla 20261228. 316 señales priorizadas; 115 contrastadas: 111 sin error demostrado y 4 sospechosas; 201 señales automáticas aún sin contraste profundo. |
+La matriz completa, las versiones exactas y las razones por cada bloque constan en el JSON. Fuente del palmarés: [FIFA](https://www.fifa.com/en/tournaments/mens/worldcup/articles/teams-most-wins-titles-trophies).
 
-Las coincidencias 6-gram (383), secuencias latinas de cuatro palabras (21), 2.391 señales numéricas y las dos ocurrencias Han en el título de una canción no son fallos por sí mismas. Las muestras excluyen posiciones vectoriales anteriores; el incremento en alertas no mide empeoramiento. No es una estimación estadística de calidad global.
+## Codeswitching exhaustivo: Kpelle, Tamasheq y Fon
 
-## Incidencias nuevas documentadas
+Cada una de las **16.017 cadenas** (5.339 por bloque, 2.579 iOS y 2.760 non_ios) tiene una clasificación y dirección exacta. La evidencia de grupos léxicos se contrasta con las referencias alineadas y las fuentes de gramática, diccionarios y corpus; no se usa una coincidencia aislada de inglés/francés como prueba automática.
 
-**264 direcciones únicas** clasificadas: 70 confirmadas, 58 probables, 101 inciertas y 35 oportunidades de naturalidad. Son entradas de ambas plataformas, no necesariamente problemas independientes. Se añaden a los 19 registros provisionales previos, sin modificar ninguna carta.
+| Bloque | Evidencia clara | Probable / requiere contraste adicional | Incierto | Préstamo/nombre plausible | Sin indicio |
+|---|---:|---:|---:|---:|---:|
+| Kpelle | 861 | 1.708 | 1.531 | 678 | 561 |
+| Tamasheq | 425 | 564 | 2.120 | 543 | 1.687 |
+| Fon | 175 | 735 | 1.126 | 493 | 2.810 |
 
-| Área | Confirmadas | Probables | Inciertas | Mejorables |
-|---|---:|---:|---:|---:|
-| mercado | 0 | 22 | 16 | 0 |
-| semantica | 14 | 0 | 38 | 0 |
-| codeswitching | 56 | 32 | 36 | 0 |
-| naturalidad | 0 | 0 | 0 | 35 |
-| cultura | 0 | 4 | 11 | 0 |
+La comparación de niveles es orientativa, porque en Kpelle se aplica una clasificación más detallada. Sus 861 direcciones claras consisten en 171 cláusulas/predicados ingleses y 690 etiquetas Impostor totalmente inglesas no técnicas (449 textos únicos por sección). Los 1.708 grupos a contrastar incluyen 1.324 fragmentos léxicos y 384 direcciones con equivalente documentado en el corpus. Las 1.531 inciertas contienen palabras aisladas, no necesariamente errores. De las 16 cláusulas previamente corregidas, diez no muestran interferencia, dos contienen préstamo plausible y cuatro contienen términos aislados inciertos; ninguna conserva la cláusula inglesa anterior.
 
-### Casos de mayor prioridad
+Tamasheq: abundan predicados y grupos íntegramente ingleses; entre los ejemplos inequívocos figuran las dos alternativas de tiburón/oso con elementos de piscina y globos de agua, el dilema de doblar sábanas/comer galletas, y el huevo de Pascua (*egg*) en retos [72]/[85]. El diccionario de Sudlow documenta las alternativas locales para huevo y varias partes del cuerpo, y también préstamos integrados como foto, cine o moto. 388 etiquetas Impostor por plataforma coinciden con francés, pero no se presume que todas sean defectuosas. Si posteriormente se cambia la carta del huevo, comprobar el mecanismo de sustitución.
 
-- **Kpelle:** reaparecen cláusulas parciales en otras cartas (no los 16 casos corregidos antes de congelar): juegos de equipos, cascadas de tragos y preferencias. Se confirma interferencia en 41 entradas nuevas y se separan los términos ingleses aislados cuya comprensión aún se debe verificar. La muestra no permite certificar el habla idiomática general.
-- **Tamasheq y Fon:** 10 y 5 entradas, respectivamente, con traducción parcial clara (en Fon además un problema de mecánica). Préstamos franceses asentados o títulos globales no se consideran errores de forma automática. Ver direcciones concretas en el JSON.
-- **Mecánicas:** Fon non_ios beber[5] secuencia 6,3,4 en vez de 6,5,4; manipuri ambas escrituras rules[6] ordinal segundo en lugar de duplicar; Zhuang equipos[72,76,121,123] y sus 4 equivalentes iOS no comunican inequívocamente derrota; Tshangla beber[75] cabello claro/blanco frente a oscuro. Fon/Fula hora de despertar vs alarma y Kpelle rules[6] quedan como sospechas, no confirmados.
-- **Español de México:** preferencias iOS[59]/non_ios[63] pierde la alternativa del futbolista favorito nacido en país rival y su victoria hipotética; la sustituye por eliminación futura de la propia selección. Catalán conserva la premisa. 
-- **Tigre:** nueva evidencia documental exige matizar el hallazgo anterior: ሐሽም también significa grupo/séquito, no solo vergüenza. Las 27 formas posesivas residuales de equipos son una duda de consistencia frente a las 219 sustituciones anteriores por ፈሪቅ, no 27 errores semánticos demostrados. [Gramática de Raz](https://www.speaktigre.com/_files/ugd/7e068a_adcb2a9df2c340898e3155ef3905c61e.pdf?index=true#page=158), [DDHH en Tigre](https://www.asmarino.com/tig/doc-archive/4836-universal-declaration-of-human-rights-articles-translated-into-tigre-language). No revertir ni sustituir automáticamente.
-- **Referencias culturales:** Pacific Break en Norfolk/Pitcairn y Eurovisión en Makhuwa/Mandinga son sospechas de reconocimiento, no bloqueos demostrados. Se conservan referencias universales de geografía, gastronomía, anime y Los Simpson, así como excepciones como Eurovisión en Australia. 
-- **Mercados:** retos activos de WhatsApp sin alternativa en bloques baluchi y soraní que incluyen Irán (82 anomalías de las últimas 100 mediciones del mes en la [API OONI](https://api.ooni.io/api/v1/measurements?probe_cc=IR&test_name=whatsapp&since=2026-12-01&until=2026-12-27&limit=100&order_by=measurement_start_time&order=desc)); es evidencia de alcance desigual, no indisponibilidad universal. Preguntas hipotéticas Tinder/OnlyFans y marcas en otros bloques son casos por contrastar. [Start](https://tmstart.com/en/) en Turkmenistán y alternativas Weixin/Telegram se comprueban funcionalmente; la diáspora norcoreana conserva criterio vinculante.
-- **Naturalidad:** es_MX suaviza expresiones sexuales y reemplaza vocabulario juvenil (crush, previa/precopeo, dejar en visto) por fórmulas explicativas en una parte de la muestra. Catalán presenta pérdidas concretas de crush y ligón; mantiene expresiones juveniles y préstamos legítimos como topless, selfie, palla y prèvia. No tratar cada anglicismo como interferencia.
+Fon: grupos como *swimming pool*, *rubbish bin*, *family member*, *criminal record*, *hotel room* y cláusulas completas en inglés son evidencias concretas; se distinguen los préstamos franceses asentados, las homografías y las referencias internacionales. Los cinco casos de la muestra inicial se integran en el cribado completo. Las matrices no certifican la comprensión de todos los préstamos ni la competencia nativa; las alertas inciertas no son correcciones autorizadas.
 
-Todas las direcciones, textos exactos, referencias ES/EN, clasificación, evidencia y la matriz por país/bloque están en el JSON. Los 201 candidatos vectoriales no examinados no se incluyen en el número de incidencias documentadas: son prioridades de lectura. La prueba termina sobre la versión congelada sin aplicar corrección alguna de estos nuevos hallazgos.
+## Resto de incidencias investigadas
+
+Se han reclasificado las 283 alertas antiguas: 134 quedan sustituidas por las matrices completas y las otras 149 reciben dictamen individual. El conjunto vigente fuera de las matrices tiene **175 registros** (114 confirmados, 31 probables y 30 inciertos); incluye extensiones de problemas sistemáticos encontrados durante la investigación. Las matrices pueden compartir una dirección con una incidencia semántica: no sumar como número de cartas únicas.
+
+| Categoría | Confirmados | Probables | Inciertos |
+|---|---:|---:|---:|
+| Semántica y mecánica | 96 | 11 | 4 |
+| Mercado (aplicabilidad parcial) | 18 | 0 | 0 |
+| Alcance cultural | 0 | 8 | 26 |
+| Codeswitching fuera de los tres bloques completos | 0 | 12 | 0 |
+
+- **Zhuang (za):** 77 direcciones (47 iOS, 30 non_ios) emplean *caemh* (juntos/igual/también) en lugar de perder. Se ha comprobado el conjunto de usos y excluido los legítimos.
+- **Manipuri:** seis errores en reglas [6,7,24], en los dos alfabetos; el ordinal segundo no equivale a duplicar.
+- **Tamasheq:** nueve direcciones que confunden hermano/hermana con madre/serpiente. **Fon:** una cascada de tragos cambia de 6→3 a 6→4. **Tshangla:** el reto de cabello oscuro emplea un término para blanco, mientras que los calcetines blancos sí están justificados.
+- **Bambara:** doce indicios probables de interferencia francesa al contrastar las dos escrituras y las plataformas. **Dzongkha:** tres sospechas relativas a dirección del acto o condición de regla. **Nuosu:** cuatro sospechas semánticas sobre capitales, turnos, Mundial, estribillos y relevos. **Makhuwa:** dos sospechas léxicas que podrían cambiar la mecánica, no errores dialectales demostrados.
+- **Tigre:** los 27 usos residuales de ሐሽም son compatibles con grupo/séquito; ፈሪቅ es una opción más específica para equipo. No hay un error semántico sistemático por el solo uso de esa palabra.
+- **Mercados:** 18 cartas activas de WhatsApp en baluchi y kurdo soraní pueden ser impracticables en parte del bloque, especialmente Irán. OONI muestra anomalías, no un bloqueo universal de todos los países. Las 20 preguntas hipotéticas de Tinder/OnlyFans están justificadas: no requieren acceder al servicio.
+- **Cultura:** siete referencias justificadas (Pacific Break, Pazzapa, Quetta, Eurovisión en RTP África); cuatro sospechas adicionales de alcance (Norfolk/Pitcairn y repertorio Eurovision en dos variantes mandingas y tamazight central). Se registran 77 decisiones justificadas, sin convertirlas en trabajo pendiente.
+
+## Contraste vectorial y cobertura
+
+El muestreo inicial comprobó estructura, marcadores y paridades sobre las 1.329.411 cadenas, 3.237 textos de mecánicas, 1.992 anclas culturales, 8.217 cadenas relacionadas con mercados y 15.438 muestras vectoriales. No se consideran tasas estadísticas de calidad. Quedan seis colisiones casi redundantes de origen (kazajo y Nuosu), sin eliminar cartas.
+
+Las 201 señales vectoriales pendientes ya están contrastadas. 192 quedaron sin error demostrado y una adicional (regla sami) justificada. Una confirmó el error de Tamasheq de hermanos, cinco siguen probables y dos inciertas, estas últimas integradas en las matrices de Tamasheq. La similitud vectorial no demuestra por sí sola un error en lenguas de pocos recursos. Se conservan las direcciones, dictámenes y fuentes en el JSON.
+
+**Resultado de esta fase:** diagnóstico y fuentes exclusivamente, sin aplicar correcciones, sin modificar main y sin evaluar naturalidad.

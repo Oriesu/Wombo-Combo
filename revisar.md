@@ -251,5 +251,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Dudas específicas de las pruebas V2
 
-- Contrastar consistencia terminológica Tigre: `ሐሽም` también significa grupo/séquito, no exclusivamente vergüenza; `ፈሪቅ` es equipo. Quedan 27 posesivos residuales, sin error semántico demostrado. Véase el diagnóstico.
+- El [diagnóstico vigente](diagnostico-v2.md) contiene las incidencias de la prueba sin correcciones y las matrices completas de Kpelle, Fon y Tamasheq; no duplicar sus listados aquí. La naturalidad queda fuera de esta prueba.
+
 - Las 6 colisiones de cartas casi redundantes en las referencias (kazajo y Nuosu) se indican en el informe, sin suprimir cartas.
