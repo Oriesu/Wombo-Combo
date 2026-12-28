@@ -251,6 +251,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Dudas específicas de las pruebas V2
 
-- El [diagnóstico vigente](diagnostico-v2.md) contiene las incidencias de la prueba sin correcciones y las matrices completas de Kpelle, Fon y Tamasheq; no duplicar sus listados aquí. La naturalidad queda fuera de esta prueba.
+- Cerradas las 175 incidencias específicas de las pruebas (148 corregidas, 27 justificadas). Quedan incidencias residuales de traducción incompleta, sobre todo Kpelle, Tamasheq y Fon; consultar las matrices vigentes de [diagnostico-v2.json](diagnostico-v2.json) sin duplicar listados. Los lexemas sin equivalente fiable, las correcciones parciales y las reconstrucciones provisionales no se dan por resueltos.
+- Al traspasar estas versiones a main, actualizar las cuatro claves exactas de la carta del huevo en app/lib/common/easter_dare_words.dart (Kpelle tɛ́ɛ-ɣaloŋ, Tamasheq tasădalt; el JSON detalla antes/después). No se ha tocado el código de main.
 
-- Las 6 colisiones de cartas casi redundantes en las referencias (kazajo y Nuosu) se indican en el informe, sin suprimir cartas.
+- Los dos textos casi redundantes de origen (seis colisiones en Nuosu y kazajo) no presentan una desviación atribuible a la traducción; no se elimina ninguna carta sin decidir el cambio editorial global.
