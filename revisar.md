@@ -251,7 +251,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Dudas específicas de las pruebas V2
 
-- Tercera revisión: 2.025 direcciones provisionales/parciales examinadas; 848 cerradas documentalmente, 1.177 mantienen dudas específicas sin corroboración suficiente, incluidas las locuciones especializadas de Kpelle, Tamasheq y Fon. Consultar la matriz vigente de [diagnostico-v2.json](diagnostico-v2.json). No confundir adaptación cultural justificada con error semántico.
+- Cuarta revisión: 1.177 direcciones provisionales/parciales contrastadas con herramientas externas; 45 cerradas con evidencia, 1.132 siguen pendientes (797 Kpelle, 219 Tamasheq, 116 Fon). Las herramientas automáticas no dan traducciones fiables sin contraste; consultar [diagnostico-v2.json](diagnostico-v2.json) para los motivos específicos.
 - Al traspasar estas versiones a main, actualizar las cuatro claves exactas de la carta del huevo en app/lib/common/easter_dare_words.dart (Kpelle tɛ́ɛ-ɣaloŋ, Tamasheq tasădalt; el JSON detalla antes/después). No se ha tocado el código de main.
 
 - Los dos textos casi redundantes de origen (seis colisiones en Nuosu y kazajo) no presentan una desviación atribuible a la traducción; no se elimina ninguna carta sin decidir el cambio editorial global.
