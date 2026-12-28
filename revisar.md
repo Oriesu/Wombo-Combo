@@ -251,7 +251,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Dudas específicas de las pruebas V2
 
-- Cerradas las 175 incidencias específicas de las pruebas (148 corregidas, 27 justificadas). Quedan incidencias residuales de traducción incompleta, sobre todo Kpelle, Tamasheq y Fon; consultar las matrices vigentes de [diagnostico-v2.json](diagnostico-v2.json) sin duplicar listados. Los lexemas sin equivalente fiable, las correcciones parciales y las reconstrucciones provisionales no se dan por resueltos.
+- Cerradas las 175 incidencias específicas (148 corregidas, 27 justificadas). Segunda revisión: todos los casos residuales documentados de Kpelle, Fon y Tamasheq contrastados, 3.629 direcciones modificadas. Persisten casos sin equivalente acreditado, correcciones parciales y composiciones provisionales; consultar las matrices vigentes de [diagnostico-v2.json](diagnostico-v2.json), sin duplicar listados. No confundir adaptación cultural justificada con error semántico.
 - Al traspasar estas versiones a main, actualizar las cuatro claves exactas de la carta del huevo en app/lib/common/easter_dare_words.dart (Kpelle tɛ́ɛ-ɣaloŋ, Tamasheq tasădalt; el JSON detalla antes/después). No se ha tocado el código de main.
 
 - Los dos textos casi redundantes de origen (seis colisiones en Nuosu y kazajo) no presentan una desviación atribuible a la traducción; no se elimina ninguna carta sin decidir el cambio editorial global.

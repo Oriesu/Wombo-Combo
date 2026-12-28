@@ -1,44 +1,42 @@
-# Diagnóstico V2 — corrección de hallazgos por evidencia
+# Diagnóstico V2 — segunda revisión de residuos
 
-Informe vivo junto a [diagnostico-v2.json](diagnostico-v2.json). Las pruebas no evalúan naturalidad, tono juvenil ni intensidad del registro. Las decisiones vinculantes se mantienen en [criterios.md](criterios.md); [revisar.md](revisar.md) recoge las dudas operativas, no el historial.
+Informe vivo junto a [diagnostico-v2.json](diagnostico-v2.json), [criterios.md](criterios.md) y [revisar.md](revisar.md). No se evalúan naturalidad, tono juvenil ni intensidad del registro en estas pruebas.
 
-**Resultado:** 2.600 direcciones modificadas en 37 JSON de 22 bloques, sobre el diagnóstico congelado en [7d5ba6f](https://github.com/Oriesu/Wombo-Combo/commit/7d5ba6f004ef50ebef9e985e44d456fb18e4111e). Catálogos corregidos en [0b0d705](https://github.com/Oriesu/Wombo-Combo/commit/0b0d7052a3ceb4ef6c73d4645cc3ce28833d41ef). Se conservan 249 bloques / 498 JSON y 1.329.411 cadenas, sin alterar los índices. Main permanece intacta.
+**Resultado de esta revisión:** 3.629 direcciones modificadas en los seis catálogos de Kpelle, Tamasheq y Fon. La versión anterior estaba en [e80a04f](https://github.com/Oriesu/Wombo-Combo/commit/e80a04f1f0e368b3f79256e67d6b754c6762d4b1); los catálogos actuales están en [ea00aa8](https://github.com/Oriesu/Wombo-Combo/commit/ea00aa80bf69ff2e43837d1d2581ceefa26a97a6). Se han examinado todas las direcciones que seguían pendientes, parciales, provisionales o inciertas de la matriz anterior. Se incluyen contrastes adicionales de equivalentes y contrapartes. Las 175 incidencias específicas de la primera prueba continúan cerradas (148 corregidas, 27 justificadas).
 
-## 175 incidencias específicas
+## Modificaciones y estado de los indicios
 
-Se han revisado las 175 direcciones del diagnóstico individual: **148 corregidas y 27 justificadas sin necesidad de cambio**. Se extendieron las correcciones a las apariciones equivalentes verificables del mismo defecto, sin iniciar una revisión de naturalidad. Las direcciones exactas, motivos y fuentes están en el JSON.
+| Bloque | Cambios nuevos | Indicio eliminado o adaptación contextual/cultural documentada | Parciales/provisionales |
+|---|---:|---:|---:|
+| Kpelle | 2.008 | 1.005 | 1.003 |
+| Tamasheq | 906 | 446 | 460 |
+| Fon | 715 | 621 | 94 |
+| **Total** | **3.629** | **2.072** | **1.557** |
 
-- Zhuang: las 77 formas inequívocas de perder se sustituyeron por el verbo de competición atestiguado (*saw*), conservando el sujeto y resultado.
-- Manipuri: seis reglas de ambos alfabetos recuperan la cantidad doble y no el ordinal segundo. Tshangla: se corrige cabello oscuro, se mantienen calcetines blancos y préstamos sin defecto probado.
-- Tamasheq: nueve direcciones del diagnóstico recuperan hermano/hermana frente a madre/serpiente. Se corrige además escenificar la boda y se verifica en Prasse que la raíz de la forma de embriaguez sí está atestiguada.
-- Fon: la cascada de seis tragos recupera el paso intermedio de cinco antes de cuatro y se precisa el beso en los labios.
-- Bambara: se corrigen las interferencias verificadas en ambas escrituras, incluidas otras 76 apariciones contrastadas de *saouler*. Nuosu, Dzongkha y Makhuwa: se corrigen las desviaciones demostradas; se mantiene el prefijo Nuosu de turnos, respaldado por SIL.
-- Los 18 retos activos de WhatsApp de baluchi y soraní permiten una alternativa funcional en los mercados donde el acceso falla. Las menciones hipotéticas conservan las marcas. OONI muestra variación entre redes y países, no bloqueo universal.
-- Las referencias deportivas de México y las eliminaciones hipotéticas equivalentes quedan justificadas. En comorense oriental se recupera la alternativa válida del rival ganador de grandes torneos; Nuosu conserva la actual porque la anterior incluía fragmentos mandarines. Tayiko recupera la pérdida hipotética; cingalés y eslovaco se anclan en deportistas que participaron realmente. Se ajustan cuatro cartas culturales cuyo repertorio inicial no era compartido. Se evita imponer una adaptación local a referencias universales pertinentes.
+La unidad de recuento es una dirección de catálogo (plataforma, sección e índice), no un texto único. Las reconstrucciones compositivas o con tecnicismos no acreditados no se consideran traducciones certificadas. Una modificación parcial puede reducir una interferencia sin eliminarla por completo.
 
-## Codeswitching: revisión integral de los tres bloques
+- **Kpelle:** se profundizó en oraciones completas, no solo en sustituciones de tokens. Se contrastaron, entre otros, verbos de besar, relaciones, actos íntimos, acciones de juego y parentesco con fuentes nativas en contexto, diccionarios y corpus de la lengua. Se corrigieron 262 direcciones de juegos/rules/retos, 862 de Yo Nunca/Quién más probable, 678 de preferencias/verdades/challenges123 y 206 de etiquetas Impostor (103 etiquetas únicas, incluidas contrapartes). Las adaptaciones de Impostor utilizan vocabulario local documentado, por ejemplo sauces de mandioca y okra, instrumentos manon/tambor de axila, especies de peces, árboles y flores regionales. Fuentes: [Konoshenko](https://llacan.cnrs.fr/PDF/Mandenkan62/62konoshenko.pdf), [Thach y Dwyer](https://files.eric.ed.gov/fulltext/ED217690.pdf), [IARG revisión Apache](https://huggingface.co/datasets/IARG-UF/English-Kpelle-Corpus/tree/514f8882134e7a7145f8c5da129ae50dddd17d1e), [PanLex](https://huggingface.co/datasets/cointegrated/panlex-meanings), [Manvell](https://www.adammanvell.info/sites/default/files/pdfs/Manvell%20%282025%29%20Kpelle%20Bird%20Names%20V1.0.pdf), [Cole y Gay, categorías de objetos familiares](https://lchcautobio.ucsd.edu/wp-content/uploads/2017/06/ColeGay-1972-CultureMemory.pdf). Se respetan variantes dialectales y se documenta la evidencia de las locuciones nativas.
+- **Tamasheq:** 740 correcciones narrativas y 166 etiquetas. Se contrastaron además el corpus semilla OLDI y los diccionarios Prasse/Alojaly/Mohamed y Sudlow, con contextos de acciones, anatomía, tiempo, juego y vocabulario cotidiano. Se adaptan pares a peces, fauna, alimentos e instrumentos sahelianos cuando conservan la asociación y distinción. Persisten ocho direcciones con interferencia confirmada de forma explícita sin equivalente suficientemente acreditado (Yo Nunca [331,341,406,457], ambas plataformas), además de otros grupos inciertos/probables y residuos parciales.
+- **Fon:** 503 correcciones narrativas y 212 etiquetas. El [diccionario Fongbe–Francés](https://fongbebenin.com/), corpus FFR y documentación contemporánea de préstamos permiten precisar acciones, relaciones y expresiones descriptivas; en Impostor se usan equivalentes de fauna, alimentos y objetos documentados. Se conservan explícitamente las dudas sobre tecnicismos y composiciones, no se afirma validación nativa.
 
-Las 16.017 direcciones de Kpelle, Tamasheq y Fon se revisaron según las matrices previas, fuentes lexicográficas y textos alineados. En las siguientes cifras las plataformas se cuentan por separado, y una corrección parcial no se presenta como traducción completa.
+## Pendientes que las fuentes no permiten cerrar
 
-| Bloque | Cambios | Indicios corregidos/contextuales | Parciales o provisionales | Sin cambio por evidencia insuficiente | Sin cambio justificado/sin indicio/préstamo plausible |
-|---|---:|---:|---:|---:|---:|
-| Kpelle | 1.298 | 398 | 900 | 2.885 | 1.156 |
-| Tamasheq | 466 | 273 | 193 | 2.656 | 2.217 |
-| Fon | 624 | 437 | 187 | 1.452 | 3.263 |
+| Bloque | Direcciones pendientes, parciales/provisionales o inciertas en la matriz vigente |
+|---|---:|
+| Kpelle | 2.918 |
+| Tamasheq | 2.331 |
+| Fon | 948 |
 
-**Kpelle.** 1.154 direcciones narrativas modificadas; 254 sin los indicios previamente documentados y 900 con corrección parcial. Las 171 direcciones de cláusulas inglesas se han revisado: 44 sin los indicios de la cláusula anterior y 127 todavía parciales. Se corrigieron resultados de equipos, cantidades dobles y vocabulario documentado. En Impostor se sustituyeron 72 etiquetas distintas (144 direcciones) mediante equivalencias atestiguadas y adaptaciones culturales de fauna, gastronomía y objetos locales, conservando parejas diferenciadas. Otras 564 direcciones de etiquetas no tienen equivalente suficientemente respaldado. No se inventan palabras ni se sustituyen automáticamente tecnicismos por préstamos franceses. Fuentes: [Konoshenko, diccionario guineano](https://llacan.cnrs.fr/PDF/Mandenkan62/62konoshenko.pdf), [manual/diccionario liberiano Peace Corps](https://files.eric.ed.gov/fulltext/ED217690.pdf), [corpus IARG, revisión 514f888](https://huggingface.co/datasets/IARG-UF/English-Kpelle-Corpus/tree/514f8882134e7a7145f8c5da129ae50dddd17d1e), [nombres de aves Kpelle, Manvell](https://www.adammanvell.info/sites/default/files/pdfs/Manvell%20%282025%29%20Kpelle%20Bird%20Names%20V1.0.pdf). Las variantes de Guinea y Liberia pueden diferir; no se considera validación nativa.
+Estas categorías incluyen sospechas no demostradas, descripciones parciales, composiciones y equivalencias que requieren contraste adicional. No todas son errores confirmados. Los préstamos técnicos/nombres plausibles y los casos sin indicios no se contabilizan automáticamente como errores. Cada dirección conserva el motivo, clasificación y, donde corresponde, los términos residuales; consultar la matriz en el JSON. No se inventan equivalentes por terminar una lista. La frase francesa de segundo grado de parentesco en zgh permanece sin sustituto inequívoco de la relación exacta.
 
-**Tamasheq.** 251 indicios corregidos y otros 22 corregidos con préstamos plausibles que aún conviene validar. 193 correcciones parciales conservan residuos identificados. Permanecen 193 casos confirmados, 441 probables y 2.022 inciertos sin sustitución segura. Se contrastaron el vocabulario de Sudlow y el diccionario Prasse/Alojaly/Mohamed, incluida la raíz de embriaguez (M–Z, pp. 234 y 258). Los préstamos franceses integrados no se eliminan por coincidencia gráfica.
+## Criterio vinculante para las siguientes pruebas
 
-**Fon.** 437 mejoras contextuales, 88 composiciones reconstruidas provisionalmente mediante fuentes, 99 mejoras parciales. De los 175 casos inicialmente confirmados: 58 se han corregido contextualmente, 88 son provisionales, 17 parciales y 12 siguen pendientes de un equivalente seguro. Se utilizaron el [diccionario Fongbe–francés](https://fongbebenin.com/) y corpus de contraste. Se identificaron además equivalencias anatómicas, léxico común y condiciones mecánicas. No se presupone que todo préstamo francés o palabra aislada inglesa sea incomprensible.
+Una diferencia de significado respecto a ES/EN puede ser válida si responde a una **adaptación cultural, regional, de mercado o de relevancia para el bloque**. Se debe evaluar el efecto lúdico y la intención de la carta, no exigir literalidad. No marcar automáticamente como desviación semántica una sustitución de deporte, comida, marca, figura, repertorio o referente reconocible justificada. En Impostor se pueden sustituir ambos términos si la asociación sigue siendo próxima, reconocible y los conceptos se distinguen.
 
-Las matrices vigentes del JSON contienen un dictamen exacto por cada dirección, motivos y residuos, y distinguen los cambios parciales y las construcciones provisionales de una corrección contextual. La matriz de diagnóstico anterior se puede consultar en la revisión Git anterior; no se duplica como historial creciente en los archivos actuales.
+Los diagnósticos deben diferenciar adaptación cultural válida, desviación sin justificación, mecánica alterada y evidencia cultural insuficiente. Conservar actores, penalizaciones, cantidades no monetarias, negaciones, condiciones, marcadores y distinciones esenciales. La divergencia vectorial o léxica solo inicia contraste, no demuestra error.
 
-## Verificaciones y pendientes de integración
+## Verificación e integración
 
-- Los 2.600 cambios coinciden con la dirección y el valor anterior exactos. Se conservaron marcadores, estructura, orden y cantidades; en Fon iOS preferencias [68] la cifra 1 pasa a la palabra atestiguada *ɖokpo* (uno), sin variar cantidad.
-- 300 parejas y 600 etiquetas únicas por bloque y plataforma de Impostor, sin nuevas colisiones ni pérdida de paridad. Sin diferencias nuevas en las secciones iOS/non_ios con referencias y texto anterior idénticos. Las seis colisiones de origen en Nuosu y kazajo corresponden a dos preguntas casi equivalentes ya presentes en las referencias; no se eliminan cartas.
-- La frase francesa *cousin du deuxième degré* en zgh (dos direcciones) se conserva pendiente de equivalente preciso: no se reduce a un pariente genérico. Los nombres, títulos y secuencias onomatopéyicas del barrido no se tratan como errores automáticamente.
-- **Huevo de Pascua:** se han corregido los términos Kpelle (*tɛ́ɛ-ɣaloŋ*) y Tamasheq (*tasădalt*) en retos [72]/[85], con sus cuatro claves antiguas verificadas en el mapa de main. Al integrar estos catálogos, sincronizar las cuatro claves exactas y sustantivos en app/lib/common/easter_dare_words.dart; el JSON contiene antes/después. Fon conserva su clave anterior. La rama de auditoría contiene solo catálogos y documentación; no se ha modificado el código de main.
-
-Las correcciones adicionales que no tienen respaldo lingüístico suficiente continúan pendientes, especialmente en las tres lenguas de pocos recursos. Se ha completado el contraste de los casos, no una certificación nativa ni la auditoría de naturalidad V2.
+- Se preservan 498 JSON, 249 bloques y 1.329.411 cadenas. Los 3.629 cambios coinciden con el valor anterior y la posición exactos, conservan cifras, marcadores, estructura y paridad verificada. Las 300 parejas de Impostor por plataforma conservan 600 etiquetas únicas (sin nuevas colisiones al normalizar).
+- Las claves del huevo de Pascua de Kpelle, Fon y Tamasheq permanecen exactamente como quedaron en la revisión anterior. Antes de pasar catálogos a main sigue siendo necesario sincronizar las cuatro claves documentadas de Kpelle y Tamasheq en app/lib/common/easter_dare_words.dart. Main permanece intacta.
+- El informe anterior queda accesible en Git, no se duplica como histórico creciente. La matriz vigente contiene un dictamen por dirección y evidencias de la revisión actual; las adaptaciones justificadas quedan expresamente identificadas.
