@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Games for each Versus mode",
   "gameStats_trackingNotice": "Di new counters go start to dey record from dis update.",
   "gameStats_spins": "Spins dem",
-  "rouletteModeForFun": "Na for fun"
+  "rouletteModeForFun": "Na for fun",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Every player get three chances to throw ball for di same arrangement of ten empty virtual cups. Swipe di ball go up; di direction, distance and speed of your swipe go decide how di ball fly. You fit use aim and power controls if you want. Anytime ball enter one cup, you get one point and dem go remove di cup. Dem go arrange all di cups again for di next player. Person wey get more points win; if points equal, na draw.",
+  "versusTextBeerPongAim": "Aim",
+  "versusTextBeerPongPower": "Power",
+  "versusTextBeerPongShoot": "Throw",
+  "versusTextBeerPongCups": "Cups wey remain"
 }

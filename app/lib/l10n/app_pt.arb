@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Partidas por modo de Versus",
   "gameStats_trackingNotice": "Os novos contadores são registados a partir desta atualização.",
   "gameStats_spins": "Giros",
-  "rouletteModeForFun": "Por diversão"
+  "rouletteModeForFun": "Por diversão",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Cada jogador tem três lançamentos contra a mesma formação de dez copos virtuais vazios. Deslize a bola para cima: a direção, a distância e a velocidade do gesto determinam a trajetória. Há ajustes opcionais de mira e força. Cada copo acertado vale um ponto e é retirado. Os copos são repostos para o jogador seguinte. Ganha quem tiver mais pontos; se forem iguais, há empate.",
+  "versusTextBeerPongAim": "Mira",
+  "versusTextBeerPongPower": "Força",
+  "versusTextBeerPongShoot": "Lançar",
+  "versusTextBeerPongCups": "Copos restantes"
 }

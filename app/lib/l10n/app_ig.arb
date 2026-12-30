@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Egwuregwu dịka ụdị Versus si dị",
   "gameStats_trackingNotice": "Ihe ngụ ọhụrụ na-amalite idekọ data site na mmelite a.",
   "gameStats_spins": "Ntụgharị",
-  "rouletteModeForFun": "Maka ntụrụndụ"
+  "rouletteModeForFun": "Maka ntụrụndụ",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Onye egwuregwu ọ bụla nwere ohere ịtụ bọọlụ ugboro atọ n'otu nhazi iko efu iri dị n'egwuregwu. Sịgharịa bọọlụ ahụ elu: ntụziaka, ogologo na ọsọ mmegharị ahụ na-ekpebi ụzọ ọ ga-esi fee. Enwere njikwa ebumnuche na ike ma ọ bụrụ na ịchọrọ. Iko ọ bụla bọọlụ batara na-enye otu akara, a na-ewepụkwa ya. A na-ahazi iko ndị ahụ ọzọ maka onye egwuregwu na-esote. Onye nwere akara karịa na-emeri; ọ bụrụ na akara ha hà nhata, ọ bụ egwuregwu nhata.",
+  "versusTextBeerPongAim": "Ịgbado anya",
+  "versusTextBeerPongPower": "Ike",
+  "versusTextBeerPongShoot": "Tụa",
+  "versusTextBeerPongCups": "Iko fọdụrụ"
 }

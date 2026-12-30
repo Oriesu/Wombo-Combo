@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "मुकाबले दे मोड मताबक खेढां",
   "gameStats_trackingNotice": "इस अपडेट शा अग्गें नमें आंकड़े दर्ज होंदे न।",
   "gameStats_spins": "चक्कर",
-  "rouletteModeForFun": "मस्ती आस्तै"
+  "rouletteModeForFun": "मस्ती आस्तै",
+  "versusTextBeerPong": "बीयर पोंग",
+  "versusTextBeerPongInfo": "हर खिलाड़ी गी दस खाली आभासी कपें दी इक्को जनेई सजावट पर त्रै बारी गेंद सुट्टने दा मौका मिलदा ऐ। गेंद गी उप्पर बक्खी स्वाइप करो: चाल दी दिशा, दूरी ते रफ्तार ओह्दी उड़ान तय करदी ऐ। जेकर चाहो तां निशाने ते ताकत दे नियंत्रण इस्तेमाल करो। जिस कप च गेंद पौंदी ऐ ओह्दा इक अंक मिलदा ऐ ते कप हटाई दित्ता जंदा ऐ। अगले खिलाड़ी आस्तै कप परतियै सजाए जंदे न। मते अंक आला जित्तदा ऐ; बरोबर अंक होन पर बराबरी।",
+  "versusTextBeerPongAim": "निशाना",
+  "versusTextBeerPongPower": "ताकत",
+  "versusTextBeerPongShoot": "सुट्टो",
+  "versusTextBeerPongCups": "बाकी कप"
 }

@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "मुकाबला रै ढंग सूं खेल",
   "gameStats_trackingNotice": "नवी गिणती ई अपडेट सूं दर्ज होवैला।",
   "gameStats_spins": "घुमाव",
-  "rouletteModeForFun": "मौज खातर"
+  "rouletteModeForFun": "मौज खातर",
+  "versusTextBeerPong": "बियर पोंग",
+  "versusTextBeerPongInfo": "हर खिलाड़ी नै दस खाली आभासी कपां री एक जैसी सजावट पर तीन बेर गेंद फेंकण रो मौका मिलै। गेंद नै ऊपर री ओर सरकावो: चाल री दिशा, दूरी अर रफ्तार उणरी उड़ान तय करै। चाहो तो निशाणो अर ताकत रा नियंत्रण काम ले सको। जिण कप में गेंद जावै उणरो एक अंक मिलै अर ओ कप हट जावै। आगला खिलाड़ी खातर कप फेर सजाया जावै। जिणरा अंक ज्यादा होवै ओ जीतै; बराबर अंक होवै तो बराबरी।",
+  "versusTextBeerPongAim": "निशाणो",
+  "versusTextBeerPongPower": "ताकत",
+  "versusTextBeerPongShoot": "फेंको",
+  "versusTextBeerPongCups": "बच्या कप"
 }

@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Spill per Versus-modus",
   "gameStats_trackingNotice": "Nye tellere registreres fra denne oppdateringen.",
   "gameStats_spins": "Spinn",
-  "rouletteModeForFun": "For moro skyld"
+  "rouletteModeForFun": "For moro skyld",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Hver spiller har tre kast mot samme oppstilling med ti tomme virtuelle kopper. Sveip ballen oppover: retningen, lengden og hastigheten på sveipet bestemmer ballbanen. Du kan også bruke sikte- og kraftkontroller. Hver kopp du treffer gir ett poeng og fjernes. Koppene settes tilbake til neste spiller. Høyest poengsum vinner; lik poengsum gir uavgjort.",
+  "versusTextBeerPongAim": "Sikte",
+  "versusTextBeerPongPower": "Kraft",
+  "versusTextBeerPongShoot": "Kast",
+  "versusTextBeerPongCups": "Kopper igjen"
 }

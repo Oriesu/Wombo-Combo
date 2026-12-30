@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Spøl eftir Versus-spælihátti",
   "gameStats_trackingNotice": "Nýggir teljarar verða skrásettir frá hesi dagføringini.",
   "gameStats_spins": "Snaringar",
-  "rouletteModeForFun": "Til stuttleika"
+  "rouletteModeForFun": "Til stuttleika",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Hvør spælari hevur trý køst móti somu uppstilling av tíggju tómum sýndarkoppum. Strúka bóltin uppeftir: kósin, longdin og ferðin á rørsluni avgera flogið. Tú kanst eisini nýta stillingar fyri mið og megi. Hvør koppur, sum verður raktur, gevur eitt stig og verður tikin burtur. Kopparnir verða settir upp aftur til næsta spælara. Flest stig vinna; líka nógv stig geva javnleik.",
+  "versusTextBeerPongAim": "Miða",
+  "versusTextBeerPongPower": "Megi",
+  "versusTextBeerPongShoot": "Kasta",
+  "versusTextBeerPongCups": "Koppar eftir"
 }

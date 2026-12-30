@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Mitshezo kwa mihala ya Versus",
   "gameStats_trackingNotice": "Compteurs mpya zinaandikwa kuanzia mise à jour inu.",
   "gameStats_spins": "Zamu",
-  "rouletteModeForFun": "Kwa raha"
+  "rouletteModeForFun": "Kwa raha",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Haina mtshezadji ana fursa ndatu za kupvosa mpira kwenye vikombe kumi vitupu vya mchezo vipangwa sawa. Kokota mpira djuu: upande, umbali na haraka ya mwendo hufanya nzira ya mpira. Kuna vidhibiti vya kulenga na nguvu ukitaka. Kila kikombe ambacho mpira ungia ndani upata pointi moja na kitolewa. Vikombe vipangwa tena kwa mtshezadji wa nyuma. Mwenza ana pointi nyingi ashinda; zikiwa sawa, ni sawa.",
+  "versusTextBeerPongAim": "Kulenga",
+  "versusTextBeerPongPower": "Nguvu",
+  "versusTextBeerPongShoot": "Pvosa",
+  "versusTextBeerPongCups": "Vikombe vibakia"
 }

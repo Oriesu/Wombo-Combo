@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Versus මාදිලිය අනුව ක්‍රීඩා",
   "gameStats_trackingNotice": "නව ගණක මෙම යාවත්කාලීනයේ සිට දත්ත සටහන් කරයි.",
   "gameStats_spins": "කැරකුම්",
-  "rouletteModeForFun": "විනෝදයට"
+  "rouletteModeForFun": "විනෝදයට",
+  "versusTextBeerPong": "බියර් පොං",
+  "versusTextBeerPongInfo": "සෑම ක්‍රීඩකයෙකුටම හිස් අතථ්‍ය කෝප්ප දහයක එකම සැකැස්මට පන්දුව තුන් වරක් විසි කළ හැක. පන්දුව ඉහළට ස්වයිප් කරන්න: චලනයේ දිශාව, දුර හා වේගය එහි ගමන් මාර්ගය තීරණය කරයි. ඉලක්කය සහ බලය සකස් කිරීමට විකල්ප පාලක තිබේ. පන්දුව වැටෙන සෑම කෝප්පයකටම එක් ලකුණක් ලැබෙන අතර එය ඉවත් කෙරේ. ඊළඟ ක්‍රීඩකයා සඳහා කෝප්ප යළි සකස් කරයි. වැඩිම ලකුණු ලබන ක්‍රීඩකයා ජය ගනී; සමාන ලකුණු නම් ජය පරාජයක් නැත.",
+  "versusTextBeerPongAim": "ඉලක්කය",
+  "versusTextBeerPongPower": "බලය",
+  "versusTextBeerPongShoot": "විසි කරන්න",
+  "versusTextBeerPongCups": "ඉතිරි කෝප්ප"
 }

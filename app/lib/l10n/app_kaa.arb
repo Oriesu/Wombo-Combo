@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Jekpe-jek túri boyınsha oyınlar",
   "gameStats_trackingNotice": "Bul jańalanıwdan baslap jańa sanlar jazılıp barıladı.",
   "gameStats_spins": "Aylandırıwlar",
-  "rouletteModeForFun": "Kewil ashıw ushın"
+  "rouletteModeForFun": "Kewil ashıw ushın",
+  "versusTextBeerPong": "Bir pong",
+  "versusTextBeerPongInfo": "Hár bir oyınshı birdey dizilgen on bos virtual stakanǵa úsh márte top ılaqtıradı. Toptı joqarıǵa sıypır: hárekettiń baǵıtı, aralıǵı hám tezligi onıń ushıw jolın belgileydi. Qáleseń, nıshanǵa alıw hám kúsh basqarıwların paydalan. Top túsken hár stakan bir ball beredi hám alıp taslanadı. Keyingi oyınshı ushın stakanlar qaytadan diziledi. Kóp ball toplaǵan jeńedi; ballar teń bolsa, teńlesiw.",
+  "versusTextBeerPongAim": "Nıshanǵa alıw",
+  "versusTextBeerPongPower": "Kúsh",
+  "versusTextBeerPongShoot": "Ílaqtır",
+  "versusTextBeerPongCups": "Qalǵan stakanlar"
 }

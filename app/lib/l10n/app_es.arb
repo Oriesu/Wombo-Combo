@@ -592,5 +592,11 @@
   "gameStats_versusMatches": "Partidas por modo de Versus",
   "gameStats_trackingNotice": "Los nuevos contadores se registran desde esta actualización.",
   "gameStats_spins": "Tiradas",
-  "rouletteModeForFun": "Por diversión"
+  "rouletteModeForFun": "Por diversión",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Cada jugador tiene tres lanzamientos contra la misma formación de diez vasos virtuales vacíos. Lanza la pelota deslizando el dedo hacia arriba: la dirección, la distancia y la velocidad del gesto determinan su vuelo. Hay controles opcionales de puntería y potencia. Cada vaso acertado suma un punto y se retira. La formación se restablece para el siguiente jugador. Gana quien consiga más puntos; si empatan, hay empate.",
+  "versusTextBeerPongAim": "Puntería",
+  "versusTextBeerPongPower": "Potencia",
+  "versusTextBeerPongShoot": "Lanzar",
+  "versusTextBeerPongCups": "Vasos restantes"
 }

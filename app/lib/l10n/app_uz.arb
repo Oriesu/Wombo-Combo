@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Versus rejimi bo‘yicha o‘yinlar",
   "gameStats_trackingNotice": "Yangi hisoblagichlar ushbu yangilanishdan boshlab ma’lumotlarni qayd etadi.",
   "gameStats_spins": "Aylantirishlar",
-  "rouletteModeForFun": "Ko‘ngil uchun"
+  "rouletteModeForFun": "Ko‘ngil uchun",
+  "versusTextBeerPong": "Bir pong",
+  "versusTextBeerPongInfo": "Har bir o‘yinchi bir xil joylashtirilgan o‘nta bo‘sh virtual stakanga uch marta to‘p uloqtiradi. To‘pni yuqoriga suring: harakat yo‘nalishi, masofasi va tezligi uning uchish yo‘lini belgilaydi. Ixtiyoriy nishon va kuch boshqaruvlari bor. To‘p tushgan har bir stakan bir ochko beradi va olib tashlanadi. Keyingi o‘yinchi uchun stakanlar qaytadan joylashtiriladi. Ko‘proq ochko olgan yutadi; ochkolar teng bo‘lsa, durang.",
+  "versusTextBeerPongAim": "Nishon",
+  "versusTextBeerPongPower": "Kuch",
+  "versusTextBeerPongShoot": "Uloqtirish",
+  "versusTextBeerPongCups": "Qolgan stakanlar"
 }

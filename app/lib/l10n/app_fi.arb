@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Pelit Versus-pelitiloittain",
   "gameStats_trackingNotice": "Uusia laskureita seurataan tästä päivityksestä alkaen.",
   "gameStats_spins": "Pyöräytykset",
-  "rouletteModeForFun": "Huvin vuoksi"
+  "rouletteModeForFun": "Huvin vuoksi",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Jokaisella pelaajalla on kolme heittoa samaan kymmenen tyhjän virtuaalimukin asetelmaan. Pyyhkäise palloa ylöspäin: eleen suunta, pituus ja nopeus määräävät lentoradan. Tähtäystä ja voimaa voi säätää myös erillisillä säätimillä. Jokainen osuttu muki antaa pisteen ja poistetaan. Mukit palautetaan seuraavaa pelaajaa varten. Eniten pisteitä saanut voittaa; tasapisteillä peli päättyy tasan.",
+  "versusTextBeerPongAim": "Tähtäys",
+  "versusTextBeerPongPower": "Voima",
+  "versusTextBeerPongShoot": "Heitä",
+  "versusTextBeerPongCups": "Mukeja jäljellä"
 }

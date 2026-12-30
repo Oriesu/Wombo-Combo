@@ -18,7 +18,8 @@ void main() {
 
   test('appended Teams slots preserve previous prompt and Versus IDs', () {
     const pool = PromptPoolKeys.equipos;
-    expect(VersusChallenge.values.skip(29).map((game) => game.name), ['connectFour', 'slidingTicTacToe', 'brisca', 'secretSum', 'barrierRace', 'cumulativeTimer']);
+    expect(VersusChallenge.values.skip(29).map((game) => game.name),
+      ['connectFour', 'slidingTicTacToe', 'brisca', 'secretSum', 'barrierRace', 'cumulativeTimer', 'beerPong']);
     expect(VersusChallenge.values.where((game) => game.onPhone).length, achievementTargets[AchievementKeys.minigameExplorer]);
     for (var id = 0; id < teamsPreviousLength + 5; id++) {
       final index = promptIndexFromStorage(pool, id)!;
@@ -36,7 +37,7 @@ void main() {
     });
   });
 
-  test('only pre-expansion gallery completions survive the change to 19', () async {
+  test('only pre-expansion gallery completions survive the change to 20', () async {
     final old = CloudProgress(lists: {galleryGamesKey: originalGalleryGames}).toJson()..remove('gallerySize');
     expect(CloudProgress.fromJson(old).legacyGalleryComplete, isTrue);
     final current = CloudProgress(lists: {galleryGamesKey: originalGalleryGames});
@@ -80,6 +81,23 @@ void main() {
     SharedPreferences.setMockInitialValues({
       galleryCatalogMigrationKey: true, galleryBarrierMigrationKey: true, galleryTimerMigrationKey: true,
       legacyGalleryKey: false, galleryGamesKey: barrierLegacyGalleryGames.toList()
+    });
+    expect(await preserveGalleryCompletion(await SharedPreferences.getInstance()), isFalse);
+  });
+
+  test('completed 19-game galleries remain completed but new galleries require Beer Pong', () async {
+    final current = CloudProgress(lists: {galleryGamesKey: timerLegacyGalleryGames});
+    final old = current.toJson()..['gallerySize'] = timerLegacyGalleryGames.length;
+    expect(CloudProgress.fromJson(old).legacyGalleryComplete, isTrue);
+    expect(CloudProgress.fromJson(current.toJson()).legacyGalleryComplete, isFalse);
+    SharedPreferences.setMockInitialValues({
+      galleryCatalogMigrationKey: true, galleryBarrierMigrationKey: true, galleryTimerMigrationKey: true,
+      legacyGalleryKey: false, galleryGamesKey: timerLegacyGalleryGames.toList()
+    });
+    expect(await preserveGalleryCompletion(await SharedPreferences.getInstance()), isTrue);
+    SharedPreferences.setMockInitialValues({
+      galleryCatalogMigrationKey: true, galleryBarrierMigrationKey: true, galleryTimerMigrationKey: true, galleryBeerPongMigrationKey: true,
+      legacyGalleryKey: false, galleryGamesKey: timerLegacyGalleryGames.toList()
     });
     expect(await preserveGalleryCompletion(await SharedPreferences.getInstance()), isFalse);
   });

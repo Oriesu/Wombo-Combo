@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "ጸወታታት ብዓይነት Versus",
   "gameStats_trackingNotice": "እቶም ሓደስቲ ቆጸርቲ ካብዚ ምሕዳስ ጀሚሮም ይምዝግቡ።",
   "gameStats_spins": "ምዝዋራት",
-  "rouletteModeForFun": "ንመዘናግዒ"
+  "rouletteModeForFun": "ንመዘናግዒ",
+  "versusTextBeerPong": "ቢር ፖንግ",
+  "versusTextBeerPongInfo": "ነፍሲ ወከፍ ተጻዋታይ ናብ ዓሰርተ ባዶ ቨርቹዋል ኩባያታት ብተመሳሳሊ ስርዓት ዝተሰርዑ ሰለስተ ግዜ ኩዕሶ ክድርቢ ይኽእል። ነታ ኩዕሶ ናብ ላዕሊ ምሰጋ፤ ኣንፈት፣ ርሕቀትን ፍጥነትን ናይቲ ምንቅስቓስ ኣንፈት በረራኣ ይውስኑ። እንተደሊኻ መቆጻጸሪ ዕላማን ሓይልን ተጠቐም። ኩዕሶ ዝኣተወቶ ኩባያ ሓደ ነጥቢ ትህብ እሞ ትእለ። ንቐጻላይ ተጻዋታይ ኩባያታት ዳግማይ ይስርዑ። ዝያዳ ነጥቢ ዘለዎ ይስዕር፤ ነጥብታት እንተማዕሪዮም ማዕረ እዩ።",
+  "versusTextBeerPongAim": "ዕላማ",
+  "versusTextBeerPongPower": "ሓይሊ",
+  "versusTextBeerPongShoot": "ደርቢ",
+  "versusTextBeerPongCups": "ዝተረፉ ኩባያታት"
 }

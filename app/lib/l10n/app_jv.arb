@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Dolanan saben mode Versus",
   "gameStats_trackingNotice": "Itungan anyar wiwit dicathet saka pembaruan iki.",
   "gameStats_spins": "Puteran",
-  "rouletteModeForFun": "Kanggo seneng-seneng"
+  "rouletteModeForFun": "Kanggo seneng-seneng",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Saben pemain nduwèni telung kesempatan nguncalaké bal menyang susunan sepuluh gelas virtual kosong sing padha. Geser bal munggah: arah, jarak, lan bantere usapan nemtokaké lintasané. Ana pilihan kontrol arah sasaran lan daya. Saben gelas sing kemasukan bal ngasilaké siji poin lan disingkiraké. Gelas ditata manèh kanggo pemain sabanjuré. Sing éntuk poin luwih akèh menang; yèn poiné padha, seri.",
+  "versusTextBeerPongAim": "Sasaran",
+  "versusTextBeerPongPower": "Daya",
+  "versusTextBeerPongShoot": "Uncalaké",
+  "versusTextBeerPongCups": "Gelas sing isih ana"
 }

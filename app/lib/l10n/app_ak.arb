@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Agodie sɛnea Versus kwan no te",
   "gameStats_trackingNotice": "Mfiri foforo a ɛkan no fi nsakrae yi so hyɛ ase kyerɛw nsɛm.",
   "gameStats_spins": "Ntwiri",
-  "rouletteModeForFun": "Anigyede nti"
+  "rouletteModeForFun": "Anigyede nti",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Agodifo biara wɔ hokwan mmiɛnsa a ɔde bɛtow bɔɔl no akɔ nkuruwa du a hwee nni mu a wɔahyehyɛ no pɛpɛɛpɛ wɔ agodie no mu. Fa wo nsateaa pia bɔɔl no kɔ soro: ɔkwan a wopia, kwan tenten ne ahoɔhare na ɛkyerɛ sɛnea ɛbɛtu. Sɛ wopɛ a wubetumi ahyɛ baabi a wode bɛtow ne ahoɔden no so. Kuruwa biara a bɔɔl no kɔ mu ma wo nkontaa baako na woyi fi hɔ. Wɔsan hyehyɛ nkuruwa no ma odifo a odi hɔ no. Nea onya nkontaa pii no na odi nkonim; sɛ nkontaa no yɛ pɛ a, obiara nni nkonim.",
+  "versusTextBeerPongAim": "Baabi a wobɛtow",
+  "versusTextBeerPongPower": "Ahoɔden",
+  "versusTextBeerPongShoot": "Tow",
+  "versusTextBeerPongCups": "Nkuruwa a aka"
 }

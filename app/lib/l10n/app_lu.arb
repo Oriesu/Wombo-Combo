@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Mikando pa mushwelo wa Versus",
   "gameStats_trackingNotice": "Bipimo bipya bilamwa tamba pa mise à jour uno ne kwenda kumpala.",
   "gameStats_spins": "Kujokolola",
-  "rouletteModeForFun": "Mwanda wa kuseka"
+  "rouletteModeForFun": "Mwanda wa kuseka",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Cila mushani udi na mipata isatu ya kukandula bola ku bikopo dikumi byabula kintu, byatekwa mu musango umo mu mashano. Tshina bola mulu: nzila, butali ne lubilo lwa kutshina bileta nzila ya bola. Udi na kusala ne bintu bya kutala kwikwata ne bukole kana usaka. Cikopo cimo ne cimo mudi bola eingila cipeta kipimo kimo, ne bo bacifumyapo. Bikopo bitekwa kabidi ku mushani ukonka. Udi na bipimo bingi ukonsha; kana bikokene, kukokana.",
+  "versusTextBeerPongAim": "Kutala kwikwata",
+  "versusTextBeerPongPower": "Bukole",
+  "versusTextBeerPongShoot": "Kandula",
+  "versusTextBeerPongCups": "Bikopo byashala"
 }

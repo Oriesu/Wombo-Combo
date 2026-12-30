@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Versus की किसिम अनुसार खेल",
   "gameStats_trackingNotice": "नई गिनती जा अपडेटसे लिखी जाइगी।",
   "gameStats_spins": "घुमान",
-  "rouletteModeForFun": "मजाके ताहीँ"
+  "rouletteModeForFun": "मजाके ताहीँ",
+  "versusTextBeerPong": "बियर पोंग",
+  "versusTextBeerPongInfo": "हर खेलाड़ीक दस खाली आभासी कपनकी एक जैसी सजावटमे तीन बेर गेंद फेंकन पावै। गेंद ऊपरतिर सरकाओ: चालकी दिशा, दूरी अर गति ओकी उड़ान तय करै। चाहे तो निशाना अर ताकतका नियन्त्रण चलाओ। जौन कपमे गेंद गिरै ओको एक अङ्क मिलै अर ओ कप हटै। अगला खेलाड़ी खाँ कप फेर सजाऐ जाँ। जाका ज्यादा अङ्क वा जीतै; बराबर अङ्कमे बराबरी।",
+  "versusTextBeerPongAim": "निशाना",
+  "versusTextBeerPongPower": "ताकत",
+  "versusTextBeerPongShoot": "फेंको",
+  "versusTextBeerPongCups": "बचे कप"
 }

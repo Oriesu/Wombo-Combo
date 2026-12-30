@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Jogu tuir modu Versus",
   "gameStats_trackingNotice": "Rejista kontadór foun husi atualizasaun ida-ne'e ba oin.",
   "gameStats_spins": "Rotasaun",
-  "rouletteModeForFun": "Atu diverte"
+  "rouletteModeForFun": "Atu diverte",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Jogadór ida-idak iha oportunidade atu soe bola dala tolu ba kopu virtuál mamuk sanulu ne'ebé tau ho arranju hanesan. Dada bola ba leten: diresaun, distánsia no velocidade movimentu mak determina bola nia dalan. Iha kontrolu opsionál ba pontaria no forsa. Kopu ida-idak ne'ebé bola tama ba laran fó pontu ida no sei hasai. Kopu sira tau fali ba jogadór tuirmai. Ema ho pontu barak liu mak manán; se pontu hanesan, empata.",
+  "versusTextBeerPongAim": "Pontaria",
+  "versusTextBeerPongPower": "Forsa",
+  "versusTextBeerPongShoot": "Soe",
+  "versusTextBeerPongCups": "Kopu ne'ebé hela"
 }

@@ -117,8 +117,8 @@ class PublicInfoScreen extends StatelessWidget {
       ]),
     _section(theme, 'Games and minigames',
       'Play the Wombo Combo board game, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3, 2, 1...!, '
-      'Team Challenges, Horse Race, Roulette, Impostor and Versus. Versus contains 35 challenges, with 19 interactive games '
-      'also available directly in the Minigames gallery, including Four in a Row, three-piece tic-tac-toe, Brisca, Secret Sum, Barrier Race and Cumulative Stopwatch. '
+      'Team Challenges, Horse Race, Roulette, Impostor and Versus. Versus contains 36 challenges, with 20 interactive games '
+      'also available directly in the Minigames gallery, including Four in a Row, three-piece tic-tac-toe, Brisca, Secret Sum, Barrier Race, Cumulative Stopwatch and Beer Pong. '
       'The iOS edition uses the Normal board and offers Roulette for fun or with the reward balance. '
       'Android, Android Legacy and Web additionally offer the With alcohol board and Shots roulette.'),
     _section(theme, 'Progress and rewards',

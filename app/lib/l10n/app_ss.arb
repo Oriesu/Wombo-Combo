@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Imidlalo ngeluhlobo lweKubhekana",
   "gameStats_trackingNotice": "Tibali letinsha ticala kugcina lwati kusukela kulesibuyeketo.",
   "gameStats_spins": "Kujikiswa",
-  "rouletteModeForFun": "Kutijabulisa"
+  "rouletteModeForFun": "Kutijabulisa",
+  "versusTextBeerPong": "I-Beer pong",
+  "versusTextBeerPongInfo": "Umdlali ngamunye unemathuba lamatsatfu ekuphonsa ibhola etinkomishini letilishumi letingenalutfo letihlelwe ngalokufanako emdlalweni. Swayiphela ibhola etulu: indlela, libanga nesivinini sekunyakata kuncuma indlela lendiza ngayo. Kukhona kulawula kucondzisa nemandla uma ufuna. Inkomishi ngayinye ibhola lelingena kuyo inika liphuzu linye bese iyasuswa. Tinkomishi tibuyiselwa endzaweni yato kumdlali lolandzelako. Lonemaphuzu lamanyenti uyancoba; emaphuzu lalinganako asho kulingana.",
+  "versusTextBeerPongAim": "Kucondzisa",
+  "versusTextBeerPongPower": "Emandla",
+  "versusTextBeerPongShoot": "Phonsa",
+  "versusTextBeerPongCups": "Tinkomishi letisele"
 }

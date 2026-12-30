@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Masewera a mtundu uliwonse wa mpikisano",
   "gameStats_trackingNotice": "Ziwerengero zatsopano ziyamba kulembedwa kuyambira pomwe zasinthidwa izi.",
   "gameStats_spins": "Kuzungulira",
-  "rouletteModeForFun": "Zoseweretsa"
+  "rouletteModeForFun": "Zoseweretsa",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Wosewera aliyense ali ndi mipata itatu yoponya mpira ku makapu khumi opanda kanthu okonzedwa mofanana mumasewerawa. Kokerani mpirawo m'mwamba: njira, kutalika ndi liwiro la kayendedwe kanu n’zimene zimatsimikiza mmene mpira ukuulukira. Pali zowongolera zolunjika ndi mphamvu ngati mukufuna. Kapu iliyonse imene mpira walowamo imapereka mfundo imodzi ndipo imachotsedwa. Makapu amakonzedwanso kwa wosewera wotsatira. Wopeza mfundo zambiri amapambana; mfundo zikafanana zimakhala chikoka.",
+  "versusTextBeerPongAim": "Kulunjika",
+  "versusTextBeerPongPower": "Mphamvu",
+  "versusTextBeerPongShoot": "Ponya",
+  "versusTextBeerPongCups": "Makapu otsala"
 }

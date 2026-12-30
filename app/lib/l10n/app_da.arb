@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Spil pr. Versus-tilstand",
   "gameStats_trackingNotice": "Nye tællere registreres fra denne opdatering.",
   "gameStats_spins": "Drej",
-  "rouletteModeForFun": "For sjov"
+  "rouletteModeForFun": "For sjov",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Hver spiller har tre kast mod den samme opstilling med ti tomme virtuelle krus. Stryg bolden opad: bevægelsens retning, længde og hastighed bestemmer boldens bane. Valgfri sigte- og kraftkontroller er tilgængelige. Hvert krus, der rammes, giver ét point og fjernes. Krusene sættes tilbage til næste spiller. Flest point vinder; lige mange point giver uafgjort.",
+  "versusTextBeerPongAim": "Sigte",
+  "versusTextBeerPongPower": "Kraft",
+  "versusTextBeerPongShoot": "Kast",
+  "versusTextBeerPongCups": "Krus tilbage"
 }

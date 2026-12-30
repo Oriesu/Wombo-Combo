@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Namma numih tartih qaynatak abalte",
   "gameStats_trackingNotice": "Qusba loowitte a qusboweemik qimbisak kusaanamtek.",
   "gameStats_spins": "Wareeritte",
-  "rouletteModeForFun": "Ruffah callih"
+  "rouletteModeForFun": "Ruffah callih",
+  "versusTextBeerPong": "Biir Pong",
+  "versusTextBeerPongInfo": "Kulli digir abeynit koqso sidiica adda qiddam duddah. tama celsis digirih addat tabna foyyah tan kolbitte tan. kubbayya massowteh inki gital namma digirih. isi feera koqsot dagah somboloolocis. afkanaay, deddar kee ku feeraarih angoyyih sissika koqso silaytut elle gexxa gita madqa. Atu faxxek, ossotinah lowsiisit xoqoysim afkan doortam kee qidimih cayla. koqso kolba addat culta wak, atu inki ximmo geyta. Woo kolba digiirik duugumteh. Ciggiila digirih tabna kolbitte inkih aslih aracal daffeesa. mango ximmooma le digir abeynit aysele. namma digir abeeni inki gid takke ximmooma yeellek, numuy mayaysa.",
+  "versusTextBeerPongAim": "Gita",
+  "versusTextBeerPongPower": "Cayla",
+  "versusTextBeerPongShoot": "Tabay",
+  "versusTextBeerPongCups": "Cabah tan koobbit"
 }

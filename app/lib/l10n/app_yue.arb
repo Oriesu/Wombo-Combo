@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "各個 Versus 模式嘅局數",
   "gameStats_trackingNotice": "新計數器由今次更新開始記錄。",
   "gameStats_spins": "轉盤次數",
-  "rouletteModeForFun": "玩吓啫"
+  "rouletteModeForFun": "玩吓啫",
+  "versusTextBeerPong": "啤酒乒乓",
+  "versusTextBeerPongInfo": "每位玩家有三次機會，向相同排列嘅十個空虛擬杯掟波。向上撥個波就可以掟出，手勢嘅方向、距離同速度決定個波嘅飛行路線。亦可以選擇用瞄準同力度控制。每掟中一個杯就有一分，嗰個杯會移走。到下一位玩家時，啲杯會重新擺好。分數高嗰位贏；同分就打和。",
+  "versusTextBeerPongAim": "瞄準",
+  "versusTextBeerPongPower": "力度",
+  "versusTextBeerPongShoot": "掟波",
+  "versusTextBeerPongCups": "剩低嘅杯"
 }

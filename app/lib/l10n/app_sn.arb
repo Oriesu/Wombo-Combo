@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Mitambo pamhando imwe neimwe yeVersus",
   "gameStats_trackingNotice": "Nhamba dzekutamba itsva dzinochengetwa kubva pakuvandudzwa uku zvichienda mberi.",
   "gameStats_spins": "Kutenderedza",
-  "rouletteModeForFun": "Zvekufara"
+  "rouletteModeForFun": "Zvekufara",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Mutambi mumwe nemumwe anokanda bhora katatu kumakapu gumi asina chinhu akarongwa zvakafanana mumutambo. Svetera bhora uchikwidza: kwarinoenda, chinhambwe nekumhanya kwekufambisa ndizvo zvinotara mafambiro aro. Pane zvinodzora kunanga nesimba kana uchida kuzvishandisa. Kapu yega yega inopindwa nebhora inopa poindi imwe yobviswa. Makapu anodzorerwa kumutambi anotevera. Ane mapoinzi akawanda anokunda; akaenzana mutambo unopera musina anokunda.",
+  "versusTextBeerPongAim": "Kunanga",
+  "versusTextBeerPongPower": "Simba",
+  "versusTextBeerPongShoot": "Kanda",
+  "versusTextBeerPongCups": "Makapu asara"
 }

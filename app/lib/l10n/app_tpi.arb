@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Ol pilai long wan wan kain Bung Pait",
   "gameStats_trackingNotice": "Stat long dispela apdet, ap i rekodim ol nupela namba.",
   "gameStats_spins": "Ol spinnim",
-  "rouletteModeForFun": "Bilong amamas tasol"
+  "rouletteModeForFun": "Bilong amamas tasol",
+  "versusTextBeerPong": "Bia pong",
+  "versusTextBeerPongInfo": "Olgeta man bilong pilai i gat tripela taim bilong tromoi bal i go long wankain lain bilong tenpela kap nating insait long gem. Pulim bal i go antap wantaim pinga: rot, longpela bilong muv na spid bilong muv i makim rot bilong bal. Sapos yu laik, yu ken makim we bal bai go na strong bilong tromoi long ol kontrol. Wanpela kap bal i go insait long en i givim wanpela poin na ol bai rausim. Ol i putim ol kap bek bilong narapela man bilong pilai. Man i kisim planti poin moa i win; sapos poin i wankain, i dro.",
+  "versusTextBeerPongAim": "Makim rot",
+  "versusTextBeerPongPower": "Strong",
+  "versusTextBeerPongShoot": "Tromoi",
+  "versusTextBeerPongCups": "Ol kap i stap yet"
 }

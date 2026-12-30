@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Jogu pa kada modu di duélu",
   "gameStats_trackingNotice": "Kontadór novu ta kumesa rejista dadu a partir di es atualizason.",
   "gameStats_spins": "Jirada",
-  "rouletteModeForFun": "Só pa diverti"
+  "rouletteModeForFun": "Só pa diverti",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Kada jogador ten três lançamentu pa mesmu arranjo di dez kopu virtual bazi. Dzliza bola pa riba: direson, distánsia y velosidadi di movimentu ta determina se trajétoria. Ten kontrolu opsional di pontaria y força. Kada kopu ki bola entra ta da un pontu y ta tiradu. Kopus ta ser reposto pa próximu jugador. Kel ki ten más pontu ta ganha; si pontus igual, é empati.",
+  "versusTextBeerPongAim": "Pontaria",
+  "versusTextBeerPongPower": "Força",
+  "versusTextBeerPongShoot": "Lança",
+  "versusTextBeerPongCups": "Kopus ki resta"
 }

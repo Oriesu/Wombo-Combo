@@ -25,7 +25,7 @@ Registered player names display their assigned avatars in the player and team ma
 | Wombo Combo board | Opens Normal directly | Offers Normal and With alcohol |
 | Roulette | For fun and points betting | For fun, points betting and Shots |
 | Drinking rules setting | Unavailable | Enabled by default and configurable in Appearance |
-| Team Challenges | 115 entries, ending in an animal-charades relay | 130 entries, ending in the Valar Drinkghulis relay |
+| Team Challenges | 117 entries, ending in an animal-charades relay | 132 entries, ending in the Valar Drinkghulis relay |
 
 The Normal board uses questions, social challenges and playable Versus duels. With alcohol uses a separate layout with drinking actions, collective outcomes, board rules and its own instructions. In the non-iOS editions, each content catalog includes 33 board rules and 88 drinking instructions. The iOS catalogs omit both pools. Alcohol references in iOS conversation prompts are treated as topics for questions, trivia or choices.
 
@@ -47,7 +47,7 @@ Civilians each receive one common word, infiltrators a related word linked to an
 
 ## Versus
 
-Versus offers 35 challenges. The 19 interactive games are also available directly from the Minigames gallery. The other 16 are played by the participants with instructions on screen.
+Versus offers 36 challenges. The 20 interactive games are also available directly from the Minigames gallery. The other 16 are played by the participants with instructions on screen.
 
 | Interactive | External |
 | --- | --- |
@@ -70,6 +70,7 @@ Versus offers 35 challenges. The 19 interactive games are also available directl
 | Secret sum | |
 | Barrier Race | |
 | Cumulative stopwatch | |
+| Beer Pong | |
 
 Classic tic-tac-toe, three-piece tic-tac-toe and Four in a Row use the same face-down tile surface and border tokens as Memory, while retaining their X/O marks and rules. Four in a row uses a seven-column, six-row board. Drop a piece into a column to connect four horizontally, vertically or diagonally. In three-piece tic-tac-toe, each player places three pieces, then has five turns to move one of their pieces to any empty square. Three in a line wins immediately. A full board in Four in a row or eight turns per player in three-piece tic-tac-toe ends in a draw if neither player has won.
 
@@ -79,9 +80,11 @@ Wanted draws the target and decoys for both players from the five starting avata
 
 In Perfect Timer, players take turns stopping a hidden stopwatch in secret as close to five seconds as possible. They pass the phone between turns, and the player closest to the target wins. In Cumulative stopwatch, both players alternate with one hidden cumulative five-second stopwatch. The clock stops during handoff and resumes without resetting; the first player whose turn takes the total beyond five seconds loses. In High five, both players hold out their hands. Each has three attempts to touch the other player’s hand before it is pulled away. They switch roles after each attempt.
 
-The direct minigames gallery (games/games_screen.dart) opens interactive games using generic localized player names without drawing from the random Versus pool. Ten games have dedicated monochrome SVG icons rendered at the same size and theme color as the remaining WebP icons: Secret Sum, Blackjack, Four in a Row, Card Match, Five-card Poker, RetroPong, Sliding Tic-tac-toe, Barrier Race, Perfect Timer and Cumulative stopwatch. Perfect Timer uses two overlapping tilted stopwatches; Cumulative stopwatch uses one. Verify navigation and progress separately. External challenges depend on participants; respect consent and physical limitations.
+The direct minigames gallery (games/games_screen.dart) opens interactive games using generic localized player names without drawing from the random Versus pool. Eleven games have dedicated monochrome SVG icons rendered at the same size and theme color as the remaining WebP icons: Secret Sum, Blackjack, Four in a Row, Card Match, Five-card Poker, RetroPong, Sliding Tic-tac-toe, Barrier Race, Perfect Timer, Cumulative stopwatch and Beer Pong. Perfect Timer uses two overlapping tilted stopwatches; Cumulative stopwatch uses one. Verify navigation and progress separately. External challenges depend on participants; respect consent and physical limitations.
 
 The barrier race engine implements a 9×9 board with each player starting in the middle of an opposite edge. On each turn, a player moves orthogonally or places one of their ten two-edge barriers. Barriers cannot overlap or cross, and both players must retain a path to their goal edge. Adjacent opponents may be jumped; if the straight jump is blocked, an available perpendicular jump is allowed. The first player to reach the opposite edge wins. Barrier Race is available in the gallery, random Versus, Teams and board duels.
+
+Beer Pong is a virtual-only skill game: each player has three throws at an identical set of ten empty cups. Flick the ball upward to throw it: direction, distance and speed determine the animated arc. Aim and power controls are available on request or automatically when accessible navigation is enabled. Each successful cup scores one point and is removed. The rack resets for the second player; the higher score wins, with a draw for equal scores. No real drinking is required.
 
 Precision has no round countdown: each player has three attempts and the round ends after all six attempts. Each attempt earns up to 100 points.
 

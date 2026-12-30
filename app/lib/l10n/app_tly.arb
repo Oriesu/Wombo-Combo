@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Yarışi rejimi bilə oyunon",
   "gameStats_trackingNotice": "Tojə hesablər imi təzə versiyədən qeyd bəbe.",
   "gameStats_spins": "Çərxon",
-  "rouletteModeForFun": "Əyləncə ro ancaq"
+  "rouletteModeForFun": "Əyləncə ro ancaq",
+  "versusTextBeerPong": "Bir pong",
+  "versusTextBeerPongInfo": "Har oyunçu da boş virtual stakanə eyni qaydaədə se kərə top atdə. Topi jurə tərəf bıkəş: kəşəsti səmt, məsafə və surət topi pərvazi təyin karde. İstəsə, nişon və quvvə kontrolonə istifadə bəkə. Har stakani ki top ə içi deşdə, i xal bədə və bedə kardedə. Bə dıjə oyunçu stakanon təzədən düzüledən. Kə ziodə xal ıştə, qələbə bəkə; xalon bərabər bi, bərabəri.",
+  "versusTextBeerPongAim": "Nişon",
+  "versusTextBeerPongPower": "Quvvə",
+  "versusTextBeerPongShoot": "At",
+  "versusTextBeerPongCups": "Boəmandə stakanon"
 }

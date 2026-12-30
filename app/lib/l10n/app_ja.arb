@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Versusのモード別プレイ回数",
   "gameStats_trackingNotice": "新しい項目は今回のアップデートから記録されます。",
   "gameStats_spins": "スピン数",
-  "rouletteModeForFun": "お楽しみ"
+  "rouletteModeForFun": "お楽しみ",
+  "versusTextBeerPong": "ビアポン",
+  "versusTextBeerPongInfo": "各プレイヤーは同じ配置の空の仮想カップ10個に向けて3回投げます。ボールを上にスワイプして投げてください。スワイプの方向、距離、速さでボールの軌道が決まります。照準と投げる強さは任意の操作でも調整できます。入ったカップ1個につき1点を獲得し、そのカップは取り除かれます。次のプレイヤーのためにカップを元の配置に戻します。得点が多い方が勝ち、同点なら引き分けです。",
+  "versusTextBeerPongAim": "照準",
+  "versusTextBeerPongPower": "強さ",
+  "versusTextBeerPongShoot": "投げる",
+  "versusTextBeerPongCups": "残りのカップ"
 }

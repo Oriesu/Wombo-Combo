@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Žaidimai pagal Versus režimą",
   "gameStats_trackingNotice": "Naujų skaitiklių rodmenys įrašomi nuo šio atnaujinimo.",
   "gameStats_spins": "Sukimai",
-  "rouletteModeForFun": "Pramogai"
+  "rouletteModeForFun": "Pramogai",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Kiekvienas žaidėjas turi tris metimus į tą pačią dešimties tuščių virtualių puodelių rikiuotę. Brauk kamuoliuką aukštyn: gesto kryptis, ilgis ir greitis lemia jo skrydį. Galima naudoti papildomus taikymo ir jėgos valdiklius. Kiekvienas pataikytas puodelis duoda vieną tašką ir pašalinamas. Puodeliai atstatomi kitam žaidėjui. Laimi surinkęs daugiau taškų; vienodas rezultatas reiškia lygiąsias.",
+  "versusTextBeerPongAim": "Taikymas",
+  "versusTextBeerPongPower": "Jėga",
+  "versusTextBeerPongShoot": "Mesti",
+  "versusTextBeerPongCups": "Likę puodeliai"
 }

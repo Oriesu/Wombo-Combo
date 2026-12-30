@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Partides per mode de Versus",
   "gameStats_trackingNotice": "Els nous comptadors es registren a partir d’aquesta actualització.",
   "gameStats_spins": "Tirades",
-  "rouletteModeForFun": "Per diversió"
+  "rouletteModeForFun": "Per diversió",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Cada jugador té tres llançaments contra una mateixa formació de deu gots virtuals buits. Llença la pilota lliscant el dit cap amunt: la direcció, la distància i la velocitat del gest determinen el vol. Hi ha controls opcionals de punteria i força. Cada got encertat suma un punt i es retira. La formació es restableix per al jugador següent. Guanya qui aconsegueixi més punts; si tenen els mateixos punts, empaten.",
+  "versusTextBeerPongAim": "Punteria",
+  "versusTextBeerPongPower": "Força",
+  "versusTextBeerPongShoot": "Llançar",
+  "versusTextBeerPongCups": "Gots restants"
 }

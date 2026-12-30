@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Versus મોડ પ્રમાણે રમતો",
   "gameStats_trackingNotice": "નવા કાઉન્ટર આ અપડેટથી ડેટા નોંધે છે.",
   "gameStats_spins": "ફેરા",
-  "rouletteModeForFun": "મજા માટે"
+  "rouletteModeForFun": "મજા માટે",
+  "versusTextBeerPong": "બિયર પોંગ",
+  "versusTextBeerPongInfo": "દરેક ખેલાડીને દસ ખાલી વર્ચ્યુઅલ કપની એકસરખી ગોઠવણી પર ત્રણ વાર બોલ ફેંકવાની તક મળે છે. બોલને ઉપર તરફ સ્વાઇપ કરો: હલનચલનની દિશા, અંતર અને ઝડપ તેનો માર્ગ નક્કી કરે છે. નિશાન અને બળ માટે વૈકલ્પિક નિયંત્રણો પણ છે. દરેક કપમાં બોલ પડતાં એક અંક મળે છે અને તે કપ દૂર થાય છે. આગામી ખેલાડી માટે કપ ફરી ગોઠવાય છે. વધુ અંક મેળવનાર જીતે છે; સમાન અંક હોય તો ડ્રો.",
+  "versusTextBeerPongAim": "નિશાન",
+  "versusTextBeerPongPower": "બળ",
+  "versusTextBeerPongShoot": "ફેંકો",
+  "versusTextBeerPongCups": "બાકી કપ"
 }

@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Versus प्रकारानुसार खेळ",
   "gameStats_trackingNotice": "नवीन काउंटर या अपडेटपासून नोंद ठेवतात.",
   "gameStats_spins": "फिरक्या",
-  "rouletteModeForFun": "मजेसाठी"
+  "rouletteModeForFun": "मजेसाठी",
+  "versusTextBeerPong": "बिअर पाँग",
+  "versusTextBeerPongInfo": "प्रत्येक खेळाडूला दहा रिकाम्या आभासी कपांच्या सारख्या मांडणीकडे तीन वेळा चेंडू फेकता येतो. चेंडू वरच्या दिशेने स्वाइप करा: हालचालीची दिशा, अंतर आणि वेग त्याचा उड्डाणमार्ग ठरवतात. नेम आणि ताकद यांसाठी ऐच्छिक नियंत्रणे आहेत. प्रत्येक कपात चेंडू पडल्यास एक गुण मिळतो आणि तो कप काढला जातो. पुढच्या खेळाडूसाठी कप पुन्हा मांडले जातात. जास्त गुण मिळवणारा जिंकतो; समान गुण असल्यास बरोबरी.",
+  "versusTextBeerPongAim": "नेम",
+  "versusTextBeerPongPower": "ताकद",
+  "versusTextBeerPongShoot": "फेका",
+  "versusTextBeerPongCups": "उरलेले कप"
 }

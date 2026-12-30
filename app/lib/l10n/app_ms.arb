@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Permainan mengikut mod Versus",
   "gameStats_trackingNotice": "Kaunter baharu mula merekod data sejak kemas kini ini.",
   "gameStats_spins": "Putaran",
-  "rouletteModeForFun": "Suka-suka"
+  "rouletteModeForFun": "Suka-suka",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Setiap pemain mendapat tiga balingan ke susunan yang sama bagi sepuluh cawan maya kosong. Leret bola ke atas: arah, jarak dan kelajuan leretan menentukan lintasannya. Kawalan sasaran dan daya turut tersedia sebagai pilihan. Setiap cawan yang terkena bola memberikan satu mata dan dikeluarkan. Cawan disusun semula untuk pemain seterusnya. Mata tertinggi menang; mata yang sama bermakna seri.",
+  "versusTextBeerPongAim": "Sasaran",
+  "versusTextBeerPongPower": "Daya",
+  "versusTextBeerPongShoot": "Baling",
+  "versusTextBeerPongCups": "Baki cawan"
 }

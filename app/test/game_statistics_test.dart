@@ -51,7 +51,7 @@ void main() {
     expect(statistics.counts, {'cell:truth': 21});
   });
 
-  test('cumulative stopwatch has its own persistent local Versus counter', () async {
+  test('cumulative stopwatch and Beer Pong have separate persistent local Versus counters', () async {
     SharedPreferences.setMockInitialValues({});
     final prefs = await SharedPreferences.getInstance();
     final statistics = GameStatistics.instance;
@@ -59,8 +59,9 @@ void main() {
     statistics.versus('perfectTimer');
     statistics.versus('cumulativeTimer');
     statistics.versus('cumulativeTimer');
+    statistics.versus('beerPong');
     await statistics.load();
-    expect(statistics.counts, {'versus:perfectTimer': 1, 'versus:cumulativeTimer': 2});
+    expect(statistics.counts, {'versus:perfectTimer': 1, 'versus:cumulativeTimer': 2, 'versus:beerPong': 1});
     expect(jsonDecode(prefs.getString(GameStatistics.storageKey)!), statistics.counts);
   });
 }

@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Mitambo ngenzira yokukwikwidzana",
   "gameStats_trackingNotice": "Kuverengwa kutsva kunonyorwa kubvira pakuvandudzwa uku kuenda mberi.",
   "gameStats_spins": "Kutenderedza",
-  "rouletteModeForFun": "Kutamba basi"
+  "rouletteModeForFun": "Kutamba basi",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Mutambi umwe ngaumwe unoposha bhora rutatu mumakapu gumi asina chiro akarongedzwa zvakafanana mumutambo. Kwesha bhora kuenda mudenga: kwarinoenda, mumango nokukasira kwekukwesha zvinopangidza kubhururuka kwaro. Pane zvekudzora kunanga nesimba kudai wechida. Kapu imwe ngaimwe inopinda bhora inopa poindi rimwe yobviswa. Makapu anorongedzwazve kumutambi unoteera. Une mapoinzi akawanda unonyisa; kudai akaedzana, zvinoedzana.",
+  "versusTextBeerPongAim": "Kunanga",
+  "versusTextBeerPongPower": "Simba",
+  "versusTextBeerPongShoot": "Posha",
+  "versusTextBeerPongCups": "Makapu asara"
 }

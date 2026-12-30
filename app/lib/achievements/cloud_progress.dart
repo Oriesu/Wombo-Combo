@@ -166,7 +166,9 @@ class CloudProgress {
         (map['gallerySize'] == expandedLegacyGalleryGames.length &&
           (lists[galleryGamesKey]?.containsAll(expandedLegacyGalleryGames) ?? false)) ||
         (map['gallerySize'] == barrierLegacyGalleryGames.length &&
-          (lists[galleryGamesKey]?.containsAll(barrierLegacyGalleryGames) ?? false));
+          (lists[galleryGamesKey]?.containsAll(barrierLegacyGalleryGames) ?? false)) ||
+        (map['gallerySize'] == timerLegacyGalleryGames.length &&
+          (lists[galleryGamesKey]?.containsAll(timerLegacyGalleryGames) ?? false));
     return CloudProgress(lists: lists, flags: flags, purchases: purchases, richUnlocked: map['richUnlocked'] as bool, legacyGalleryComplete: legacyGallery,
       playLedger: ledger, avatars: avatars, discoveries: discoveries,
       completedCatalogs: map['completedCatalogs'] == null ? <String>{} :

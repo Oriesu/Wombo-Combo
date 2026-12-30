@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Kaulinan unggal mode Versus",
   "gameStats_trackingNotice": "Itungan anyar mimiti dicatet ti apdét ieu jeung saterusna.",
   "gameStats_spins": "Puteran",
-  "rouletteModeForFun": "Keur senang-senang"
+  "rouletteModeForFun": "Keur senang-senang",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Unggal pamaén boga tilu kasempetan ngalungkeun bal kana susunan anu sarua tina sapuluh gelas maya kosong. Geser bal ka luhur: arah, jarak jeung laju gerakan nangtukeun lalampahan bal. Aya kontrol pilihan pikeun ngarahkeun bal jeung kakuatan. Unggal gelas anu diasupan bal méré hiji poin sarta dipiceun. Gelas disusun deui keur pamaén saterusna. Anu panglobana poin meunang; lamun poinna sarua, imbang.",
+  "versusTextBeerPongAim": "Sasaran",
+  "versusTextBeerPongPower": "Kakuatan",
+  "versusTextBeerPongShoot": "Alungkeun",
+  "versusTextBeerPongCups": "Gelas anu nyésa"
 }

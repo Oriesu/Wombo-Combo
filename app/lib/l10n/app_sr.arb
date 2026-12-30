@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Игре по режиму Versus",
   "gameStats_trackingNotice": "Нови бројачи бележе податке од овог ажурирања.",
   "gameStats_spins": "Окретања",
-  "rouletteModeForFun": "За забаву"
+  "rouletteModeForFun": "За забаву",
+  "versusTextBeerPong": "Бир понг",
+  "versusTextBeerPongInfo": "Сваки играч има три бацања на исти распоред десет празних виртуелних чаша. Превуци лоптицу нагоре: смер, дужина и брзина покрета одређују њен лет. Доступне су опционе контроле циљања и снаге. Свака погођена чаша доноси један поен и уклања се. Чаше се враћају за следећег играча. Побеђује већи број поена; једнак број значи нерешено.",
+  "versusTextBeerPongAim": "Циљање",
+  "versusTextBeerPongPower": "Снага",
+  "versusTextBeerPongShoot": "Баци",
+  "versusTextBeerPongCups": "Преостале чаше"
 }

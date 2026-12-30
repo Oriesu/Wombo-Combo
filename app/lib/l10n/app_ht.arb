@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Pati selon mòd Versus",
   "gameStats_trackingNotice": "Nouvo kontè yo kòmanse anrejistre done depi mizajou sa a.",
   "gameStats_spins": "Tou",
-  "rouletteModeForFun": "Pou plezi"
+  "rouletteModeForFun": "Pou plezi",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Chak jwè gen twa kout boul sou menm aranjman dis gode vityèl vid. Glise boul la anlè: direksyon, distans ak vitès mouvman an detèmine trajè li. Gen kontwòl opsyonèl pou vize ak fòs. Chak gode boul la antre ladan l bay yon pwen epi yo retire l. Yo remete gode yo pou pwochen jwè a. Moun ki genyen plis pwen an genyen; si pwen yo egal, se match nil.",
+  "versusTextBeerPongAim": "Vize",
+  "versusTextBeerPongPower": "Fòs",
+  "versusTextBeerPongShoot": "Voye",
+  "versusTextBeerPongCups": "Gode ki rete"
 }

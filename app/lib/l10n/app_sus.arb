@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Ɲɛlɛxi sɛbɛli nɔn mɔɔli birin ma",
   "gameStats_trackingNotice": "Xasabi nɛɛnɛe sɛbɛma masaranyi yi keli yakɔsi ma siga a ra.",
   "gameStats_spins": "Igirinyi",
-  "rouletteModeForFun": "Ɲɛlɛxi xa fe tun"
+  "rouletteModeForFun": "Ɲɛlɛxi xa fe tun",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Ɲɛlɛxibaa birin birin na nɔma balon woli amasɔxɔɲa saxan, kasan fu naxan kui sese mu na, e birin nu e tixi ki keren na ɲɛlɛxɛ kui. Balon nasɛni kore ma: a kira, a kuye nun a xɔrɛxɔrɛya nan fama a kira yitade. I wama, i nɔma nɔde kira nun sɛnbɛ ra. Balon so kasan naxan kui, a poin keren sɔtɔma, kasan ba. Kasan nafalama a ki koroxi ɲɛlɛxibaa naxan na fafe bɛ. Poin gbegbe naxan sɔtɔ, na nan nɔma; xa e lan, ɲa lanxin.",
+  "versusTextBeerPongAim": "Kira",
+  "versusTextBeerPongPower": "Sɛnbɛ",
+  "versusTextBeerPongShoot": "Woli",
+  "versusTextBeerPongCups": "Kasan naxan luxi"
 }

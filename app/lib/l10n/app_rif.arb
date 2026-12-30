@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Urarat s kuř nnuɛ n wa mgal wa",
   "gameStats_trackingNotice": "Řḥisabat imaynuten ad ttwarin zi lbdel-a u d.",
   "gameStats_spins": "Ddurat n tarra",
-  "rouletteModeForFun": "I řemɛecra"
+  "rouletteModeForFun": "I řemɛecra",
+  "versusTextBeerPong": "Bir pung",
+  "versusTextBeerPongInfo": "Kuř amurar ɣares kraḍ n tikkal ad yeḍger takurt ɣar mraw n yikisan xawin deg wurar, yettwasebded s yiwet n tariqa. Sluḍ takurt ɣar ufella: tanila, lbeɛd d tɣawla n usluḍ ad sbedden amek ara tufeg. Ma texsed, zemred ad tesqedced lḥukm n yiswi d jjehd. Kuř akis i deg tekcem tkurt ad yefk yiwen n uneqqiḍ u ad yettwakkes. Ikisan ad d-ttwarran i umurar i d-iteddun. Wenni ɣares kteṛ n ineqqiḍen ad irbeḥ; ma ɛden, d teqqaddem.",
+  "versusTextBeerPongAim": "Iswi",
+  "versusTextBeerPongPower": "Jjehd",
+  "versusTextBeerPongShoot": "Ḍger",
+  "versusTextBeerPongCups": "Ikisan iqqimen"
 }

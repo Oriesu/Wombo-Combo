@@ -23,11 +23,13 @@ void main() {
       'brisca', 'briscaInfo', 'briscaTrump', 'briscaShowHand', 'briscaNextTrick', 'secretSum', 'secretSumInfo',
       'secretNumber', 'totalGuess', 'confirmChoice', 'barrierRace', 'barrierRaceInfo',
       'barrierMove', 'barrierHorizontal', 'barrierVertical', 'barrierRemaining',
-      'cumulativeTimer', 'cumulativeTimerInfo', 'cumulativeTimerRunning', 'rules'
+      'cumulativeTimer', 'cumulativeTimerInfo', 'cumulativeTimerRunning', 'rules',
+      'beerPong', 'beerPongInfo', 'beerPongAim', 'beerPongPower', 'beerPongShoot', 'beerPongCups'
     ];
     const requiredLocalized = [
       'barrierRace', 'barrierRaceInfo', 'barrierMove', 'barrierHorizontal', 'barrierVertical',
-      'barrierRemaining', 'cumulativeTimer', 'cumulativeTimerInfo', 'cumulativeTimerRunning', 'rules'
+      'barrierRemaining', 'cumulativeTimer', 'cumulativeTimerInfo', 'cumulativeTimerRunning', 'rules',
+      'beerPong', 'beerPongInfo', 'beerPongAim', 'beerPongPower', 'beerPongShoot', 'beerPongCups'
     ];
     for (final entry in catalogs.entries) {
       for (final key in requiredLocalized) {
@@ -36,7 +38,11 @@ void main() {
     }
     for (final entry in blocks.entries.where((entry) => entry.value.containsKey('versusTextPerfectTimer'))) {
       for (final key in requiredLocalized) {
-        expect(entry.value['versusText${key[0].toUpperCase()}${key.substring(1)}'], isA<String>(), reason: '${entry.key}/$key');
+        final arbKey = 'versusText${key[0].toUpperCase()}${key.substring(1)}';
+        final mayInherit = entry.key.startsWith('zh_Hant_') &&
+            const ['beerPong', 'beerPongPower', 'beerPongShoot'].contains(key);
+        expect(entry.value[arbKey] ?? (mayInherit ? catalogs['zh']![arbKey] : null),
+            isA<String>(), reason: '${entry.key}/$key');
       }
     }
     for (final locale in AppLocalizations.supportedLocales) {

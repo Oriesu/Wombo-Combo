@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "المباريات حسب وضع Versus",
   "gameStats_trackingNotice": "تبدأ العدادات الجديدة بتسجيل البيانات من هذا التحديث فصاعدًا.",
   "gameStats_spins": "الدورات",
-  "rouletteModeForFun": "للمتعة"
+  "rouletteModeForFun": "للمتعة",
+  "versusTextBeerPong": "بير بونغ",
+  "versusTextBeerPongInfo": "لكل لاعب ثلاث رميات نحو الترتيب نفسه من عشرة أكواب افتراضية فارغة. اسحب الكرة إلى أعلى: اتجاه الحركة ومسافتها وسرعتها تحدد مسارها. تتوفر أدوات اختيارية للتحكم في التصويب والقوة. كل كوب تصيبه يحسب نقطة واحدة ويُزال. تُعاد الأكواب إلى ترتيبها للاعب التالي. يفوز صاحب النقاط الأكثر؛ وعند تساوي النقاط تكون النتيجة تعادلاً.",
+  "versusTextBeerPongAim": "التصويب",
+  "versusTextBeerPongPower": "القوة",
+  "versusTextBeerPongShoot": "ارمِ",
+  "versusTextBeerPongCups": "الأكواب المتبقية"
 }

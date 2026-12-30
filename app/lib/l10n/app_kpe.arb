@@ -595,5 +595,11 @@
   "gameStats_versusMatches": "Nuu feŋ-nuu kala-ŋai pɛlɛi",
   "gameStats_trackingNotice": "Kɛta nina-ŋai a la tɔɔ gbei nina ma nɔ fɛlɛ.",
   "gameStats_spins": "Gɛi kɛi-ŋai",
-  "rouletteModeForFun": "Seka pɔɔ"
+  "rouletteModeForFun": "Seka pɔɔ",
+  "versusTextBeerPong": "Biya pong",
+  "versusTextBeerPongInfo": "Pɛlɛ-nuu kele-kele a pɛ́li baloŋ pǐli hǎaɓa kpèlekɔɠɔ hwóɠolo pǒu-ŋai su, dî laa ŋwɔnɔ fe kelen pɛlɛ su. E yéekpuô ma baloŋ a tɛ́ zù pǐli: baloŋ pèle, pɔɔn ma mǎahwúlo e tɛlaaŋ a kɛ́ ɓe a laa maa. E pɛ́li baloŋ pèle ma hwǎŋa maa kɛ́, nɔ e wɛ́li. Kpèlekɔɠɔ kele ɓe baloŋ a hû, point tɔnɔ lu a, da kǔlo. Pɛlɛ-nuu laa ma ɓe kpèlekɔɠɔ-ŋai ŋwɔnɔ laa. Nuu ɓe a point ɓuri a pata; nɔ point-ŋai kɛta tɔnɔ, kɛta tɔnɔ.",
+  "versusTextBeerPongAim": "Pèle",
+  "versusTextBeerPongPower": "Hwǎŋa",
+  "versusTextBeerPongShoot": "Pǐli",
+  "versusTextBeerPongCups": "Kpèlekɔɠɔ-ŋai ɓe a lɛɛ"
 }

@@ -579,5 +579,11 @@
   "gameStats_versusMatches": "Mängud Versuse režiimi järgi",
   "gameStats_trackingNotice": "Uute loendurite näite salvestatakse alates sellest uuendusest.",
   "gameStats_spins": "Keerutused",
-  "rouletteModeForFun": "Lõbu pärast"
+  "rouletteModeForFun": "Lõbu pärast",
+  "versusTextBeerPong": "Beer pong",
+  "versusTextBeerPongInfo": "Igal mängijal on kolm viset sama kümnest tühjast virtuaalsest topsist koosneva asetuse pihta. Libista palli ülespoole: viipe suund, pikkus ja kiirus määravad lennutrajektoori. Soovi korral saab kasutada sihtimise ja viskejõu juhtnuppe. Iga tabatud tops annab ühe punkti ja eemaldatakse. Järgmise mängija jaoks pannakse topsid tagasi. Suurim punktisumma võidab; võrdsed punktid annavad viigi.",
+  "versusTextBeerPongAim": "Sihtimine",
+  "versusTextBeerPongPower": "Viskejõud",
+  "versusTextBeerPongShoot": "Viska",
+  "versusTextBeerPongCups": "Topse alles"
 }
