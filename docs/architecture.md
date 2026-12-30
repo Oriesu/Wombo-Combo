@@ -35,7 +35,7 @@ Canonical media and game content live directly under `app/assets/`, not under `l
 
 Run builds from a full Git checkout so relative package dependencies resolve. Edit and stage canonical resources under `app/assets/`. Directory declarations include new files directly in the declared directory; update the appropriate package manifest for new directories or individual exceptions and maintain the application asset resolvers when introducing variants. Run `python3 -m scripts.audits.verify_asset_layout` and `python3 app/test/run.py <platform>` before building.
 
-In normal light mode, the Appearance RGB selector has three targets: the interface background, Button 1 and Button 2. Apply saves the three colors. Both button groups use white labels and icons and a shared 12 logical pixel corner radius. Their disabled state uses the roulette styling in normal light mode. Manage team uses Button 1.
+In normal light mode, the Appearance RGB selector has three targets: the interface background, Button 1 and Button 2. Apply saves the three colors. Both button groups use white labels and icons and a shared 12 logical pixel corner radius. Their disabled state uses the roulette styling in normal light mode. Manage team and Next Challenge use Button 1. This includes the final action in Higher or Lower, even when the second player finishes the round.
 
 `lib/screens/versus/games/versus_tile_style.dart` centralizes face-down Memory and line-game tile surfaces, shapes, borders and readable marks, including themed, custom-color and high-contrast variants.
 

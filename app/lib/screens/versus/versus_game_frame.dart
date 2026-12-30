@@ -155,8 +155,7 @@ class VersusGameFrame extends StatelessWidget {
                               }
                               (next ?? start)?.call();
                             },
-                            style: GameActionButton.actionStyle(context, tone: start != null ? LightButtonTone.first : null,
-                              minimumSize: const Size(0, 50),
+                            style: GameActionButton.actionStyle(context, minimumSize: const Size(0, 50),
                               side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context)
                                 : (highContrast ? AppEventPalette.uiWhite
                                   : AppEventPalette.neutralInk(Colors.white24)), width: AppEventPalette.isSeasonal ? 1.5 : 1)),

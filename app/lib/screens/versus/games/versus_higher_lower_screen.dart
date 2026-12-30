@@ -165,8 +165,8 @@ class _HigherLowerState extends State<VersusHigherLowerScreen> {
     );
   }
 
-  Widget _action(BuildContext context, String text, VoidCallback action) => GameActionButton.turn(context,
-    player: _player, label: text, onPressed: _flippingCard ? null : action, fontWeight: FontWeight.w700);
+  Widget _action(BuildContext context, String text, VoidCallback action, {LightButtonTone? tone}) => GameActionButton.turn(context,
+    player: _player, tone: tone, label: text, onPressed: _flippingCard ? null : action, fontWeight: FontWeight.w700);
 
   @override
   Widget build(BuildContext context) {
@@ -217,12 +217,9 @@ class _HigherLowerState extends State<VersusHigherLowerScreen> {
         final cards = _hands[_player];
         final showing = _stage == _Stage.showing;
         final finalPrediction = _index == _guesses - 1;
-        final revealBothScores = _player == 1 && finalPrediction && showing;
-        final advanceLabel = finalPrediction
-            ? (_player == 0
-                ? context.l10n.nextPlayer
-                : context.l10n.nextChallenge)
-            : text.value('higherContinue');
+        final nextChallenge = _player == 1 && finalPrediction;
+        final revealBothScores = nextChallenge && showing;
+        final advanceLabel = nextChallenge ? context.l10n.nextChallenge : finalPrediction ? context.l10n.nextPlayer : text.value('higherContinue');
         return insetGame(Column(
           mainAxisSize: MainAxisSize.min,
           children: [
@@ -299,7 +296,7 @@ class _HigherLowerState extends State<VersusHigherLowerScreen> {
                   fontSize: LayoutMetrics.font(context, 20),
                   fontWeight: FontWeight.w800)),
               SizedBox(height: gap),
-              _action(context, advanceLabel, _advance)
+              _action(context, advanceLabel, _advance, tone: nextChallenge ? LightButtonTone.first : null)
             ] else
               Row(
                 children: [

@@ -462,8 +462,8 @@ class GameActionButton extends ElevatedButton {
     shape: RoundedRectangleBorder(borderRadius: radius, side: side)
   ), useDarkTone: tone != null);
 
-  static ButtonStyle versusStyle(BuildContext context, {required int player, double minimumHeight = 50}) => actionStyle(
-    context, tone: LightButtonTone.forPlayer(player), minimumSize: Size(0, minimumHeight),
+  static ButtonStyle versusStyle(BuildContext context, {required int player, LightButtonTone? tone, double minimumHeight = 50}) => actionStyle(
+    context, tone: tone ?? LightButtonTone.forPlayer(player), minimumSize: Size(0, minimumHeight),
     side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.border(context)
         : (AppAccessibility.highContrast(context) ? AppEventPalette.uiWhite : Colors.white24))
   );
@@ -511,11 +511,11 @@ class GameActionButton extends ElevatedButton {
 
   static Widget turn(BuildContext context, {
     required int player, required String label, required VoidCallback? onPressed,
-    double minimumHeight = 50, double fontSize = 16, FontWeight? fontWeight
+    LightButtonTone? tone, double minimumHeight = 50, double fontSize = 16, FontWeight? fontWeight
   }) => SizedBox(
     width: double.infinity,
     child: ElevatedButton(
-      onPressed: onPressed, style: versusStyle(context, player: player, minimumHeight: minimumHeight),
+      onPressed: onPressed, style: versusStyle(context, player: player, tone: tone, minimumHeight: minimumHeight),
       child: Text(label, textAlign: TextAlign.center, style: TextStyle(fontSize: LayoutMetrics.font(context, fontSize), fontWeight: fontWeight))
     )
   );

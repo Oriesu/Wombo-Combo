@@ -285,23 +285,15 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     }
   }
 
-  String _buttonText() {
-    switch (widget.game) {
-      case SimplePromptGame.yoNunca:
-        return context.l10n.yoNuncaUpper;
-      case SimplePromptGame.quienMasProbable:
-        return context.l10n.mostLikelyUpper;
-      case SimplePromptGame.terriblesDecisiones:
-        return context.l10n.whatDoYouPreferUpper;
-      case SimplePromptGame.oneTwoThree:
-        if (_waitingToStartTimer) return context.l10n.startTimer;
-      return logic.showContent && _hasPlayers ? context.l10n.nextPlayer : context.l10n.nextChallenge;
-      case SimplePromptGame.equipos:
-        return context.l10n.nextChallenge;
-      case SimplePromptGame.verdadReto:
-        return '';
-    }
-  }
+  (String, LightButtonTone?) _mainAction() => switch (widget.game) {
+    SimplePromptGame.yoNunca => (context.l10n.yoNuncaUpper, null),
+    SimplePromptGame.quienMasProbable => (context.l10n.mostLikelyUpper, null),
+    SimplePromptGame.terriblesDecisiones => (context.l10n.whatDoYouPreferUpper, null),
+    SimplePromptGame.oneTwoThree when _waitingToStartTimer => (context.l10n.startTimer, null),
+    SimplePromptGame.oneTwoThree when logic.showContent && _hasPlayers => (context.l10n.nextPlayer, null),
+    SimplePromptGame.oneTwoThree || SimplePromptGame.equipos => (context.l10n.nextChallenge, LightButtonTone.first),
+    SimplePromptGame.verdadReto => ('', null)
+  };
 
   String _instruction() {
     switch (widget.game) {
@@ -441,6 +433,18 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
   Widget _buildActionSection(GenericLayoutMetrics metrics) {
     if (_isTruthDare) return _buildTruthDareChoices(metrics);
 
+    final (label, tone) = _mainAction();
+    final style = tone != null && !AppEventPalette.isSeasonal
+        ? GameActionButton.actionStyle(context, tone: tone)
+        : ElevatedButton.styleFrom(
+            backgroundColor: _accentColor(),
+            foregroundColor: AppEventPalette.isSeasonal ? Theme.of(context).colorScheme.onPrimary : Colors.white,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(metrics.mainActionHeight * 0.16),
+              side: AppEventPalette.usesFestiveSurfaces ? BorderSide(color: AppEventPalette.border(context), width: 2) : BorderSide.none
+            )
+          );
+
     return SizedBox(
       width: double.infinity,
       height: metrics.mainActionHeight,
@@ -456,18 +460,12 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
           }
           _generatePrompt();
         },
-        style: ElevatedButton.styleFrom(
-          backgroundColor: _accentColor(),
-          foregroundColor: AppEventPalette.isSeasonal ? Theme.of(context).colorScheme.onPrimary : Colors.white,
+        style: style.merge(ElevatedButton.styleFrom(
           padding: EdgeInsets.symmetric(horizontal: metrics.mainActionHeight * 0.08),
           minimumSize: Size.fromHeight(metrics.mainActionHeight),
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(metrics.mainActionHeight * 0.16),
-            side: AppEventPalette.usesFestiveSurfaces ? BorderSide(color: AppEventPalette.border(context), width: 2) : BorderSide.none
-          ),
           elevation: 6,
           shadowColor: Colors.black.withValues(alpha: 0.4)
-        ),
+        )),
         child: LayoutBuilder(
           builder: (context, button) {
             final side = metrics.mainIconSide;
@@ -484,7 +482,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                     child: FittedBox(
                       fit: BoxFit.scaleDown,
                       child: Text(
-                        _buttonText(),
+                        label,
                         style: TextStyle(fontSize: metrics.mainLabelFontSize, fontWeight: FontWeight.w700),
                         textAlign: TextAlign.center
                       )
