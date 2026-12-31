@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Vize",
   "versusTextBeerPongPower": "Lafors",
   "versusTextBeerPongShoot": "Zete",
-  "versusTextBeerPongCups": "Goble ki reste"
+  "versusTextBeerPongCups": "Goble ki reste",
+  "versusTextDarts": "Bann fles",
+  "versusTextDartsInfo": "Sak zwer zet trwa dart. Aret marker orizontal, apre marker vertikal. Azout bann skor sa trwa lansman-la. Bann doub konte de fwa, bann trip trwa fwa, sant andeor 25 ek sant interyer 50. Pli gran total gagne. Bann total egal se enn egalite.",
+  "versusTextDartsHorizontal": "Orizontal",
+  "versusTextDartsVertical": "Vertikal"
 }

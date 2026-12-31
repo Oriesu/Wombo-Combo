@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Kotála esika",
   "versusTextBeerPongPower": "Nguya",
   "versusTextBeerPongShoot": "Bwaká",
-  "versusTextBeerPongCups": "Bakɔpɔ oyo etikali"
+  "versusTextBeerPongCups": "Bakɔpɔ oyo etikali",
+  "versusTextDarts": "Ba flèches",
+  "versusTextDartsInfo": "Mosani mokomoko abwakaka baflɛ́mɛ misato. Tika elembo ya horizontal, na sima marqueur vertical. Bakisa ba scores ya ba lancements misato. Doubles etangamaka mbala mibale, triples mbala misato, centre ya libanda 25 mpe centre ya kati 50. Total oyo eleki likolo elongi. Ba totals égales ezali égalité.",
+  "versusTextDartsHorizontal": "Horizontal ezali",
+  "versusTextDartsVertical": "Vertical"
 }

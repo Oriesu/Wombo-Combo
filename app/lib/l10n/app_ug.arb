@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "نىشان",
   "versusTextBeerPongPower": "كۈچ",
   "versusTextBeerPongShoot": "ئات",
-  "versusTextBeerPongCups": "قالغان ئىستاكانلار"
+  "versusTextBeerPongCups": "قالغان ئىستاكانلار",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "ھەر بىر توپچى ئۈچ دارغا تاشلايدۇ. گورىزونتال بەلگىنى توختىتىڭ ، ئاندىن تىك بەلگە. ئۈچ توپنىڭ نەتىجىسىنى قوشۇڭ. قوش سان ئىككى قېتىم ، ئۈچ قېتىم ئۈچ قېتىم ، تاشقى مەركىزى 25 ۋە ئىچكى مەركىزى 50. ئەڭ كۆپ ئۇتۇپ چىقىدۇ. تەڭگەگە تەڭ.",
+  "versusTextDartsHorizontal": "توغرىسىغا",
+  "versusTextDartsVertical": "ۋېرتىكال"
 }

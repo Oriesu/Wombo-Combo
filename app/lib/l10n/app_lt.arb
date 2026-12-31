@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Taikymas",
   "versusTextBeerPongPower": "Jėga",
   "versusTextBeerPongShoot": "Mesti",
-  "versusTextBeerPongCups": "Likę puodeliai"
+  "versusTextBeerPongCups": "Likę puodeliai",
+  "versusTextDarts": "Smiginis",
+  "versusTextDartsInfo": "Kiekvienas žaidėjas meta po tris smiginius. Sustabdykite horizontalųjį žymeklį, tada vertikalųjį žymeklį. Sudėkite trijų metimų rezultatus. Dvigubai skaičiuojami du kartus, trigubai tris kartus, išorinis centras – 25, o vidinis centras – 50. Laimi daugiausiai. Lygiosios sumos.",
+  "versusTextDartsHorizontal": "Horizontalus",
+  "versusTextDartsVertical": "Vertikalus"
 }

@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Fikendrena",
   "versusTextBeerPongPower": "Hery",
   "versusTextBeerPongShoot": "Atsipazo",
-  "versusTextBeerPongCups": "Kaopy sisa"
+  "versusTextBeerPongCups": "Kaopy sisa",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "Ny mpilalao tsirairay dia manipy zana-tsipìka telo. Atsaharo ny marika mitsivalana, avy eo ny marika mitsangana. Ampio ny isa amin'ny tifitra telo. Ny roa tonta dia manisa indroa, in-telo in-telo, ny afovoany ivelany 25 ary ny afovoany anatiny 50. Ny totalin'ny avo indrindra no mandresy. Ny fitambarany mitovy dia tady.",
+  "versusTextDartsHorizontal": "Marindrano",
+  "versusTextDartsVertical": "Mitsangana"
 }

@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Jehupyty",
   "versusTextBeerPongPower": "Mbarete",
   "versusTextBeerPongShoot": "Emombo",
-  "versusTextBeerPongCups": "Váso hembýva"
+  "versusTextBeerPongCups": "Váso hembýva",
+  "versusTextDarts": "Dardos rehegua",
+  "versusTextDartsInfo": "Káda jugador omombo mbohapy dardo. Ojejoko pe marcador horizontal, upéi pe marcador vertical. Oñemoî umi puntuación mbohapy lanzamiento rehegua. Umi doble oipapa mokõi jey, triple mbohapy jey, centro exterior 25 ha centro interior 50. Total ijyvatevéva ogana. Umi total joja ha’e peteĩ empate.",
+  "versusTextDartsHorizontal": "Horizontal rehegua",
+  "versusTextDartsVertical": "Vertical rehegua"
 }

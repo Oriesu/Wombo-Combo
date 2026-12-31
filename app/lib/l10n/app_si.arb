@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "ඉලක්කය",
   "versusTextBeerPongPower": "බලය",
   "versusTextBeerPongShoot": "විසි කරන්න",
-  "versusTextBeerPongCups": "ඉතිරි කෝප්ප"
+  "versusTextBeerPongCups": "ඉතිරි කෝප්ප",
+  "versusTextDarts": "ඩාර්ට්ස්",
+  "versusTextDartsInfo": "සෑම ක්රීඩකයෙක්ම ඩාර්ට් තුනක් විසි කරයි. තිරස් සලකුණ නවත්වන්න, පසුව සිරස් සලකුණ. විසි කිරීම් තුනේ ලකුණු එකතු කරන්න. ද්විත්ව ගණනය කිරීම් දෙවරක්, තුන් ගුණයක්, පිටත කේන්ද්‍රය 25 සහ අභ්‍යන්තර කේන්ද්‍රය 50. ඉහළම මුළු ජයග්‍රහණ. සමාන එකතුව සම වේ.",
+  "versusTextDartsHorizontal": "තිරස්",
+  "versusTextDartsVertical": "සිරස් අතට"
 }

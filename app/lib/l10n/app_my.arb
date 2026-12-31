@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "ချိန်ရွယ်မှု",
   "versusTextBeerPongPower": "အား",
   "versusTextBeerPongShoot": "ပစ်ပါ",
-  "versusTextBeerPongCups": "ကျန်ခွက်များ"
+  "versusTextBeerPongCups": "ကျန်ခွက်များ",
+  "versusTextDarts": "ဒုတ်",
+  "versusTextDartsInfo": "ကစားသမားတစ်ဦးစီသည် မြားသုံးလုံး ပစ်သည်။ အလျားလိုက် အမှတ်အသားကို ရပ်ပါ၊ ထို့နောက် ဒေါင်လိုက် အမှတ်အသားကို ရပ်ပါ။ ပစ်ချက်သုံးချက်၏ ရမှတ်များကို ပေါင်းထည့်ပါ။ နှစ်ဆ၊ သုံးဆ၊ အပြင်စင်တာ 25 နှင့် အတွင်းဗဟို 50။ အမြင့်ဆုံး စုစုပေါင်း အနိုင်ရသည်။ ညီမျှသောစုစုပေါင်းသည် စည်းချက်တစ်ခုဖြစ်သည်။",
+  "versusTextDartsHorizontal": "အလျားလိုက်",
+  "versusTextDartsVertical": "ဒေါင်လိုက်"
 }

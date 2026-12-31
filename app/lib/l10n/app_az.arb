@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Nişan",
   "versusTextBeerPongPower": "Güc",
   "versusTextBeerPongShoot": "At",
-  "versusTextBeerPongCups": "Qalan stəkanlar"
+  "versusTextBeerPongCups": "Qalan stəkanlar",
+  "versusTextDarts": "Dart",
+  "versusTextDartsInfo": "Hər oyunçu üç dart atır. Üfüqi markeri, sonra şaquli markeri dayandırın. Üç atışın xallarını əlavə edin. Cütlər iki dəfə, üç dəfə üç dəfə, xarici mərkəz 25 və daxili mərkəz 50 sayılır. Ən yüksək ümumi qalib gəlir. Bərabər toplamlar bərabərlikdir.",
+  "versusTextDartsHorizontal": "Üfüqi",
+  "versusTextDartsVertical": "Şaquli"
 }

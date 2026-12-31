@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Xiyyeeffannoo",
   "versusTextBeerPongPower": "Humna",
   "versusTextBeerPongShoot": "Darbi",
-  "versusTextBeerPongCups": "Kooppiiwwan hafan"
+  "versusTextBeerPongCups": "Kooppiiwwan hafan",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "Tokkoon tokkoon taphattootaa dartii sadii darbata. Mallattoo qajeelaa dhaabi, sana booda mallattoo dhaabbataa. Qabxii darbata sadan itti dabali. Dachaa lama, sadii yeroo sadii, giddu galeessi alaa 25 fi giddu galeessi keessaa 50. Waliigala ol’aanaatu injifata. Waliigala walqixa ta’e walqixa.",
+  "versusTextDartsHorizontal": "Horizontal ta’e",
+  "versusTextDartsVertical": "Dhaabbataa"
 }

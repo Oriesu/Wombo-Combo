@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "نښه",
   "versusTextBeerPongPower": "ځواک",
   "versusTextBeerPongShoot": "وغورځوئ",
-  "versusTextBeerPongCups": "پاتې ګیلاسونه"
+  "versusTextBeerPongCups": "پاتې ګیلاسونه",
+  "versusTextDarts": "ډارټونه",
+  "versusTextDartsInfo": "هر لوبغاړی درې ډارټونه اچوي. افقی مارکر ودروئ، بیا عمودی مارکر. د درې ګوتو نمرې اضافه کړئ. ډبلونه دوه ځله حساب کوي، درې ځله درې ځله، بهرنی مرکز 25 او داخلي مرکز 50. تر ټولو لوړې ګټونکي. مساوي مجموعه یو ټای دی.",
+  "versusTextDartsHorizontal": "افقی",
+  "versusTextDartsVertical": "عمودی"
 }

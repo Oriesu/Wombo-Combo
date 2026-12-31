@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Mɔ Si Wòayi",
   "versusTextBeerPongPower": "Ŋusẽ",
   "versusTextBeerPongShoot": "Ƒu",
-  "versusTextBeerPongCups": "Kɔpu Siwo Susɔ"
+  "versusTextBeerPongCups": "Kɔpu Siwo Susɔ",
+  "versusTextDarts": "Aŋutrɔwo",
+  "versusTextDartsInfo": "Fefewɔla ɖesiaɖe daa aŋutrɔ etɔ̃. Dzudzɔ dzesi si le tsia dzi, emegbe nàtɔ dzesi si le tsitrenu. Tsɔ ƒuƒu etɔ̃awo ƒe xexlẽdzesiwo kpee. Woxlẽa ame eve zi eve, etɔ̃ zi etɔ̃, gota titina 25 eye ememe titina 50. Wo katã ƒe xexlẽme si lolo wue ɖua dzi. Nuƒoƒoƒu ɖekae nye nusi sɔ.",
+  "versusTextDartsHorizontal": "Le tsia dzi",
+  "versusTextDartsVertical": "Tsitrenu"
 }

@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "التصويب",
   "versusTextBeerPongPower": "القوة",
   "versusTextBeerPongShoot": "ارمِ",
-  "versusTextBeerPongCups": "الأكواب المتبقية"
+  "versusTextBeerPongCups": "الأكواب المتبقية",
+  "versusTextDarts": "السهام",
+  "versusTextDartsInfo": "يرمي كل لاعب ثلاث سهام. أوقف العلامة الأفقية، ثم العلامة العمودية. أضف نتائج الرميات الثلاث. يتم احتساب الزوجي مرتين وثلاث مرات ثلاث مرات والمركز الخارجي 25 والمركز الداخلي 50. أعلى إجمالي يفوز. المجاميع المتساوية هي التعادل.",
+  "versusTextDartsHorizontal": "أفقي",
+  "versusTextDartsVertical": "عمودي"
 }

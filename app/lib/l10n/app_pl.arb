@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Celowanie",
   "versusTextBeerPongPower": "Siła",
   "versusTextBeerPongShoot": "Rzuć",
-  "versusTextBeerPongCups": "Pozostałe kubki"
+  "versusTextBeerPongCups": "Pozostałe kubki",
+  "versusTextDarts": "Rzutki",
+  "versusTextDartsInfo": "Każdy gracz rzuca trzema rzutkami. Zatrzymaj znacznik poziomy, a następnie znacznik pionowy. Dodaj wyniki trzech rzutów. Podwójne liczą się dwa razy, potrójne trzy razy, środek zewnętrzny 25, a środek wewnętrzny 50. Wygrywa najwyższa suma. Równe sumy oznaczają remis.",
+  "versusTextDartsHorizontal": "Poziomy",
+  "versusTextDartsVertical": "Pionowe"
 }

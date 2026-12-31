@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Sihtimine",
   "versusTextBeerPongPower": "Viskejõud",
   "versusTextBeerPongShoot": "Viska",
-  "versusTextBeerPongCups": "Topse alles"
+  "versusTextBeerPongCups": "Topse alles",
+  "versusTextDarts": "Noolemäng",
+  "versusTextDartsInfo": "Iga mängija viskab kolm noolemängu. Peatage horisontaalne marker, seejärel vertikaalne marker. Lisage kolme viske punktid. Paarismängud lähevad arvesse kaks korda, kolmikud kolm korda, välimine tsenter 25 ja sisetsenter 50. Suurim kogusumma võidab. Võrdsed summad on viik.",
+  "versusTextDartsHorizontal": "Horisontaalne",
+  "versusTextDartsVertical": "Vertikaalne"
 }

@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "লক্ষ্য",
   "versusTextBeerPongPower": "শক্তি",
   "versusTextBeerPongShoot": "ছুড়ুন",
-  "versusTextBeerPongCups": "বাকি কাপ"
+  "versusTextBeerPongCups": "বাকি কাপ",
+  "versusTextDarts": "ডার্টস",
+  "versusTextDartsInfo": "প্রতিটি খেলোয়াড় তিনটি ডার্ট নিক্ষেপ করে। অনুভূমিক মার্কার বন্ধ করুন, তারপর উল্লম্ব মার্কার। তিনটি নিক্ষেপের স্কোর যোগ করুন। দ্বিগুণ দুইবার গণনা, তিনবার তিনবার, বাইরের কেন্দ্র 25 এবং ভিতরের কেন্দ্র 50। সর্বোচ্চ মোট জয়। সমান মোট একটি টাই হয়.",
+  "versusTextDartsHorizontal": "অনুভূমিক",
+  "versusTextDartsVertical": "উল্লম্ব"
 }

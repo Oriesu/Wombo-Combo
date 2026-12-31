@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Sasaran",
   "versusTextBeerPongPower": "Daya",
   "versusTextBeerPongShoot": "Baling",
-  "versusTextBeerPongCups": "Baki cawan"
+  "versusTextBeerPongCups": "Baki cawan",
+  "versusTextDarts": "dart",
+  "versusTextDartsInfo": "Setiap pemain melontar tiga dart. Hentikan penanda mendatar, kemudian penanda menegak. Tambah markah bagi tiga balingan. Beregu dikira dua kali, tiga kali ganda, pusat luar 25 dan pusat dalam 50. Jumlah kemenangan tertinggi. Jumlah yang sama adalah seri.",
+  "versusTextDartsHorizontal": "Mendatar",
+  "versusTextDartsVertical": "Menegak"
 }

@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Zielen",
   "versusTextBeerPongPower": "Wurfkraft",
   "versusTextBeerPongShoot": "Werfen",
-  "versusTextBeerPongCups": "Verbleibende Becher"
+  "versusTextBeerPongCups": "Verbleibende Becher",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "Jeder Spieler wirft drei Darts. Stoppt zuerst die horizontale, dann die vertikale Markierung. Addiert die Punkte der drei Würfe. Doppel zählen doppelt, Dreifachfelder dreifach; die äußere Mitte zählt 25, die innere 50. Die höchste Summe gewinnt. Gleiche Summen ergeben ein Unentschieden.",
+  "versusTextDartsHorizontal": "Horizontal",
+  "versusTextDartsVertical": "Vertikal"
 }

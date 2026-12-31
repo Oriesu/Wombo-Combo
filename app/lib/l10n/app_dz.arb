@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "དམིགས་གཏད།",
   "versusTextBeerPongPower": "ནུས་ཤུགས།",
   "versusTextBeerPongShoot": "བཀོག།",
-  "versusTextBeerPongCups": "ལྷག་ལུས་ཕོརཔ།"
+  "versusTextBeerPongCups": "ལྷག་ལུས་ཕོརཔ།",
+  "versusTextDarts": "མདའ་རྩེད།",
+  "versusTextDartsInfo": "རྩེད་འགྲན་པ་རེ་རེ་གིས་ མདའ་གསུམ་བཏངམ་ཨིན། འཕྲེད་ལ་རྟགས་བཀལ་མི་འདི་བཀག་ཞིནམ་ལས་ ཀེར་ཕྲང་རྟགས་བཀལ་མི་འདི་བཀག། འཕེན་གསུམ་གྱི་སྐུགས་ཚུ་བསྡོམས་དགོ། གཉིས་ལྡབ་གཉིས་དང་ གསུམ་ལྡབ་གསུམ་ ཕྱི་ཁའི་ལྟེ་བ་ ༢༥ དང་ ནང་ལྟེ་བ་ ༥༠ རྩིས་རྐྱབ་སྟེ་ བསྡོམས་མཐོ་ཤོས་ཐོབ་མི་འདི་ རྒྱལ་ཁ་ཐོབ་ཨིན། བསྡོམས་རྩིས་འདྲ་མཉམ་ཚུ་ མཐུན་སྒྲིག་ཨིན།",
+  "versusTextDartsHorizontal": "འཕྲེད་ལུགས།",
+  "versusTextDartsVertical": "ཀེར་ཕྲང༌།"
 }

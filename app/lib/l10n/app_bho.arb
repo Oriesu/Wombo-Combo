@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "निशाना",
   "versusTextBeerPongPower": "ताकत",
   "versusTextBeerPongShoot": "फेंकीं",
-  "versusTextBeerPongCups": "बाकी कप"
+  "versusTextBeerPongCups": "बाकी कप",
+  "versusTextDarts": "डार्ट्स के बा",
+  "versusTextDartsInfo": "हर खिलाड़ी तीन गो डार्ट फेंकेला. क्षैतिज मार्कर के रोक दीं, फेर ऊर्ध्वाधर मार्कर के। तीनों फेंक के स्कोर जोड़ दीं. युगल के गिनती दू बेर, ट्रिपल तीन बेर, बाहरी केंद्र 25 आ भीतरी केंद्र 50. सबसे अधिका कुल जीत. बराबर कुल टाई होला।",
+  "versusTextDartsHorizontal": "क्षैतिज के रूप में बा",
+  "versusTextDartsVertical": "ऊर्ध्वाधर बा"
 }

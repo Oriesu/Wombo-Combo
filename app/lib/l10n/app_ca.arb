@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Punteria",
   "versusTextBeerPongPower": "Força",
   "versusTextBeerPongShoot": "Llançar",
-  "versusTextBeerPongCups": "Gots restants"
+  "versusTextBeerPongCups": "Gots restants",
+  "versusTextDarts": "Dards",
+  "versusTextDartsInfo": "Cada jugador llança tres dards. Atura primer el marcador horitzontal i després el vertical. Suma els punts dels tres llançaments. Els dobles valen el doble i els triples el triple; el centre exterior val 25 i l’interior 50. Guanya qui sumi més. Si les puntuacions són iguals, hi ha empat.",
+  "versusTextDartsHorizontal": "Horitzontal",
+  "versusTextDartsVertical": "Vertical"
 }

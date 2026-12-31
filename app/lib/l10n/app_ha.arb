@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Nufi",
   "versusTextBeerPongPower": "Ƙarfi",
   "versusTextBeerPongShoot": "Jefa",
-  "versusTextBeerPongCups": "Kofunan da suka rage"
+  "versusTextBeerPongCups": "Kofunan da suka rage",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "Kowane dan wasa yana jefa darts uku. Dakatar da alamar a kwance, sannan alamar a tsaye. Ƙara maki na jefa uku. Biyu suna ƙidaya sau biyu, sau uku sau uku, tsakiya na waje 25 da na ciki 50. Mafi girman jimlar nasara. Daidai jimlar kunnen doki ne.",
+  "versusTextDartsHorizontal": "A kwance",
+  "versusTextDartsVertical": "A tsaye"
 }

@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "निशाना",
   "versusTextBeerPongPower": "शक्ति",
   "versusTextBeerPongShoot": "फयादिसँ",
-  "versusTextBeerPongCups": "बाँकी कप"
+  "versusTextBeerPongCups": "बाँकी कप",
+  "versusTextDarts": "डार्ट",
+  "versusTextDartsInfo": "प्रत्येक कासामिं स्वंगू डार्ट वांछ्वइ । होरिजेन्टल मार्करयात दिकि, अले भर्टिकल मार्करयात । स्वक्वः वांछ्वयेगुया स्कोर तनादिसँ । डबल्स निक्वः, ट्रिपल स्वक्वः, पिनेया केन्द्र २५ व दुनेया केन्द्र ५० ल्याः खायेगु याइ, दकलय् अप्वः कुल त्याइ । बराबर मुक्कं बराबरी खः ।",
+  "versusTextDartsHorizontal": "क्षैतिज",
+  "versusTextDartsVertical": "भर्टिकल"
 }

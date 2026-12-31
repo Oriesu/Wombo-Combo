@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Richten",
   "versusTextBeerPongPower": "Kracht",
   "versusTextBeerPongShoot": "Gooien",
-  "versusTextBeerPongCups": "Resterende bekers"
+  "versusTextBeerPongCups": "Resterende bekers",
+  "versusTextDarts": "Darten",
+  "versusTextDartsInfo": "Elke speler gooit drie pijlen. Stop de horizontale markering en vervolgens de verticale markering. Tel de scores van de drie worpen bij elkaar op. Dubbels tellen twee keer, driedubbels drie keer, het buitenste midden 25 en het binnenste midden 50. Het hoogste totaal wint. Gelijke totalen zijn een gelijkspel.",
+  "versusTextDartsHorizontal": "Horizontaal",
+  "versusTextDartsVertical": "Verticaal"
 }

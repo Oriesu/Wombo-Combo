@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "ዕላማ",
   "versusTextBeerPongPower": "ሓይሊ",
   "versusTextBeerPongShoot": "ደርቢ",
-  "versusTextBeerPongCups": "ዝተረፉ ኩባያታት"
+  "versusTextBeerPongCups": "ዝተረፉ ኩባያታት",
+  "versusTextDarts": "ዳርትስ",
+  "versusTextDartsInfo": "ነፍሲ ወከፍ ተጻዋታይ ሰለስተ ፍላጻታት ይድርቢ። ነቲ ልኡል ምልክት ደው ኣብሎ፣ ድሕሪኡ ነቲ ቀጥታዊ ምልክት። ናይተን ሰለስተ ድርብታት ነጥቢ ወስኽ። ድርብ ጸወታታት ክልተ ግዜ፡ ስሉስ ሰለስተ ግዜ፡ ደጋዊ ማእከል 25፡ ውሽጣዊ ማእከል ድማ 50. ዝለዓለ ጠቕላላ ዓወት። ማዕረ ድምር ማዕረ እዩ።",
+  "versusTextDartsHorizontal": "ልኡል እዩ።",
+  "versusTextDartsVertical": "ቀጥ ዝበለ"
 }

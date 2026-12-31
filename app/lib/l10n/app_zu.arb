@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Ukuqondisa",
   "versusTextBeerPongPower": "Amandla",
   "versusTextBeerPongShoot": "Phonsa",
-  "versusTextBeerPongCups": "Izinkomishi ezisele"
+  "versusTextBeerPongCups": "Izinkomishi ezisele",
+  "versusTextDarts": "Imicibisholo",
+  "versusTextDartsInfo": "Umdlali ngamunye uphonsa imicibisholo emithathu. Misa umaka ovundlile, bese umaka omile. Engeza amaphuzu okuphonswa okuthathu. Okuphindwe kabili kubalwa kabili, kathathu kathathu, isikhungo sangaphandle 25 kanye nesikhungo sangaphakathi 50. Inani eliphakeme kakhulu liyawina. Isamba esilinganayo siyalingana.",
+  "versusTextDartsHorizontal": "Okuvundlile",
+  "versusTextDartsVertical": "Iqondile"
 }

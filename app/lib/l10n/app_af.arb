@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Mik",
   "versusTextBeerPongPower": "Krag",
   "versusTextBeerPongShoot": "Gooi",
-  "versusTextBeerPongCups": "Oorblywende bekers"
+  "versusTextBeerPongCups": "Oorblywende bekers",
+  "versusTextDarts": "Veerpyltjies",
+  "versusTextDartsInfo": "Elke speler gooi drie pyle. Stop die horisontale merker, dan die vertikale merker. Voeg die tellings van die drie gooie by. Dubbels tel twee keer, drie keer drie keer, die buitenste middel 25 en die binnesenter 50. Die hoogste totaal wen. Gelyke totale is 'n gelykop.",
+  "versusTextDartsHorizontal": "Horisontaal",
+  "versusTextDartsVertical": "Vertikaal"
 }

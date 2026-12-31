@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "نیشانەگرتن",
   "versusTextBeerPongPower": "هێز",
   "versusTextBeerPongShoot": "فڕێبدە",
-  "versusTextBeerPongCups": "پەرداخە ماوەکان"
+  "versusTextBeerPongCups": "پەرداخە ماوەکان",
+  "versusTextDarts": "دارتس",
+  "versusTextDartsInfo": "هەر یاریزانێک سێ دارت فڕێ دەدات. نیشاندەری ئاسۆیی بوەستێنە، پاشان نیشاندەری ڕاست. نمرەکانی سێ فڕێدانەکە زیاد بکە. دووانە دوو جار ئەژمار دەکرێن، سێ جار سێ جار، ناوەندی دەرەوە ٢٥ و ناوەندی ناوەوە ٥٠. بەرزترین کۆی گشتی سەردەکەون. کۆی گشتی یەکسان یەکسانە.",
+  "versusTextDartsHorizontal": "ئاسۆیی",
+  "versusTextDartsVertical": "ڕاست"
 }

@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Pagtumong",
   "versusTextBeerPongPower": "Kusog",
   "versusTextBeerPongShoot": "Ilabay",
-  "versusTextBeerPongCups": "Nahibiling mga baso"
+  "versusTextBeerPongCups": "Nahibiling mga baso",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "Ang matag magdudula molabay ug tulo ka pana. Hunong ang pinahigda nga marka, dayon ang bertikal nga marka. Idugang ang mga puntos sa tulo ka itsa. Ang mga doble nag-ihap sa makaduha, tulo ka beses sa tulo, ang gawas nga sentro 25 ug ang sulod nga sentro 50. Ang kinatas-ang kinatibuk-ang daog. Ang managsama nga mga kinatibuk-an usa ka tie.",
+  "versusTextDartsHorizontal": "Pahigda",
+  "versusTextDartsVertical": "Bertikal"
 }

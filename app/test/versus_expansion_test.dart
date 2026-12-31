@@ -19,7 +19,7 @@ void main() {
   test('appended Teams slots preserve previous prompt and Versus IDs', () {
     const pool = PromptPoolKeys.equipos;
     expect(VersusChallenge.values.skip(29).map((game) => game.name),
-      ['connectFour', 'slidingTicTacToe', 'brisca', 'secretSum', 'barrierRace', 'cumulativeTimer', 'beerPong']);
+      ['connectFour', 'slidingTicTacToe', 'brisca', 'secretSum', 'barrierRace', 'cumulativeTimer', 'beerPong', 'darts']);
     expect(VersusChallenge.values.where((game) => game.onPhone).length, achievementTargets[AchievementKeys.minigameExplorer]);
     for (var id = 0; id < teamsPreviousLength + 5; id++) {
       final index = promptIndexFromStorage(pool, id)!;
@@ -98,6 +98,23 @@ void main() {
     SharedPreferences.setMockInitialValues({
       galleryCatalogMigrationKey: true, galleryBarrierMigrationKey: true, galleryTimerMigrationKey: true, galleryBeerPongMigrationKey: true,
       legacyGalleryKey: false, galleryGamesKey: timerLegacyGalleryGames.toList()
+    });
+    expect(await preserveGalleryCompletion(await SharedPreferences.getInstance()), isFalse);
+  });
+
+  test('completed 20-game galleries remain completed after adding darts', () async {
+    final old = CloudProgress(lists: {galleryGamesKey: beerPongLegacyGalleryGames}).toJson()
+      ..['gallerySize'] = beerPongLegacyGalleryGames.length;
+    expect(CloudProgress.fromJson(old).legacyGalleryComplete, isTrue);
+    SharedPreferences.setMockInitialValues({
+      galleryCatalogMigrationKey: true, galleryBarrierMigrationKey: true, galleryTimerMigrationKey: true,
+      galleryBeerPongMigrationKey: true, legacyGalleryKey: false, galleryGamesKey: beerPongLegacyGalleryGames.toList()
+    });
+    expect(await preserveGalleryCompletion(await SharedPreferences.getInstance()), isTrue);
+    SharedPreferences.setMockInitialValues({
+      galleryCatalogMigrationKey: true, galleryBarrierMigrationKey: true, galleryTimerMigrationKey: true,
+      galleryBeerPongMigrationKey: true, galleryDartsMigrationKey: true, legacyGalleryKey: false,
+      galleryGamesKey: beerPongLegacyGalleryGames.toList()
     });
     expect(await preserveGalleryCompletion(await SharedPreferences.getInstance()), isFalse);
   });

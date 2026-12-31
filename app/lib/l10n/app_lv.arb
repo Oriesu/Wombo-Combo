@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Mērķēšana",
   "versusTextBeerPongPower": "Spēks",
   "versusTextBeerPongShoot": "Mest",
-  "versusTextBeerPongCups": "Atlikušās glāzītes"
+  "versusTextBeerPongCups": "Atlikušās glāzītes",
+  "versusTextDarts": "Šautriņas",
+  "versusTextDartsInfo": "Katrs spēlētājs izmet trīs šautriņas. Apturiet horizontālo marķieri, pēc tam vertikālo marķieri. Pievienojiet trīs metienu rezultātus. Dubultspēles tiek ieskaitītas divreiz, trīskārši trīs reizes, ārējais centrs 25 un iekšējais centrs 50. Uzvar lielākā summa. Vienādas summas ir neizšķirts.",
+  "versusTextDartsHorizontal": "Horizontāli",
+  "versusTextDartsVertical": "Vertikāli"
 }

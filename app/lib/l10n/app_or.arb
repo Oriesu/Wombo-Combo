@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "ଲକ୍ଷ୍ୟ",
   "versusTextBeerPongPower": "ଶକ୍ତି",
   "versusTextBeerPongShoot": "ଫିଙ୍ଗନ୍ତୁ",
-  "versusTextBeerPongCups": "ବାକି କପ୍"
+  "versusTextBeerPongCups": "ବାକି କପ୍",
+  "versusTextDarts": "ଡାର୍ଟସ୍ |",
+  "versusTextDartsInfo": "ପ୍ରତ୍ୟେକ ଖେଳାଳି ତିନୋଟି ଡାର୍ଟ ପକାନ୍ତି | ଭୂସମାନ୍ତର ମାର୍କର ବନ୍ଦ କରନ୍ତୁ, ତାପରେ ଭୂଲମ୍ବ ମାର୍କର | ତିନୋଟି ଥ୍ରୋ ସ୍କୋର ଯୋଡନ୍ତୁ | ଡବଲ୍ସ ଦୁଇଥର ଗଣନା କରେ, ତିନିଥର ତ୍ରିଗୁଣ, ବାହ୍ୟ କେନ୍ଦ୍ର 25 ଏବଂ ଭିତର କେନ୍ଦ୍ର 50 | ସର୍ବାଧିକ ମୋଟ ଜିତେ | ସମାନ ସମୁଦାୟ ହେଉଛି ଏକ ଟାଇ |",
+  "versusTextDartsHorizontal": "ଭୂସମାନ୍ତର",
+  "versusTextDartsVertical": "ଭୂଲମ୍ବ |"
 }

@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Онилох",
   "versusTextBeerPongPower": "Хүч",
   "versusTextBeerPongShoot": "Шидэх",
-  "versusTextBeerPongCups": "Үлдсэн аяга"
+  "versusTextBeerPongCups": "Үлдсэн аяга",
+  "versusTextDarts": "Дартс",
+  "versusTextDartsInfo": "Тоглогч бүр гурван сум шиддэг. Хэвтээ тэмдэглэгээ, дараа нь босоо тэмдэглэгээг зогсоо. Гурван шидэлтийн оноог нэмнэ үү. Хосыг хоёр удаа, гурвыг гурван удаа, гадна төвийг 25, дотоод төвийг 50 гэж тооцдог. Нийт хамгийн өндөр нь хождог. Тэнцүү нийлбэрүүд тэнцэнэ.",
+  "versusTextDartsHorizontal": "Хэвтээ",
+  "versusTextDartsVertical": "Босоо"
 }

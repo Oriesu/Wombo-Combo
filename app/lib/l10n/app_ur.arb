@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "نشانہ",
   "versusTextBeerPongPower": "قوت",
   "versusTextBeerPongShoot": "پھینکیں",
-  "versusTextBeerPongCups": "باقی کپ"
+  "versusTextBeerPongCups": "باقی کپ",
+  "versusTextDarts": "ڈارٹس",
+  "versusTextDartsInfo": "ہر کھلاڑی تین ڈارٹس پھینکتا ہے۔ افقی مارکر، پھر عمودی مارکر کو روکیں۔ تین تھرو کے اسکور شامل کریں۔ ڈبلز دو بار، تین گنا تین گنا، بیرونی مرکز 25 اور اندرونی مرکز 50۔ سب سے زیادہ کل جیت۔ مساوی ٹوٹل ایک ٹائی ہیں۔",
+  "versusTextDartsHorizontal": "افقی",
+  "versusTextDartsVertical": "عمودی"
 }

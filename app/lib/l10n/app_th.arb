@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "การเล็ง",
   "versusTextBeerPongPower": "แรงโยน",
   "versusTextBeerPongShoot": "โยน",
-  "versusTextBeerPongCups": "แก้วที่เหลือ"
+  "versusTextBeerPongCups": "แก้วที่เหลือ",
+  "versusTextDarts": "ปาเป้า",
+  "versusTextDartsInfo": "ผู้เล่นแต่ละคนจะขว้างลูกดอกสามดอก หยุดเครื่องหมายแนวนอน จากนั้นจึงหยุดเครื่องหมายแนวตั้ง เพิ่มคะแนนของการโยนสามครั้ง นับสองเท่าสองครั้ง สามเท่า ศูนย์กลางด้านนอก 25 และศูนย์กลางด้านใน 50 ผลรวมสูงสุดชนะ ผลรวมเท่ากันคือเสมอกัน",
+  "versusTextDartsHorizontal": "แนวนอน",
+  "versusTextDartsVertical": "แนวตั้ง"
 }

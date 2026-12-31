@@ -598,5 +598,9 @@
   "versusTextBeerPongAim": "Puntería",
   "versusTextBeerPongPower": "Potencia",
   "versusTextBeerPongShoot": "Lanzar",
-  "versusTextBeerPongCups": "Vasos restantes"
+  "versusTextBeerPongCups": "Vasos restantes",
+  "versusTextDarts": "Dardos",
+  "versusTextDartsInfo": "Cada jugador lanza tres dardos. Detén primero el marcador horizontal y después el vertical. Suma los puntos de los tres lanzamientos. Los dobles valen el doble y los triples el triple; el centro exterior vale 25 y el interior 50. Gana quien sume más. Si las puntuaciones son iguales, hay empate.",
+  "versusTextDartsHorizontal": "Horizontal",
+  "versusTextDartsVertical": "Vertical"
 }

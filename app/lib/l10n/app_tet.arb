@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Pontaria",
   "versusTextBeerPongPower": "Forsa",
   "versusTextBeerPongShoot": "Soe",
-  "versusTextBeerPongCups": "Kopu ne'ebé hela"
+  "versusTextBeerPongCups": "Kopu ne'ebé hela",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "Jogadór ida-idak soe dardu tolu. Hapara markadór horizontál, hafoin markadór vertikál. Hatama pontuasaun sira hosi lansamentu tolu. Duplu sira sura dala rua, triplu sira dala tolu, sentru liur 25 no sentru laran 50. Totál ne'ebé aas liu maka manan. Totál sira ne'ebé hanesan maka empata.",
+  "versusTextDartsHorizontal": "Orizontál",
+  "versusTextDartsVertical": "Vertikál"
 }

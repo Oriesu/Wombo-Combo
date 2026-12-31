@@ -554,5 +554,9 @@
   "versusTextBeerPongAim": "Ciljanje",
   "versusTextBeerPongPower": "Snaga",
   "versusTextBeerPongShoot": "Baci",
-  "versusTextBeerPongCups": "Preostale čaše"
+  "versusTextBeerPongCups": "Preostale čaše",
+  "versusTextDarts": "Pikado",
+  "versusTextDartsInfo": "Svaki igrač baca tri strelice. Prvo zaustavi vodoravni, pa uspravni marker. Saberi poene iz tri bacanja. Dvostruko polje vredi dvaput, trostruko triput; spoljašnji centar vredi 25, a unutrašnji 50. Pobeđuje veći zbir. Jednak zbir znači nerešeno.",
+  "versusTextDartsHorizontal": "Vodoravno",
+  "versusTextDartsVertical": "Uspravno"
 }

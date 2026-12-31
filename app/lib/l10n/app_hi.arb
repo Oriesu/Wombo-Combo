@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "निशाना",
   "versusTextBeerPongPower": "ताकत",
   "versusTextBeerPongShoot": "फेंकें",
-  "versusTextBeerPongCups": "बचे हुए कप"
+  "versusTextBeerPongCups": "बचे हुए कप",
+  "versusTextDarts": "डार्ट्स",
+  "versusTextDartsInfo": "हर खिलाड़ी तीन डार्ट फेंकता है। पहले क्षैतिज और फिर ऊर्ध्वाधर संकेतक को रोकें। तीनों फेंकों के अंक जोड़ें। डबल के अंक दो गुने और ट्रिपल के तीन गुने होते हैं। बाहरी केंद्र के 25 और भीतरी केंद्र के 50 अंक हैं। सबसे अधिक कुल अंक वाला जीतता है। बराबर अंक होने पर मुकाबला बराबर रहता है।",
+  "versusTextDartsHorizontal": "क्षैतिज",
+  "versusTextDartsVertical": "ऊर्ध्वाधर"
 }

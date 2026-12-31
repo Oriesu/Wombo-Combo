@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Ìfojúsùn",
   "versusTextBeerPongPower": "Agbára",
   "versusTextBeerPongShoot": "Ju u",
-  "versusTextBeerPongCups": "Àwọn ife tó kù"
+  "versusTextBeerPongCups": "Àwọn ife tó kù",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "Kọọkan player ju meta ọfà. Duro ami petele, lẹhinna ami inaro. Fi awọn ikun ti awọn jiju mẹta. Ilọpo meji ka lemeji, triples ni igba mẹta, awọn lode aarin 25 ati awọn akojọpọ aarin 50. Ga lapapọ AamiEye . Dogba lapapọ ni o wa kan tai.",
+  "versusTextDartsHorizontal": "Petele",
+  "versusTextDartsVertical": "Inaro"
 }

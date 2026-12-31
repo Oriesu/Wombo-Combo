@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Mira",
   "versusTextBeerPongPower": "Qawwa",
   "versusTextBeerPongShoot": "Itfa'",
-  "versusTextBeerPongCups": "Tazzi li fadal"
+  "versusTextBeerPongCups": "Tazzi li fadal",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "Kull plejer jitfa tliet darts. Waqqaf il-markatur orizzontali, imbagħad il-markatur vertikali. Żid il-punteġġi tat-tliet throws. Id-doppji jgħoddu darbtejn, it-tripli tliet darbiet, iċ-ċentru ta’ barra 25 u ċ-ċentru ta’ ġewwa 50. L-ogħla total jirbaħ. Totali ugwali huma parità.",
+  "versusTextDartsHorizontal": "Orizzontali",
+  "versusTextDartsVertical": "Vertikali"
 }

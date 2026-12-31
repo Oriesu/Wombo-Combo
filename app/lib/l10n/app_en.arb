@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Aim",
   "versusTextBeerPongPower": "Power",
   "versusTextBeerPongShoot": "Throw",
-  "versusTextBeerPongCups": "Cups remaining"
+  "versusTextBeerPongCups": "Cups remaining",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "Each player throws three darts. Stop the horizontal marker, then the vertical marker. Add the scores of the three throws. Doubles count twice, triples three times, the outer center 25 and the inner center 50. The highest total wins. Equal totals are a tie.",
+  "versusTextDartsHorizontal": "Horizontal",
+  "versusTextDartsVertical": "Vertical"
 }

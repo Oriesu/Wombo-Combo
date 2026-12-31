@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Nzila",
   "versusTextBeerPongPower": "Ngolo",
   "versusTextBeerPongShoot": "Losa",
-  "versusTextBeerPongCups": "Bakopo yina me bikala"
+  "versusTextBeerPongCups": "Bakopo yina me bikala",
+  "versusTextDarts": "Bafleche",
+  "versusTextDartsInfo": "Konso nsaka ke losaka batolotolo tatu. Kangisa kidimbu ya kulala, na nima kidimbu ya kutelama. Yika bapoint ya ba throw tatu. Ba double ke tanga mbala zole, ba triple mbala tatu, centre ya nganda 25 mpe centre ya kati 50. Total ya kuluta mingi ke nunga. Ba totale ya kufwanana kele cravate.",
+  "versusTextDartsHorizontal": "Kulala",
+  "versusTextDartsVertical": "Kutelama"
 }

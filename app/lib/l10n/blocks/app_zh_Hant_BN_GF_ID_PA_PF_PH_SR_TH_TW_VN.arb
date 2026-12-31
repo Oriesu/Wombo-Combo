@@ -539,5 +539,9 @@
   "versusTextRules": "規則",
   "versusTextBeerPongInfo": "每位玩家有三次機會向相同排列的十個空虛擬杯投球。向上滑動球即可投出，滑動的方向、距離和速度決定球的飛行軌跡。也可選擇使用瞄準和力度控制。每投中一個杯子得一分，該杯子隨即移除。爲下一位玩家重新擺好杯子。得分較高者獲勝；得分相同時平局。",
   "versusTextBeerPongAim": "瞄準",
-  "versusTextBeerPongCups": "剩餘杯子"
+  "versusTextBeerPongCups": "剩餘杯子",
+  "versusTextDarts": "飛鏢",
+  "versusTextDartsInfo": "每位玩家投擲三次。先停下水平標記，再停下垂直標記。將三次得分相加。雙倍區得兩倍分，三倍區得三倍分；外靶心得25分，內靶心得50分。總分最高者獲勝。總分相同則為平局。",
+  "versusTextDartsHorizontal": "水平",
+  "versusTextDartsVertical": "垂直"
 }

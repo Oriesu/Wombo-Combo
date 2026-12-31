@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Bidikan",
   "versusTextBeerPongPower": "Tenaga",
   "versusTextBeerPongShoot": "Lempar",
-  "versusTextBeerPongCups": "Gelas tersisa"
+  "versusTextBeerPongCups": "Gelas tersisa",
+  "versusTextDarts": "Anak panah",
+  "versusTextDartsInfo": "Setiap pemain melempar tiga anak panah. Hentikan penanda horizontal, lalu penanda vertikal. Tambahkan skor dari tiga lemparan. Ganda dihitung dua kali, tiga kali lipat tiga kali, pusat luar 25 dan pusat dalam 50. Total kemenangan tertinggi. Jumlah yang sama adalah seri.",
+  "versusTextDartsHorizontal": "Horisontal",
+  "versusTextDartsVertical": "Vertikal"
 }

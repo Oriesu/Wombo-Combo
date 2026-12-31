@@ -27,8 +27,8 @@ void main() {
 
     const explorer = AchievementEntry(AchievementKeys.minigameExplorer);
     expect(galleryAchievementGames, contains('cumulativeTimer'));
-    expect(explorer.target, 20);
-    for (final game in galleryAchievementGames.where((game) => game != 'cumulativeTimer' && game != 'beerPong')) {
+    expect(explorer.target, 21);
+    for (final game in galleryAchievementGames.where((game) => game != 'cumulativeTimer' && game != 'beerPong' && game != 'darts')) {
       await service.recordGalleryMinigame(game);
     }
     snapshot = await service.readLocalProgress();
@@ -44,6 +44,10 @@ void main() {
     await service.recordGalleryMinigame('beerPong');
     snapshot = await service.readLocalProgress();
     expect(snapshot.steps[AchievementKeys.minigameExplorer], 20);
+    expect(explorer.isComplete(snapshot), isFalse);
+    await service.recordGalleryMinigame('darts');
+    snapshot = await service.readLocalProgress();
+    expect(snapshot.steps[AchievementKeys.minigameExplorer], 21);
     expect(explorer.isComplete(snapshot), isTrue);
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getStringList(galleryGamesKey)!.where((game) => game == 'cumulativeTimer'), hasLength(1));

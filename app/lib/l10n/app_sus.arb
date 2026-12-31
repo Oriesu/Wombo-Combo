@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Kira",
   "versusTextBeerPongPower": "Sɛnbɛ",
   "versusTextBeerPongShoot": "Woli",
-  "versusTextBeerPongCups": "Kasan naxan luxi"
+  "versusTextBeerPongCups": "Kasan naxan luxi",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "Mixi keren keren birin lanma a xa dart saxan woli. Wo xa na tOnxOma rati, na xanbi wo xa na tOnxOma rati. Wo xa na saxanyie xa kObiri sa a fari. Mixi firin lanma firin, saxan saxan, a fari ma 25 a nun a kui 50. Naxan gbo a birin nan geenima. Total lanlanteya nan a ra.",
+  "versusTextDartsHorizontal": "Horizontal",
+  "versusTextDartsVertical": "Vertikal"
 }

@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "نشانو",
   "versusTextBeerPongPower": "طاقت",
   "versusTextBeerPongShoot": "اڇلايو",
-  "versusTextBeerPongCups": "باقي ڪوپ"
+  "versusTextBeerPongCups": "باقي ڪوپ",
+  "versusTextDarts": "ڊارٽس",
+  "versusTextDartsInfo": "هر رانديگر ٽي ڊارٽ اڇلائي ٿو. افقي مارڪر کي روڪيو، پوء عمودي مارڪر. شامل ڪريو ٽي اسڪور جا اسڪور. ڊبل ڳڻپ ٻه ڀيرا، ٽي ڀيرا ٽي ڀيرا، ٻاهرئين مرڪز 25 ۽ اندروني مرڪز 50. سڀ کان وڌيڪ مجموعي فتح. برابر مجموعا هڪ ٽائي آهن.",
+  "versusTextDartsHorizontal": "افقي",
+  "versusTextDartsVertical": "عمودي"
 }

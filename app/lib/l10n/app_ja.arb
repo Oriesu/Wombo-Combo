@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "照準",
   "versusTextBeerPongPower": "強さ",
   "versusTextBeerPongShoot": "投げる",
-  "versusTextBeerPongCups": "残りのカップ"
+  "versusTextBeerPongCups": "残りのカップ",
+  "versusTextDarts": "ダーツ",
+  "versusTextDartsInfo": "各プレイヤーは3投します。横のマーカーを止めてから、縦のマーカーを止めます。3投の得点を合計します。ダブルは2倍、トリプルは3倍、外側の中心は25点、内側は50点です。合計点が高い方の勝ちです。同点なら引き分けです。",
+  "versusTextDartsHorizontal": "水平",
+  "versusTextDartsVertical": "垂直"
 }

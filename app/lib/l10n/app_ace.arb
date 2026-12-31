@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Arah",
   "versusTextBeerPongPower": "Teunaga",
   "versusTextBeerPongShoot": "Seumeubiet",
-  "versusTextBeerPongCups": "Geulaih nyang leubèh"
+  "versusTextBeerPongCups": "Geulaih nyang leubèh",
+  "versusTextDarts": "Panah",
+  "versusTextDartsInfo": "Tiëp-tiëp ureuëng meu'èn jibôh lhèe boh panah. Peutheun tanda horizontal, lheuh nyan tanda vertikal. Tambah nilai dari lhee boh lemparan nyan. Ganda meuhitong dua goe, lhee goe, pusat luwa 25 dan pusat dalam 50. Total nyang paleng manyang meunang. Total nyang saban nakeuh saboh ikatan.",
+  "versusTextDartsHorizontal": "Meudalam",
+  "versusTextDartsVertical": "Vertikal"
 }

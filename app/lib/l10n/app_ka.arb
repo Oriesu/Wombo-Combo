@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "დამიზნება",
   "versusTextBeerPongPower": "ძალა",
   "versusTextBeerPongShoot": "ისროლე",
-  "versusTextBeerPongCups": "დარჩენილი ჭიქები"
+  "versusTextBeerPongCups": "დარჩენილი ჭიქები",
+  "versusTextDarts": "ისრები",
+  "versusTextDartsInfo": "თითოეული მოთამაშე ისვრის სამ დარტს. გააჩერეთ ჰორიზონტალური მარკერი, შემდეგ ვერტიკალური მარკერი. დაამატეთ სამი სროლის ქულები. ორმაგი ითვლის ორჯერ, სამჯერ სამჯერ, გარე ცენტრი 25 და შიდა ცენტრი 50. ყველაზე მაღალი ჯამი იმარჯვებს. თანაბარი ჯამები არის ფრე.",
+  "versusTextDartsHorizontal": "ჰორიზონტალური",
+  "versusTextDartsVertical": "ვერტიკალური"
 }

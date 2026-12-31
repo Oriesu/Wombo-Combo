@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Sira",
   "versusTextBeerPongPower": "Fanga",
   "versusTextBeerPongShoot": "Fili",
-  "versusTextBeerPongCups": "Vɛri minnu tora"
+  "versusTextBeerPongCups": "Vɛri minnu tora",
+  "versusTextDarts": "Darts (Dɛrɛw) ye",
+  "versusTextDartsInfo": "Tulonkɛla kelen-kelen bɛɛ bɛ bɔgɔdaga saba fili. Aw bɛ taamasiyɛn jɔlen jɔ, o kɔ taamasiyɛn jɔlen jɔ. Aw bɛ fili saba ninnu ka jatew fara ɲɔgɔn kan. Fila bɛ jate siɲɛ fila, saba bɛ jate siɲɛ saba, kɛnɛma cɛmancɛ ye 25 ye ani kɔnɔna cɛmancɛ ye 50. Jatebla min ka bon kosɛbɛ, o bɛ se sɔrɔ. Jatebla kelenw ye ɲɔgɔndan ye.",
+  "versusTextDartsHorizontal": "Horizontal (yɔrɔjan).",
+  "versusTextDartsVertical": "Kɔrɔlen"
 }

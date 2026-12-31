@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "નિશાન",
   "versusTextBeerPongPower": "બળ",
   "versusTextBeerPongShoot": "ફેંકો",
-  "versusTextBeerPongCups": "બાકી કપ"
+  "versusTextBeerPongCups": "બાકી કપ",
+  "versusTextDarts": "ડાર્ટ્સ",
+  "versusTextDartsInfo": "દરેક ખેલાડી ત્રણ ડાર્ટ ફેંકે છે. આડા માર્કરને રોકો, પછી વર્ટિકલ માર્કર. ત્રણ થ્રોનો સ્કોર ઉમેરો. ડબલ્સની ગણતરી બે વખત, ત્રણ વખત ત્રણ વખત, બાહ્ય કેન્દ્ર 25 અને આંતરિક કેન્દ્ર 50. સૌથી વધુ કુલ જીત. સમાન સરવાળો એ ટાઈ છે.",
+  "versusTextDartsHorizontal": "આડી",
+  "versusTextDartsVertical": "વર્ટિકલ"
 }

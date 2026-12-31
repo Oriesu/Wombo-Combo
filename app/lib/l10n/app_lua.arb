@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Kulongesha ditua",
   "versusTextBeerPongPower": "Bukole",
   "versusTextBeerPongShoot": "Sela",
-  "versusTextBeerPongCups": "Bikopo bishala"
+  "versusTextBeerPongCups": "Bikopo bishala",
+  "versusTextDarts": "Mikete",
+  "versusTextDartsInfo": "Muena manaya yonso udi wela mikete isatu. Imanyika tshimanyishilu tshia kuulu, pashishe tshimanyishilu tshia kuulu. Weja bipeta bia bipeta bisatu. Bibidi bidi bibala misangu ibidi, bisatu misangu isatu, tshitupa tshia pambelu 25 ne tshitupa tshia munda 50. Muntu mutambe bunene udi utshimuna. Bungi bua muomumue budi bupetangana.",
+  "versusTextDartsHorizontal": "Mutangile",
+  "versusTextDartsVertical": "Tshibandilu"
 }

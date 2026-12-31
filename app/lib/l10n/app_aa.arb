@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Gita",
   "versusTextBeerPongPower": "Cayla",
   "versusTextBeerPongShoot": "Tabay",
-  "versusTextBeerPongCups": "Cabah tan koobbit"
+  "versusTextBeerPongCups": "Cabah tan koobbit",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "Kulli digir abeyni sidiica darti qida. Tabtabbih asta soolis, tokkeek karerta asta. Sidiica qidimih xaloot edde osis. Duble namma adda, triple sidiica adda, iroh fanteena 25 kee addah fanteena 50. Kaxxa ittat geytimta. Inkigid takke ittat axawah tan.",
+  "versusTextDartsHorizontal": "Tabtabbih",
+  "versusTextDartsVertical": "karerta"
 }

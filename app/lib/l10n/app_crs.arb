@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Vize",
   "versusTextBeerPongPower": "Lafors",
   "versusTextBeerPongShoot": "Lanse",
-  "versusTextBeerPongCups": "Ver ki reste"
+  "versusTextBeerPongCups": "Ver ki reste",
+  "versusTextDarts": "dart",
+  "versusTextDartsInfo": "sak zwer i zet trwa fles. aret sa marker orizontal, apre sa marker vertikal. azout bann pwen sa trwa lansman. double i konte de fwa, triple trwa fwa, sant eksteryer 25 e sant anndan 50. pli o total i gannyen. bann total egal i en egalite.",
+  "versusTextDartsHorizontal": "orizontal",
+  "versusTextDartsVertical": "vertikal"
 }

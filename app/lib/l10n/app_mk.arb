@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Нишанење",
   "versusTextBeerPongPower": "Сила",
   "versusTextBeerPongShoot": "Фрли",
-  "versusTextBeerPongCups": "Преостанати чаши"
+  "versusTextBeerPongCups": "Преостанати чаши",
+  "versusTextDarts": "Пикадо",
+  "versusTextDartsInfo": "Секој играч фрла три пикадо. Запрете го хоризонталниот маркер, потоа вертикалниот маркер. Додадете ги резултатите од трите фрлања. Двојките се бројат двапати, тројките три пати, надворешниот центар 25 и внатрешниот центар 50. Највисокиот вкупен победува. Еднакви збирки се нерешени.",
+  "versusTextDartsHorizontal": "Хоризонтална",
+  "versusTextDartsVertical": "Вертикална"
 }

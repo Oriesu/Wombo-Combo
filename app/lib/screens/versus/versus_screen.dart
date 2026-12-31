@@ -20,6 +20,7 @@ import 'games/versus_traffic_light_screen.dart';
 import 'games/versus_perfect_timer_screen.dart';
 import 'games/versus_cumulative_timer_screen.dart';
 import 'games/versus_beer_pong_screen.dart';
+import 'games/versus_darts_screen.dart';
 import '../../top_bar/audio/app_audio_controller.dart';
 import '../../common/ad_banner.dart';
 import '../../common/platform_configuration.dart';
@@ -229,6 +230,8 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
         VersusChallenge.perfectTimer => VersusPerfectTimerScreen(
           players: duelists, onNext: _nextRound, onBack: _exit),
         VersusChallenge.cumulativeTimer => VersusCumulativeTimerScreen(
+          players: duelists, onNext: _nextRound, onBack: _exit),
+        VersusChallenge.darts => VersusDartsScreen(
           players: duelists, onNext: _nextRound, onBack: _exit),
         VersusChallenge.beerPong => VersusBeerPongScreen(
           players: duelists, onNext: _nextRound, onBack: _exit),

@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Төбәү",
   "versusTextBeerPongPower": "Көч",
   "versusTextBeerPongShoot": "Ыргыт",
-  "versusTextBeerPongCups": "Калган стаканнар"
+  "versusTextBeerPongCups": "Калган стаканнар",
+  "versusTextDarts": "Дартс",
+  "versusTextDartsInfo": "Eachәр уенчы өч дарт ыргыта. Горизонталь маркерны, аннары вертикаль маркерны туктатыгыз. Өч ыргыту балларын өстәгез. Парлар ике тапкыр, өч тапкыр өч тапкыр, тышкы үзәк 25 һәм эчке үзәк 50. Иң югары гомуми җиңү. Тигез сумма - галстук.",
+  "versusTextDartsHorizontal": "Горизонталь",
+  "versusTextDartsVertical": "Вертикаль"
 }

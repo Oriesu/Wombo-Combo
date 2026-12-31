@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "瞄准",
   "versusTextBeerPongPower": "力度",
   "versusTextBeerPongShoot": "投球",
-  "versusTextBeerPongCups": "剩余杯子"
+  "versusTextBeerPongCups": "剩余杯子",
+  "versusTextDarts": "飞镖",
+  "versusTextDartsInfo": "每位玩家投掷三次。先停下水平标记，再停下垂直标记。将三次得分相加。双倍区得两倍分，三倍区得三倍分；外靶心得25分，内靶心得50分。总分最高者获胜。总分相同则为平局。",
+  "versusTextDartsHorizontal": "水平",
+  "versusTextDartsVertical": "垂直"
 }

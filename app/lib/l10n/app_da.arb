@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Sigte",
   "versusTextBeerPongPower": "Kraft",
   "versusTextBeerPongShoot": "Kast",
-  "versusTextBeerPongCups": "Krus tilbage"
+  "versusTextBeerPongCups": "Krus tilbage",
+  "versusTextDarts": "Dart",
+  "versusTextDartsInfo": "Hver spiller kaster tre pile. Stop den vandrette markør, derefter den lodrette markør. Tilføj scoren for de tre kast. Double tæller to gange, tripler tre gange, det ydre center 25 og det indre center 50. Den højeste total vinder. Lige totaler er uafgjort.",
+  "versusTextDartsHorizontal": "Vandret",
+  "versusTextDartsVertical": "Lodret"
 }

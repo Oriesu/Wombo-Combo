@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Ali",
   "versusTextBeerPongPower": "Hlɔnhlɔn",
   "versusTextBeerPongShoot": "Nyì",
-  "versusTextBeerPongCups": "Kɔ́fu e kpò lɛ é"
+  "versusTextBeerPongCups": "Kɔ́fu e kpò lɛ é",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "Ayihunmlimlixotɔ́ ɖokpo ɖokpo nɔ nyì hwǐ atɔn. Nɔ ɖó wuntun e ɖò jǐ é te, enɛ gudo hǔn, ɖó wuntun e ɖò te é te. Gɔ́ nú nǔ e è nyì ɖò hwǐ atɔn lɛ mɛ é sín kɛ́n lɛ. Mɛ wè lɛ nɔ xà azɔn wè, mɛ atɔn lɛ nɔ xà azɔn atɔ́ɔ́n, tɛntin kɔ́xota tɔn ɔ 25 bɔ tɛntin xomɛ tɔn ɔ 50. Mɛ e kplé bo kplé hugǎn é wɛ nɔ ɖu ɖò ye jí. Totaux égaux wɛ nyí cravate.",
+  "versusTextDartsHorizontal": "Jlɔjlɔ",
+  "versusTextDartsVertical": "Ðò te"
 }

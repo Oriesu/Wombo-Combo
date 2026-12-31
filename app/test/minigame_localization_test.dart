@@ -24,7 +24,8 @@ void main() {
       'secretNumber', 'totalGuess', 'confirmChoice', 'barrierRace', 'barrierRaceInfo',
       'barrierMove', 'barrierHorizontal', 'barrierVertical', 'barrierRemaining',
       'cumulativeTimer', 'cumulativeTimerInfo', 'cumulativeTimerRunning', 'rules',
-      'beerPong', 'beerPongInfo', 'beerPongAim', 'beerPongPower', 'beerPongShoot', 'beerPongCups'
+      'beerPong', 'beerPongInfo', 'beerPongAim', 'beerPongPower', 'beerPongShoot', 'beerPongCups',
+      'darts', 'dartsInfo', 'dartsHorizontal', 'dartsVertical'
     ];
     const requiredLocalized = [
       'barrierRace', 'barrierRaceInfo', 'barrierMove', 'barrierHorizontal', 'barrierVertical',

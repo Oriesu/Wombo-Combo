@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Mierenie",
   "versusTextBeerPongPower": "Sila",
   "versusTextBeerPongShoot": "Hodiť",
-  "versusTextBeerPongCups": "Zostávajúce poháriky"
+  "versusTextBeerPongCups": "Zostávajúce poháriky",
+  "versusTextDarts": "Šípky",
+  "versusTextDartsInfo": "Každý hráč hodí tri šípky. Zastavte horizontálnu značku, potom vertikálnu značku. Pridajte skóre troch hodov. Dvojky sa počítajú dvakrát, trojky trikrát, vonkajší stred 25 a vnútorný stred 50. Najvyšší súčet vyhráva. Rovnaké súčty sú nerozhodné.",
+  "versusTextDartsHorizontal": "Horizontálne",
+  "versusTextDartsVertical": "Vertikálne"
 }

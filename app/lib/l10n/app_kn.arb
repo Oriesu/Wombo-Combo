@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "ಗುರಿ",
   "versusTextBeerPongPower": "ಬಲ",
   "versusTextBeerPongShoot": "ಎಸೆಯಿರಿ",
-  "versusTextBeerPongCups": "ಉಳಿದ ಕಪ್‌ಗಳು"
+  "versusTextBeerPongCups": "ಉಳಿದ ಕಪ್‌ಗಳು",
+  "versusTextDarts": "ಡಾರ್ಟ್ಸ್",
+  "versusTextDartsInfo": "ಪ್ರತಿ ಆಟಗಾರನು ಮೂರು ಡಾರ್ಟ್ಗಳನ್ನು ಎಸೆಯುತ್ತಾನೆ. ಸಮತಲ ಮಾರ್ಕರ್ ಅನ್ನು ನಿಲ್ಲಿಸಿ, ನಂತರ ಲಂಬ ಮಾರ್ಕರ್. ಮೂರು ಎಸೆತಗಳ ಅಂಕಗಳನ್ನು ಸೇರಿಸಿ. ಡಬಲ್ಸ್ ಎಣಿಕೆ ಎರಡು ಬಾರಿ, ಮೂರು ಬಾರಿ ಮೂರು ಬಾರಿ, ಹೊರ ಕೇಂದ್ರ 25 ಮತ್ತು ಒಳ ಕೇಂದ್ರ 50. ಅತ್ಯಧಿಕ ಒಟ್ಟು ಗೆಲುವುಗಳು. ಸಮಾನ ಮೊತ್ತವು ಟೈ ಆಗಿದೆ.",
+  "versusTextDartsHorizontal": "ಸಮತಲ",
+  "versusTextDartsVertical": "ಲಂಬವಾದ"
 }

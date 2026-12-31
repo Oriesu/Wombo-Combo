@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "ਨਿਸ਼ਾਨਾ",
   "versusTextBeerPongPower": "ਤਾਕਤ",
   "versusTextBeerPongShoot": "ਸੁੱਟੋ",
-  "versusTextBeerPongCups": "ਬਾਕੀ ਕੱਪ"
+  "versusTextBeerPongCups": "ਬਾਕੀ ਕੱਪ",
+  "versusTextDarts": "ਡਾਰਟਸ",
+  "versusTextDartsInfo": "ਹਰ ਖਿਡਾਰੀ ਤਿੰਨ ਡਾਰਟਸ ਸੁੱਟਦਾ ਹੈ। ਹਰੀਜੱਟਲ ਮਾਰਕਰ ਨੂੰ ਰੋਕੋ, ਫਿਰ ਲੰਬਕਾਰੀ ਮਾਰਕਰ। ਤਿੰਨ ਥ੍ਰੋਅ ਦੇ ਸਕੋਰ ਜੋੜੋ। ਡਬਲ ਦੀ ਗਿਣਤੀ ਦੋ ਵਾਰ, ਤਿੰਨ ਵਾਰ ਤਿੰਨ ਵਾਰ, ਬਾਹਰੀ ਕੇਂਦਰ 25 ਅਤੇ ਅੰਦਰੂਨੀ ਕੇਂਦਰ 50। ਸਭ ਤੋਂ ਵੱਧ ਕੁੱਲ ਜਿੱਤਾਂ। ਬਰਾਬਰ ਕੁੱਲ ਇੱਕ ਟਾਈ ਹੈ।",
+  "versusTextDartsHorizontal": "ਹਰੀਜੱਟਲ",
+  "versusTextDartsVertical": "ਵਰਟੀਕਲ"
 }

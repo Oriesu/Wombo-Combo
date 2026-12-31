@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Прицеливание",
   "versusTextBeerPongPower": "Сила броска",
   "versusTextBeerPongShoot": "Бросить",
-  "versusTextBeerPongCups": "Осталось стаканов"
+  "versusTextBeerPongCups": "Осталось стаканов",
+  "versusTextDarts": "Дартс",
+  "versusTextDartsInfo": "Каждый игрок бросает три дротика. Остановите горизонтальный маркер, затем вертикальный маркер. Сложите результаты трёх бросков. Двойные числа засчитываются дважды, тройные — трижды, внешний центр — 25, внутренний центр — 50. Выигрывает тот, у кого наибольшая сумма. Равные суммы являются ничьей.",
+  "versusTextDartsHorizontal": "Горизонтальный",
+  "versusTextDartsVertical": "Вертикальный"
 }

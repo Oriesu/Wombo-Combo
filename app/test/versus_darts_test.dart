@@ -1,0 +1,82 @@
+import 'dart:math' as math;
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:wombo_combo_test_target/screens/versus/games/versus_darts.dart';
+import 'package:wombo_combo_test_target/screens/versus/games/versus_darts_screen.dart';
+import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
+
+void main() {
+  test('all twenty sectors score singles, doubles and triples in board order', () {
+    for (var i = 0; i < 20; i++) {
+      final angle = i * math.pi / 10;
+      for (final (radius, multiplier, prefix) in [(0.3, 1, ''), (0.60, 3, 'T'), (0.97, 2, 'D')]) {
+        final hit = DartsBoard.score(math.sin(angle) * radius, -math.cos(angle) * radius);
+        expect(hit.points, DartsBoard.numbers[i] * multiplier);
+        expect(hit.label, '$prefix${DartsBoard.numbers[i]}');
+      }
+    }
+    expect(DartsBoard.score(0, 0).points, 50);
+    expect(DartsBoard.score(0.06, 0).points, 25);
+    expect(DartsBoard.score(1.05, 0).points, 0);
+    expect(() => DartsBoard.score(double.nan, 0), throwsArgumentError);
+  });
+
+  test('three shots each, alternating turns and a fair draw or winner', () {
+    final game = DartsMatch();
+    expect(game.shoot(0, 0)!.points, 50);
+    expect(game.player, 1);
+    game.shoot(0, -.60);
+    game.shoot(0, 0);
+    game.shoot(2, 0);
+    game.shoot(0, 0);
+    expect(game.waitingForNext, isTrue);
+    expect(game.shoot(0, 0), isNull);
+    expect(game.nextPlayer(), isTrue);
+    game.shoot(0, -.97);
+    expect(game.finished, isTrue);
+    expect(game.score(0), 150);
+    expect(game.score(1), 100);
+    expect(game.winner, 0);
+    expect(game.shoot(0, 0), isNull);
+
+    final draw = DartsMatch();
+    for (var i = 0; i < 6; i++) {
+      draw.shoot(0, 0);
+      if (draw.waitingForNext) draw.nextPlayer();
+    }
+    expect(draw.winner, -1);
+  });
+
+  testWidgets('horizontal locks before vertical and each shot requires a fresh stop', (tester) async {
+    await tester.pumpWidget(MaterialApp(home: VersusGameFrameTestHost()));
+    await tester.tap(find.text('Start'));
+    await tester.pump();
+    for (var shot = 0; shot < 6; shot++) {
+      await tester.ensureVisible(find.text('STOP!'));
+      await tester.tap(find.text('STOP!'));
+      await tester.pump();
+      expect(find.text('↕  2/2'), findsOneWidget);
+      await tester.tap(find.text('STOP!'));
+      await tester.pump();
+      if (shot < 5) {
+        final next = find.text('Next Player');
+        await tester.ensureVisible(next);
+        await tester.tap(next);
+        await tester.pump();
+        expect(find.text('↔  1/2'), findsOneWidget);
+      }
+    }
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump(const Duration(seconds: 1));
+  });
+}
+
+class VersusGameFrameTestHost extends StatelessWidget {
+  const VersusGameFrameTestHost({super.key});
+
+  @override
+  Widget build(BuildContext context) => VersusBannerHost(
+    child: VersusDartsScreen(players: const ['Ana', 'Bea'], onBack: () {}, onNext: () {})
+  );
+}

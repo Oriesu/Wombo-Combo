@@ -601,5 +601,9 @@
   "versusTextBeerPongAim": "Ho shebisa",
   "versusTextBeerPongPower": "Matla",
   "versusTextBeerPongShoot": "Lahlela",
-  "versusTextBeerPongCups": "Likopi tse setseng"
+  "versusTextBeerPongCups": "Likopi tse setseng",
+  "versusTextDarts": "Metsu",
+  "versusTextDartsInfo": "Sebapali se seng le se seng se akhela metsu e meraro. Emisa lesupa le tšekaletseng, ebe lesupa le otlolohileng. Kenya lintlha tse tharo tsa ho akhela. Mekhatlo e habeli e baloa habeli, hararo ka makhetlo a mararo, setsi se ka ntle 25 le setsi se ka hare 50. Kakaretso e phahameng ka ho fetisisa e hapa. Lipalopalo tse lekanang ke thae.",
+  "versusTextDartsHorizontal": "E tshekaletseng",
+  "versusTextDartsVertical": "E otlolohileng"
 }

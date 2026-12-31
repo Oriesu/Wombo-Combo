@@ -685,6 +685,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Cayla",
     "versusTextBeerPongShoot": "Tabay",
     "versusTextBeerPongCups": "Cabah tan koobbit",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Kulli digir abeyni sidiica darti qida. Tabtabbih asta soolis, tokkeek karerta asta. Sidiica qidimih xaloot edde osis. Duble namma adda, tripl"
+      "e sidiica adda, iroh fanteena 25 kee addah fanteena 50. Kaxxa ittat geytimta. Inkigid takke ittat axawah tan.",
+    "versusTextDartsHorizontal": "Tabtabbih",
+    "versusTextDartsVertical": "karerta",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Uqubah qangara inkih gey.",
     if (includesDrinkingPrompts)
@@ -1252,6 +1258,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Teunaga",
     "versusTextBeerPongShoot": "Seumeubiet",
     "versusTextBeerPongCups": "Geulaih nyang leubèh",
+    "versusTextDarts": "Panah",
+    "versusTextDartsInfo":
+      "Tiëp-tiëp ureuëng meu'èn jibôh lhèe boh panah. Peutheun tanda horizontal, lheuh nyan tanda vertikal. Tambah nilai dari lhee boh lemparan nyan"
+      ". Ganda meuhitong dua goe, lhee goe, pusat luwa 25 dan pusat dalam 50. Total nyang paleng manyang meunang. Total nyang saban nakeuh saboh ika"
+      "tan.",
+    "versusTextDartsHorizontal": "Meudalam",
+    "versusTextDartsVertical": "Vertikal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Teumè bandum tantangan jép.",
     if (includesDrinkingPrompts)
@@ -1792,6 +1805,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Krag",
     "versusTextBeerPongShoot": "Gooi",
     "versusTextBeerPongCups": "Oorblywende bekers",
+    "versusTextDarts": "Veerpyltjies",
+    "versusTextDartsInfo":
+      "Elke speler gooi drie pyle. Stop die horisontale merker, dan die vertikale merker. Voeg die tellings van die drie gooie by. Dubbels tel twee "
+      "keer, drie keer drie keer, die buitenste middel 25 en die binnesenter 50. Die hoogste totaal wen. Gelyke totale is 'n gelykop.",
+    "versusTextDartsHorizontal": "Horisontaal",
+    "versusTextDartsVertical": "Vertikaal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ontdek elke drankopdrag.",
     if (includesDrinkingPrompts)
@@ -2340,6 +2359,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Ahoɔden",
     "versusTextBeerPongShoot": "Tow",
     "versusTextBeerPongCups": "Nkuruwa a aka",
+    "versusTextDarts": "Darts a wɔde bɔ akuturuku",
+    "versusTextDartsInfo":
+      "Obiara a ɔbɔ bɔɔl no tow agyan abiɛsa. Gyina agyiraehyɛde a ɛda fam no, afei agyiraehyɛde a ɛda fam no. Fa nkontabuo a ɛwɔ tow abiɛsa no mu k"
+      "a ho. Nnipa baanu bu mprenu, mprɛnsa mprɛnsa, akyi mfinimfini 25 na mfinimfini mfinimfini 50. Wɔn nyinaa dodow a ɛkorɔn sen biara na wodi nko"
+      "nim. Nneɛma a wɔaka abom a ɛyɛ pɛ yɛ pɛ.",
+    "versusTextDartsHorizontal": "Ɛyɛ nea ɛkɔ soro",
+    "versusTextDartsVertical": "Ɛgyina hɔ pintinn",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Hu biribiara a ɛkanyan obi ma ɔnom nsa.",
     if (includesDrinkingPrompts)
@@ -2854,6 +2880,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ኃይል",
     "versusTextBeerPongShoot": "ወርውር",
     "versusTextBeerPongCups": "ቀሪ ኩባያዎች",
+    "versusTextDarts": "ዳርትስ",
+    "versusTextDartsInfo":
+      "እያንዳንዱ ተጫዋች ሶስት ፍላጻዎችን ይጥላል. አግድም ምልክት ማድረጊያውን, ከዚያም ቋሚውን ምልክት ያቁሙ. የሶስቱን ውርወራ ውጤቶች ይጨምሩ። ድርብ ሁለት ጊዜ, ሶስት እጥፍ, ውጫዊው ማእከል 25 እና ውስጣዊው 50. ከፍተኛ"
+      "ው ጠቅላላ ያሸንፋል. እኩል ድምር እኩል ነው።",
+    "versusTextDartsHorizontal": "አግድም",
+    "versusTextDartsVertical": "አቀባዊ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "እያንዳንዱን የመጠጫ ጥያቄ ያግኙ።",
     if (includesDrinkingPrompts)
@@ -3395,6 +3427,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "القوة",
     "versusTextBeerPongShoot": "ارمِ",
     "versusTextBeerPongCups": "الأكواب المتبقية",
+    "versusTextDarts": "السهام",
+    "versusTextDartsInfo":
+      "يرمي كل لاعب ثلاث سهام. أوقف العلامة الأفقية، ثم العلامة العمودية. أضف نتائج الرميات الثلاث. يتم احتساب الزوجي مرتين وثلاث مرات ثلاث مرات وال"
+      "مركز الخارجي 25 والمركز الداخلي 50. أعلى إجمالي يفوز. المجاميع المتساوية هي التعادل.",
+    "versusTextDartsHorizontal": "أفقي",
+    "versusTextDartsVertical": "عمودي",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "اكتشاف كل موجه الشرب.",
     if (includesDrinkingPrompts)
@@ -3958,6 +3996,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "শক্তি",
     "versusTextBeerPongShoot": "দলিয়াওক",
     "versusTextBeerPongCups": "বাকী কাপ",
+    "versusTextDarts": "ডাৰ্টছ",
+    "versusTextDartsInfo":
+      "প্ৰতিজন খেলুৱৈয়ে তিনিটা ডাৰ্ট নিক্ষেপ কৰে। অনুভূমিক মাৰ্কাৰটো বন্ধ কৰক, তাৰ পিছত উলম্ব মাৰ্কাৰটো। তিনিটা থ্ৰ’ৰ স্ক’ৰ যোগ কৰক। ডাবলছ দুবাৰ, ট"
+      "্ৰিপল তিনিবাৰ, বাহিৰৰ কেন্দ্ৰ ২৫ আৰু ভিতৰৰ কেন্দ্ৰ ৫০। সৰ্বোচ্চ মুঠ জয়। সমান মুঠ এটা টাই।",
+    "versusTextDartsHorizontal": "অনুভূমিক",
+    "versusTextDartsVertical": "উলম্ব",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "প্ৰতিটো মদ্যপানৰ প্ৰমপ্ট আৱিষ্কাৰ কৰক।",
     if (includesDrinkingPrompts)
@@ -4507,6 +4551,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ताकत",
     "versusTextBeerPongShoot": "फेंका",
     "versusTextBeerPongCups": "बचे कप",
+    "versusTextDarts": "डार्ट्स",
+    "versusTextDartsInfo":
+      "हर खिलाड़ी तीन डार्ट फेंकत है। क्षैतिज मार्कर का रोकौ, फिर ऊर्ध्वाधर मार्कर का। तीन फेंक के स्कोर जोड़ौ। डबल्स दुइ बार गिना जात है, ट्रिपल ती"
+      "न बार, बाहरी केंद्र 25 अऊर भीतरी केंद्र 50। सबसे अधिक कुल जीतत है। बराबर कुल एक टाई है।",
+    "versusTextDartsHorizontal": "क्षैतिज",
+    "versusTextDartsVertical": "ऊर्ध्वाधर",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीयै के सभै सवाल अउर काम खोजा।",
     if (includesDrinkingPrompts)
@@ -5044,6 +5094,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Güc",
     "versusTextBeerPongShoot": "At",
     "versusTextBeerPongCups": "Qalan stəkanlar",
+    "versusTextDarts": "Dart",
+    "versusTextDartsInfo":
+      "Hər oyunçu üç dart atır. Üfüqi markeri, sonra şaquli markeri dayandırın. Üç atışın xallarını əlavə edin. Cütlər iki dəfə, üç dəfə üç dəfə, xa"
+      "rici mərkəz 25 və daxili mərkəz 50 sayılır. Ən yüksək ümumi qalib gəlir. Bərabər toplamlar bərabərlikdir.",
+    "versusTextDartsHorizontal": "Üfüqi",
+    "versusTextDartsVertical": "Şaquli",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Hər içki təklifini kəşf edin.",
     if (includesDrinkingPrompts)
@@ -5602,6 +5658,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "زور",
     "versusTextBeerPongShoot": "بجن",
     "versusTextBeerPongCups": "بمانتگیں کپ",
+    "versusTextDarts": "ڈارٹس",
+    "versusTextDartsInfo":
+      "ہر کھلاڑی سئے ڈارٹ ءِ شنگ کنت۔ افقی مارکر ءَ بند کن اِت، پدا عمودی مارکر ءَ۔ سئے تھرو ءِ اسکوراں ھوار کن اِت۔ ڈبلز دو رند ءَ ، ٹرپل سئے رند ء"
+      "َ ، درائیں مرکز 25 ءُ اندری مرکز 50 ، گیشتریں کل ءَ جیت کنت ۔ برابر کل ٹائی انت۔",
+    "versusTextDartsHorizontal": "افقی",
+    "versusTextDartsVertical": "عمودی",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "نوشگ ءِ سجّهیں سوال و چیلنجان بدار.",
     if (includesDrinkingPrompts)
@@ -6154,6 +6216,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Amaka",
     "versusTextBeerPongShoot": "Posa",
     "versusTextBeerPongCups": "Ifikopo ifyashala",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Kaseebanya umo umo apoosa imipeto itatu. Lekeni akamanyililo akalungama, lyena akamanyililo akaimikwa. Ukubikako amano ya kupoosa kwatatu. Uk"
+      "upenda imiku ibili, ukupenda imiku itatu imiku itatu, pa kati ka kunse 25 kabili pa kati 50. Ukulonganika kwakulisha e kucimfya. Amapekanyo a"
+      "yalingana ni tai.",
+    "versusTextDartsHorizontal": "Ukulungama",
+    "versusTextDartsVertical": "Ukuiminina",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Sanga amashiwi yonse ya kunwa.",
     if (includesDrinkingPrompts)
@@ -6701,6 +6770,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Сила",
     "versusTextBeerPongShoot": "Хвърли",
     "versusTextBeerPongCups": "Оставащи чаши",
+    "versusTextDarts": "Дартс",
+    "versusTextDartsInfo":
+      "Всеки играч хвърля три стрелички. Спрете хоризонталния маркер, след това вертикалния маркер. Добавете резултатите от трите хвърляния. Двойкит"
+      "е се броят два пъти, тройките три пъти, външният център 25 и вътрешният център 50. Най-високият сбор печели. Равните общи резултати са равенс"
+      "тво.",
+    "versusTextDartsHorizontal": "Хоризонтална",
+    "versusTextDartsVertical": "Вертикална",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Открийте всички предизвикателства с пиене.",
     if (includesDrinkingPrompts)
@@ -7252,6 +7328,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ताकत",
     "versusTextBeerPongShoot": "फेंकीं",
     "versusTextBeerPongCups": "बाकी कप",
+    "versusTextDarts": "डार्ट्स के बा",
+    "versusTextDartsInfo":
+      "हर खिलाड़ी तीन गो डार्ट फेंकेला. क्षैतिज मार्कर के रोक दीं, फेर ऊर्ध्वाधर मार्कर के। तीनों फेंक के स्कोर जोड़ दीं. युगल के गिनती दू बेर, ट्रि"
+      "पल तीन बेर, बाहरी केंद्र 25 आ भीतरी केंद्र 50. सबसे अधिका कुल जीत. बराबर कुल टाई होला।",
+    "versusTextDartsHorizontal": "क्षैतिज के रूप में बा",
+    "versusTextDartsVertical": "ऊर्ध्वाधर बा",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीए के सभे चुनौती खोजऽ।",
     if (includesDrinkingPrompts)
@@ -7823,6 +7905,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Fanga",
     "versusTextBeerPongShoot": "Fili",
     "versusTextBeerPongCups": "Vɛri minnu tora",
+    "versusTextDarts": "Darts (Dɛrɛw) ye",
+    "versusTextDartsInfo":
+      "Tulonkɛla kelen-kelen bɛɛ bɛ bɔgɔdaga saba fili. Aw bɛ taamasiyɛn jɔlen jɔ, o kɔ taamasiyɛn jɔlen jɔ. Aw bɛ fili saba ninnu ka jatew fara ɲɔg"
+      "ɔn kan. Fila bɛ jate siɲɛ fila, saba bɛ jate siɲɛ saba, kɛnɛma cɛmancɛ ye 25 ye ani kɔnɔna cɛmancɛ ye 50. Jatebla min ka bon kosɛbɛ, o bɛ se "
+      "sɔrɔ. Jatebla kelenw ye ɲɔgɔndan ye.",
+    "versusTextDartsHorizontal": "Horizontal (yɔrɔjan).",
+    "versusTextDartsVertical": "Kɔrɔlen",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Minni défiw bɛɛ sɔrɔ.",
     if (includesDrinkingPrompts)
@@ -8366,6 +8455,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "শক্তি",
     "versusTextBeerPongShoot": "ছুড়ুন",
     "versusTextBeerPongCups": "বাকি কাপ",
+    "versusTextDarts": "ডার্টস",
+    "versusTextDartsInfo":
+      "প্রতিটি খেলোয়াড় তিনটি ডার্ট নিক্ষেপ করে। অনুভূমিক মার্কার বন্ধ করুন, তারপর উল্লম্ব মার্কার। তিনটি নিক্ষেপের স্কোর যোগ করুন। দ্বিগুণ দুইবার "
+      "গণনা, তিনবার তিনবার, বাইরের কেন্দ্র 25 এবং ভিতরের কেন্দ্র 50। সর্বোচ্চ মোট জয়। সমান মোট একটি টাই হয়.",
+    "versusTextDartsHorizontal": "অনুভূমিক",
+    "versusTextDartsVertical": "উল্লম্ব",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "প্রতিটি পানীয় প্রম্পট আবিষ্কার করুন.",
     if (includesDrinkingPrompts)
@@ -8919,6 +9014,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ཤུགས་ཚད།",
     "versusTextBeerPongShoot": "འཕེན།",
     "versusTextBeerPongCups": "ལྷག་མའི་ཕོར་པ།",
+    "versusTextDarts": "མདའ་རྩེད།",
+    "versusTextDartsInfo":
+      "རྩེད་འགྲན་པ་རེ་རེས་མདའ་གསུམ་འཕངས། འཕྲེད་ལ་མཚོན་རྟགས་བཀག་རྗེས་ལངས་པའི་མཚོན་རྟགས་བཀག་དགོས། འཕེན་ཐེངས་གསུམ་གྱི་སྐར་གྲངས་བསྣན་དགོས། གཉིས་ལྡབ་ཐེངས"
+      "་གཉིས་དང་། གསུམ་ལྡབ་ཐེངས་གསུམ། ཕྱི་དབུས་25དང་། ནང་དབུས་50། བསྡོམས་རྩིས་མཐོ་ཤོས་ལ་རྒྱལ་ཁ་ཐོབ་པ་རེད། བསྡོམས་རྩིས་འདྲ་མཉམ་ནི་འདྲ་མཉམ་ཡིན།",
+    "versusTextDartsHorizontal": "འཕྲེད་དོན།",
+    "versusTextDartsVertical": "ལངས་པ།",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "འཐུང་བའི་འགྲན་སློང་ཚང་མ་རྙེད་པར་བྱ།",
     if (includesDrinkingPrompts)
@@ -10020,6 +10121,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Força",
     "versusTextBeerPongShoot": "Llançar",
     "versusTextBeerPongCups": "Gots restants",
+    "versusTextDarts": "Dards",
+    "versusTextDartsInfo":
+      "Cada jugador llança tres dards. Atura primer el marcador horitzontal i després el vertical. Suma els punts dels tres llançaments. Els dobles "
+      "valen el doble i els triples el triple; el centre exterior val 25 i l’interior 50. Guanya qui sumi més. Si les puntuacions són iguals, hi ha "
+      "empat.",
+    "versusTextDartsHorizontal": "Horitzontal",
+    "versusTextDartsVertical": "Vertical",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Descobriu cada indicació per beure.",
     if (includesDrinkingPrompts)
@@ -10570,6 +10678,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Kusog",
     "versusTextBeerPongShoot": "Ilabay",
     "versusTextBeerPongCups": "Nahibiling mga baso",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Ang matag magdudula molabay ug tulo ka pana. Hunong ang pinahigda nga marka, dayon ang bertikal nga marka. Idugang ang mga puntos sa tulo ka "
+      "itsa. Ang mga doble nag-ihap sa makaduha, tulo ka beses sa tulo, ang gawas nga sentro 25 ug ang sulod nga sentro 50. Ang kinatas-ang kinatibu"
+      "k-ang daog. Ang managsama nga mga kinatibuk-an usa ka tie.",
+    "versusTextDartsHorizontal": "Pahigda",
+    "versusTextDartsVertical": "Bertikal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Diskobreha ang tanang pahayag sa pag-inom.",
     if (includesDrinkingPrompts)
@@ -11126,6 +11241,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "هێز",
     "versusTextBeerPongShoot": "فڕێبدە",
     "versusTextBeerPongCups": "پەرداخە ماوەکان",
+    "versusTextDarts": "دارتس",
+    "versusTextDartsInfo":
+      "هەر یاریزانێک سێ دارت فڕێ دەدات. نیشاندەری ئاسۆیی بوەستێنە، پاشان نیشاندەری ڕاست. نمرەکانی سێ فڕێدانەکە زیاد بکە. دووانە دوو جار ئەژمار دەکرێ"
+      "ن، سێ جار سێ جار، ناوەندی دەرەوە ٢٥ و ناوەندی ناوەوە ٥٠. بەرزترین کۆی گشتی سەردەکەون. کۆی گشتی یەکسان یەکسانە.",
+    "versusTextDartsHorizontal": "ئاسۆیی",
+    "versusTextDartsVertical": "ڕاست",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "هەموو ئەرکەکانی خواردنەوە بدۆزەوە.",
     if (includesDrinkingPrompts)
@@ -11684,6 +11805,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Lafors",
     "versusTextBeerPongShoot": "Lanse",
     "versusTextBeerPongCups": "Ver ki reste",
+    "versusTextDarts": "dart",
+    "versusTextDartsInfo":
+      "sak zwer i zet trwa fles. aret sa marker orizontal, apre sa marker vertikal. azout bann pwen sa trwa lansman. double i konte de fwa, triple t"
+      "rwa fwa, sant eksteryer 25 e sant anndan 50. pli o total i gannyen. bann total egal i en egalite.",
+    "versusTextDartsHorizontal": "orizontal",
+    "versusTextDartsVertical": "vertikal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Dekouver tou bann defi bwar.",
     if (includesDrinkingPrompts)
@@ -12225,6 +12352,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Síla",
     "versusTextBeerPongShoot": "Hodit",
     "versusTextBeerPongCups": "Zbývající kelímky",
+    "versusTextDarts": "Šipky",
+    "versusTextDartsInfo":
+      "Každý hráč hodí tři šipky. Zastavte vodorovnou značku, poté vertikální značku. Sečtěte skóre tří hodů. Dvojky se počítají dvakrát, trojky tři"
+      "krát, vnější střed 25 a vnitřní střed 50. Nejvyšší součet vyhrává. Stejné součty jsou nerozhodné.",
+    "versusTextDartsHorizontal": "Horizontální",
+    "versusTextDartsVertical": "Vertikální",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Objevte každou výzvu k pití.",
     if (includesDrinkingPrompts)
@@ -12771,6 +12904,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Kraft",
     "versusTextBeerPongShoot": "Kast",
     "versusTextBeerPongCups": "Krus tilbage",
+    "versusTextDarts": "Dart",
+    "versusTextDartsInfo":
+      "Hver spiller kaster tre pile. Stop den vandrette markør, derefter den lodrette markør. Tilføj scoren for de tre kast. Double tæller to gange,"
+      " tripler tre gange, det ydre center 25 og det indre center 50. Den højeste total vinder. Lige totaler er uafgjort.",
+    "versusTextDartsHorizontal": "Vandret",
+    "versusTextDartsVertical": "Lodret",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Opdag hver drikkeopfordring.",
     if (includesDrinkingPrompts)
@@ -13309,6 +13448,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Wurfkraft",
     "versusTextBeerPongShoot": "Werfen",
     "versusTextBeerPongCups": "Verbleibende Becher",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Jeder Spieler wirft drei Darts. Stoppt zuerst die horizontale, dann die vertikale Markierung. Addiert die Punkte der drei Würfe. Doppel zähle"
+      "n doppelt, Dreifachfelder dreifach; die äußere Mitte zählt 25, die innere 50. Die höchste Summe gewinnt. Gleiche Summen ergeben ein Unentschi"
+      "eden.",
+    "versusTextDartsHorizontal": "Horizontal",
+    "versusTextDartsVertical": "Vertikal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Entdecken Sie jede Trinkaufforderung.",
     if (includesDrinkingPrompts)
@@ -14433,6 +14579,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ताकत",
     "versusTextBeerPongShoot": "सुट्टो",
     "versusTextBeerPongCups": "बाकी कप",
+    "versusTextDarts": "डार्ट्स",
+    "versusTextDartsInfo":
+      "हर खिलाड़ी त्रै डार्ट फेंकदा ऐ। क्षैतिज निशान बंद करो, फिर खड़ी निशान। त्रै थ्रो दे स्कोर जोड़ो। डबल्स दी गिनती दो बारी, ट्रिपल्स त्रै बारी, "
+      "बाहरी केंद्र 25 ते अंदरूनी केंद्र 50. सारें शा मती कुल जीत। बराबर कुल इक टाई होंदी ऐ।",
+    "versusTextDartsHorizontal": "क्षैतिज",
+    "versusTextDartsVertical": "खड़ी",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीने आह्ले सारे कार्ड खोजो।",
     if (includesDrinkingPrompts)
@@ -15004,6 +15156,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ބާރު",
     "versusTextBeerPongShoot": "އުކާލާ",
     "versusTextBeerPongCups": "ބާކީހުރި ތަށިތައް",
+    "versusTextDarts": "ޑާރޓްސް އެވެ",
+    "versusTextDartsInfo":
+      "ކޮންމެ ކުޅުންތެރިއަކު ތިން ދަނޑި އުކާލައެވެ. ހޮރައިޒޮންޓަލް މާކެރު ހުއްޓާލާ، ދެން ވަރުގަދަ މާކެރެއް ހުއްޓުވާށެވެ. ތިން އުކާލުމުގެ ސްކޯތައް އި"
+      "ތުރުކޮށްލާށެވެ. ޑަބަލްސް ގުނާނީ ދެ ފަހަރު، ޓްރިޕްލްސް ތިން ފަހަރު، ބޭރު ސެންޓަރ 25 އަދި އެތެރޭ ސެންޓަރ 50. އެންމެ ގިނަ ޖުމްލަ މޮޅުވެއެވެ. ހަމ"
+      "ަހަމަ ޖުމްލަތަކަކީ އެއްވަރުވުމެކެވެ.",
+    "versusTextDartsHorizontal": "ހޮރައިޒޮންޓަލް އެވެ",
+    "versusTextDartsVertical": "ވަށައިގެންނެވެ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ބޯން ޖެހޭ ހުރިހާ ކާޑުތަކެއް ހޯދާ.",
     if (includesDrinkingPrompts)
@@ -15562,6 +15721,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ནུས་ཤུགས།",
     "versusTextBeerPongShoot": "བཀོག།",
     "versusTextBeerPongCups": "ལྷག་ལུས་ཕོརཔ།",
+    "versusTextDarts": "མདའ་རྩེད།",
+    "versusTextDartsInfo":
+      "རྩེད་འགྲན་པ་རེ་རེ་གིས་ མདའ་གསུམ་བཏངམ་ཨིན། འཕྲེད་ལ་རྟགས་བཀལ་མི་འདི་བཀག་ཞིནམ་ལས་ ཀེར་ཕྲང་རྟགས་བཀལ་མི་འདི་བཀག། འཕེན་གསུམ་གྱི་སྐུགས་ཚུ་བསྡོམས་དགོ"
+      "། གཉིས་ལྡབ་གཉིས་དང་ གསུམ་ལྡབ་གསུམ་ ཕྱི་ཁའི་ལྟེ་བ་ ༢༥ དང་ ནང་ལྟེ་བ་ ༥༠ རྩིས་རྐྱབ་སྟེ་ བསྡོམས་མཐོ་ཤོས་ཐོབ་མི་འདི་ རྒྱལ་ཁ་ཐོབ་ཨིན། བསྡོམས་རྩིས་འ"
+      "དྲ་མཉམ་ཚུ་ མཐུན་སྒྲིག་ཨིན།",
+    "versusTextDartsHorizontal": "འཕྲེད་ལུགས།",
+    "versusTextDartsVertical": "ཀེར་ཕྲང༌།",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "འཐུང་ཆུའི་བརྡ་སྟོན་རེ་རེ་བཞིན་འཚོལ་ཞིབ་འབད།",
     if (includesDrinkingPrompts)
@@ -16124,6 +16290,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Ŋusẽ",
     "versusTextBeerPongShoot": "Ƒu",
     "versusTextBeerPongCups": "Kɔpu Siwo Susɔ",
+    "versusTextDarts": "Aŋutrɔwo",
+    "versusTextDartsInfo":
+      "Fefewɔla ɖesiaɖe daa aŋutrɔ etɔ̃. Dzudzɔ dzesi si le tsia dzi, emegbe nàtɔ dzesi si le tsitrenu. Tsɔ ƒuƒu etɔ̃awo ƒe xexlẽdzesiwo kpee. Woxlẽ"
+      "a ame eve zi eve, etɔ̃ zi etɔ̃, gota titina 25 eye ememe titina 50. Wo katã ƒe xexlẽme si lolo wue ɖua dzi. Nuƒoƒoƒu ɖekae nye nusi sɔ.",
+    "versusTextDartsHorizontal": "Le tsia dzi",
+    "versusTextDartsVertical": "Tsitrenu",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ke ɖe ahanono ƒe nyawo katã dzi.",
     if (includesDrinkingPrompts)
@@ -16676,6 +16848,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Δύναμη",
     "versusTextBeerPongShoot": "Ρίψη",
     "versusTextBeerPongCups": "Ποτήρια που απομένουν",
+    "versusTextDarts": "Βελάκια",
+    "versusTextDartsInfo":
+      "Κάθε παίκτης ρίχνει τρία βελάκια. Σταματήστε τον οριζόντιο δείκτη και μετά τον κατακόρυφο δείκτη. Προσθέστε τα σκορ των τριών βολών. Τα διπλά"
+      " μετράνε δύο φορές, τα τρίποντα τρεις φορές, το εξωτερικό κέντρο 25 και το εσωτερικό κέντρο 50. Το υψηλότερο σύνολο κερδίζει. Τα ίσα σύνολα ε"
+      "ίναι ισοπαλία.",
+    "versusTextDartsHorizontal": "Οριζόντια",
+    "versusTextDartsVertical": "Κάθετη",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ανακαλύψτε κάθε προτροπή για κατανάλωση.",
     if (includesDrinkingPrompts)
@@ -17214,6 +17393,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Power",
     "versusTextBeerPongShoot": "Throw",
     "versusTextBeerPongCups": "Cups remaining",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Each player throws three darts. Stop the horizontal marker, then the vertical marker. Add the scores of the three throws. Doubles count twice"
+      ", triples three times, the outer center 25 and the inner center 50. The highest total wins. Equal totals are a tie.",
+    "versusTextDartsHorizontal": "Horizontal",
+    "versusTextDartsVertical": "Vertical",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Discover every drinking prompt.",
     if (includesDrinkingPrompts)
@@ -17751,6 +17936,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Potencia",
     "versusTextBeerPongShoot": "Lanzar",
     "versusTextBeerPongCups": "Vasos restantes",
+    "versusTextDarts": "Dardos",
+    "versusTextDartsInfo":
+      "Cada jugador lanza tres dardos. Detén primero el marcador horizontal y después el vertical. Suma los puntos de los tres lanzamientos. Los dob"
+      "les valen el doble y los triples el triple; el centro exterior vale 25 y el interior 50. Gana quien sume más. Si las puntuaciones son iguales"
+      ", hay empate.",
+    "versusTextDartsHorizontal": "Horizontal",
+    "versusTextDartsVertical": "Vertical",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Descubre todas las frases de beber.",
     if (includesDrinkingPrompts)
@@ -18289,6 +18481,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Viskejõud",
     "versusTextBeerPongShoot": "Viska",
     "versusTextBeerPongCups": "Topse alles",
+    "versusTextDarts": "Noolemäng",
+    "versusTextDartsInfo":
+      "Iga mängija viskab kolm noolemängu. Peatage horisontaalne marker, seejärel vertikaalne marker. Lisage kolme viske punktid. Paarismängud lähev"
+      "ad arvesse kaks korda, kolmikud kolm korda, välimine tsenter 25 ja sisetsenter 50. Suurim kogusumma võidab. Võrdsed summad on viik.",
+    "versusTextDartsHorizontal": "Horisontaalne",
+    "versusTextDartsVertical": "Vertikaalne",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Avastage iga joogisoovi.",
     if (includesDrinkingPrompts)
@@ -18828,6 +19026,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "قدرت",
     "versusTextBeerPongShoot": "پرتاب",
     "versusTextBeerPongCups": "لیوان‌های باقی‌مانده",
+    "versusTextDarts": "دارت",
+    "versusTextDartsInfo":
+      "هر بازیکن سه دارت پرتاب می کند. نشانگر افقی و سپس نشانگر عمودی را متوقف کنید. امتیازات سه پرتاب را اضافه کنید. تعداد دو برابر دو بار، سه براب"
+      "ر سه بار، مرکز بیرونی 25 و مرکز داخلی 50 شمارش می شود. بیشترین تعداد برنده می شود. مجموع مساوی مساوی است.",
+    "versusTextDartsHorizontal": "افقی",
+    "versusTextDartsVertical": "عمودی",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "هر دستور نوشیدن را کشف کنید.",
     if (includesDrinkingPrompts)
@@ -19387,6 +19591,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Semmbe",
     "versusTextBeerPongShoot": "Weddu",
     "versusTextBeerPongCups": "Koppuuji heddiiɗi",
+    "versusTextDarts": "Darte",
+    "versusTextDartsInfo":
+      "Kala fiyoowo ina werloo darnde tati. Jokku maande gonnde dow ndee, caggal ɗuum maande gonnde dow ndee. Ɓeydu heen limlebbi werlaaji tati ɗii."
+      " Ɗiɗi ina limtee laabi ɗiɗi, tati laabi tati, cakkital yaajngal 25 e cakkital nderwal 50. Total ɓurngal toowde ina heɓa. Total potngal ko taƴ"
+      "re.",
+    "versusTextDartsHorizontal": "Horizontal",
+    "versusTextDartsVertical": "Daartol",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Yiytu haalaaji yarude fof.",
     if (includesDrinkingPrompts)
@@ -19928,6 +20139,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Voima",
     "versusTextBeerPongShoot": "Heitä",
     "versusTextBeerPongCups": "Mukeja jäljellä",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Jokainen pelaaja heittää kolme tikkaa. Pysäytä vaakamerkki ja sitten pystymerkki. Lisää kolmen heiton pisteet. Tuplaukset lasketaan kahdesti,"
+      " kolmiot kolme kertaa, ulompi keskus 25 ja sisäkeskus 50. Suurin kokonaissumma voittaa. Tasaiset summat ovat tasan.",
+    "versusTextDartsHorizontal": "Vaakasuora",
+    "versusTextDartsVertical": "Pystysuora",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Tutustu kaikkiin juomiskehotuksiin.",
     if (includesDrinkingPrompts)
@@ -20486,6 +20703,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Lakas",
     "versusTextBeerPongShoot": "Ihagis",
     "versusTextBeerPongCups": "Natitirang baso",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Bawat manlalaro ay naghahagis ng tatlong darts. Itigil ang pahalang na marker, pagkatapos ay ang vertical na marker. Idagdag ang mga score ng"
+      " tatlong throws. Ang mga doble ay nagbibilang ng dalawang beses, tatlong beses na triple, ang panlabas na sentro 25 at ang panloob na sentro "
+      "50. Ang pinakamataas na kabuuang panalo. Ang mga pantay na kabuuan ay isang tie.",
+    "versusTextDartsHorizontal": "Pahalang",
+    "versusTextDartsVertical": "Patayo",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Tuklasin ang bawat hamon sa pag-inom.",
     if (includesDrinkingPrompts)
@@ -21028,6 +21252,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Megi",
     "versusTextBeerPongShoot": "Kasta",
     "versusTextBeerPongCups": "Koppar eftir",
+    "versusTextDarts": "Dart",
+    "versusTextDartsInfo":
+      "Hvør leikari kastar tríggjar pílar. Steðga vatnrætta markørinum, síðani loddrætta markørinum. Legg stigini av teimum trimum kastinum saman. T"
+      "vímansleikur telur tvær ferðir, trímansleikur tríggjar ferðir, ytri miðjan 25 og innari miðjan 50. Hægsta samlaða vinnur. Javnar samlaðar eru"
+      " javnleikur.",
+    "versusTextDartsHorizontal": "Vatnrætt",
+    "versusTextDartsVertical": "Loddrætt",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Uppliv hvørja drekkiboð.",
     if (includesDrinkingPrompts)
@@ -21597,6 +21828,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Hlɔnhlɔn",
     "versusTextBeerPongShoot": "Nyì",
     "versusTextBeerPongCups": "Kɔ́fu e kpò lɛ é",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Ayihunmlimlixotɔ́ ɖokpo ɖokpo nɔ nyì hwǐ atɔn. Nɔ ɖó wuntun e ɖò jǐ é te, enɛ gudo hǔn, ɖó wuntun e ɖò te é te. Gɔ́ nú nǔ e è nyì ɖò hwǐ atɔn"
+      " lɛ mɛ é sín kɛ́n lɛ. Mɛ wè lɛ nɔ xà azɔn wè, mɛ atɔn lɛ nɔ xà azɔn atɔ́ɔ́n, tɛntin kɔ́xota tɔn ɔ 25 bɔ tɛntin xomɛ tɔn ɔ 50. Mɛ e kplé bo kp"
+      "lé hugǎn é wɛ nɔ ɖu ɖò ye jí. Totaux égaux wɛ nyí cravate.",
+    "versusTextDartsHorizontal": "Jlɔjlɔ",
+    "versusTextDartsVertical": "Ðò te",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Mɔ ahan nunu tɔn tẹ́nkpɔ́n lɛ bǐ.",
     if (includesDrinkingPrompts)
@@ -22134,6 +22372,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Puissance",
     "versusTextBeerPongShoot": "Lancer",
     "versusTextBeerPongCups": "Gobelets restants",
+    "versusTextDarts": "Fléchettes",
+    "versusTextDartsInfo":
+      "Chaque joueur lance trois fléchettes. Arrêtez d’abord le repère horizontal, puis le vertical. Additionnez les points des trois lancers. Les d"
+      "oubles comptent deux fois, les triples trois fois ; le centre extérieur vaut 25 et le centre intérieur 50. Le total le plus élevé gagne. En c"
+      "as d’égalité, il y a match nul.",
+    "versusTextDartsHorizontal": "Horizontal",
+    "versusTextDartsVertical": "Vertical",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Découvrez chaque invite à boire.",
     if (includesDrinkingPrompts)
@@ -22674,6 +22919,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Mbarete",
     "versusTextBeerPongShoot": "Emombo",
     "versusTextBeerPongCups": "Váso hembýva",
+    "versusTextDarts": "Dardos rehegua",
+    "versusTextDartsInfo":
+      "Káda jugador omombo mbohapy dardo. Ojejoko pe marcador horizontal, upéi pe marcador vertical. Oñemoî umi puntuación mbohapy lanzamiento reheg"
+      "ua. Umi doble oipapa mokõi jey, triple mbohapy jey, centro exterior 25 ha centro interior 50. Total ijyvatevéva ogana. Umi total joja ha’e pe"
+      "teĩ empate.",
+    "versusTextDartsHorizontal": "Horizontal rehegua",
+    "versusTextDartsVertical": "Vertical rehegua",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Eikuaa opa ñe'ẽjoaju bebida je'u rehegua.",
     if (includesDrinkingPrompts)
@@ -23209,6 +23461,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "બળ",
     "versusTextBeerPongShoot": "ફેંકો",
     "versusTextBeerPongCups": "બાકી કપ",
+    "versusTextDarts": "ડાર્ટ્સ",
+    "versusTextDartsInfo":
+      "દરેક ખેલાડી ત્રણ ડાર્ટ ફેંકે છે. આડા માર્કરને રોકો, પછી વર્ટિકલ માર્કર. ત્રણ થ્રોનો સ્કોર ઉમેરો. ડબલ્સની ગણતરી બે વખત, ત્રણ વખત ત્રણ વખત, બાહ"
+      "્ય કેન્દ્ર 25 અને આંતરિક કેન્દ્ર 50. સૌથી વધુ કુલ જીત. સમાન સરવાળો એ ટાઈ છે.",
+    "versusTextDartsHorizontal": "આડી",
+    "versusTextDartsVertical": "વર્ટિકલ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "દરેક પીવાના પ્રોમ્પ્ટ શોધો.",
     if (includesDrinkingPrompts)
@@ -23753,6 +24011,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Ƙarfi",
     "versusTextBeerPongShoot": "Jefa",
     "versusTextBeerPongCups": "Kofunan da suka rage",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Kowane dan wasa yana jefa darts uku. Dakatar da alamar a kwance, sannan alamar a tsaye. Ƙara maki na jefa uku. Biyu suna ƙidaya sau biyu, sau"
+      " uku sau uku, tsakiya na waje 25 da na ciki 50. Mafi girman jimlar nasara. Daidai jimlar kunnen doki ne.",
+    "versusTextDartsHorizontal": "A kwance",
+    "versusTextDartsVertical": "A tsaye",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Gano kowane abin sha.",
     if (includesDrinkingPrompts)
@@ -24272,6 +24536,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "עוצמה",
     "versusTextBeerPongShoot": "זריקה",
     "versusTextBeerPongCups": "כוסות שנותרו",
+    "versusTextDarts": "חצים",
+    "versusTextDartsInfo":
+      "כל שחקן זורק שלושה חצים. עצור את הסמן האופקי, ולאחר מכן את הסמן האנכי. הוסף את התוצאות של שלוש ההטלות. כפילים סופרים פעמיים, שלוש פעמים שלוש "
+      "פעמים, המרכז החיצוני 25 והמרכז הפנימי 50. הסכום הגבוה ביותר מנצח. סכומים שווים הם תיקו.",
+    "versusTextDartsHorizontal": "אופקי",
+    "versusTextDartsVertical": "אנכי",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "גלה כל הנחיה לשתייה.",
     if (includesDrinkingPrompts)
@@ -24822,6 +25092,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ताकत",
     "versusTextBeerPongShoot": "फेंकें",
     "versusTextBeerPongCups": "बचे हुए कप",
+    "versusTextDarts": "डार्ट्स",
+    "versusTextDartsInfo":
+      "हर खिलाड़ी तीन डार्ट फेंकता है। पहले क्षैतिज और फिर ऊर्ध्वाधर संकेतक को रोकें। तीनों फेंकों के अंक जोड़ें। डबल के अंक दो गुने और ट्रिपल के ती"
+      "न गुने होते हैं। बाहरी केंद्र के 25 और भीतरी केंद्र के 50 अंक हैं। सबसे अधिक कुल अंक वाला जीतता है। बराबर अंक होने पर मुकाबला बराबर रहता है।",
+    "versusTextDartsHorizontal": "क्षैतिज",
+    "versusTextDartsVertical": "ऊर्ध्वाधर",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीने के हर संकेत का पता लगाएं।",
     if (includesDrinkingPrompts)
@@ -25359,6 +25635,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Snaga",
     "versusTextBeerPongShoot": "Baci",
     "versusTextBeerPongCups": "Preostale čaše",
+    "versusTextDarts": "Pikado",
+    "versusTextDartsInfo":
+      "Svaki igrač baca tri strelice. Zaustavite vodoravni marker, a zatim okomiti marker. Dodajte rezultate triju bacanja. Parovi se broje dvaput, "
+      "trostruki tri puta, vanjsko središte 25, a unutarnje središte 50. Najveći zbroj pobjeđuje. Jednaki zbrojevi su neriješeni.",
+    "versusTextDartsHorizontal": "Horizontalno",
+    "versusTextDartsVertical": "Okomito",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Otkrijte svaki upit za piće.",
     if (includesDrinkingPrompts)
@@ -25896,6 +26178,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Fòs",
     "versusTextBeerPongShoot": "Voye",
     "versusTextBeerPongCups": "Gode ki rete",
+    "versusTextDarts": "Flechèt",
+    "versusTextDartsInfo":
+      "Chak jwè lanse twa flechèt. Sispann makè orizontal la, Lè sa a, makè vètikal la. Add nòt yo nan twa jete yo. Double konte de fwa, trip twa fw"
+      "a, sant eksteryè a 25 ak sant enteryè a 50. Total ki pi wo a genyen. Total egal se yon menm kantite vòt.",
+    "versusTextDartsHorizontal": "Orizontal",
+    "versusTextDartsVertical": "Vètikal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Dekouvri chak èd memwa pou bwè.",
     if (includesDrinkingPrompts)
@@ -26443,6 +26731,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Erő",
     "versusTextBeerPongShoot": "Dobás",
     "versusTextBeerPongCups": "Maradék poharak",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Minden játékos három nyilat dob. Állítsa le a vízszintes, majd a függőleges jelölőt. Add össze a három dobás pontszámát. A duplák kétszer szá"
+      "mítanak, a triplák háromszor, a külső center 25, a belső center pedig 50. A legtöbb nyer. Az egyenlő összegek döntetlent jelentenek.",
+    "versusTextDartsHorizontal": "Vízszintes",
+    "versusTextDartsVertical": "Függőleges",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Fedezzen fel minden ivásra vonatkozó javaslatot.",
     if (includesDrinkingPrompts)
@@ -26989,6 +27283,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Ուժ",
     "versusTextBeerPongShoot": "Նետել",
     "versusTextBeerPongCups": "Մնացած բաժակներ",
+    "versusTextDarts": "Տեգեր",
+    "versusTextDartsInfo":
+      "Յուրաքանչյուր խաղացող նետում է երեք տեգ: Դադարեցրեք հորիզոնական մարկերը, ապա ուղղահայաց մարկերը: Ավելացրե՛ք երեք նետումների միավորները: Դուբլ"
+      "երը հաշվում են երկու անգամ, եռապատկվում են երեք անգամ, արտաքին կենտրոնը՝ 25, իսկ ներքինը՝ 50: Ամենաբարձր ընդհանուրը հաղթում է: Հավասար ընդհան"
+      "ուր գումարները հավասար են:",
+    "versusTextDartsHorizontal": "Հորիզոնական",
+    "versusTextDartsVertical": "Ուղղահայաց",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Բացահայտեք խմելու յուրաքանչյուր հուշում:",
     if (includesDrinkingPrompts)
@@ -27536,6 +27837,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Tenaga",
     "versusTextBeerPongShoot": "Lempar",
     "versusTextBeerPongCups": "Gelas tersisa",
+    "versusTextDarts": "Anak panah",
+    "versusTextDartsInfo":
+      "Setiap pemain melempar tiga anak panah. Hentikan penanda horizontal, lalu penanda vertikal. Tambahkan skor dari tiga lemparan. Ganda dihitung"
+      " dua kali, tiga kali lipat tiga kali, pusat luar 25 dan pusat dalam 50. Total kemenangan tertinggi. Jumlah yang sama adalah seri.",
+    "versusTextDartsHorizontal": "Horisontal",
+    "versusTextDartsVertical": "Vertikal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Temukan setiap perintah minum.",
     if (includesDrinkingPrompts)
@@ -28081,6 +28388,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Ike",
     "versusTextBeerPongShoot": "Tụa",
     "versusTextBeerPongCups": "Iko fọdụrụ",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Onye ọkpụkpọ ọ bụla na-atụba darts atọ. Kwụsị akara nrịbama kwụ ọtọ, emesia akara kwụ ọtọ. Tinye akara nke ịtụfu atọ ahụ. Ugboro abụọ na-agụ "
+      "ugboro abụọ, okpukpu atọ ugboro atọ, etiti dị n'èzí 25 na etiti ime 50. Ngụkọta kachasị elu na-enweta mmeri. Ngụkọta nha anya bụ taị.",
+    "versusTextDartsHorizontal": "Kehoraizin",
+    "versusTextDartsVertical": "kwụ ọtọ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Chọpụta ngwa ngwa mmanya ọ bụla.",
     if (includesDrinkingPrompts)
@@ -29145,6 +29458,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Kraftur",
     "versusTextBeerPongShoot": "Kasta",
     "versusTextBeerPongCups": "Glös eftir",
+    "versusTextDarts": "Pílukast",
+    "versusTextDartsInfo":
+      "Hver leikmaður kastar þremur pílum. Stöðvaðu lárétta merkið og síðan lóðrétta merkið. Bættu við stigum úr köstunum þremur. Tvímenningur gildi"
+      "r tvisvar, þrefaldur þrisvar sinnum, ytri miðju 25 og innri miðja 50. Hæsti heildarfjöldi vinnur. Jöfn heildartölur eru jafntefli.",
+    "versusTextDartsHorizontal": "Lárétt",
+    "versusTextDartsVertical": "Lóðrétt",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Uppgötvaðu hverja drykkjuboð.",
     if (includesDrinkingPrompts)
@@ -29681,6 +30000,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Potenza",
     "versusTextBeerPongShoot": "Lancia",
     "versusTextBeerPongCups": "Bicchieri rimasti",
+    "versusTextDarts": "Freccette",
+    "versusTextDartsInfo":
+      "Ogni giocatore lancia tre freccette. Ferma il marcatore orizzontale, poi il marcatore verticale. Somma i punteggi dei tre lanci. I doppi cont"
+      "ano due volte, i tripli tre volte, il centro esterno 25 e il centro interno 50. Vince il totale più alto. Totali uguali costituiscono un pare"
+      "ggio.",
+    "versusTextDartsHorizontal": "Orizzontale",
+    "versusTextDartsVertical": "Verticale",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Scopri ogni suggerimento per bere.",
     if (includesDrinkingPrompts)
@@ -30183,6 +30509,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "強さ",
     "versusTextBeerPongShoot": "投げる",
     "versusTextBeerPongCups": "残りのカップ",
+    "versusTextDarts": "ダーツ",
+    "versusTextDartsInfo": "各プレイヤーは3投します。横のマーカーを止めてから、縦のマーカーを止めます。3投の得点を合計します。ダブルは2倍、トリプルは3倍、外側の中心は25点、内側は50点です。合計点が高い方の勝ちです。同点なら引き分けです。",
+    "versusTextDartsHorizontal": "水平",
+    "versusTextDartsVertical": "垂直",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "あらゆる飲酒のプロンプトを発見してください。",
     if (includesDrinkingPrompts)
@@ -30722,6 +31052,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Daya",
     "versusTextBeerPongShoot": "Uncalaké",
     "versusTextBeerPongCups": "Gelas sing isih ana",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Saben pemain mbuwang telung panah. Mungkasi tandha horisontal, banjur tandha vertikal. Tambah skor saka telung uncalan. Ganda count kaping pi"
+      "ndho, telung kaping telu, tengah njaba 25 lan tengah utama 50. Total paling menang . Total padha dasi.",
+    "versusTextDartsHorizontal": "Horisontal",
+    "versusTextDartsVertical": "Vertikal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Temokna kabeh ukara ngombe.",
     if (includesDrinkingPrompts)
@@ -31268,6 +31604,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ძალა",
     "versusTextBeerPongShoot": "ისროლე",
     "versusTextBeerPongCups": "დარჩენილი ჭიქები",
+    "versusTextDarts": "ისრები",
+    "versusTextDartsInfo":
+      "თითოეული მოთამაშე ისვრის სამ დარტს. გააჩერეთ ჰორიზონტალური მარკერი, შემდეგ ვერტიკალური მარკერი. დაამატეთ სამი სროლის ქულები. ორმაგი ითვლის ორ"
+      "ჯერ, სამჯერ სამჯერ, გარე ცენტრი 25 და შიდა ცენტრი 50. ყველაზე მაღალი ჯამი იმარჯვებს. თანაბარი ჯამები არის ფრე.",
+    "versusTextDartsHorizontal": "ჰორიზონტალური",
+    "versusTextDartsVertical": "ვერტიკალური",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "აღმოაჩინეთ ყველა სასმელის მოთხოვნა.",
     if (includesDrinkingPrompts)
@@ -32982,6 +33324,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Gumhpraw",
     "versusTextBeerPongShoot": "Kabai",
     "versusTextBeerPongCups": "Mija nga ai ni",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Masha langai mi gaw dart masum lang kabai ai. Horizontal marker hpe jahkring kau u, dai hpang vertical marker hpe jahkring kau u. Dai masum l"
+      "ang gap ai a jahpan ni hpe jat bang u. Doubles hpe lahkawng lang, triple hpe masum lang hti nna, shinggan center 25, kata center 50. Total la"
+      "w dik ai wa gaw awng dang ai. Maren mara total ni gaw tie re.",
+    "versusTextDartsHorizontal": "Dingdung hku",
+    "versusTextDartsVertical": "Dingyang",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Lu na ga ni yawng hpe tam mu u.",
     if (includesDrinkingPrompts)
@@ -34119,6 +34468,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Ngolo",
     "versusTextBeerPongShoot": "Losa",
     "versusTextBeerPongCups": "Bakopo yina me bikala",
+    "versusTextDarts": "Bafleche",
+    "versusTextDartsInfo":
+      "Konso nsaka ke losaka batolotolo tatu. Kangisa kidimbu ya kulala, na nima kidimbu ya kutelama. Yika bapoint ya ba throw tatu. Ba double ke ta"
+      "nga mbala zole, ba triple mbala tatu, centre ya nganda 25 mpe centre ya kati 50. Total ya kuluta mingi ke nunga. Ba totale ya kufwanana kele "
+      "cravate.",
+    "versusTextDartsHorizontal": "Kulala",
+    "versusTextDartsVertical": "Kutelama",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Mona bamambu yonso ya kunwa malafu.",
     if (includesDrinkingPrompts)
@@ -34660,6 +35016,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Күш",
     "versusTextBeerPongShoot": "Лақтыр",
     "versusTextBeerPongCups": "Қалған стақандар",
+    "versusTextDarts": "Дартс",
+    "versusTextDartsInfo":
+      "Әр ойыншы үш жебе лақтырады. Көлденең маркерді, содан кейін тік маркерді тоқтатыңыз. Үш лақтырудың ұпайларын қосыңыз. Жұптар екі рет, үш есе "
+      "үш рет, сыртқы орталық 25 және ішкі орталық 50. Ең көп жалпы жеңіске жетеді. Бірдей қорытындылар тең болады.",
+    "versusTextDartsHorizontal": "Көлденең",
+    "versusTextDartsVertical": "Тік",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Әрбір ішімдікті табыңыз.",
     if (includesDrinkingPrompts)
@@ -35226,6 +35588,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Nukik",
     "versusTextBeerPongShoot": "Igiguk",
     "versusTextBeerPongCups": "Koppit sinneruttut",
+    "versusTextDarts": "Dart",
+    "versusTextDartsInfo":
+      "Arsaattartut ataasiakkaat pingasut dart-inik katersuipput. Horisontalimik nalunaarsuineq unitsiguk, taava vertikalimik nalunaarsuineq. Kassin"
+      "erit pingasut score-iat ilanngukkit. Marloriarluni marloriarluni naatsorsorneqartarpoq, marloriarluni marloriarluni, avatangiisit 25-t aammal"
+      "u innermik anitsisartoq 50. Katillugit annerpaaq ajugaasarpoq. Eqqissisimasumik katillugit tassaapput eqimattat.",
+    "versusTextDartsHorizontal": "Napparissumik",
+    "versusTextDartsVertical": "Vertikalimik",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Imigassartornissamut piumasaqaatit tamarmik nassaariuk.",
     if (includesDrinkingPrompts)
@@ -35764,6 +36133,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "កម្លាំង",
     "versusTextBeerPongShoot": "បោះ",
     "versusTextBeerPongCups": "ពែងនៅសល់",
+    "versusTextDarts": "ព្រួញ",
+    "versusTextDartsInfo":
+      "អ្នកលេងម្នាក់ៗបោះព្រួញបី។ បញ្ឈប់សញ្ញាសម្គាល់ផ្ដេក បន្ទាប់មកសញ្ញាសម្គាល់បញ្ឈរ។ បន្ថែមពិន្ទុនៃការបោះទាំងបី។ រាប់ពីរដង គុណបីដង មជ្ឈមណ្ឌលខាងក្រៅ "
+      "25 និងកណ្តាលខាងក្នុង 50។ ការឈ្នះសរុបខ្ពស់បំផុត។ ចំនួនសរុបស្មើគ្នាគឺស្មើ។",
+    "versusTextDartsHorizontal": "ផ្ដេក",
+    "versusTextDartsVertical": "បញ្ឈរ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ស្វែងយល់ពីរាល់ការជម្រុញការផឹក។",
     if (includesDrinkingPrompts)
@@ -36311,6 +36686,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ಬಲ",
     "versusTextBeerPongShoot": "ಎಸೆಯಿರಿ",
     "versusTextBeerPongCups": "ಉಳಿದ ಕಪ್‌ಗಳು",
+    "versusTextDarts": "ಡಾರ್ಟ್ಸ್",
+    "versusTextDartsInfo":
+      "ಪ್ರತಿ ಆಟಗಾರನು ಮೂರು ಡಾರ್ಟ್ಗಳನ್ನು ಎಸೆಯುತ್ತಾನೆ. ಸಮತಲ ಮಾರ್ಕರ್ ಅನ್ನು ನಿಲ್ಲಿಸಿ, ನಂತರ ಲಂಬ ಮಾರ್ಕರ್. ಮೂರು ಎಸೆತಗಳ ಅಂಕಗಳನ್ನು ಸೇರಿಸಿ. ಡಬಲ್ಸ್ ಎಣಿಕೆ ಎರಡು ಬ"
+      "ಾರಿ, ಮೂರು ಬಾರಿ ಮೂರು ಬಾರಿ, ಹೊರ ಕೇಂದ್ರ 25 ಮತ್ತು ಒಳ ಕೇಂದ್ರ 50. ಅತ್ಯಧಿಕ ಒಟ್ಟು ಗೆಲುವುಗಳು. ಸಮಾನ ಮೊತ್ತವು ಟೈ ಆಗಿದೆ.",
+    "versusTextDartsHorizontal": "ಸಮತಲ",
+    "versusTextDartsVertical": "ಲಂಬವಾದ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ಪ್ರತಿ ಕುಡಿಯುವ ಪ್ರಾಂಪ್ಟ್ ಅನ್ನು ಅನ್ವೇಷಿಸಿ.",
     if (includesDrinkingPrompts)
@@ -36816,6 +37197,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "힘",
     "versusTextBeerPongShoot": "던지기",
     "versusTextBeerPongCups": "남은 컵",
+    "versusTextDarts": "다트",
+    "versusTextDartsInfo":
+      "각 플레이어는 세 개의 다트를 던집니다. 수평 마커를 중지한 다음 수직 마커를 중지합니다. 세 번 던진 점수를 더하세요. 더블은 2번, 트리플은 3번으로 계산되며 바깥쪽 중앙은 25, 안쪽 중앙은 50입니다. 합계가 가장 높은 쪽이 승리합니다. 합계가 "
+      "동일하면 동점입니다.",
+    "versusTextDartsHorizontal": "수평",
+    "versusTextDartsVertical": "수직",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "모든 음주 관련 메시지를 알아보세요.",
     if (includesDrinkingPrompts)
@@ -37352,6 +37739,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ताकद",
     "versusTextBeerPongShoot": "उडयात",
     "versusTextBeerPongCups": "उरिल्ले कप",
+    "versusTextDarts": "डार्ट्स हें नांव",
+    "versusTextDartsInfo":
+      "दरेक खेळगडो तीन बाण उडयता. आडवो मार्कर थांबयात, मागीर उबो मार्कर. तीन फेकांचे गूण जोडचे. डबल्स दोन फावटीं, तिगून तीन फावटीं, भायलो केंद्र 25 "
+      "आनी भितरलो केंद्र 50. सगळ्यांत चड वट्ट जैतिवंत जाता. समान एकूण हें एक बरोबरीचें आसता.",
+    "versusTextDartsHorizontal": "आडवें आसता",
+    "versusTextDartsVertical": "उबें आसता",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "दरेक पिवपाचो संकेत सोदून काडात.",
     if (includesDrinkingPrompts)
@@ -38439,6 +38832,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Pawa",
     "versusTextBeerPongShoot": "Trow",
     "versusTextBeerPongCups": "Kɔp dɛn we lɛf",
+    "versusTextDarts": "Dart dɛn",
+    "versusTextDartsInfo":
+      "Ɛni wan pan di wan dɛn we de ple kin trowe tri dart. Stɔp di ɔrizɔntal mak, dɔn di vertikal mak. Ad di skɔ dɛn fɔ di tri trowe dɛn. Dabl dɛn "
+      "kin kɔnt tu tɛm, tripl dɛn kin kɔnt tri tɛm, di ɔda sɛnta na 25 ɛn di insay sɛnta na 50. Di ays tɔtal kin win. Ikual totɛl na tay.",
+    "versusTextDartsHorizontal": "Ɔrizɔntal wan",
+    "versusTextDartsVertical": "Vɛtikal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Fɛn ɔl di tok fɔ drin.",
     if (includesDrinkingPrompts)
@@ -39552,6 +39951,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Hêz",
     "versusTextBeerPongShoot": "Bavêje",
     "versusTextBeerPongCups": "Qedehên mayî",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Her lîstikvanek sê dartan davêje. Nîşana horizontî, dûv re jî nîşana vertîkal rawestînin. Pûanên sê avêtinan zêde bikin. Ducaran du caran dih"
+      "ejmêrin, sê caran sê caran, navenda derve 25 û navenda hundur 50. Bi giştî ya herî bilind serdikeve. Tevheviyên wekhev yek in.",
+    "versusTextDartsHorizontal": "Horizontal",
+    "versusTextDartsVertical": "Vertical",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Hemû peywirên vexwarinê keşf bike.",
     if (includesDrinkingPrompts)
@@ -40094,6 +40499,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Күч",
     "versusTextBeerPongShoot": "Ыргыт",
     "versusTextBeerPongCups": "Калган стакандар",
+    "versusTextDarts": "Дартс",
+    "versusTextDartsInfo":
+      "Ар бир оюнчу үч жебе ыргытат. Горизонталдык маркерди, андан кийин вертикалдуу маркерди токтотуңуз. Үч ыргытуунун упайларын кошуңуз. Жуптар эк"
+      "и эсе, үч эсе үч эсе, сырткы борбор 25 жана ички борбор 50 эсептелет. Жалпысынан эң көп жеңишке жеткен. Бирдей жыйынтыктар тең болуп саналат.",
+    "versusTextDartsHorizontal": "Горизонталдуу",
+    "versusTextDartsVertical": "Вертикалдуу",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ар бир ичимдикти табыңыз.",
     if (includesDrinkingPrompts)
@@ -40660,6 +41071,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Kraaft",
     "versusTextBeerPongShoot": "Geheien",
     "versusTextBeerPongCups": "Becheren iwwreg",
+    "versusTextDarts": "Dart",
+    "versusTextDartsInfo":
+      "All Spiller werft dräi Dart. Stop den horizontalen Marker, dann de vertikale Marker. Füügt d'Punkten vun den dräi Werp. Duebel zielt zweemol,"
+      " dräimol dräimol, de baussenzegen Zentrum 25 an den bannenzegen Zentrum 50. Den héchsten Total gewënnt. Gläich Ganzen sinn eng Tie.",
+    "versusTextDartsHorizontal": "Horizontal",
+    "versusTextDartsVertical": "Vertikal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Entdeck all d'Drénkaufgaben.",
     if (includesDrinkingPrompts)
@@ -41208,6 +41625,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Amaanyi",
     "versusTextBeerPongShoot": "Suula",
     "versusTextBeerPongCups": "Ebikopo ebisigadde",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Buli muzannyi akuba emisinde esatu. Yimirizza akabonero akawanvu, olwo akabonero akayimiridde. Gattako obubonero bw’okusuula essatu. Doubles "
+      "zibala emirundi ebiri, triples emirundi esatu, outer center 25 ate inner center 50. Omugatte ogusinga obunene gwe guwangula. Omugatte ogw’enk"
+      "anankana guba gwa kukwatagana.",
+    "versusTextDartsHorizontal": "Okwesimbye (horizontal).",
+    "versusTextDartsVertical": "Ensimbye",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Zuula ebigambo byonna eby'okunywa.",
     if (includesDrinkingPrompts)
@@ -41774,6 +42198,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Nguya",
     "versusTextBeerPongShoot": "Bwaká",
     "versusTextBeerPongCups": "Bakɔpɔ oyo etikali",
+    "versusTextDarts": "Ba flèches",
+    "versusTextDartsInfo":
+      "Mosani mokomoko abwakaka baflɛ́mɛ misato. Tika elembo ya horizontal, na sima marqueur vertical. Bakisa ba scores ya ba lancements misato. Dou"
+      "bles etangamaka mbala mibale, triples mbala misato, centre ya libanda 25 mpe centre ya kati 50. Total oyo eleki likolo elongi. Ba totals égal"
+      "es ezali égalité.",
+    "versusTextDartsHorizontal": "Horizontal ezali",
+    "versusTextDartsVertical": "Vertical",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Mona mimekano nyonso ya komɛla.",
     if (includesDrinkingPrompts)
@@ -42302,6 +42733,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ແຮງໂຍນ",
     "versusTextBeerPongShoot": "ໂຍນ",
     "versusTextBeerPongCups": "ຈອກທີ່ເຫຼືອ",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "ແຕ່ລະຜູ້ນຖິ້ມສາມ Darts. ຢຸດເຄື່ອງໝາຍແນວນອນ, ຈາກນັ້ນເຄື່ອງໝາຍແນວຕັ້ງ. ເພີ່ມຄະແນນຂອງສາມຖິ້ມ. Doubles ນັບສອງຄັ້ງ, triples ສາມຄັ້ງ, ສູນນອກ 25 ແລະ"
+      "ສູນກາງພາຍໃນ 50. ຊະນະທັງຫມົດສູງສຸດ. ຈຳນວນເທົ່າກັນແມ່ນສະເໝີກັນ.",
+    "versusTextDartsHorizontal": "ລວງນອນ",
+    "versusTextDartsVertical": "ຕັ້ງ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ຄົ້ນພົບທຸກໆການກະຕຸ້ນການດື່ມ.",
     if (includesDrinkingPrompts)
@@ -42847,6 +43284,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Jėga",
     "versusTextBeerPongShoot": "Mesti",
     "versusTextBeerPongCups": "Likę puodeliai",
+    "versusTextDarts": "Smiginis",
+    "versusTextDartsInfo":
+      "Kiekvienas žaidėjas meta po tris smiginius. Sustabdykite horizontalųjį žymeklį, tada vertikalųjį žymeklį. Sudėkite trijų metimų rezultatus. D"
+      "vigubai skaičiuojami du kartus, trigubai tris kartus, išorinis centras – 25, o vidinis centras – 50. Laimi daugiausiai. Lygiosios sumos.",
+    "versusTextDartsHorizontal": "Horizontalus",
+    "versusTextDartsVertical": "Vertikalus",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Atraskite kiekvieną raginimą gerti.",
     if (includesDrinkingPrompts)
@@ -44001,6 +44444,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Bukole",
     "versusTextBeerPongShoot": "Sela",
     "versusTextBeerPongCups": "Bikopo bishala",
+    "versusTextDarts": "Mikete",
+    "versusTextDartsInfo":
+      "Muena manaya yonso udi wela mikete isatu. Imanyika tshimanyishilu tshia kuulu, pashishe tshimanyishilu tshia kuulu. Weja bipeta bia bipeta bi"
+      "satu. Bibidi bidi bibala misangu ibidi, bisatu misangu isatu, tshitupa tshia pambelu 25 ne tshitupa tshia munda 50. Muntu mutambe bunene udi "
+      "utshimuna. Bungi bua muomumue budi bupetangana.",
+    "versusTextDartsHorizontal": "Mutangile",
+    "versusTextDartsVertical": "Tshibandilu",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Mona nkonko yonso ya kunua.",
     if (includesDrinkingPrompts)
@@ -44543,6 +44993,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Spēks",
     "versusTextBeerPongShoot": "Mest",
     "versusTextBeerPongCups": "Atlikušās glāzītes",
+    "versusTextDarts": "Šautriņas",
+    "versusTextDartsInfo":
+      "Katrs spēlētājs izmet trīs šautriņas. Apturiet horizontālo marķieri, pēc tam vertikālo marķieri. Pievienojiet trīs metienu rezultātus. Dubult"
+      "spēles tiek ieskaitītas divreiz, trīskārši trīs reizes, ārējais centrs 25 un iekšējais centrs 50. Uzvar lielākā summa. Vienādas summas ir nei"
+      "zšķirts.",
+    "versusTextDartsHorizontal": "Horizontāli",
+    "versusTextDartsVertical": "Vertikāli",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Atklājiet katru dzeršanas aicinājumu.",
     if (includesDrinkingPrompts)
@@ -45637,6 +46094,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "शक्ति",
     "versusTextBeerPongShoot": "फेकू",
     "versusTextBeerPongCups": "बाँचल कप",
+    "versusTextDarts": "डार्ट्स",
+    "versusTextDartsInfo":
+      "प्रत्येक खिलाड़ी तीन टा डार्ट फेकैत अछि। क्षैतिज मार्कर बंद करू, फेर ऊर्ध्वाधर मार्कर। तीनू फेक के स्कोर जोड़ू। युगल के गिनती दू बेर, ट्रिपल "
+      "तीन बेर, बाहरी केंद्र 25 आ भीतरी केंद्र 50. सब सं बेसी कुल जीत. बराबर कुल टाई होइत अछि।",
+    "versusTextDartsHorizontal": "क्षैतिज",
+    "versusTextDartsVertical": "ऊर्ध्वाधर",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीबाक सभ प्रश्न आ चुनौती खोजू।",
     if (includesDrinkingPrompts)
@@ -46759,6 +47222,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Lafors",
     "versusTextBeerPongShoot": "Zete",
     "versusTextBeerPongCups": "Goble ki reste",
+    "versusTextDarts": "Bann fles",
+    "versusTextDartsInfo":
+      "Sak zwer zet trwa dart. Aret marker orizontal, apre marker vertikal. Azout bann skor sa trwa lansman-la. Bann doub konte de fwa, bann trip tr"
+      "wa fwa, sant andeor 25 ek sant interyer 50. Pli gran total gagne. Bann total egal se enn egalite.",
+    "versusTextDartsHorizontal": "Orizontal",
+    "versusTextDartsVertical": "Vertikal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Dekouver tou bann fraz lor bwar.",
     if (includesDrinkingPrompts)
@@ -47341,6 +47810,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Hery",
     "versusTextBeerPongShoot": "Atsipazo",
     "versusTextBeerPongCups": "Kaopy sisa",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Ny mpilalao tsirairay dia manipy zana-tsipìka telo. Atsaharo ny marika mitsivalana, avy eo ny marika mitsangana. Ampio ny isa amin'ny tifitra"
+      " telo. Ny roa tonta dia manisa indroa, in-telo in-telo, ny afovoany ivelany 25 ary ny afovoany anatiny 50. Ny totalin'ny avo indrindra no man"
+      "dresy. Ny fitambarany mitovy dia tady.",
+    "versusTextDartsHorizontal": "Marindrano",
+    "versusTextDartsVertical": "Mitsangana",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Fantaro ny toromarika rehetra momba ny fisotroana.",
     if (includesDrinkingPrompts)
@@ -47881,6 +48357,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Сила",
     "versusTextBeerPongShoot": "Фрли",
     "versusTextBeerPongCups": "Преостанати чаши",
+    "versusTextDarts": "Пикадо",
+    "versusTextDartsInfo":
+      "Секој играч фрла три пикадо. Запрете го хоризонталниот маркер, потоа вертикалниот маркер. Додадете ги резултатите од трите фрлања. Двојките с"
+      "е бројат двапати, тројките три пати, надворешниот центар 25 и внатрешниот центар 50. Највисокиот вкупен победува. Еднакви збирки се нерешени.",
+    "versusTextDartsHorizontal": "Хоризонтална",
+    "versusTextDartsVertical": "Вертикална",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Откријте го секое барање за пиење.",
     if (includesDrinkingPrompts)
@@ -48433,6 +48915,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ശക്തി",
     "versusTextBeerPongShoot": "എറിയുക",
     "versusTextBeerPongCups": "ബാക്കിയുള്ള കപ്പുകൾ",
+    "versusTextDarts": "ഡാർട്ടുകൾ",
+    "versusTextDartsInfo":
+      "ഓരോ കളിക്കാരനും മൂന്ന് ഡാർട്ടുകൾ എറിയുന്നു. തിരശ്ചീന മാർക്കർ നിർത്തുക, തുടർന്ന് ലംബ മാർക്കർ. മൂന്ന് ത്രോകളുടെ സ്കോറുകൾ ചേർക്കുക. ഡബിൾസ് രണ്ട്"
+      " തവണ, ട്രിപ്പിൾസ് മൂന്ന് തവണ, പുറത്തെ മധ്യഭാഗം 25, അകത്തെ കേന്ദ്രം 50. ഏറ്റവും ഉയർന്ന ആകെ വിജയങ്ങൾ. തുല്യ തുകകൾ സമനിലയാണ്.",
+    "versusTextDartsHorizontal": "തിരശ്ചീനമായി",
+    "versusTextDartsVertical": "ലംബമായ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "എല്ലാ മദ്യപാന നിർദ്ദേശങ്ങളും കണ്ടെത്തുക.",
     if (includesDrinkingPrompts)
@@ -48974,6 +49462,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Хүч",
     "versusTextBeerPongShoot": "Шидэх",
     "versusTextBeerPongCups": "Үлдсэн аяга",
+    "versusTextDarts": "Дартс",
+    "versusTextDartsInfo":
+      "Тоглогч бүр гурван сум шиддэг. Хэвтээ тэмдэглэгээ, дараа нь босоо тэмдэглэгээг зогсоо. Гурван шидэлтийн оноог нэмнэ үү. Хосыг хоёр удаа, гурв"
+      "ыг гурван удаа, гадна төвийг 25, дотоод төвийг 50 гэж тооцдог. Нийт хамгийн өндөр нь хождог. Тэнцүү нийлбэрүүд тэнцэнэ.",
+    "versusTextDartsHorizontal": "Хэвтээ",
+    "versusTextDartsVertical": "Босоо",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Архи уух бүх цагийг олж мэдээрэй.",
     if (includesDrinkingPrompts)
@@ -49532,6 +50026,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "পাঙ্গল",
     "versusTextBeerPongShoot": "তাংথকউ",
     "versusTextBeerPongCups": "লৈহৌরিবা কপশিং",
+    "versusTextDarts": "ꯗꯥꯔꯇꯁꯤꯡ꯫",
+    "versusTextDartsInfo":
+      "ꯄ꯭ꯂꯦꯌꯥꯔ ꯈꯨꯗꯤꯡꯃꯛꯅꯥ ꯗꯥꯔꯠ ꯑꯍꯨꯝ ꯊꯥꯏ꯫ ꯍꯣꯔꯥꯏꯖꯣꯟꯇꯦꯜ ꯃꯥꯔꯀꯔ ꯑꯗꯨ ꯊꯤꯡꯖꯤꯜꯂꯨ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗꯥ ꯚꯔꯇꯤꯀꯦꯜ ꯃꯥꯔꯀꯔ ꯑꯗꯨ ꯊꯤꯡꯖꯤꯜꯂꯨ꯫ ꯊ꯭ꯔꯣ ꯑꯍꯨꯝ ꯑꯗꯨꯒꯤ ꯁ꯭ꯀꯣꯔꯁꯤꯡ ꯑꯗꯨ ꯍꯥꯄꯆꯤꯜ"
+      "ꯂꯨ꯫ ꯗꯕꯂꯁꯤꯡꯅꯥ ꯑꯅꯤꯔꯛ ꯀꯥꯎꯟꯇ ꯇꯧꯏ, ꯇ꯭ꯔꯤꯄꯜ ꯑꯍꯨꯝ ꯊꯣꯛꯅꯥ, ꯃꯄꯥꯅꯒꯤ ꯁꯦꯟꯇꯔ ꯲꯵ ꯑꯃꯁꯨꯡ ꯃꯅꯨꯡꯒꯤ ꯁꯦꯟꯇꯔꯅꯥ ꯵꯰, ꯈ꯭ꯕꯥꯏꯗꯒꯤ ꯋꯥꯡꯕꯥ ꯑꯄꯨꯅꯕꯥ ꯃꯥꯏꯄꯥꯀꯏ꯫ ꯆꯞ ꯃꯥꯟꯅꯕꯥ ꯑꯄꯨꯅꯕꯥ ꯑꯁꯤ"
+      " ꯇꯩꯌꯕꯅꯤ꯫",
+    "versusTextDartsHorizontal": "ꯍꯣꯔꯥꯏꯖꯣꯟꯇꯦꯜ ꯑꯣꯏꯕꯥ꯫",
+    "versusTextDartsVertical": "ꯚꯔꯇꯤꯀꯦꯜ ꯑꯣꯏꯕꯥ꯫",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "য়ু থকপগী ৱাফম পুম্নমক খংদোকউ।",
     if (includesDrinkingPrompts)
@@ -51177,6 +51678,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ताकद",
     "versusTextBeerPongShoot": "फेका",
     "versusTextBeerPongCups": "उरलेले कप",
+    "versusTextDarts": "डार्ट्स",
+    "versusTextDartsInfo":
+      "प्रत्येक खेळाडू तीन डार्ट्स फेकतो. क्षैतिज मार्कर थांबवा, नंतर अनुलंब मार्कर. तीन फेकांचे गुण जोडा. दुहेरीची संख्या दोनदा, तिप्पट तीन वेळा, ब"
+      "ाह्य केंद्र 25 आणि अंतर्गत केंद्र 50. एकूण सर्वाधिक विजय. समान बेरीज एक टाय आहे.",
+    "versusTextDartsHorizontal": "क्षैतिज",
+    "versusTextDartsVertical": "उभ्या",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पिण्याचे प्रत्येक प्रॉम्प्ट शोधा.",
     if (includesDrinkingPrompts)
@@ -51723,6 +52230,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Daya",
     "versusTextBeerPongShoot": "Baling",
     "versusTextBeerPongCups": "Baki cawan",
+    "versusTextDarts": "dart",
+    "versusTextDartsInfo":
+      "Setiap pemain melontar tiga dart. Hentikan penanda mendatar, kemudian penanda menegak. Tambah markah bagi tiga balingan. Beregu dikira dua ka"
+      "li, tiga kali ganda, pusat luar 25 dan pusat dalam 50. Jumlah kemenangan tertinggi. Jumlah yang sama adalah seri.",
+    "versusTextDartsHorizontal": "Mendatar",
+    "versusTextDartsVertical": "Menegak",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Temui setiap gesaan minum.",
     if (includesDrinkingPrompts)
@@ -52267,6 +52780,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Qawwa",
     "versusTextBeerPongShoot": "Itfa'",
     "versusTextBeerPongCups": "Tazzi li fadal",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Kull plejer jitfa tliet darts. Waqqaf il-markatur orizzontali, imbagħad il-markatur vertikali. Żid il-punteġġi tat-tliet throws. Id-doppji jg"
+      "ħoddu darbtejn, it-tripli tliet darbiet, iċ-ċentru ta’ barra 25 u ċ-ċentru ta’ ġewwa 50. L-ogħla total jirbaħ. Totali ugwali huma parità.",
+    "versusTextDartsHorizontal": "Orizzontali",
+    "versusTextDartsVertical": "Vertikali",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Skopri kull pront tax-xorb.",
     if (includesDrinkingPrompts)
@@ -52819,6 +53338,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "အား",
     "versusTextBeerPongShoot": "ပစ်ပါ",
     "versusTextBeerPongCups": "ကျန်ခွက်များ",
+    "versusTextDarts": "ဒုတ်",
+    "versusTextDartsInfo":
+      "ကစားသမားတစ်ဦးစီသည် မြားသုံးလုံး ပစ်သည်။ အလျားလိုက် အမှတ်အသားကို ရပ်ပါ၊ ထို့နောက် ဒေါင်လိုက် အမှတ်အသားကို ရပ်ပါ။ ပစ်ချက်သုံးချက်၏ ရမှတ်များကို"
+      " ပေါင်းထည့်ပါ။ နှစ်ဆ၊ သုံးဆ၊ အပြင်စင်တာ 25 နှင့် အတွင်းဗဟို 50။ အမြင့်ဆုံး စုစုပေါင်း အနိုင်ရသည်။ ညီမျှသောစုစုပေါင်းသည် စည်းချက်တစ်ခုဖြစ်သည်။",
+    "versusTextDartsHorizontal": "အလျားလိုက်",
+    "versusTextDartsVertical": "ဒေါင်လိုက်",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "သောက်သုံးရန် အချက်တိုင်းကို ရှာဖွေပါ။",
     if (includesDrinkingPrompts)
@@ -53358,6 +53883,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Kraft",
     "versusTextBeerPongShoot": "Kast",
     "versusTextBeerPongCups": "Kopper igjen",
+    "versusTextDarts": "Dart",
+    "versusTextDartsInfo":
+      "Hver spiller kaster tre piler. Stopp den horisontale markøren, deretter den vertikale markøren. Legg til poengsummene for de tre kastene. Dob"
+      "ler teller to ganger, tre ganger tre ganger, ytre senter 25 og indre senter 50. Den høyeste totalen vinner. Like sum er uavgjort.",
+    "versusTextDartsHorizontal": "Horisontalt",
+    "versusTextDartsVertical": "Vertikal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Oppdag hver drikking.",
     if (includesDrinkingPrompts)
@@ -54469,6 +55000,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "शक्ति",
     "versusTextBeerPongShoot": "फ्याँक्नुहोस्",
     "versusTextBeerPongCups": "बाँकी कप",
+    "versusTextDarts": "डार्ट्स",
+    "versusTextDartsInfo":
+      "प्रत्येक खेलाडीले तीन डार्टहरू फेंक्छन्। तेर्सो मार्कर रोक्नुहोस्, त्यसपछि ठाडो मार्कर। तीन थ्रोको स्कोर थप्नुहोस्। डबल्स दुई पटक, तीन पटक ती"
+      "न पटक, बाहिरी केन्द्र 25 र भित्री केन्द्र 50। उच्चतम कुल जीत। बराबर योग एक टाई हो।",
+    "versusTextDartsHorizontal": "तेर्सो",
+    "versusTextDartsVertical": "ठाडो",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "प्रत्येक पेय प्रम्प्ट पत्ता लगाउनुहोस्।",
     if (includesDrinkingPrompts)
@@ -55020,6 +55557,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "शक्ति",
     "versusTextBeerPongShoot": "फयादिसँ",
     "versusTextBeerPongCups": "बाँकी कप",
+    "versusTextDarts": "डार्ट",
+    "versusTextDartsInfo":
+      "प्रत्येक कासामिं स्वंगू डार्ट वांछ्वइ । होरिजेन्टल मार्करयात दिकि, अले भर्टिकल मार्करयात । स्वक्वः वांछ्वयेगुया स्कोर तनादिसँ । डबल्स निक्वः,"
+      " ट्रिपल स्वक्वः, पिनेया केन्द्र २५ व दुनेया केन्द्र ५० ल्याः खायेगु याइ, दकलय् अप्वः कुल त्याइ । बराबर मुक्कं बराबरी खः ।",
+    "versusTextDartsHorizontal": "क्षैतिज",
+    "versusTextDartsVertical": "भर्टिकल",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "त्वनेगु फुक्क चुनौती म्हसीका।",
     if (includesDrinkingPrompts)
@@ -55561,6 +56104,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Kracht",
     "versusTextBeerPongShoot": "Gooien",
     "versusTextBeerPongCups": "Resterende bekers",
+    "versusTextDarts": "Darten",
+    "versusTextDartsInfo":
+      "Elke speler gooit drie pijlen. Stop de horizontale markering en vervolgens de verticale markering. Tel de scores van de drie worpen bij elkaa"
+      "r op. Dubbels tellen twee keer, driedubbels drie keer, het buitenste midden 25 en het binnenste midden 50. Het hoogste totaal wint. Gelijke t"
+      "otalen zijn een gelijkspel.",
+    "versusTextDartsHorizontal": "Horizontaal",
+    "versusTextDartsVertical": "Verticaal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ontdek elke drinkprompt.",
     if (includesDrinkingPrompts)
@@ -56135,6 +56685,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Mphamvu",
     "versusTextBeerPongShoot": "Ponya",
     "versusTextBeerPongCups": "Makapu otsala",
+    "versusTextDarts": "Mivi",
+    "versusTextDartsInfo":
+      "Wosewera aliyense amaponya mivi itatu. Imani chokhomera chopingasa, kenako choyimira choyima. Onjezani zotsatira za kuponya katatu. Mawiri am"
+      "awerengera kawiri, katatu katatu, pakati pakunja 25 ndi mkati mwapakati 50. Chiwerengero chapamwamba kwambiri chimapambana. Chiwerengero chof"
+      "anana ndi tayi.",
+    "versusTextDartsHorizontal": "Chopingasa",
+    "versusTextDartsVertical": "Oima",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Pezani malangizo onse a kumwa.",
     if (includesDrinkingPrompts)
@@ -56714,6 +57271,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Humna",
     "versusTextBeerPongShoot": "Darbi",
     "versusTextBeerPongCups": "Kooppiiwwan hafan",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Tokkoon tokkoon taphattootaa dartii sadii darbata. Mallattoo qajeelaa dhaabi, sana booda mallattoo dhaabbataa. Qabxii darbata sadan itti daba"
+      "li. Dachaa lama, sadii yeroo sadii, giddu galeessi alaa 25 fi giddu galeessi keessaa 50. Waliigala ol’aanaatu injifata. Waliigala walqixa ta’"
+      "e walqixa.",
+    "versusTextDartsHorizontal": "Horizontal ta’e",
+    "versusTextDartsVertical": "Dhaabbataa",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Qajeelfama dhugaatii hunda argadhu.",
     if (includesDrinkingPrompts)
@@ -57253,6 +57817,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ଶକ୍ତି",
     "versusTextBeerPongShoot": "ଫିଙ୍ଗନ୍ତୁ",
     "versusTextBeerPongCups": "ବାକି କପ୍",
+    "versusTextDarts": "ଡାର୍ଟସ୍ |",
+    "versusTextDartsInfo":
+      "ପ୍ରତ୍ୟେକ ଖେଳାଳି ତିନୋଟି ଡାର୍ଟ ପକାନ୍ତି | ଭୂସମାନ୍ତର ମାର୍କର ବନ୍ଦ କରନ୍ତୁ, ତାପରେ ଭୂଲମ୍ବ ମାର୍କର | ତିନୋଟି ଥ୍ରୋ ସ୍କୋର ଯୋଡନ୍ତୁ | ଡବଲ୍ସ ଦୁଇଥର ଗଣନା କରେ, "
+      "ତିନିଥର ତ୍ରିଗୁଣ, ବାହ୍ୟ କେନ୍ଦ୍ର 25 ଏବଂ ଭିତର କେନ୍ଦ୍ର 50 | ସର୍ବାଧିକ ମୋଟ ଜିତେ | ସମାନ ସମୁଦାୟ ହେଉଛି ଏକ ଟାଇ |",
+    "versusTextDartsHorizontal": "ଭୂସମାନ୍ତର",
+    "versusTextDartsVertical": "ଭୂଲମ୍ବ |",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ପ୍ରତ୍ୟେକ ପାନୀୟ ପ୍ରମ୍ପ୍ଟ ଆବିଷ୍କାର କରନ୍ତୁ |",
     if (includesDrinkingPrompts)
@@ -57790,6 +58360,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ਤਾਕਤ",
     "versusTextBeerPongShoot": "ਸੁੱਟੋ",
     "versusTextBeerPongCups": "ਬਾਕੀ ਕੱਪ",
+    "versusTextDarts": "ਡਾਰਟਸ",
+    "versusTextDartsInfo":
+      "ਹਰ ਖਿਡਾਰੀ ਤਿੰਨ ਡਾਰਟਸ ਸੁੱਟਦਾ ਹੈ। ਹਰੀਜੱਟਲ ਮਾਰਕਰ ਨੂੰ ਰੋਕੋ, ਫਿਰ ਲੰਬਕਾਰੀ ਮਾਰਕਰ। ਤਿੰਨ ਥ੍ਰੋਅ ਦੇ ਸਕੋਰ ਜੋੜੋ। ਡਬਲ ਦੀ ਗਿਣਤੀ ਦੋ ਵਾਰ, ਤਿੰਨ ਵਾਰ ਤਿੰਨ ਵਾਰ, ਬ"
+      "ਾਹਰੀ ਕੇਂਦਰ 25 ਅਤੇ ਅੰਦਰੂਨੀ ਕੇਂਦਰ 50। ਸਭ ਤੋਂ ਵੱਧ ਕੁੱਲ ਜਿੱਤਾਂ। ਬਰਾਬਰ ਕੁੱਲ ਇੱਕ ਟਾਈ ਹੈ।",
+    "versusTextDartsHorizontal": "ਹਰੀਜੱਟਲ",
+    "versusTextDartsVertical": "ਵਰਟੀਕਲ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ਪੀਣ ਦੇ ਹਰ ਪ੍ਰੋਂਪਟ ਦੀ ਖੋਜ ਕਰੋ।",
     if (includesDrinkingPrompts)
@@ -58879,6 +59455,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Siła",
     "versusTextBeerPongShoot": "Rzuć",
     "versusTextBeerPongCups": "Pozostałe kubki",
+    "versusTextDarts": "Rzutki",
+    "versusTextDartsInfo":
+      "Każdy gracz rzuca trzema rzutkami. Zatrzymaj znacznik poziomy, a następnie znacznik pionowy. Dodaj wyniki trzech rzutów. Podwójne liczą się d"
+      "wa razy, potrójne trzy razy, środek zewnętrzny 25, a środek wewnętrzny 50. Wygrywa najwyższa suma. Równe sumy oznaczają remis.",
+    "versusTextDartsHorizontal": "Poziomy",
+    "versusTextDartsVertical": "Pionowe",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Odkryj wszystkie podpowiedzi związane z piciem.",
     if (includesDrinkingPrompts)
@@ -59426,6 +60008,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ځواک",
     "versusTextBeerPongShoot": "وغورځوئ",
     "versusTextBeerPongCups": "پاتې ګیلاسونه",
+    "versusTextDarts": "ډارټونه",
+    "versusTextDartsInfo":
+      "هر لوبغاړی درې ډارټونه اچوي. افقی مارکر ودروئ، بیا عمودی مارکر. د درې ګوتو نمرې اضافه کړئ. ډبلونه دوه ځله حساب کوي، درې ځله درې ځله، بهرنی مر"
+      "کز 25 او داخلي مرکز 50. تر ټولو لوړې ګټونکي. مساوي مجموعه یو ټای دی.",
+    "versusTextDartsHorizontal": "افقی",
+    "versusTextDartsVertical": "عمودی",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "د څښاک هر وړاندیز ومومئ.",
     if (includesDrinkingPrompts)
@@ -59958,6 +60546,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Força",
     "versusTextBeerPongShoot": "Lançar",
     "versusTextBeerPongCups": "Copos restantes",
+    "versusTextDarts": "Dardos",
+    "versusTextDartsInfo":
+      "Cada jogador lança três dardos. Pare o marcador horizontal e depois o marcador vertical. Some as pontuações dos três lances. As duplas contam"
+      " duas vezes, as triplas três vezes, o centro externo 25 e o centro interno 50. O total mais alto vence. Totais iguais são um empate.",
+    "versusTextDartsHorizontal": "Horizontais",
+    "versusTextDartsVertical": "Verticais",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Descubra todas as instruções para beber.",
     if (includesDrinkingPrompts)
@@ -62176,6 +62770,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Inguvu",
     "versusTextBeerPongShoot": "Tera",
     "versusTextBeerPongCups": "Ibikombe bisigaye",
+    "versusTextDarts": "Imyambi",
+    "versusTextDartsInfo":
+      "Umukinyi wese atera imiheto itatu. Hagarika ikimenyetso kiringaniye, hanyuma ikimenyetso gihagaze. Wongereko amanota y’ivyo bitero bitatu. Iv"
+      "yiyumviro bibiri biharurwa incuro zibiri, ivy’inyuma biharurwa incuro zitatu, hagati y’inyuma 25, hagati y’imbere 50. Igitigiri kinini cane n"
+      "i co gitsinda. Ivyiyumviro bingana ni ugutsinda.",
+    "versusTextDartsHorizontal": "Uburinganire",
+    "versusTextDartsVertical": "Uguhagarara",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Vumbura ibibazo vyose vyo kunywa.",
     if (includesDrinkingPrompts)
@@ -62722,6 +63323,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Putere",
     "versusTextBeerPongShoot": "Aruncă",
     "versusTextBeerPongCups": "Pahare rămase",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Fiecare jucător aruncă trei săgeți. Opriți marcajul orizontal, apoi marcatorul vertical. Adaugă scorurile celor trei aruncări. Dublul conteaz"
+      "ă de două ori, triplele de trei ori, centrul exterior 25 și centrul interior 50. Cel mai mare total câștigă. Totalurile egale sunt egale.",
+    "versusTextDartsHorizontal": "Orizontală",
+    "versusTextDartsVertical": "Pe verticală",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Descoperiți fiecare sugestie de băut.",
     if (includesDrinkingPrompts)
@@ -63280,6 +63887,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Сила броска",
     "versusTextBeerPongShoot": "Бросить",
     "versusTextBeerPongCups": "Осталось стаканов",
+    "versusTextDarts": "Дартс",
+    "versusTextDartsInfo":
+      "Каждый игрок бросает три дротика. Остановите горизонтальный маркер, затем вертикальный маркер. Сложите результаты трёх бросков. Двойные числа"
+      " засчитываются дважды, тройные — трижды, внешний центр — 25, внутренний центр — 50. Выигрывает тот, у кого наибольшая сумма. Равные суммы явл"
+      "яются ничьей.",
+    "versusTextDartsHorizontal": "Горизонтальный",
+    "versusTextDartsVertical": "Вертикальный",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Откройте для себя все подсказки о питье.",
     if (includesDrinkingPrompts)
@@ -63839,6 +64453,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Imbaraga",
     "versusTextBeerPongShoot": "Tera",
     "versusTextBeerPongCups": "Ibikombe bisigaye",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Buri mukinnyi atera imyambi itatu. Hagarika ikimenyetso cya horizontal, hanyuma uhagarike ikimenyetso. Ongeramo amanota ya bitatu. Inshuro eb"
+      "yiri zibara kabiri, inshuro eshatu, hagati yinyuma 25 na centre y'imbere 50. Igiteranyo kinini kiratsinda. Ingano ingana ni karuvati.",
+    "versusTextDartsHorizontal": "Uhagaritse",
+    "versusTextDartsVertical": "Uhagaritse",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Menya buri kibazo cyo kunywa.",
     if (includesDrinkingPrompts)
@@ -64401,6 +65021,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ᱵᱚᱞ",
     "versusTextBeerPongShoot": "ᱩᱦᱩᱭ",
     "versusTextBeerPongCups": "ᱵᱟᱹᱠᱤ ᱠᱟᱯ",
+    "versusTextDarts": "ᱰᱟᱨᱴᱥ",
+    "versusTextDartsInfo":
+      "ᱥᱟᱱᱟᱢ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱯᱮᱭᱟ ᱰᱟᱨᱴ ᱠᱚ ᱪᱟᱯᱟᱫᱟ᱾ ᱜᱟᱱᱟᱴ ᱢᱟᱨᱠᱟᱨ ᱛᱷᱚᱠᱟᱣ ᱢᱮ, ᱚᱱᱟ ᱛᱟᱭᱚᱢ ᱪᱮᱛᱟᱱ ᱢᱟᱨᱠᱟᱨ ᱾ ᱯᱮᱭᱟ ᱛᱷᱨᱳ ᱨᱮᱭᱟᱜ ᱥᱠᱳᱨ ᱥᱮᱞᱮᱫ ᱢᱮ ᱾ ᱵᱟᱨ ᱫᱷᱟᱣ ᱞᱮᱠᱷᱟ, ᱯᱮ ᱫᱷᱟ"
+      "ᱣ ᱯᱮ ᱫᱷᱟᱣ, ᱵᱟᱦᱨᱮ ᱛᱟᱞᱟ ᱒᱕ ᱟᱨ ᱵᱷᱤᱛᱨᱤ ᱛᱟᱞᱟ ᱕᱐᱾ ᱡᱟᱹᱥᱛᱤ ᱢᱩᱴ ᱡᱤᱛᱠᱟᱹᱨᱚᱜᱼᱟ᱾ ᱥᱚᱢᱟᱱ ᱢᱩᱴ ᱫᱚ ᱴᱟᱭ ᱠᱟᱱᱟ ᱾",
+    "versusTextDartsHorizontal": "ᱜᱟᱱᱟᱴ",
+    "versusTextDartsVertical": "ᱣᱮᱨᱴᱤᱠᱟᱞ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ᱧᱩ ᱨᱮᱭᱟᱜ ᱡᱚᱛᱚ ᱨᱚᱲ ᱧᱟᱢ ᱢᱮ᱾",
     if (includesDrinkingPrompts)
@@ -64935,6 +65561,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "طاقت",
     "versusTextBeerPongShoot": "اڇلايو",
     "versusTextBeerPongCups": "باقي ڪوپ",
+    "versusTextDarts": "ڊارٽس",
+    "versusTextDartsInfo":
+      "هر رانديگر ٽي ڊارٽ اڇلائي ٿو. افقي مارڪر کي روڪيو، پوء عمودي مارڪر. شامل ڪريو ٽي اسڪور جا اسڪور. ڊبل ڳڻپ ٻه ڀيرا، ٽي ڀيرا ٽي ڀيرا، ٻاهرئين مر"
+      "ڪز 25 ۽ اندروني مرڪز 50. سڀ کان وڌيڪ مجموعي فتح. برابر مجموعا هڪ ٽائي آهن.",
+    "versusTextDartsHorizontal": "افقي",
+    "versusTextDartsVertical": "عمودي",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "هر پيئڻ جي تڪليف کي دريافت ڪريو.",
     if (includesDrinkingPrompts)
@@ -65502,6 +66134,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Fápmu",
     "versusTextBeerPongShoot": "Bálkes",
     "versusTextBeerPongCups": "Báhcán gohput",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Juohke spealli bálkesta golbma čuoggá. Bisset horisontála merkema, de vertikála merkema. Lasit golmma čuoggá čuoggáid. Duppalat lohkkojuvvoji"
+      "t guovtte geardde, golmma geardde golbma geardde, olggobeale guovddáš 25 ja siskkáldas guovddáš 50. Alimus oktiibuot vuoitá. Ovttalágan ollis"
+      "vuođat leat ovttadássásaš.",
+    "versusTextDartsHorizontal": "Horisontála",
+    "versusTextDartsVertical": "Vertikála",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Gávnna buot juhkanbargobihtáid.",
     if (includesDrinkingPrompts)
@@ -66073,6 +66712,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Ngangu",
     "versusTextBeerPongShoot": "Lɛkɛ",
     "versusTextBeerPongCups": "Verre so ayeke na pekô",
+    "versusTextDarts": "Flèche",
+    "versusTextDartsInfo":
+      "Zo oko oko ayeke bi a-flèche ota. Arrêté na marque horizontal, na pekoni marque vertical. A yeke wara na yâ ni a-écart ota so. A-double ayeke"
+      " diko fani use, a-triple fani ota, centre ti gigi ni ayeke 25 na centre ti yâ ni ayeke 50. Wungo ti azo so ayeke kota mingi la ayeke sö benda"
+      ". A-égal total ayeke mbeni égalité.",
+    "versusTextDartsHorizontal": "Horizontal",
+    "versusTextDartsVertical": "Vertical",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ga na atene ti nyon sâmba kwe.",
     if (includesDrinkingPrompts)
@@ -67170,6 +67816,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ႁႅင်း",
     "versusTextBeerPongShoot": "ထိုမ်ႈ",
     "versusTextBeerPongCups": "ၵွၵ်းဢၼ်ၵိုတ်း",
+    "versusTextDarts": "ပိတ်ႉမၢၵ်ႇၼင်",
+    "versusTextDartsInfo":
+      "ၽူႈလဵၼ်ႈၼိုင်ႈၵေႃႉ ဢဝ်မၢၵ်ႇၼင် သၢမ်လုၵ်ႈ။ ၵိုတ်းပႅတ်ႈ မၢႆဢၼ်ယၢဝ်း ယဝ်ႉၵေႃႈ မၢႆဢၼ်တင်ႈ။ ဢဝ်ၶႅပ်းၵၢင်ၸႂ် ဢၼ်လႆႈပွႆႇသၢမ်ပွၵ်ႈၼၼ်ႉ သႂ်ႇ။ သွင်ပွၵ်"
+      "ႈ ၼပ်ႉသၢမ်ပွၵ်ႈ သၢမ်ပွၵ်ႈ ၵၢင်ၽၢႆႇၼွၵ်ႈ 25 ၵၢင် ၽၢႆႇၼႂ်း 50 ပွၵ်ႈ ႁူမ်ႈၵၼ်ၼမ်သုတ်း တေလႆႈဢွင်ႇပေႉ။ ႁူမ်ႈၵၼ်ၽဵင်ႇၵၼ် ပဵၼ်မိူၼ်ၵၼ်။",
+    "versusTextDartsHorizontal": "တၢင်းယၢဝ်း",
+    "versusTextDartsVertical": "တင်ႈသိုဝ်ႈ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ၶူၼ်ႉႁႃ ၶေႃႈသင်ႇၵိၼ်ၵူႈဢၼ်။",
     if (includesDrinkingPrompts)
@@ -67712,6 +68364,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "බලය",
     "versusTextBeerPongShoot": "විසි කරන්න",
     "versusTextBeerPongCups": "ඉතිරි කෝප්ප",
+    "versusTextDarts": "ඩාර්ට්ස්",
+    "versusTextDartsInfo":
+      "සෑම ක්රීඩකයෙක්ම ඩාර්ට් තුනක් විසි කරයි. තිරස් සලකුණ නවත්වන්න, පසුව සිරස් සලකුණ. විසි කිරීම් තුනේ ලකුණු එකතු කරන්න. ද්විත්ව ගණනය කිරීම් දෙවරක්"
+      ", තුන් ගුණයක්, පිටත කේන්ද්‍රය 25 සහ අභ්‍යන්තර කේන්ද්‍රය 50. ඉහළම මුළු ජයග්‍රහණ. සමාන එකතුව සම වේ.",
+    "versusTextDartsHorizontal": "තිරස්",
+    "versusTextDartsVertical": "සිරස් අතට",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "සෑම බීම ප්‍රමාදයක්ම සොයා ගන්න.",
     if (includesDrinkingPrompts)
@@ -68251,6 +68909,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Sila",
     "versusTextBeerPongShoot": "Hodiť",
     "versusTextBeerPongCups": "Zostávajúce poháriky",
+    "versusTextDarts": "Šípky",
+    "versusTextDartsInfo":
+      "Každý hráč hodí tri šípky. Zastavte horizontálnu značku, potom vertikálnu značku. Pridajte skóre troch hodov. Dvojky sa počítajú dvakrát, tro"
+      "jky trikrát, vonkajší stred 25 a vnútorný stred 50. Najvyšší súčet vyhráva. Rovnaké súčty sú nerozhodné.",
+    "versusTextDartsHorizontal": "Horizontálne",
+    "versusTextDartsVertical": "Vertikálne",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Objavte každú výzvu na pitie.",
     if (includesDrinkingPrompts)
@@ -69352,6 +70016,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Moč",
     "versusTextBeerPongShoot": "Vrzi",
     "versusTextBeerPongCups": "Preostali lončki",
+    "versusTextDarts": "Pikado",
+    "versusTextDartsInfo":
+      "Vsak igralec vrže tri puščice. Zaustavite vodoravni marker in nato navpični marker. Dodajte rezultate treh metov. Dvojice štejejo dvakrat, tr"
+      "ojke trikrat, zunanja sredina 25 in notranja sredina 50. Zmaga najvišji seštevek. Enaki seštevki so izenačeni.",
+    "versusTextDartsHorizontal": "Vodoravno",
+    "versusTextDartsVertical": "Navpično",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Odkrijte vsak poziv za pitje.",
     if (includesDrinkingPrompts)
@@ -69931,6 +70601,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Simba",
     "versusTextBeerPongShoot": "Kanda",
     "versusTextBeerPongCups": "Makapu asara",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Mutambi wega wega anokanda miseve mitatu. Misa chicherekedzo chakachinjika, wozoti chakamira chepamusoro. Wedzera zvibodzwa zvezvikandwa zvit"
+      "atu. Kaviri inoverenga kaviri, katatu katatu, yekunze centre 25 uye yemukati centre 50. Yepamusoro inokunda. Huwandu hwakaenzana itie.",
+    "versusTextDartsHorizontal": "Horizontal",
+    "versusTextDartsVertical": "Vertical",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ziva mibvunzo nedenho dzose dzekunwa.",
     if (includesDrinkingPrompts)
@@ -70494,6 +71170,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Xoog",
     "versusTextBeerPongShoot": "Tuur",
     "versusTextBeerPongCups": "Koobabka haray",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Ciyaaryahan kastaa waxa uu tuurayaa saddex darbo. Jooji calaamadeeyaha toosan, ka dibna calaamadeeyaha toosan. Ku dar buundooyinka saddexda t"
+      "uur. Labanlaabyadu waxay tiriyaan laba jeer, saddex jeer saddex jeer, xarunta bannaanka 25 iyo xarunta gudaha 50. Wadarta guud ayaa guulaysat"
+      "a. Wadarta siman waa barbardhac.",
+    "versusTextDartsHorizontal": "Horizontal",
+    "versusTextDartsVertical": "Toosan",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Soo ogow degdeg kasta oo cabitaan ah.",
     if (includesDrinkingPrompts)
@@ -71036,6 +71719,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Forca",
     "versusTextBeerPongShoot": "Hidh",
     "versusTextBeerPongCups": "Gotat e mbetura",
+    "versusTextDarts": "Shigjetat",
+    "versusTextDartsInfo":
+      "Secili lojtar hedh tre shigjeta. Ndaloni shënuesin horizontal, pastaj shënuesin vertikal. Shtoni rezultatet e tre gjuajtjeve. Dyshet numërohe"
+      "n dy herë, trefishat tre herë, qendra e jashtme 25 dhe qendra e brendshme 50. Fiton totali më i lartë. Totalet e barabarta janë barazim.",
+    "versusTextDartsHorizontal": "Horizontale",
+    "versusTextDartsVertical": "Vertikale",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Zbuloni çdo kërkesë për pije.",
     if (includesDrinkingPrompts)
@@ -71573,6 +72262,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Снага",
     "versusTextBeerPongShoot": "Баци",
     "versusTextBeerPongCups": "Преостале чаше",
+    "versusTextDarts": "Пикадо",
+    "versusTextDartsInfo":
+      "Сваки играч баца три стрелице. Зауставите хоризонтални маркер, а затим вертикални маркер. Додајте резултате три бацања. Двоструки се рачунају"
+      " два пута, тројке три пута, спољни центар 25, а унутрашњи центар 50. Највећи укупан број побеђује. Једнаки збир је нерешен.",
+    "versusTextDartsHorizontal": "Хоризонтално",
+    "versusTextDartsVertical": "Вертицал",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Откријте сваки упит за пиће.",
     if (includesDrinkingPrompts)
@@ -72137,6 +72832,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Emandla",
     "versusTextBeerPongShoot": "Phonsa",
     "versusTextBeerPongCups": "Tinkomishi letisele",
+    "versusTextDarts": "Imicibisholo",
+    "versusTextDartsInfo":
+      "Umdlali ngamunye uphosa imicibisholo lemitsatfu. Yeka umaki lovundlile, bese umaki lomile. Faka emaphuzu ekuphonsa lokutsatfu. Ema-doubles ab"
+      "alwa kabili, ema-triples katsatfu, sikhungo sangaphandle 25 kanye nesikhungo sangekhatsi 50. Inani leliphakeme liyawina. Emanani lalinganako "
+      "ayithayi.",
+    "versusTextDartsHorizontal": "Lokuvundlile",
+    "versusTextDartsVertical": "Kumile",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Tfola yonkhe imisho yekunatsa.",
     if (includesDrinkingPrompts)
@@ -72703,6 +73405,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Matla",
     "versusTextBeerPongShoot": "Lahlela",
     "versusTextBeerPongCups": "Likopi tse setseng",
+    "versusTextDarts": "Metsu",
+    "versusTextDartsInfo":
+      "Sebapali se seng le se seng se akhela metsu e meraro. Emisa lesupa le tšekaletseng, ebe lesupa le otlolohileng. Kenya lintlha tse tharo tsa h"
+      "o akhela. Mekhatlo e habeli e baloa habeli, hararo ka makhetlo a mararo, setsi se ka ntle 25 le setsi se ka hare 50. Kakaretso e phahameng ka"
+      " ho fetisisa e hapa. Lipalopalo tse lekanang ke thae.",
+    "versusTextDartsHorizontal": "E tshekaletseng",
+    "versusTextDartsVertical": "E otlolohileng",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Fumana lipolelo tsohle tsa ho noa.",
     if (includesDrinkingPrompts)
@@ -73249,6 +73958,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Kakuatan",
     "versusTextBeerPongShoot": "Alungkeun",
     "versusTextBeerPongCups": "Gelas anu nyésa",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Unggal pamuter throws tilu anak panah. Ngeureunkeun spidol horizontal, lajeng spidol nangtung. Tambahkeun skor tina tilu throws. Ganda cacah "
+      "dua kali, triples tilu kali, puseur luar 25 jeung puseur jero 50. Jumlah pangluhurna ngéléhkeun . Jumlahna sarua nyaéta dasi.",
+    "versusTextDartsHorizontal": "Horizontal",
+    "versusTextDartsVertical": "Nangtung",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Panggihan sakabéh kalimah nginum.",
     if (includesDrinkingPrompts)
@@ -73829,6 +74544,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Sɛnbɛ",
     "versusTextBeerPongShoot": "Woli",
     "versusTextBeerPongCups": "Kasan naxan luxi",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Mixi keren keren birin lanma a xa dart saxan woli. Wo xa na tOnxOma rati, na xanbi wo xa na tOnxOma rati. Wo xa na saxanyie xa kObiri sa a fa"
+      "ri. Mixi firin lanma firin, saxan saxan, a fari ma 25 a nun a kui 50. Naxan gbo a birin nan geenima. Total lanlanteya nan a ra.",
+    "versusTextDartsHorizontal": "Horizontal",
+    "versusTextDartsVertical": "Vertikal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Minni xa falɛ birin to.",
     if (includesDrinkingPrompts)
@@ -74363,6 +75084,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Kraft",
     "versusTextBeerPongShoot": "Kasta",
     "versusTextBeerPongCups": "Muggar kvar",
+    "versusTextDarts": "Dart",
+    "versusTextDartsInfo":
+      "Varje spelare kastar tre pilar. Stoppa den horisontella markören, sedan den vertikala markören. Lägg till poängen för de tre kasten. Dubblar "
+      "räknas två gånger, tre gånger tre gånger, den yttre mitten 25 och den inre mitten 50. Den högsta summan vinner. Lika summor är oavgjort.",
+    "versusTextDartsHorizontal": "Horisontell",
+    "versusTextDartsVertical": "Vertikal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Upptäck varje dricksuppmaning.",
     if (includesDrinkingPrompts)
@@ -74910,6 +75637,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Nguvu",
     "versusTextBeerPongShoot": "Tupa",
     "versusTextBeerPongCups": "Vikombe vilivyobaki",
+    "versusTextDarts": "Vishale",
+    "versusTextDartsInfo":
+      "Kila mchezaji hurusha mishale mitatu. Acha alama ya mlalo, kisha alama ya wima. Ongeza alama za kurusha tatu. Maradufu huhesabu mara mbili, m"
+      "ara tatu mara tatu, kituo cha nje 25 na kituo cha ndani 50. Jumla ya juu zaidi hushinda. Jumla sawa ni sare.",
+    "versusTextDartsHorizontal": "Mlalo",
+    "versusTextDartsVertical": "Wima",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Gundua kila ombi la kunywa.",
     if (includesDrinkingPrompts)
@@ -76031,6 +76764,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "வலிமை",
     "versusTextBeerPongShoot": "வீசு",
     "versusTextBeerPongCups": "மீதமுள்ள கோப்பைகள்",
+    "versusTextDarts": "ஈட்டிகள்",
+    "versusTextDartsInfo":
+      "ஒவ்வொரு வீரரும் மூன்று ஈட்டிகளை வீசுகிறார்கள். கிடைமட்ட மார்க்கரை நிறுத்தவும், பின்னர் செங்குத்து மார்க்கரை நிறுத்தவும். மூன்று வீசுதல்களின் "
+      "மதிப்பெண்களைச் சேர்க்கவும். இரட்டை எண்ணிக்கை இரண்டு முறை, மூன்று முறை மூன்று முறை, வெளிப்புற மையம் 25 மற்றும் உள் மையம் 50. அதிகபட்ச மொத்த வெ"
+      "ற்றிகள். சமமான மொத்தம் ஒரு டை ஆகும்.",
+    "versusTextDartsHorizontal": "கிடைமட்ட",
+    "versusTextDartsVertical": "செங்குத்து",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ஒவ்வொரு குடிப்பழக்கத்தையும் கண்டறியவும்.",
     if (includesDrinkingPrompts)
@@ -76576,6 +77316,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "బలం",
     "versusTextBeerPongShoot": "విసరండి",
     "versusTextBeerPongCups": "మిగిలిన కప్పులు",
+    "versusTextDarts": "బాణాలు",
+    "versusTextDartsInfo":
+      "ప్రతి క్రీడాకారుడు మూడు బాణాలు విసురుతాడు. క్షితిజ సమాంతర మార్కర్‌ను ఆపి, ఆపై నిలువు మార్కర్. మూడు త్రోల స్కోర్‌లను జోడించండి. డబుల్స్ రెండుస"
+      "ార్లు, మూడుసార్లు మూడుసార్లు, బయటి కేంద్రం 25 మరియు లోపలి కేంద్రం 50. అత్యధిక మొత్తం గెలుస్తుంది. సమాన మొత్తాలు టై.",
+    "versusTextDartsHorizontal": "అడ్డంగా",
+    "versusTextDartsVertical": "నిలువు",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ప్రతి మద్యపాన ప్రాంప్ట్‌ను కనుగొనండి.",
     if (includesDrinkingPrompts)
@@ -77137,6 +77883,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Forsa",
     "versusTextBeerPongShoot": "Soe",
     "versusTextBeerPongCups": "Kopu ne'ebé hela",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Jogadór ida-idak soe dardu tolu. Hapara markadór horizontál, hafoin markadór vertikál. Hatama pontuasaun sira hosi lansamentu tolu. Duplu sir"
+      "a sura dala rua, triplu sira dala tolu, sentru liur 25 no sentru laran 50. Totál ne'ebé aas liu maka manan. Totál sira ne'ebé hanesan maka em"
+      "pata.",
+    "versusTextDartsHorizontal": "Orizontál",
+    "versusTextDartsVertical": "Vertikál",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Deskobre dezafiu hemu hotu.",
     if (includesDrinkingPrompts)
@@ -77685,6 +78438,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Қувва",
     "versusTextBeerPongShoot": "Партофтан",
     "versusTextBeerPongCups": "Пиёлаҳои боқимонда",
+    "versusTextDarts": "Дартс",
+    "versusTextDartsInfo":
+      "Ҳар як бозигар се тир мепартояд. Маркери уфуқӣ ва баъд маркери амудиро қатъ кунед. Натиҷаҳои се партовро илова кунед. Дучандон ҳисоб ду марот"
+      "иба, се маротиба се маротиба, маркази чодари 25 ва маркази дарунӣ 50. Баландтарин умумии пирӯзиҳои . Тоталҳои баробар баробаранд.",
+    "versusTextDartsHorizontal": "Уфуқӣ",
+    "versusTextDartsVertical": "Амудӣ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ҳар як пешниҳоди нӯшокиро кашф кунед.",
     if (includesDrinkingPrompts)
@@ -78213,6 +78972,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "แรงโยน",
     "versusTextBeerPongShoot": "โยน",
     "versusTextBeerPongCups": "แก้วที่เหลือ",
+    "versusTextDarts": "ปาเป้า",
+    "versusTextDartsInfo":
+      "ผู้เล่นแต่ละคนจะขว้างลูกดอกสามดอก หยุดเครื่องหมายแนวนอน จากนั้นจึงหยุดเครื่องหมายแนวตั้ง เพิ่มคะแนนของการโยนสามครั้ง นับสองเท่าสองครั้ง สามเท"
+      "่า ศูนย์กลางด้านนอก 25 และศูนย์กลางด้านใน 50 ผลรวมสูงสุดชนะ ผลรวมเท่ากันคือเสมอกัน",
+    "versusTextDartsHorizontal": "แนวนอน",
+    "versusTextDartsVertical": "แนวตั้ง",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ค้นพบทุกเครื่องดื่ม",
     if (includesDrinkingPrompts)
@@ -79809,6 +80574,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "ሓይሊ",
     "versusTextBeerPongShoot": "ደርቢ",
     "versusTextBeerPongCups": "ዝተረፉ ኩባያታት",
+    "versusTextDarts": "ዳርትስ",
+    "versusTextDartsInfo":
+      "ነፍሲ ወከፍ ተጻዋታይ ሰለስተ ፍላጻታት ይድርቢ። ነቲ ልኡል ምልክት ደው ኣብሎ፣ ድሕሪኡ ነቲ ቀጥታዊ ምልክት። ናይተን ሰለስተ ድርብታት ነጥቢ ወስኽ። ድርብ ጸወታታት ክልተ ግዜ፡ ስሉስ ሰለስተ ግዜ፡ ደጋዊ ማእከል 25፡ ውሽ"
+      "ጣዊ ማእከል ድማ 50. ዝለዓለ ጠቕላላ ዓወት። ማዕረ ድምር ማዕረ እዩ።",
+    "versusTextDartsHorizontal": "ልኡል እዩ።",
+    "versusTextDartsVertical": "ቀጥ ዝበለ",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ነፍሲ ወከፍ ናይ መስተ ምልክት ርኸብ።",
     if (includesDrinkingPrompts)
@@ -80874,6 +81645,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Güýç",
     "versusTextBeerPongShoot": "Zyň",
     "versusTextBeerPongCups": "Galan stakanlar",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Her oýunçy üç dartma zyňýar. Gorizontal markeri, soňra dik markeri duruzyň. Üç zarbanyň ballaryny goşuň. Jübütler iki gezek, üç gezek üç geze"
+      "k, daşarky merkez 25 we içki merkez 50. Iň köp ýeňiş gazandy. Deňdir jemi deňlikdir.",
+    "versusTextDartsHorizontal": "Gorizontal",
+    "versusTextDartsVertical": "Dik",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Her içgi islegini öwreniň.",
     if (includesDrinkingPrompts)
@@ -82558,6 +83335,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Maatla",
     "versusTextBeerPongShoot": "Latlhela",
     "versusTextBeerPongCups": "Dikopi tse di setseng",
+    "versusTextDarts": "Metsu",
+    "versusTextDartsInfo":
+      "Motshameki mongwe le mongwe o latlhela metsu e meraro. Emisa tshupo e e rapaletseng, morago ga moo tshupo e e emeng. Tsenya maduo a diphoso t"
+      "se tharo. Di-double di bala gabedi, di-triple di bala makgetlo a le mararo, bogare jo bo kwa ntle bo le 25 mme bogare jo bo ka fa teng ke 50."
+      " Palogotlhe e e kwa godimo e a fenya. Dipalopalo tse di lekanang ke tae.",
+    "versusTextDartsHorizontal": "E e rapaletseng",
+    "versusTextDartsVertical": "Go tsepama",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Sibolola dipolelo tsotlhe tsa go nwa.",
     if (includesDrinkingPrompts)
@@ -83119,6 +83903,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Strong",
     "versusTextBeerPongShoot": "Tromoi",
     "versusTextBeerPongCups": "Ol kap i stap yet",
+    "versusTextDarts": "Ol dart",
+    "versusTextDartsInfo":
+      "Wanwan pilaia i tromoi tripela dart. Stopim 'horizontal' mak, na bihain 'vertical' mak. Putim ol skoa bilong tripela tromoi. Ol dabol i kauni"
+      "m tupela taim, ol tripol i kaunim tripela taim, ausait senta 25 na insait senta 50. Nambawan namba i win. Ol wankain total em i wankain.",
+    "versusTextDartsHorizontal": "Horisontal",
+    "versusTextDartsVertical": "Vertikal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Painim olgeta tok pilai bilong dring.",
     if (includesDrinkingPrompts)
@@ -83666,6 +84456,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Güç",
     "versusTextBeerPongShoot": "At",
     "versusTextBeerPongCups": "Kalan bardaklar",
+    "versusTextDarts": "Dart",
+    "versusTextDartsInfo":
+      "Her oyuncu üç dart atar. Yatay işaretçiyi, ardından dikey işaretçiyi durdurun. Üç atışın puanlarını ekleyin. Çiftler iki kez, üçler üç kez sa"
+      "yılır; dış merkez 25 ve iç orta 50. Toplamda en yüksek olan kazanır. Eşit toplamlar beraberliktir.",
+    "versusTextDartsHorizontal": "Yatay",
+    "versusTextDartsVertical": "Dikey",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Her içme isteğini keşfedin.",
     if (includesDrinkingPrompts)
@@ -84249,6 +85045,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Ntamu",
     "versusTextBeerPongShoot": "Hoxa",
     "versusTextBeerPongCups": "Tikhapu leti saleke",
+    "versusTextDarts": "Ti darts",
+    "versusTextDartsInfo":
+      "Mutlangi un’wana ni un’wana u hoxa miseve yinharhu. Yimisa ximaki lexi nga etlhelo, kutani u yimisa ximaki lexi nga etlhelo. Engetelani swiko"
+      "weto swa swihoxo swinharhu. Doubles yi hlayiwa kambirhi, triples kanharhu, outer center 25 na inner center 50. Nhlayo ya le henhla ya hlula. "
+      "Tinhlayo hinkwato leti ringanaka i ku ringana.",
+    "versusTextDartsHorizontal": "Ku rhendzeleka",
+    "versusTextDartsVertical": "Ku yimile",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Kuma mintlhontlho hinkwato yo nwa.",
     if (includesDrinkingPrompts)
@@ -85384,6 +86187,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Көч",
     "versusTextBeerPongShoot": "Ыргыт",
     "versusTextBeerPongCups": "Калган стаканнар",
+    "versusTextDarts": "Дартс",
+    "versusTextDartsInfo":
+      "Eachәр уенчы өч дарт ыргыта. Горизонталь маркерны, аннары вертикаль маркерны туктатыгыз. Өч ыргыту балларын өстәгез. Парлар ике тапкыр, өч та"
+      "пкыр өч тапкыр, тышкы үзәк 25 һәм эчке үзәк 50. Иң югары гомуми җиңү. Тигез сумма - галстук.",
+    "versusTextDartsHorizontal": "Горизонталь",
+    "versusTextDartsVertical": "Вертикаль",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Барлык эчү биремнәрен ач.",
     if (includesDrinkingPrompts)
@@ -86511,6 +87320,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "كۈچ",
     "versusTextBeerPongShoot": "ئات",
     "versusTextBeerPongCups": "قالغان ئىستاكانلار",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "ھەر بىر توپچى ئۈچ دارغا تاشلايدۇ. گورىزونتال بەلگىنى توختىتىڭ ، ئاندىن تىك بەلگە. ئۈچ توپنىڭ نەتىجىسىنى قوشۇڭ. قوش سان ئىككى قېتىم ، ئۈچ قېتى"
+      "م ئۈچ قېتىم ، تاشقى مەركىزى 25 ۋە ئىچكى مەركىزى 50. ئەڭ كۆپ ئۇتۇپ چىقىدۇ. تەڭگەگە تەڭ.",
+    "versusTextDartsHorizontal": "توغرىسىغا",
+    "versusTextDartsVertical": "ۋېرتىكال",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ھاراق ئىچىشكە دائىر بارلىق تاپشۇرۇقلارنى بايقا.",
     if (includesDrinkingPrompts)
@@ -87062,6 +87877,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Сила",
     "versusTextBeerPongShoot": "Кинути",
     "versusTextBeerPongCups": "Залишилося стаканчиків",
+    "versusTextDarts": "Дартс",
+    "versusTextDartsInfo":
+      "Кожен гравець кидає три дротики. Зупиніть горизонтальний маркер, потім вертикальний маркер. Додайте результати трьох кидків. Подвійні врахову"
+      "ються двічі, потрійні — тричі, зовнішній центр — 25, а внутрішній — 50. Перемагає найбільша сума. Рівні підсумки – нічия.",
+    "versusTextDartsHorizontal": "Горизонтальний",
+    "versusTextDartsVertical": "Вертикальний",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Відкрийте для себе кожну підказку щодо випивки.",
     if (includesDrinkingPrompts)
@@ -87620,6 +88441,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "قوت",
     "versusTextBeerPongShoot": "پھینکیں",
     "versusTextBeerPongCups": "باقی کپ",
+    "versusTextDarts": "ڈارٹس",
+    "versusTextDartsInfo":
+      "ہر کھلاڑی تین ڈارٹس پھینکتا ہے۔ افقی مارکر، پھر عمودی مارکر کو روکیں۔ تین تھرو کے اسکور شامل کریں۔ ڈبلز دو بار، تین گنا تین گنا، بیرونی مرکز "
+      "25 اور اندرونی مرکز 50۔ سب سے زیادہ کل جیت۔ مساوی ٹوٹل ایک ٹائی ہیں۔",
+    "versusTextDartsHorizontal": "افقی",
+    "versusTextDartsVertical": "عمودی",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "ہر پینے کا اشارہ دریافت کریں۔",
     if (includesDrinkingPrompts)
@@ -88171,6 +88998,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Kuch",
     "versusTextBeerPongShoot": "Uloqtirish",
     "versusTextBeerPongCups": "Qolgan stakanlar",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Har bir o'yinchi uchta dart tashlaydi. Gorizontal markerni, keyin vertikal markerni to'xtating. Uchta otish natijalarini qo'shing. Ikki marta"
+      " hisoblangan ikki marta, uch marta uch marta, tashqi markaz 25 va ichki markaz 50. Eng yuqori umumiy g'alaba. Teng natija - tenglik.",
+    "versusTextDartsHorizontal": "Gorizontal",
+    "versusTextDartsVertical": "Vertikal",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Har bir ichimlik taklifini bilib oling.",
     if (includesDrinkingPrompts)
@@ -88712,6 +89545,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Lực ném",
     "versusTextBeerPongShoot": "Ném",
     "versusTextBeerPongCups": "Số cốc còn lại",
+    "versusTextDarts": "Phi tiêu",
+    "versusTextDartsInfo":
+      "Mỗi người chơi ném ba phi tiêu. Dừng điểm đánh dấu ngang, sau đó đến điểm đánh dấu dọc. Cộng điểm của ba lần ném. Nhân đôi tính hai lần, nhân"
+      " ba ba lần, trung tâm ngoài 25 và trung tâm bên trong 50. Tổng điểm cao nhất sẽ thắng. Tổng số bằng nhau là hòa.",
+    "versusTextDartsHorizontal": "ngang",
+    "versusTextDartsVertical": "Dọc",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Khám phá mọi lời nhắc uống rượu.",
     if (includesDrinkingPrompts)
@@ -89853,6 +90692,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Doole",
     "versusTextBeerPongShoot": "Sànni",
     "versusTextBeerPongCups": "Kaas yi des",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Joueur bu nekk dafay sànni ñetti dart. Taxawal màrker bu tëdd bi, nga daal di taxawal màrker bu taxaw bi. Yokk poñ yi ci ñetti sànni yi. Doub"
+      "le yi dañuy lim ñaari yoon, triple yi ñetti yoon, digg bi ci biti 25, digg bi ci biir 50. Total bi gëna bari mooy jël ndam li. Total yu tollo"
+      "o ñooy benn.",
+    "versusTextDartsHorizontal": "tëdd",
+    "versusTextDartsVertical": "taxaw",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Gisal ndigal yu naan yépp.",
     if (includesDrinkingPrompts)
@@ -90411,6 +91257,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Amandla",
     "versusTextBeerPongShoot": "Phosa",
     "versusTextBeerPongCups": "Iikomityi eziseleyo",
+    "versusTextDarts": "IiDarts",
+    "versusTextDartsInfo":
+      "Umdlali ngamnye ujula iidati ezintathu. Misa isiphawuli esithe tye, emva koko isiphawuli esithe nkqo. Yongeza amanqaku okujula okuthathu. Uku"
+      "phinda kabini kubala kabini, kathathu kathathu, iziko elingaphandle 25 kunye neziko elingaphakathi 50. Iitotali ezilinganayo ziqhina.",
+    "versusTextDartsHorizontal": "Ukuthe tye",
+    "versusTextDartsVertical": "Ngokuthe nkqo",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Fumana yonke imiyalezo yokusela.",
     if (includesDrinkingPrompts)
@@ -90958,6 +91810,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Agbára",
     "versusTextBeerPongShoot": "Ju u",
     "versusTextBeerPongCups": "Àwọn ife tó kù",
+    "versusTextDarts": "Darts",
+    "versusTextDartsInfo":
+      "Kọọkan player ju meta ọfà. Duro ami petele, lẹhinna ami inaro. Fi awọn ikun ti awọn jiju mẹta. Ilọpo meji ka lemeji, triples ni igba mẹta, aw"
+      "ọn lode aarin 25 ati awọn akojọpọ aarin 50. Ga lapapọ AamiEye . Dogba lapapọ ni o wa kan tai.",
+    "versusTextDartsHorizontal": "Petele",
+    "versusTextDartsVertical": "Inaro",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Iwari gbogbo mimu tọ.",
     if (includesDrinkingPrompts)
@@ -91459,6 +92317,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "力度",
     "versusTextBeerPongShoot": "掟波",
     "versusTextBeerPongCups": "剩低嘅杯",
+    "versusTextDarts": "飛鏢",
+    "versusTextDartsInfo": "每個玩家拋出三個飛鏢。停止橫向標記，然後停止垂直標記。加埋三次投擲嘅分數。雙打計兩次，三打計三次，外中場25，內中場50，總數最高嘅人贏。總數相等係平手。",
+    "versusTextDartsHorizontal": "橫向",
+    "versusTextDartsVertical": "垂直",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "發掘每個飲酒提示。",
     if (includesDrinkingPrompts)
@@ -93620,6 +94482,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "力度",
     "versusTextBeerPongShoot": "投球",
     "versusTextBeerPongCups": "剩余杯子",
+    "versusTextDarts": "飞镖",
+    "versusTextDartsInfo": "每位玩家投掷三次。先停下水平标记，再停下垂直标记。将三次得分相加。双倍区得两倍分，三倍区得三倍分；外靶心得25分，内靶心得50分。总分最高者获胜。总分相同则为平局。",
+    "versusTextDartsHorizontal": "水平",
+    "versusTextDartsVertical": "垂直",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "发现每一个饮酒提示。",
     if (includesDrinkingPrompts)
@@ -94170,6 +95036,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Amandla",
     "versusTextBeerPongShoot": "Phonsa",
     "versusTextBeerPongCups": "Izinkomishi ezisele",
+    "versusTextDarts": "Imicibisholo",
+    "versusTextDartsInfo":
+      "Umdlali ngamunye uphonsa imicibisholo emithathu. Misa umaka ovundlile, bese umaka omile. Engeza amaphuzu okuphonswa okuthathu. Okuphindwe kab"
+      "ili kubalwa kabili, kathathu kathathu, isikhungo sangaphandle 25 kanye nesikhungo sangaphakathi 50. Inani eliphakeme kakhulu liyawina. Isamba"
+      " esilinganayo siyalingana.",
+    "versusTextDartsHorizontal": "Okuvundlile",
+    "versusTextDartsVertical": "Iqondile",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Zitholele zonke iziyalezo zokuphuza.",
     if (includesDrinkingPrompts)
@@ -101657,6 +102530,12 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongPower": "Snaga",
     "versusTextBeerPongShoot": "Baci",
     "versusTextBeerPongCups": "Preostale čaše",
+    "versusTextDarts": "Pikado",
+    "versusTextDartsInfo":
+      "Svaki igrač baca tri strelice. Prvo zaustavi vodoravni, pa uspravni marker. Saberi poene iz tri bacanja. Dvostruko polje vredi dvaput, trostr"
+      "uko triput; spoljašnji centar vredi 25, a unutrašnji 50. Pobeđuje veći zbir. Jednak zbir znači nerešeno.",
+    "versusTextDartsHorizontal": "Vodoravno",
+    "versusTextDartsVertical": "Uspravno",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Otkrijte svaki upit za piće.",
     if (includesDrinkingPrompts)
@@ -103834,6 +104713,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongInfo": "每位玩家有三次機會向相同排列的十個空虛擬杯投球。向上滑動球即可投出，滑動的方向、距離和速度決定球的飛行軌跡。也可選擇使用瞄準和力度控制。每投中一個杯子得一分，該杯子隨即移除。爲下一位玩家重新擺好杯子。得分較高者獲勝；得分相同時平局。",
     "versusTextBeerPongAim": "瞄準",
     "versusTextBeerPongCups": "剩餘杯子",
+    "versusTextDarts": "飛鏢",
+    "versusTextDartsInfo": "每位玩家投擲三次。先停下水平標記，再停下垂直標記。將三次得分相加。雙倍區得兩倍分，三倍區得三倍分；外靶心得25分，內靶心得50分。總分最高者獲勝。總分相同則為平局。",
+    "versusTextDartsHorizontal": "水平",
+    "versusTextDartsVertical": "垂直",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "發現每一個飲酒提示。",
     if (includesDrinkingPrompts)

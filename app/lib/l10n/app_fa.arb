@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "نشانه‌گیری",
   "versusTextBeerPongPower": "قدرت",
   "versusTextBeerPongShoot": "پرتاب",
-  "versusTextBeerPongCups": "لیوان‌های باقی‌مانده"
+  "versusTextBeerPongCups": "لیوان‌های باقی‌مانده",
+  "versusTextDarts": "دارت",
+  "versusTextDartsInfo": "هر بازیکن سه دارت پرتاب می کند. نشانگر افقی و سپس نشانگر عمودی را متوقف کنید. امتیازات سه پرتاب را اضافه کنید. تعداد دو برابر دو بار، سه برابر سه بار، مرکز بیرونی 25 و مرکز داخلی 50 شمارش می شود. بیشترین تعداد برنده می شود. مجموع مساوی مساوی است.",
+  "versusTextDartsHorizontal": "افقی",
+  "versusTextDartsVertical": "عمودی"
 }

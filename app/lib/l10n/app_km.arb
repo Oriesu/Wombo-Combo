@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "តម្រង់គោលដៅ",
   "versusTextBeerPongPower": "កម្លាំង",
   "versusTextBeerPongShoot": "បោះ",
-  "versusTextBeerPongCups": "ពែងនៅសល់"
+  "versusTextBeerPongCups": "ពែងនៅសល់",
+  "versusTextDarts": "ព្រួញ",
+  "versusTextDartsInfo": "អ្នកលេងម្នាក់ៗបោះព្រួញបី។ បញ្ឈប់សញ្ញាសម្គាល់ផ្ដេក បន្ទាប់មកសញ្ញាសម្គាល់បញ្ឈរ។ បន្ថែមពិន្ទុនៃការបោះទាំងបី។ រាប់ពីរដង គុណបីដង មជ្ឈមណ្ឌលខាងក្រៅ 25 និងកណ្តាលខាងក្នុង 50។ ការឈ្នះសរុបខ្ពស់បំផុត។ ចំនួនសរុបស្មើគ្នាគឺស្មើ។",
+  "versusTextDartsHorizontal": "ផ្ដេក",
+  "versusTextDartsVertical": "បញ្ឈរ"
 }

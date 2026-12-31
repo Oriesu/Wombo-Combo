@@ -14,6 +14,8 @@ The statistics dashboard uses 16 named `gameStats_*` labels in the canonical ARB
 
 The minigame gallery heading and its top-bar tooltip share the same ARB label. Regional variants inherit the heading from their parent language when the wording matches. The Barrier Race, Cumulative Stopwatch and Beer Pong instructions and controls, and the Rules button for external Versus challenges, have nonempty entries in all 171 generic ARBs and across all 17 script-specific block variants. Identical spellings (including unchanged Traditional Chinese labels) inherit the generic ARB rather than create redundant overrides. Regional blocks inherit these strings when their script and terminology are shared. Full key coverage and script checks do not certify every low-resource translation as native-quality; the low-resource and transliterated variants still warrant speaker review. Beer Pong translations were drafted to cover all six keys, with independent translation contrasts where available. In particular, Nuosu, Kpelle, and Tamasheq have limited reliable translation resources; their drafts require direct linguistic review before claiming validated semantic equivalence.
 
+Darts uses the same Versus lookup and English fallback where a localized label is unavailable. Machine-assisted labels and script-specific variants require speaker review.
+
 Game prompts and Impostor vocabulary use separate JSON catalogs; see [Game localization](game-localization.md).
 
 ## Editing interface translations

@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Beegsi",
   "versusTextBeerPongPower": "Xoog",
   "versusTextBeerPongShoot": "Tuur",
-  "versusTextBeerPongCups": "Koobabka haray"
+  "versusTextBeerPongCups": "Koobabka haray",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "Ciyaaryahan kastaa waxa uu tuurayaa saddex darbo. Jooji calaamadeeyaha toosan, ka dibna calaamadeeyaha toosan. Ku dar buundooyinka saddexda tuur. Labanlaabyadu waxay tiriyaan laba jeer, saddex jeer saddex jeer, xarunta bannaanka 25 iyo xarunta gudaha 50. Wadarta guud ayaa guulaysata. Wadarta siman waa barbardhac.",
+  "versusTextDartsHorizontal": "Horizontal",
+  "versusTextDartsVertical": "Toosan"
 }

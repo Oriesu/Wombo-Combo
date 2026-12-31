@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Țintire",
   "versusTextBeerPongPower": "Putere",
   "versusTextBeerPongShoot": "Aruncă",
-  "versusTextBeerPongCups": "Pahare rămase"
+  "versusTextBeerPongCups": "Pahare rămase",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "Fiecare jucător aruncă trei săgeți. Opriți marcajul orizontal, apoi marcatorul vertical. Adaugă scorurile celor trei aruncări. Dublul contează de două ori, triplele de trei ori, centrul exterior 25 și centrul interior 50. Cel mai mare total câștigă. Totalurile egale sunt egale.",
+  "versusTextDartsHorizontal": "Orizontală",
+  "versusTextDartsVertical": "Pe verticală"
 }

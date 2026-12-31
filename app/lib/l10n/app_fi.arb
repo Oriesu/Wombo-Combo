@@ -585,5 +585,9 @@
   "versusTextBeerPongAim": "Tähtäys",
   "versusTextBeerPongPower": "Voima",
   "versusTextBeerPongShoot": "Heitä",
-  "versusTextBeerPongCups": "Mukeja jäljellä"
+  "versusTextBeerPongCups": "Mukeja jäljellä",
+  "versusTextDarts": "Darts",
+  "versusTextDartsInfo": "Jokainen pelaaja heittää kolme tikkaa. Pysäytä vaakamerkki ja sitten pystymerkki. Lisää kolmen heiton pisteet. Tuplaukset lasketaan kahdesti, kolmiot kolme kertaa, ulompi keskus 25 ja sisäkeskus 50. Suurin kokonaissumma voittaa. Tasaiset summat ovat tasan.",
+  "versusTextDartsHorizontal": "Vaakasuora",
+  "versusTextDartsVertical": "Pystysuora"
 }
