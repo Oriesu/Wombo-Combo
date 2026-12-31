@@ -46,6 +46,7 @@ void main() {
   final source = gen.renderData(generatedBase, generatedOverrides, tags);
   require(source.split('\n').every((line) => line.runes.length <= 150), 'Line too long');
   gen.verifyRendered(source, generatedBase, generatedOverrides, tags);
+  require(gen.isDrinkingArbKey('versusTextDrinkingPrompt'), 'Versus drinking prompt must be non-iOS only');
   require(gen.texts({'frikiQuestionPenalty': 'Penalty'})['frikiQuestionPenalty'] == 'Penalty',
     'Friki Questions must be a normal UI label');
   final mirrored = gen.mirrorArb(arbs['en']!, {

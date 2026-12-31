@@ -22,6 +22,7 @@ import '../../common/event_theme.dart';
 import '../../top_bar/app_top_bar.dart';
 
 import '../versus/versus_screen.dart';
+import '../versus/versus_drinking_prompt.dart';
 import '../versus/versus_text.dart';
 
 part 'wombo_combo_overlays.dart';
@@ -51,7 +52,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
     try {
       AppAudioController.instance.playTick();
       await Navigator.of(context).push<void>(MaterialPageRoute<void>(
-        builder: (_) => VersusScreen(players: logic.versusPlayers, fixedChallenge: challenge)
+        builder: (_) => VersusScreen(players: logic.versusPlayers, fixedChallenge: challenge, drinkingEnabled: logic.showDrinkingRules)
       ));
       if (mounted && logic.activeVersusChallenge == challenge) logic.hideDiceOverlay();
     } finally {

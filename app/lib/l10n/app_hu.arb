@@ -412,7 +412,6 @@
   "turnOf": "Következik:",
   "versusTextArmWrestle": "Karbirkózás",
   "versusTextArmWrestleInfo": "Helyezze a könyökét egy stabil asztalra, kulcsolja össze a kezét, és próbálja leengedni a másik játékos kezét. Azonnal hagyja abba, ha fáj.",
-  "versusTextBetPrompt": "Szerinted ki fog nyerni? Tedd meg a fogadásokat!",
   "versusTextBlackjack": "Blackjack",
   "versusTextBlackjackHit": "Lap kérése",
   "versusTextBlackjackInfo": "Minden játékos két lapot kap. Kérhetsz újabb lapot, vagy megállhatsz. A legmagasabb, 21-et meg nem haladó érték nyer.",

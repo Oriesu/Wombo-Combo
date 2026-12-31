@@ -1,4 +1,5 @@
 {
   "@@locale": "es_MX",
-  "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago"
+  "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago",
+  "versusTextDrinkingPrompt": "Apuesten por el ganador. Bebe el ganador, o beben quienes pierdan el juego o la apuesta."
 }

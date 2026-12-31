@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "શૉટ્સ"
+  "rouletteModeShots": "શૉટ્સ",
+  "versusTextDrinkingPrompt": "વિજેતા પર હોડ. કોણ પીવે છે? વિજેતા, રમત હારી ગયેલા ખેલાડીઓ અથવા શરત હારી ગયેલા ખેલાડીઓ."
 }

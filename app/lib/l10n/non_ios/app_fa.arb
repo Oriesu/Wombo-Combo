@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "شات‌ها"
+  "rouletteModeShots": "شات‌ها",
+  "versusTextDrinkingPrompt": "روی برنده شرط ببندید. برنده می‌نوشد، یا کسانی که بازی یا شرط را می‌بازند می‌نوشند."
 }

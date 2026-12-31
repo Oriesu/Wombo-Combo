@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Шотове"
+  "rouletteModeShots": "Шотове",
+  "versusTextDrinkingPrompt": "Заложете на победителя. Пие победителят или тези, които загубят играта или залога."
 }

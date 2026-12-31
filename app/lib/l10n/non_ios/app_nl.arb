@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shotjes"
+  "rouletteModeShots": "Shotjes",
+  "versusTextDrinkingPrompt": "Wed op de winnaar. De winnaar drinkt, of de spelers die het spel of de weddenschap verliezen drinken."
 }

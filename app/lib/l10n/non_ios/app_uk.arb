@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Шоти"
+  "rouletteModeShots": "Шоти",
+  "versusTextDrinkingPrompt": "Зробіть ставку на переможця. П’є переможець або ті, хто програв гру чи парі."
 }

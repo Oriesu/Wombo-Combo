@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shotlar"
+  "rouletteModeShots": "Shotlar",
+  "versusTextDrinkingPrompt": "Kazanana bahis oynayın. Kazanan ya da oyunu veya bahsi kaybeden oyuncular içer."
 }

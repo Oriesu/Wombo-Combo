@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "शॉट"
+  "rouletteModeShots": "शॉट",
+  "versusTextDrinkingPrompt": "जीतण आळा पर दांव लगाओ। कुण पीवै? जीतण आळो, खेल हारण आळा खिलाड़ी या दांव हारण आळा खिलाड़ी।"
 }

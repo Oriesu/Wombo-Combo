@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shots"
+  "rouletteModeShots": "Shots",
+  "versusTextDrinkingPrompt": "Wetten op de Gewënner. Wien drénkt? De Gewënner, d'Spiller déi d'Spill verléieren, oder d'Spiller déi d'Wette verléieren."
 }

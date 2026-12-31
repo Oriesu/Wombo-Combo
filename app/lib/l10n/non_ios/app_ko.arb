@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "샷"
+  "rouletteModeShots": "샷",
+  "versusTextDrinkingPrompt": "승자에게 내기를 거세요. 승자가 마시거나 게임 또는 내기에서 진 사람들이 마십니다."
 }

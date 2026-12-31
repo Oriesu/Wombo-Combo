@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Σφηνάκια"
+  "rouletteModeShots": "Σφηνάκια",
+  "versusTextDrinkingPrompt": "Στοιχηματίστε στον νικητή. Πίνει ο νικητής ή όσοι χάσουν το παιχνίδι ή το στοίχημα."
 }

@@ -153,6 +153,10 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                             child: Text(VersusText.of(context).value('start'), textAlign: TextAlign.center)
                           )
                         ],
+                        if (versus != null && gameLogic.showDrinkingRules) ...[
+                          SizedBox(height: metrics.gap(20)),
+                          const VersusDrinkingPrompt()
+                        ],
                         if (gameLogic.visibleDiceOverlayExplanation.isNotEmpty) ...[
                           SizedBox(height: metrics.gap(20)),
                           Container(

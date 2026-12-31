@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Šilca"
+  "rouletteModeShots": "Šilca",
+  "versusTextDrinkingPrompt": "Stavite na zmagovalca. Pije zmagovalec ali pa tisti, ki izgubijo igro ali stavo."
 }

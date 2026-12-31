@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Felesek"
+  "rouletteModeShots": "Felesek",
+  "versusTextDrinkingPrompt": "Fogadjatok a győztesre. A győztes iszik, vagy azok, akik elveszítik a játékot vagy a fogadást."
 }

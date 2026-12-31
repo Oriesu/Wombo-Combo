@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shot"
+  "rouletteModeShots": "Shot",
+  "versusTextDrinkingPrompt": "Pari kɛ setigi kan. Jɔn bɛ min? Setigi, ntolatanna minnu bɔnɛna tulon na, walima ntolatanna minnu bɔnɛna pari la."
 }

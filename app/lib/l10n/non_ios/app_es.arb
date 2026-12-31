@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Chupitos"
+  "rouletteModeShots": "Chupitos",
+  "versusTextDrinkingPrompt": "Apostad por el ganador. Beben el ganador, quienes pierdan el juego o quienes pierdan la apuesta."
 }

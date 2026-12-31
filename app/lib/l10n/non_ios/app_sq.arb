@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Gota të vogla"
+  "rouletteModeShots": "Gota të vogla",
+  "versusTextDrinkingPrompt": "Bast për fituesin. Kush pi? Fituesi, lojtarët që humbasin lojën, ose lojtarët që humbin bastin."
 }

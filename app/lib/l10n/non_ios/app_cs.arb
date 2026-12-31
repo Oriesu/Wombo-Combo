@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Panáky"
+  "rouletteModeShots": "Panáky",
+  "versusTextDrinkingPrompt": "Vsaďte si na vítěze. Pije vítěz, nebo ti, kdo prohrají hru či sázku."
 }

@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shots"
+  "rouletteModeShots": "Shots",
+  "versusTextDrinkingPrompt": "Sats på vinneren. Vinneren drikker, eller de som taper spillet eller veddemålet drikker."
 }

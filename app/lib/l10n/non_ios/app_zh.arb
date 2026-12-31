@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "小杯酒"
+  "rouletteModeShots": "小杯酒",
+  "versusTextDrinkingPrompt": "押注赢家。由赢家喝，或由输掉游戏或赌注的人喝。"
 }

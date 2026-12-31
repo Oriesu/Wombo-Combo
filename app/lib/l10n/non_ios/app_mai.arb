@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "शॉट"
+  "rouletteModeShots": "शॉट",
+  "versusTextDrinkingPrompt": "विजेता पर दांव लगाउ। के पीबैत अछि ? विजेता, खेल हारय वाला खिलाड़ी, या दांव हारय वाला खिलाड़ी।"
 }

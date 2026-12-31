@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shots"
+  "rouletteModeShots": "Shots",
+  "versusTextDrinkingPrompt": "Bet for who go win. Na di winner, di people wey lose di game, or di people wey lose di bet go drink."
 }

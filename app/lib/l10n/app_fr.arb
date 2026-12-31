@@ -412,7 +412,6 @@
   "turnOf": "Au tour de :",
   "versusTextArmWrestle": "Bras de fer",
   "versusTextArmWrestleInfo": "Posez les coudes sur une table stable et essayez d'abaisser la main adverse. Arrêtez si vous avez mal.",
-  "versusTextBetPrompt": "Qui va gagner selon vous ? Faites vos pronostics !",
   "versusTextBlackjack": "Blackjack",
   "versusTextBlackjackHit": "Tirer une carte",
   "versusTextBlackjackInfo": "Chaque joueur reçoit deux cartes. Vous pouvez tirer ou rester. Le total le plus élevé sans dépasser 21 gagne.",

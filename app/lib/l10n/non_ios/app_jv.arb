@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shot"
+  "rouletteModeShots": "Shot",
+  "versusTextDrinkingPrompt": "Pasang taruhan marang sing menang. Sing menang, sing kalah ing dolanan, utawa sing kalah taruhan ngombe."
 }

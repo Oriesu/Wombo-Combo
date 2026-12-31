@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Teguk arak"
+  "rouletteModeShots": "Teguk arak",
+  "versusTextDrinkingPrompt": "Bertaruh pada pemenang. Pemenang minum, atau pemain yang kalah dalam permainan atau pertaruhan minum."
 }

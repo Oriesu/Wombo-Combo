@@ -29,7 +29,7 @@ Registered player names display their assigned avatars in the player and team ma
 
 The Normal board uses questions, social challenges and playable Versus duels. With alcohol uses a separate layout with drinking actions, collective outcomes, board rules and its own instructions. In the non-iOS editions, each content catalog includes 33 board rules and 88 drinking instructions. The iOS catalogs omit both pools. Alcohol references in iOS conversation prompts are treated as topics for questions, trivia or choices.
 
-The Drinking rules setting controls shared penalty labels in supported standalone modes. Team Challenges presents the shared losing-team penalty separately from its catalog text. The non-iOS Team Challenges catalog also includes some activities whose instructions involve drinking. The original board applies its own rules independently of the setting. The Fortune Wheel uses “Everyone wins!” on all platforms.
+The Drinking rules setting controls shared penalty labels in supported standalone modes. Team Challenges presents the shared losing-team penalty separately from its catalog text. The non-iOS Team Challenges catalog also includes some activities whose instructions involve drinking. Versus shows the optional betting and drinking prompt on non-iOS targets; board duels follow the board’s own With alcohol setting. The original board applies its own rules independently of the setting. The Fortune Wheel uses “Everyone wins!” on all platforms.
 
 With alcohol shows a localized penalty alongside geek questions. Normal presents the question alone. The penalty follows the active interface locale. See [UI localization](ui-localization.md).
 
@@ -85,7 +85,7 @@ The direct minigames gallery (games/games_screen.dart) opens interactive games u
 
 The barrier race engine implements a 9×9 board with each player starting in the middle of an opposite edge. On each turn, a player moves orthogonally or places one of their ten two-edge barriers. Barriers cannot overlap or cross, and both players must retain a path to their goal edge. Adjacent opponents may be jumped; if the straight jump is blocked, an available perpendicular jump is allowed. The first player to reach the opposite edge wins. Barrier Race is available in the gallery, random Versus, Teams and board duels.
 
-Beer Pong is a virtual-only skill game: each player has three throws at an identical set of ten empty cups. Flick the ball upward to throw it: direction, distance and speed determine the animated arc. Aim and power controls are available on request or automatically when accessible navigation is enabled. Each successful cup scores one point and is removed. The rack resets for the second player; the higher score wins, with a draw for equal scores. No real drinking is required.
+Beer Pong is a virtual-only skill game: each player has three throws at an identical set of ten empty cups. Flick the ball upward to throw it: direction, distance and speed determine the animated arc. The throw is controlled by the flick gesture. Each successful cup scores one point and is removed. The rack resets for the second player; the higher score wins, with a draw for equal scores. No real drinking is required.
 
 Precision has no round countdown: each player has three attempts and the round ends after all six attempts. Each attempt earns up to 100 points.
 

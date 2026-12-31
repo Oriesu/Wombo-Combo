@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "शॉट्स"
+  "rouletteModeShots": "शॉट्स",
+  "versusTextDrinkingPrompt": "विजेता पर दाँव लगाओ। विजेता पिएगा, या खेल अथवा दाँव हारने वाले खिलाड़ी पिएँगे।"
 }

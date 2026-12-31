@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Čašice"
+  "rouletteModeShots": "Čašice",
+  "versusTextDrinkingPrompt": "Kladite se na pobjednika. Pije pobjednik ili oni koji izgube igru ili okladu."
 }

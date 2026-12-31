@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "ትናንሽ የመጠጥ ብርጭቆዎች"
+  "rouletteModeShots": "ትናንሽ የመጠጥ ብርጭቆዎች",
+  "versusTextDrinkingPrompt": "በአሸናፊው ላይ ውርርድ. ማን ይጠጣል? አሸናፊው፣ በጨዋታው የተሸነፉ ተጫዋቾች ወይም በውርርድ የተሸነፉ ተጫዋቾች።"
 }

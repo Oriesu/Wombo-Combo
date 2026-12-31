@@ -25,5 +25,6 @@
         "type": "int"
       }
     }
-  }
+  },
+  "versusTextDrinkingPrompt": "Apuesten por el ganador. Bebe el ganador, o beben quienes pierdan el juego o la apuesta."
 }

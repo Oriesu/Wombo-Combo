@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shot"
+  "rouletteModeShots": "Shot",
+  "versusTextDrinkingPrompt": "Aposta na kel ki ta ganha. Ken ki ta bebi? Kel ki ganha, kes ki perde jogu ô kes ki perde aposta."
 }

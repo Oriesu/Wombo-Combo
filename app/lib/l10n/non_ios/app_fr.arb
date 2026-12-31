@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shots"
+  "rouletteModeShots": "Shots",
+  "versusTextDrinkingPrompt": "Pariez sur le gagnant. Le gagnant boit, ou bien les joueurs qui perdent la partie ou le pari boivent."
 }

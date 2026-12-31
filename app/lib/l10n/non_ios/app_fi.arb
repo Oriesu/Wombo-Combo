@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shotit"
+  "rouletteModeShots": "Shotit",
+  "versusTextDrinkingPrompt": "Lyökää vetoa voittajasta. Voittaja juo, tai pelin tai vedon hävinneet juovat."
 }

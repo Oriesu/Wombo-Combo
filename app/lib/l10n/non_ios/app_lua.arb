@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shot"
+  "rouletteModeShots": "Shot",
+  "versusTextDrinkingPrompt": "Beta pa mutshimuna. Nnganyi udi unua? Mutshimuna, banayi badi bajimija manaya, anyi banayi badi bajimija diteta."
 }

@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "షాట్లు"
+  "rouletteModeShots": "షాట్లు",
+  "versusTextDrinkingPrompt": "విజేతపై పందెం వేయండి. ఎవరు తాగుతారు? విజేత, ఆటలో ఓడిపోయిన ఆటగాళ్ళు లేదా పందెం ఓడిపోయిన ఆటగాళ్ళు."
 }

@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "শ্বট"
+  "rouletteModeShots": "শ্বট",
+  "versusTextDrinkingPrompt": "বিজয়ীৰ ওপৰত বাজি ধৰিব। কোনে মদ খায়? বিজয়ী, খেলত পৰাস্ত হোৱা খেলুৱৈ বা বাজিত পৰাস্ত হোৱা খেলুৱৈ।"
 }

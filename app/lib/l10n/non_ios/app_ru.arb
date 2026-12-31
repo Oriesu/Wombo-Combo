@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Шоты"
+  "rouletteModeShots": "Шоты",
+  "versusTextDrinkingPrompt": "Сделайте ставку на победителя. Пьёт победитель или те, кто проиграл игру или пари."
 }

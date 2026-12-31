@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shot"
+  "rouletteModeShots": "Shot",
+  "versusTextDrinkingPrompt": "Becha eka muhluri. Who drinks? The winner, the players who lose the game, or the players who lose the bet."
 }

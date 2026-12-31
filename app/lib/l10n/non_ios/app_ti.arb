@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "ንኣሽቱ ብርጭቆታት"
+  "rouletteModeShots": "ንኣሽቱ ብርጭቆታት",
+  "versusTextDrinkingPrompt": "ኣብቲ ዝሰዓረ ውርርድ። መን ይሰቲ? እቲ ዝሰዓረ፡ እቶም ኣብቲ ጸወታ ዝስዓሩ ተጻወትቲ፡ ወይ ድማ እቶም ኣብ ውርርድ ዝሰዓሩ ተጻወትቲ።"
 }

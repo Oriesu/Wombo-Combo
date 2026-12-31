@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Ema-shot"
+  "rouletteModeShots": "Ema-shot",
+  "versusTextDrinkingPrompt": "Bheja kuloyo lophumelelako. Ngubani lonatsako? Lophumelelako, badlali labalahlekelwa ngumdlalo, noma badlali labalahlekelwa kubheja."
 }

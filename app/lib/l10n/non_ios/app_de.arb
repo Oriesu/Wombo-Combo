@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shots"
+  "rouletteModeShots": "Shots",
+  "versusTextDrinkingPrompt": "Wettet auf den Gewinner. Entweder trinkt der Gewinner, oder diejenigen, die das Spiel oder die Wette verlieren, trinken."
 }

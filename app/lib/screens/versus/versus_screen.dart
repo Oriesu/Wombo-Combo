@@ -42,10 +42,11 @@ export 'versus_challenge.dart' show VersusChallenge;
 import 'versus_challenge.dart';
 
 class VersusScreen extends StatefulWidget {
-  const VersusScreen({super.key, required this.players, this.fixedChallenge, this.teamMatch = false, this.fromGallery = false});
+  const VersusScreen({super.key, required this.players, this.fixedChallenge, this.teamMatch = false, this.fromGallery = false, this.drinkingEnabled});
   final List<String> players;
   final bool teamMatch;
   final bool fromGallery;
+  final bool? drinkingEnabled;
   /// When launched from Equipos, play this challenge using the chosen
   /// representatives and return to Equipos when it finishes.
   final VersusChallenge? fixedChallenge;
@@ -211,6 +212,7 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
                     : const ValueKey<String>('physical'),
                 child: VersusPresentationScope(
                   anonymous: widget.players.length < 2,
+                  drinkingEnabled: widget.drinkingEnabled,
                   onPlayed: _recordPlayed,
                   child: switch (challenge) {
         VersusChallenge.ticTacToe => VersusTicTacToeScreen(

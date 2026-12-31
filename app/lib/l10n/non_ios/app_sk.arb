@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Poldecáky"
+  "rouletteModeShots": "Poldecáky",
+  "versusTextDrinkingPrompt": "Stavte na víťaza. Pije víťaz alebo tí, ktorí prehrajú hru či stávku."
 }

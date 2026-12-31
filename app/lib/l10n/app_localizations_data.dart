@@ -469,7 +469,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Gabah tarti",
     "versusTextArmWrestleInfo":
       "Sin gabah ganqara kaxxa meqe miizal hayya, sitta gaba qambissa, aka numih gaba gubal tayyeeqem gibbat. Biya tekkeh, ellecaboh soolisa.",
-    "versusTextBetPrompt": "Iyya yaysem takkulta? Ku lakqo hay!",
     "versusTextBlackjack": "Blakjak",
     "versusTextBlackjackHit": "Kaarti bey",
     "versusTextBlackjackInfo":
@@ -744,6 +743,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "INKI ADDA BAXSAMKEH GEYTA", "other": "{count} ADDA BAXSAMKEH GEYTA"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Qunxa kaasitte",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "maysole amol anaakar. iyyaay taaqubem? maysole, digir gacteh tan digir abeynit, akkek anaakar gacteh tan digir abeynit.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Qangara geytam dudde week hinnay maxcanna qagitta num isi figgaan inkih uqubay"
   },
@@ -1040,7 +1042,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Meupluek jaroe",
     "versusTextArmWrestleInfo":
       "Peuduek sikèe gata ateuh mija nyang kong, mat jaroe ngon ureuëng laén ngon cuba peutron jaroe jih. Piyôh laju meunyoë sakét.",
-    "versusTextBetPrompt": "Soe nyang gata pike meunang? Pasang taruhan!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Ôk kartu",
     "versusTextBlackjackInfo": "Tiëp ureuëng meu'èn meuteumè dua kartu. Ôk lom atawa piyôh. Jumlah paléng manyang nyang hana leubèh dari 21 meunang.",
@@ -1318,6 +1319,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "MEUTEUMÈ 1 GOE JÉP KEU BAGI", "other": "MEUTEUMÈ {count} GOE JÉP KEU BAGI"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Taruhan bak pemenang. Soe nyang jep? Nyang meunang, awak meu'en nyang taloe lam meu'en, atawa awak meu'en nyang taloe lam taruhan.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Soe nyang hana jeuet jipike saboh atawa jiulang nyang ka jeut jipeugah, jép abéh asoe glah jih"
   },
@@ -1598,7 +1602,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Armdruk",
     "versusTextArmWrestleInfo":
       "Plaas jou elmboë op 'n stabiele tafel, hou hande vas en probeer om die ander speler se hand te laat sak. Stop dadelik as dit seermaak.",
-    "versusTextBetPrompt": "Wie dink jy gaan wen? Plaas jou weddenskappe!",
     "minigamesTitle": "Minispeletjies",
     "versusTextConnectFour": "Vier in ’n ry",
     "versusTextConnectFourInfo": "Laat val ’n steen in ’n kolom. Vier in ’n ry, horisontaal, vertikaal of skuins, wen.",
@@ -1864,6 +1867,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "WEN 1 SLUK OM UIT TE DEEL", "other": "WEN {count} SLUKKE OM UIT TE DEEL"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Sopies",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Wed op die wenner. Die wenner, die spelers wat die wedstryd verloor, of dié wat die weddenskap verloor, drink.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Wie niks meer kan uitdink of iets herhaal nie, maak hul glas leeg"
   },
@@ -2145,7 +2150,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Abasa a wɔde bɔ akuturuku",
     "versusTextArmWrestleInfo":
       "Fa wo nsateaa to pon a ɛyɛ den so, kyekyere wo nsa na bɔ mmɔden sɛ wobɛbrɛ agofomma foforo no nsa ase. Gyae ntɛm ara sɛ ɛyɛ yaw a.",
-    "versusTextBetPrompt": "Wususuw sɛ hena na obedi nkonim? Fa wo kyakyatow to hɔ!",
     "minigamesTitle": "Agodie nketewa",
     "versusTextConnectFour": "Anan wɔ nsensanee mu",
     "versusTextConnectFourInfo":
@@ -2418,6 +2422,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "NYA NOM KETEWA 1 MA WO MPAE MU", "other": "NYA NOM KETEWA {count} MA WO MPAE MU"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Nsa nkuruwa nketewa",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Fa kyakyatow to nea odi nkonim no so. Hena na ɔnom nsa? Nea odi nkonim, agodifo a wodi nkogu wɔ agoru no mu, anaa agodifo a wɔhwere kyakyat"
+        "ow no.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Obi a onnya bi nka anaa ɔsan ka nea wɔaka dedaw no nnom ne kuruwa no nyinaa"
   },
@@ -2696,7 +2704,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "ተራው የ:",
     "versusTextArmWrestle": "የክንድ ትግል",
     "versusTextArmWrestleInfo": "ክርኖችዎን በተረጋጋ ጠረጴዛ ላይ ያስቀምጡ ፣ እጆችዎን ያጨቡ እና የሌላውን ተጫዋች እጅ ዝቅ ለማድረግ ይሞክሩ። የሚጎዳ ከሆነ ወዲያውኑ ያቁሙ.",
-    "versusTextBetPrompt": "ማን ያሸንፋል ብለው ያስባሉ? ውርርድዎን ያስቀምጡ!",
     "minigamesTitle": "ትናንሽ ጨዋታዎች",
     "versusTextConnectFour": "አራት በአንድ ረድፍ",
     "versusTextConnectFourInfo": "አንድ የጨዋታ ቁራጭ በአምድ ውስጥ ጣል። አራት ቁራጮችን በአግድም፣ በቁመት ወይም በሰያፍ ያሰለፈ ያሸንፋል።",
@@ -2938,6 +2945,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ለመስጠት 1 ጉንጭ አሸንፏል", "other": "ለመስጠት {count} ጉንጮች አሸንፏል"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ትናንሽ የመጠጥ ብርጭቆዎች",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "በአሸናፊው ላይ ውርርድ. ማን ይጠጣል? አሸናፊው፣ በጨዋታው የተሸነፉ ተጫዋቾች ወይም በውርርድ የተሸነፉ ተጫዋቾች።",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "አዲስ ያልተናገረ ወይም የደገመ ብርጭቆውን ይጨርስ"
   },
@@ -3230,7 +3239,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "دور:",
     "versusTextArmWrestle": "مصارعة الذراعين",
     "versusTextArmWrestleInfo": "ضع مرفقيك على طاولة مستقرة، وشبك يديك وحاول خفض يد اللاعب الآخر. توقف فورًا إذا كان الأمر مؤلمًا.",
-    "versusTextBetPrompt": "من برأيك سيفوز؟ ضع رهاناتك!",
     "minigamesTitle": "ألعاب مصغرة",
     "versusTextConnectFour": "أربعة على التوالي",
     "versusTextConnectFourInfo": "أسقط قطعة في عمود. يفوز من يصطف له أربع قطع أفقيًا أو عموديًا أو قطريًا.",
@@ -3506,6 +3514,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       },
     if (includesDrinkingPrompts)
       "rouletteModeShots": "كؤوس صغيرة",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "راهنوا على الفائز. يشرب الفائز، أو يشرب اللاعبون الذين يخسرون اللعبة أو الرهان.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "من لا يجد إجابة جديدة أو يكرر إجابة سابقة يُنهي مشروبه."
   },
@@ -3786,7 +3796,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "বাহু মল্লযুঁজ",
     "versusTextArmWrestleInfo":
       "কঁকাল দুটা সুস্থিৰ টেবুল এখনত ৰাখক, হাত দুখন ধৰি ৰাখক আৰু আনজন খেলুৱৈৰ হাতখন তললৈ নমাই আনিবলৈ চেষ্টা কৰক। বিষ হ’লে লগে লগে বন্ধ কৰক।",
-    "versusTextBetPrompt": "কোনে জয়ী হ’ব বুলি ভাবিছে? আপোনাৰ বাজি ৰাখক!",
     "minigamesTitle": "মিনি গেম",
     "versusTextConnectFour": "এশাৰীত চাৰিটা",
     "versusTextConnectFourInfo": "এটা গুটি এটা স্তম্ভত পেলোৱা। পথালিকৈ, থিয়কৈ বা তিৰ্যকভাৱে এশাৰীত চাৰিটা গুটি হ’লে জিকিবা।",
@@ -4053,6 +4062,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "বিলাবলৈ ১ চুমুক জিকক", "other": "বিলাবলৈ {count} চুমুক জিকক"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "শ্বট",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "বিজয়ীৰ ওপৰত বাজি ধৰিব। কোনে মদ খায়? বিজয়ী, খেলত পৰাস্ত হোৱা খেলুৱৈ বা বাজিত পৰাস্ত হোৱা খেলুৱৈ।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "যিয়ে নতুন নাম ক'ব নোৱাৰে বা পুনৰায় কয়, নিজৰ গিলাচ শেষ কৰিব"
   },
@@ -4346,7 +4357,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "की बारी:",
     "versusTextArmWrestle": "पंजा लड़ाई",
     "versusTextArmWrestleInfo": "आपन कुहनी एक मजबूत मेज पर राखा, हाथ पकड़ा अउर दूसर खिलाड़ी का हाथ नीचे करै की कोसिस करा। दरद होय त तुरत रुक जा।",
-    "versusTextBetPrompt": "तुम्हरे हिसाब से के जीती? आपन दाँव लगावा!",
     "versusTextBlackjack": "ब्लैकजैक",
     "versusTextBlackjackHit": "पत्ता उठावा",
     "versusTextBlackjackInfo": "हर खिलाड़ी का दुइ पत्ता मिलत हैं। अउर उठावा या रुका। 21 या ओसे कम वाला सबसे बड़ा जोड़ जीती।",
@@ -4608,6 +4618,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "बाँटै खातिर 1 घूँट जीता", "other": "बाँटै खातिर {count} घूँट जीता"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "विजेता पर दांव लगावा। कौन पियत है? विजेता, खिलाड़ी जे खेल हार जात हैं, या खिलाड़ी जे दांव हार जात हैं।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जे कउनो जवाब न सोच पावै या दोहरावै, ऊ आपन ड्रिंक खतम करी"
   },
@@ -4888,7 +4900,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Qol güləşi",
     "versusTextArmWrestleInfo":
       "Dirsəklərinizi sabit bir masaya qoyun, əllərinizi bağlayın və digər oyunçunun əlini aşağı salmağa çalışın. Əgər ağrıyırsa dərhal dayandırın.",
-    "versusTextBetPrompt": "Sizcə kim qalib gələcək? Bahislərinizi qoyun!",
     "minigamesTitle": "Mini oyunlar",
     "versusTextConnectFour": "Dördü bir sırada",
     "versusTextConnectFourInfo": "Fişi sütuna sal. Üfüqi, şaquli və ya diaqonal sırada dörd fiş düzən qalib gəlir.",
@@ -5151,6 +5162,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "PAYLAMAQ ÜÇÜN 1 QURTUM QAZANIR", "other": "PAYLAMAQ ÜÇÜN {count} QURTUM QAZANIR"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Qədəhlər",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Qalibə mərc edin. Kim içir? Qalib, oyunu itirən oyunçular və ya bahisi itirən oyunçular.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Heç nə tapa bilməyən və ya deyiləni təkrarlayan içkisini bitirir"
   },
@@ -5445,7 +5458,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "پنجه جنگی",
     "versusTextArmWrestleInfo":
       "وتی کهنیان یک مضبوط میز ءَ ایر بکنیت، دست بگرێت و دگہ بازیکن ءِ دست ءَ جهانگ ءِ جهد بکنێت. اگن درد بیت، همے وهد ءَ استیت.",
-    "versusTextBetPrompt": "تئیی گمان ءَ کئی بردیت؟ شرط ببند!",
     "versusTextBlackjack": "بلیک جیک",
     "versusTextBlackjackHit": "کارٹے بگر",
     "versusTextBlackjackInfo": "هر بازیکن دو کارٹ گریت. دگه بگر یا اُشت. ۲۱ یا آیا ءَ چه کم ءِ سجّه ءَ بازیں شماری بردیت.",
@@ -5715,6 +5727,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "بخش کنگ ءِ هاترا ۱ سپ گریت", "other": "بخش کنگ ءِ هاترا {count} سپ گریت"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شاٹ",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "فاتح ءِ سرا شرط بندی کن اِت۔ کئے پیئت؟ فاتح، ھما کھڈکار کہ گوازی ءَ ہار کن اَنت، یا ھما کھڈکار کہ شرط ءَ ہار کن اَنت۔",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "هرکس که گپے نزانت یا یکے ءَ باز گۆشیت، وتی گلاس ءَ سرجم نوشیت"
   },
@@ -5994,7 +6009,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Ukulwisha kwa maboko",
     "versusTextArmWrestleInfo":
       "Bikeni amashiko pa tebulo ilyashintilila, ikateneni amaboko no kwesesha ukutula ukuboko kwa munenu. Lekeni pa kuti mwaufwa ubulanda.",
-    "versusTextBetPrompt": "Ni nani muleelenganya akacimfya? Poseni amapointi!",
     "minigamesTitle": "Tubwangalo utunono",
     "versusTextConnectFour": "Ifine mu mulongo",
     "versusTextConnectFourInfo":
@@ -6273,6 +6287,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ACIMFYA UMUKU 1 UWAKUPATULILA", "other": "ACIMFYA IMIKU {count} IYAKUPATULILA"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Amakompe ayanono aya bwalwa",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Ukubebeta pa wacimfya. Ni bani abamwa? Uwacimfya, abakubelenga abaonaika, nelyo abakubelenga abaonaula ukubebeta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Uushishiba icakulanda nangu uwabwekeshapo alingile ukupwisha ifili mu kombe lyakwe"
   },
@@ -6556,7 +6572,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Поставете лактите си на стабилна маса, хванете се за ръце и се опитайте да свалите ръката на другия играч. Спрете веднага, ако почувствате бо"
       "лка.",
-    "versusTextBetPrompt": "Кой мислите, че ще спечели? Залагайте!",
     "minigamesTitle": "Миниигри",
     "versusTextConnectFour": "Четири в редица",
     "versusTextConnectFourInfo": "Пусни пул в колона. Печелят четири в редица по хоризонтала, вертикала или диагонал.",
@@ -6827,6 +6842,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ПЕЧЕЛИ 1 ГЛЪТКА ЗА РАЗДАВАНЕ", "other": "ПЕЧЕЛИ {count} ГЛЪТКИ ЗА РАЗДАВАНЕ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Шотове",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Заложете на победителя. Пие победителят или тези, които загубят играта или залога.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Който не се сети или повтори, си допива питието"
   },
@@ -7121,7 +7138,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "पंजा लड़ावल",
     "versusTextArmWrestleInfo":
       "आपन कोहनी मजबूत टेबल पर राखऽ, एक दोसरा के हाथ पकड़ऽ आ दुसरका खिलाड़ी के हाथ नीचे झुकावे के कोशिश करऽ। दरद होखे त तुरन्त रुक जइहऽ।",
-    "versusTextBetPrompt": "का लागत बा, के जीती? दाँव लगावऽ!",
     "versusTextBlackjack": "ब्लैकजैक",
     "versusTextBlackjackHit": "अउरी पत्ता लऽ",
     "versusTextBlackjackInfo": "हर खिलाड़ी के दू गो पत्ता मिली। अउरी पत्ता लऽ चाहे रुक जा। 21 से बेसी भइले बिना सबसे जादे जोड़ वाला जीती।",
@@ -7384,6 +7400,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "बाँटे खातिर 1 घूँट जीतल", "other": "बाँटे खातिर {count} घूँट जीतल"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "विजेता पर दांव लगाईं. के पीयेला? जीते वाला, खेल हारल खिलाड़ी, भा दांव हार जाए वाला खिलाड़ी.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जेकरा जवाब ना सूझे चाहे पुरान जवाब फेर बोले ऊ आपन गिलास खतम करी"
   },
@@ -7682,7 +7700,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Bolo kɛlɛ",
     "versusTextArmWrestleInfo":
       "Aw bɛ aw kunbɛn bolo kunw bila tabali sabatilen kan, aw bolo minɛ ɲɔgɔn na ka aw ɲɔgɔn ka bolo jigin. Ni a bɛ i dimi, a dabila yɔrɔnin bɛɛ.",
-    "versusTextBetPrompt": "I hakili la jɔn bɛ se sɔrɔ? Wari bla!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Carte wɛrɛ ta",
     "versusTextBlackjackInfo":
@@ -7966,6 +7983,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Pari kɛ setigi kan. Jɔn bɛ min? Setigi, ntolatanna minnu bɔnɛna tulon na, walima ntolatanna minnu bɔnɛna pari la.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Min ma se ka jaabi di walima min ye jaabi kɔrɔ fɔ kokura, o ka a ka minni ban"
   },
   "bn": <String, Object>{
@@ -8246,7 +8265,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "আর্ম রেসলিং",
     "versusTextArmWrestleInfo":
       "আপনার কনুই একটি স্থিতিশীল টেবিলের উপর রাখুন, হাত আঁকড়ে ধরুন এবং অন্য খেলোয়াড়ের হাত নিচু করার চেষ্টা করুন। ব্যথা হলে অবিলম্বে থামুন।",
-    "versusTextBetPrompt": "কে জিতবে বলে মনে করেন? আপনার বাজি রাখুন!",
     "minigamesTitle": "মিনিগেম",
     "versusTextConnectFour": "সারিতে চারটি",
     "versusTextConnectFourInfo": "একটি ঘুঁটি কলামে ফেলো। আড়াআড়ি, লম্বালম্বি বা কোনাকুনি চারটি ঘুঁটি মেলালে জিতবে।",
@@ -8509,6 +8527,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "বণ্টনের জন্য ১ চুমুক জেতে", "other": "বণ্টনের জন্য {count} চুমুক জেতে"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "শট",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "বিজয়ীর ওপর বাজি ধরুন। বিজয়ী পান করবে, অথবা যারা খেলা বা বাজি হারবে তারা পান করবে।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "যে আটকে যাবে বা রিপিট করবে, সে নিজের পানীয়টা শেষ করবে"
   },
@@ -8804,7 +8824,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "ལག་ཤེད་འགྲན་པ།",
     "versusTextArmWrestleInfo":
       "གྲུ་མོ་བརྟན་པོའི་ཅོག་ཙེ་ཞིག་གི་སྟེང་ལ་ཞོག ཕན་ཚུན་ལག་པ་བསྡམས་ནས་གཞན་པའི་ལག་པ་མར་གནོན་གང་ཐུབ་བྱོས། ན་ན་མྱུར་དུ་མཚམས་ཞོག",
-    "versusTextBetPrompt": "ཁྱོད་ཀྱིས་སུ་རྒྱལ་གྱི་རེད་བསམ་གྱི་ཡོད། རྒྱན་ཞོག",
     "versusTextBlackjack": "བེ་ལེག་ཇེག",
     "versusTextBlackjackHit": "ཤོག་བུ་ཁ་སྣོན་ལེན།",
     "versusTextBlackjackInfo": "རྩེད་མོ་བ་རེར་ཤོག་བུ་གཉིས་རེ་སྤྲོད། ད་དུང་ལེན་ནམ་མཚམས་ཞོག 21 ལས་མ་བརྒལ་བའི་བསྡོམས་གྲངས་མཐོ་ཤོས་རྒྱལ།",
@@ -9070,6 +9089,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "གཞན་ལ་བགོ་ཆེད་ཁམ་1 ཐོབ།", "other": "གཞན་ལ་བགོ་ཆེད་ཁམ་{count} ཐོབ།"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ཆང་ཕོར་ཆུང་ཆུང་།",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "རྒྱལ་མཁན་ལ་རྒྱན་ཞོག ། རྒྱལ་མཁན་ནམ་རྩེད་མོ་ཕམ་པའམ་རྒྱན་ཤོར་བའི་རྩེད་མོ་བ་ཚོས་འཐུང་དགོས།",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ལན་བཤད་མ་ཐུབ་མཁན་ནམ་ལན་བསྐྱར་བཤད་མཁན་གྱིས་རང་གི་བཏུང་བ་འཐུང་ཚར་བར་བྱ།"
   },
@@ -9369,7 +9390,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "निजिरा मोननाय मेजनि सायाव आखायनि केबि दोन्नानै आखाय हमायना ला आरो गुबुन गेलेग्रानि आखायखौ गाहायाव लाबोनो नाजा। दुखु मोनोब्ला हरखाब बन्द खालाम"
       "।",
-    "versusTextBetPrompt": "नोंहा सोर देरहागोन होनना सानो? रां दोन!",
     "versusTextBlackjack": "ब्लेकजेक",
     "versusTextBlackjackHit": "कार्ड ला",
     "versusTextBlackjackInfo": "सासेफ्रोम गेलेग्राया कार्ड मोननै मोनगोन। आरो ला एबा बन्द खालाम। 21 निख्रुइ बांदेरै साबसिन अनजिमा देरहागोन।",
@@ -9926,7 +9946,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "Torn de:",
     "versusTextArmWrestle": "Pols",
     "versusTextArmWrestleInfo": "Recolzeu els colzes en una taula estable, agafeu-vos de la mà i intenteu abaixar la mà rival. Pareu si fa mal.",
-    "versusTextBetPrompt": "Qui creieu que guanyarà? Feu les vostres apostes!",
     "minigamesTitle": "Minijocs",
     "versusTextConnectFour": "4 en ratlla",
     "versusTextConnectFourInfo": "Deixa caure una fitxa en una columna. Guanya qui n’alineï quatre en horitzontal, vertical o diagonal.",
@@ -10182,6 +10201,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "GUANYA 1 GLOP PER REPARTIR", "other": "GUANYA {count} GLOPS PER REPARTIR"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Xarrups",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Aposteu pel guanyador. Beu el guanyador, qui perdi el joc o qui perdi l’aposta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Qui no en sàpiga cap més o repeteixi s'acaba la copa"
   },
@@ -10462,7 +10483,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Buno sa bukton",
     "versusTextArmWrestleInfo":
       "Ipatong ang inyong mga siko sa lig-ong lamesa, pagkapot sa kamot ug sulayi og paubos ang kamot sa kontra. Hunong dayon kon masakitan.",
-    "versusTextBetPrompt": "Kinsa sa inyong hunahuna ang modaog? Ipusta na!",
     "minigamesTitle": "Gagmayng Dula",
     "versusTextConnectFour": "Upat ka Sunod-sunod",
     "versusTextConnectFourInfo":
@@ -10744,6 +10764,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "NAKADAOG OG 1 KA HIGOP NGA IPANGHATAG", "other": "NAKADAOG OG {count} KA HIGOP NGA IPANGHATAG"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Mga shot",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Pusta sa nakadaog. Kinsay muinom? Ang mananaog, ang mga magdudula nga mapildi sa dula, o ang mga magdudula nga mapildi sa pusta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ang dili makatubag o mosubli sa tubag nga nasulti na maghurot sa iyang ilimnon"
   },
@@ -11039,7 +11062,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "مڵوانکێ",
     "versusTextArmWrestleInfo":
       "ئارنجەکانتان لەسەر مێزێکی جێگیر دابنێن، دەستی یەکتر بگرن و هەوڵ بدەن دەستی یاریزانەکەی تر بۆ خوارەوە ببەن. ئەگەر ئازار هەبوو دەستبەجێ بوەستن.",
-    "versusTextBetPrompt": "پێتان وایە کێ دەباتەوە؟ مەرجەکانتان ببەستن!",
     "versusTextBlackjack": "بلاکجاک",
     "versusTextBlackjackHit": "کارتێکی تر",
     "versusTextBlackjackInfo": "هەر یاریزانێک دوو کارت وەردەگرێت. کارت زیاتر بکێشە یان ڕابگرە. بەرزترین کۆی ٢١ یان کەمتر دەباتەوە.",
@@ -11303,6 +11325,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "١ قوڕتی بردەوە بۆ دابەشکردن", "other": "{count} قوڕتی بردەوە بۆ دابەشکردن"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شۆت",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "گرەو لەسەر براوە بکە. کێ دەخواتەوە؟ براوە، ئەو یاریزانانەی یارییەکە دەدۆڕێن، یان ئەو یاریزانانەی گرەوەکە دەدۆڕێن.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "هەر کەسێک نەیزانی دانەیەک بڵێت یان دووبارەی کردەوە دەبێت پەرداخەکەی تەواو بکات"
   },
@@ -11598,7 +11622,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Bras de fer",
     "versusTextArmWrestleInfo":
       "Met zot koud lo en latab solid, tyonbo lanmen kanmarad e esey fer lanmen lot zwer desann. Arete deswit si i fer mal.",
-    "versusTextBetPrompt": "Lekel ou krwar pou gannyen? Fer zot paryaz!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Tir kart",
     "versusTextBlackjackInfo": "Sak zwer i ganny de kart. Kontinyen tir kart oubyen arete. Sa pli gran total ki pa plis ki 21 i gannyen.",
@@ -11867,6 +11890,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "GANNY 1 GORZE POUR DONN LEZOT", "other": "GANNY {count} GORZE POUR DONN LEZOT"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "parye lo sa ki gannyen. lekel ki bwar? sa ki gannyen, bann zwer ki perdi sa zwe, oubyen bann zwer ki perdi sa paryaz.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Sa ki pa konn larepons oubyen ki repet en larepons i fini son ver"
   },
@@ -12148,7 +12174,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Armwrestling",
     "versusTextArmWrestleInfo":
       "Položte lokty na stabilní stůl, sepněte ruce a pokuste se snížit ruku druhého hráče. Okamžitě přestaňte, pokud to bolí.",
-    "versusTextBetPrompt": "Kdo podle vás vyhraje? Umístěte své sázky!",
     "minigamesTitle": "Minihry",
     "versusTextConnectFour": "Čtyři v řadě",
     "versusTextConnectFourInfo": "Vhoď žeton do sloupce. Vyhrává řada čtyř vodorovně, svisle nebo šikmo.",
@@ -12422,6 +12447,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       },
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Panáky",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Vsaďte si na vítěze. Pije vítěz, nebo ti, kdo prohrají hru či sázku.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kdo si nevzpomene na nic nového nebo něco zopakuje, vypije sklenici do dna"
   },
@@ -12701,7 +12728,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Armbrydning",
     "versusTextArmWrestleInfo":
       "Placer dine albuer på et stabilt bord, spænd hænderne og prøv at sænke den anden spillers hånd. Stop med det samme, hvis det gør ondt.",
-    "versusTextBetPrompt": "Hvem tror du vinder? Placer dine indsatser!",
     "minigamesTitle": "Minispil",
     "versusTextConnectFour": "Fire på stribe",
     "versusTextConnectFourInfo": "Lad en brik falde ned i en kolonne. Fire på stribe vandret, lodret eller diagonalt vinder.",
@@ -12966,6 +12992,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "VINDER 1 SLURK TIL FORDELING", "other": "VINDER {count} SLURKE TIL FORDELING"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Sats på vinderen. Vinderen drikker, eller også drikker de, der taber spillet eller væddemålet.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Den, der ikke kan komme på noget nyt eller gentager noget, bunder glasset"
   },
@@ -13247,7 +13275,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Armdrücken",
     "versusTextArmWrestleInfo":
       "Stützt die Ellbogen auf einen stabilen Tisch und drückt die Hand des anderen nach unten. Hört bei Schmerzen sofort auf.",
-    "versusTextBetPrompt": "Wer wird gewinnen? Gebt eure Tipps ab!",
     "minigamesTitle": "Minispiele",
     "versusTextConnectFour": "Vier in einer Reihe",
     "versusTextConnectFourInfo": "Lass einen Stein in eine Spalte fallen. Vier waagerecht, senkrecht oder diagonal in einer Reihe gewinnen.",
@@ -13508,6 +13535,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "GEWINNT 1 SCHLUCK ZUM VERTEILEN", "other": "GEWINNT {count} SCHLÜCKE ZUM VERTEILEN"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Wettet auf den Gewinner. Entweder trinkt der Gewinner, oder diejenigen, die das Spiel oder die Wette verlieren, trinken.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Wer nichts mehr weiß oder etwas wiederholt, trinkt sein Glas leer"
   },
@@ -13806,7 +13836,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Kambe gaabi tangam",
     "versusTextArmWrestleInfo":
       "Araŋ ma kambe guusawey daŋ tafal tabbatante ga, ka care kambe di ka ceeci ka ciyako tana kambo zunandi. Da ni ga bin, fay da waati din.",
-    "versusTextBetPrompt": "May no ni ga tammaha ga hin? Araŋ ma nooru daŋ!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Carte tana zaa",
     "versusTextBlackjackInfo":
@@ -14374,7 +14403,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "पंजा लड़ाना",
     "versusTextArmWrestleInfo":
       "कूह्नियां इक मजबूत मेज पर रक्खो, हत्थ फगड़ो ते दुए खिलाड़ी दा हत्थ थल्लै करने दी कोशिश करो। पीड़ होऐ ते फौरन रुकी जाओ।",
-    "versusTextBetPrompt": "तुंदे मताबक कुन जित्तग? सट्टे लाओ!",
     "versusTextBlackjack": "ब्लैकजैक",
     "versusTextBlackjackHit": "होर पत्ता",
     "versusTextBlackjackInfo": "हर खिलाड़ी गी दो पत्ते मिलदे न। होर पत्ते लैओ जां रुको। 21 जां इस शा घट्ट दा सब्भनें शा मता जोड़ जित्तदा ऐ।",
@@ -14640,6 +14668,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "बंडने आस्तै 1 घुट्ट जित्तेआ", "other": "बंडने आस्तै {count} घुट्ट जित्ते"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "विजेता पर दांव लगाओ। कुन पींदा ऐ? विजेता, खेल हारने आले खिडाड़ी, या दांव हारने आले खिडाड़ी।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जिसगी कोई जवाब नेईं सुझदा जां ओह् दोहरांदा ऐ, ओह् अपना गिलास खत्म करै"
   },
@@ -14943,7 +14973,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "އަތުގެ ބާރު މުބާރާތް",
     "versusTextArmWrestleInfo":
       "އެއް ބާރު މޭޒެއްގައި ކޮޅުގަނޑު ބަހައްޓާ، އަތް ހިފައިގެން އަނެކާގެ އަތް ތިރިއަށް ލައިދެވޭތޯ ބަލާ. ތަދުވާނަމަ އެވަގުތު ހުއްޓާލާ.",
-    "versusTextBetPrompt": "މޮޅުވާނެކަމަށް ހީކުރަނީ ކާކު؟ ބެޓްކުރޭ!",
     "versusTextBlackjack": "ބްލެކްޖެކް",
     "versusTextBlackjackHit": "ކާޑެއް ނަގާ",
     "versusTextBlackjackInfo":
@@ -15217,6 +15246,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ބަހާލަން 1 ސިޕް ލިބިއްޖެ", "other": "ބަހާލަން {count} ސިޕް ލިބިއްޖެ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ޝޮޓުތައް",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "މޮޅުވާ ފަރާތަށް ބެޓް ކުރާށެވެ. ކާކު ބޯނީ؟ މޮޅުވާ ކުޅުންތެރިން، މެޗުން ބަލިވާ ކުޅުންތެރިން ނުވަތަ ބެޓް ބަލިވާ ކުޅުންތެރިން.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "އެއްޗެއް ވިސްނަން ނޭނގޭ ނޫނީ ކުރިން ބުނި އެއްޗެއް ބުނާ މީހާ އަމިއްލަ ގިލާސް ބޯ ނިމާލާނެ"
   },
@@ -15502,7 +15534,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "ཁྱོད་ཀྱི་གཞུ་དབྱིབས་ཚུ་ བརྟན་ཏོག་ཏོ་ཡོད་པའི་ ཐིག་ཁྲམ་གུ་བཀལ་ཏེ་ ལགཔ་བསྡམ་ཞིནམ་ལས་ གཞན་མི་རྩེད་འགྲན་པ་གི་ལགཔ་འདི་ མར་ཕབ་འབད་ནི་གི་དཔའ་བཅམ། གལ་"
       "སྲིད་ན་ཚ་བྱུང་པ་ཅིན་ དེ་འཕྲོ་ལས་བཀག་དགོ།",
-    "versusTextBetPrompt": "ཁྱོད་ཀྱིས་ག་ལུ་རྒྱལ་ཁ་ཐོབ་འོང་ཟེར་མནོཝ་སྨོ? ཁྱོད་ཀྱི་བརྩོན་འགྲུས་བཙུགས།",
     "minigamesTitle": "རྩེད་མོ་ཆུང་ཀུ།",
     "versusTextConnectFour": "གྱལ་གཅིག་ནང་བཞི།",
     "versusTextConnectFourInfo": "རྡོག་གཅིག་ཀེ་རིམ་ནང་བཀོ། ཐད་ཀར་ ཡར་མར་ ཡང་ན་ གསེག་ཐིག་ནང་རྡོག་བཞི་གྱལ་བསྒྲིགས་མི་རྒྱལ།",
@@ -16077,7 +16108,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Asi ƒe avuʋli",
     "versusTextArmWrestleInfo":
       "Tsɔ wò alɔwo ɖe kplɔ si le teƒe ɖeka dzi, lé mi nɔewo ƒe asiwo, eye te kpɔ be nàɖe ame bubu la ƒe asi ɖe anyi. Tɔ enumake ne veve nèwɔwò.",
-    "versusTextBetPrompt": "Amekae nèbu be aɖu dzi? Miɖo miaƒe ga!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Xɔ agbalẽ bubu",
     "versusTextBlackjackInfo": "Fefewɔla ɖekaɖeka axɔ agbalẽ eve. Xɔ bubu alo tɔ. Ame si ƒe xexlẽdzesi lolo wu eye 21 mewu o aɖu dzi.",
@@ -16348,6 +16378,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "WÒƉU AHANONO ZI 1 BE WÒAMA", "other": "WÒƉU AHANONO ZI {count} BE WÒAMA"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Aha kpluviwo",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Da tsatsa ɖe amesi aɖu dzi la dzi. Amekae noa aha? Ame si ɖu dzi, fefewɔla siwo da le fefea me, alo fefewɔla siwo bu le tsatsadadaa me.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ne ame aɖe mate ŋu agblɔ ɖekae o alo wògblɔ si woagblɔ xoxo la, ano eƒe aha wu enu"
   },
@@ -16630,7 +16663,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Τοποθετήστε τους αγκώνες σας σε ένα σταθερό τραπέζι, σφίξτε τα χέρια και προσπαθήστε να χαμηλώσετε το χέρι του άλλου παίκτη. Σταματήστε αμέσω"
       "ς αν πονάει.",
-    "versusTextBetPrompt": "Ποιος πιστεύετε ότι θα κερδίσει; Τοποθετήστε τα στοιχήματά σας!",
     "minigamesTitle": "Μίνι παιχνίδια",
     "versusTextConnectFour": "Τέσσερα στη σειρά",
     "versusTextConnectFourInfo": "Ρίξε ένα πούλι σε μια στήλη. Κερδίζει όποιος βάλει τέσσερα στη σειρά οριζόντια, κάθετα ή διαγώνια.",
@@ -16906,6 +16938,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ΚΕΡΔΙΖΕΙ 1 ΓΟΥΛΙΑ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ", "other": "ΚΕΡΔΙΖΕΙ {count} ΓΟΥΛΙΕΣ ΓΙΑ ΝΑ ΜΟΙΡΑΣΕΙ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Σφηνάκια",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Στοιχηματίστε στον νικητή. Πίνει ο νικητής ή όσοι χάσουν το παιχνίδι ή το στοίχημα.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Όποιος δεν βρίσκει απάντηση ή επαναλαμβάνει, τελειώνει το ποτό του"
   },
@@ -17186,7 +17220,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Arm wrestling",
     "versusTextArmWrestleInfo":
       "Place your elbows on a stable table, clasp hands and try to lower the other player's hand. Stop immediately if it hurts.",
-    "versusTextBetPrompt": "Who do you think will win? Place your bets!",
     "minigamesTitle": "Minigames",
     "versusTextConnectFour": "Four in a row",
     "versusTextConnectFourInfo": "Drop a piece into a column. Make four in a row across, down or diagonally to win.",
@@ -17450,6 +17483,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "WINS 1 SIP TO GIVE OUT", "other": "WINS {count} SIPS TO GIVE OUT"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Bet on the winner. The winner drinks, or the players who lose the game or the bet drink.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Anyone who cannot think of one or repeats one finishes their drink"
   },
@@ -17729,7 +17764,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "Turno de:",
     "versusTextArmWrestle": "Pulso",
     "versusTextArmWrestleInfo": "Apoyad los codos en una mesa estable, agarraos de la mano e intentad bajar la mano rival. Parad si sentís dolor.",
-    "versusTextBetPrompt": "¿Quién creéis que ganará? ¡Haced vuestras apuestas!",
     "minigamesTitle": "Minijuegos",
     "versusTextConnectFour": "4 en raya",
     "versusTextConnectFourInfo": "Suelta una ficha en una columna. Gana quien alinee cuatro en horizontal, vertical o diagonal.",
@@ -17994,6 +18028,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "GANA 1 TRAGO PARA REPARTIR", "other": "GANA {count} TRAGOS PARA REPARTIR"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Chupitos",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Apostad por el ganador. Beben el ganador, quienes pierdan el juego o quienes pierdan la apuesta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el vaso"
   },
@@ -18275,7 +18311,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Käte maadlus",
     "versusTextArmWrestleInfo":
       "Asetage küünarnukid stabiilsele lauale, pange käed kinni ja proovige teise mängija käsi alla lasta. Lõpetage kohe, kui see valutab.",
-    "versusTextBetPrompt": "Mis sa arvad, kes võidab? Tehke oma panused!",
     "minigamesTitle": "Minimängud",
     "versusTextConnectFour": "Neli ritta",
     "versusTextConnectFourInfo": "Kukuta nupp veergu. Võidab see, kes saab neli nuppu järjest rõhtsalt, püstiselt või diagonaalis.",
@@ -18538,6 +18573,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "VÕIDAB 1 LONKSU JAGAMISEKS", "other": "VÕIDAB {count} LONKSU JAGAMISEKS"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Pitsid",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Panustage võitjale. Joob kas võitja, mängu kaotanud mängijad või panuse kaotanud mängijad.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kes ei oska jätkata või kordab, joob oma joogi lõpuni"
   },
@@ -18818,7 +18855,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "کشتی بازو",
     "versusTextArmWrestleInfo":
       "آرنج های خود را روی یک میز ثابت قرار دهید، دست ها را ببندید و سعی کنید دست بازیکن دیگر را پایین بیاورید. در صورت درد فورا متوقف شوید.",
-    "versusTextBetPrompt": "به نظر شما چه کسی برنده خواهد شد؟ شرط های خود را قرار دهید!",
     "minigamesTitle": "بازی‌های کوچک",
     "versusTextConnectFour": "چهارتایی",
     "versusTextConnectFourInfo": "یک مهره در یکی از ستون‌ها بیندازید. با ردیف کردن چهار مهره به‌صورت افقی، عمودی یا مورب برنده شوید.",
@@ -19083,6 +19119,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "۱ جرعه برای پخش کردن می‌بری", "other": "{count} جرعه برای پخش کردن می‌بری"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شات‌ها",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "روی برنده شرط ببندید. برنده می‌نوشد، یا کسانی که بازی یا شرط را می‌بازند می‌نوشند.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "هرکی چیزی یادش نیاد یا تکراری بگه، لیوان مشروبش رو تموم می‌کنه"
   },
@@ -19378,7 +19416,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Paatal juuɗe",
     "versusTextArmWrestleInfo":
       "Waɗ kokki mon e dow taabal daartiiɗo, nanndin juuɗe kadi eto lesɗinde jungo oya fijooɗo. Dartine ɗoon e ɗoon so ɗum metti mon.",
-    "versusTextBetPrompt": "Hol mo a miiji ko jaalata? Waɗ ceede mon!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Ittu kartu goɗɗo",
     "versusTextBlackjackInfo": "Fijooɗo kala heɓata kartuuji ɗiɗi. Ittu goɗɗi walla darto. Limre ɓurnde mawnude tawa ɓurataa 21 jaalata.",
@@ -19649,6 +19686,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "JAALII YARUGOL 1 NGAM SENNDIRDE", "other": "JAALII YARUGOL {count} NGAM SENNDIRDE"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Kaasuuji pamari",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Bet e dow keɓɗo. Hol yaroowo? Jaaliiɗo, fiyooɓe ɓe ŋakkiraa fijo ngoo, walla fiyooɓe ɓe ŋakkiraa bettere ndee.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kala mo waawaa miijude gooto walla ruttinii gooto fof gasnata yarooje mum"
   },
@@ -19930,7 +19969,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "Vuoro:",
     "versusTextArmWrestle": "Käsipaini",
     "versusTextArmWrestleInfo": "Aseta kyynärpääsi vakaalle pöydälle, kiinnitä kädet ja yritä laskea toisen pelaajan kättä. Lopeta heti, jos sattuu.",
-    "versusTextBetPrompt": "Kenen luulet voittavan? Aseta panoksesi!",
     "minigamesTitle": "Minipelit",
     "versusTextConnectFour": "Neljä riviin",
     "versusTextConnectFourInfo": "Pudota nappula sarakkeeseen. Neljä peräkkäin vaaka-, pysty- tai vinorivissä voittaa.",
@@ -20196,6 +20234,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "VOITTAA 1 KULAUKSEN JAETTAVAKSI", "other": "VOITTAA {count} KULAUSTA JAETTAVAKSI"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shotit",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Lyökää vetoa voittajasta. Voittaja juo, tai pelin tai vedon hävinneet juovat.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Se, joka ei keksi uutta tai toistaa jo sanotun, tyhjentää lasinsa"
   },
@@ -20482,7 +20522,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Ilagay ang iyong mga siko sa isang matatag na mesa, hawakan ang mga kamay at subukang ibaba ang kamay ng ibang manlalaro. Itigil kaagad kung "
       "masakit.",
-    "versusTextBetPrompt": "Sino sa tingin mo ang mananalo? Ilagay ang iyong mga taya!",
     "minigamesTitle": "Mga minigame",
     "versusTextConnectFour": "Apat na magkahanay",
     "versusTextConnectFourInfo": "Ihulog ang piyesa sa isang hanay. Mananalo ang makapaghanay ng apat nang pahalang, patayo o pahilis.",
@@ -20760,6 +20799,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "PANALO NG 1 LAGOK NA IPAMIMIGAY", "other": "PANALO NG {count} LAGOK NA IPAMIMIGAY"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Mga tagay",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Pumusta sa mananalo. Iinom ang panalo, o iinom ang mga natalo sa laro o sa pustahan.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kapag walang maisip o may naulit, ubusin ang inumin"
   },
@@ -21040,7 +21081,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Armglíming",
     "versusTextArmWrestleInfo":
       "Set albogarnar á eitt støðugt borð, fest hendurnar saman og royn at lækka hondina á hinum spælaranum. Steðga beinanvegin, um tað ger ilt.",
-    "versusTextBetPrompt": "Hvør heldur tú fer at vinna? Set tíni veddingar!",
     "minigamesTitle": "Smáspøl",
     "versusTextConnectFour": "Fýra á rað",
     "versusTextConnectFourInfo": "Lat ein brikk detta niður í ein teig. Fýra á rað vatnrætt, loddrætt ella skák vinna.",
@@ -21309,6 +21349,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "VINNUR 1 SOP AT BÝTA ÚT", "other": "VINNUR {count} SOPAR AT BÝTA ÚT"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Sjussar",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Vedda uppá vinnaran. Hvør drekkur? Vinnarin, leikararnir, sum tapa dystin, ella leikararnir, sum tapa veddingina.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Tann, sum ikki kemur í tankar um fleiri ella endurtekur seg, tømir glasið"
   },
@@ -21607,7 +21649,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Mi ze àlɔ̀mí lɛ ɖo tɛ́bù e nɔ́ nɔ afima jí, hɛn miɖéé tɔn àlɔ̀ lɛ, bo tẹ́nkpɔ́n bo sɔ ayihúntɔ́ ɖevó ɔ́ sín àlɔ̀ do anyi. Tɔn kakabá nú mi kp"
       "á xá.",
-    "versusTextBetPrompt": "Mɛ̌ wɛ a lìn ɖɔ na ɖù? Mi ze akwɛ́ do!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Yí agbalɛ́ ɖevó",
     "versusTextBlackjackInfo": "Ayihúntɔ́ ɖokpó ɖokpó na yí agbalɛ́ wè. Yí ɖevó alo tɔn. Mɛ e sín xexlẽ hú bo ma hú 21 ǎ na ɖù.",
@@ -22164,7 +22205,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "Au tour de :",
     "versusTextArmWrestle": "Bras de fer",
     "versusTextArmWrestleInfo": "Posez les coudes sur une table stable et essayez d'abaisser la main adverse. Arrêtez si vous avez mal.",
-    "versusTextBetPrompt": "Qui va gagner selon vous ? Faites vos pronostics !",
     "minigamesTitle": "Mini-jeux",
     "versusTextConnectFour": "Quatre alignés",
     "versusTextConnectFourInfo":
@@ -22425,6 +22465,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "GAGNE 1 GORGÉE À DISTRIBUER", "other": "GAGNE {count} GORGÉES À DISTRIBUER"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Pariez sur le gagnant. Le gagnant boit, ou bien les joueurs qui perdent la partie ou le pari boivent.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "La personne qui sèche ou répète une réponse finit son verre"
   },
@@ -22704,7 +22746,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Pulso po reheve",
     "versusTextArmWrestleInfo":
       "Pemoĩ pende jyva kangue apy peteĩ mesa hatãva ári, pejoapy pende po ha peñeha'ã pemboguejy pende irũ po. Pepyta pende hasýramo.",
-    "versusTextBetPrompt": "Mávapa pimo'ã oganataha? Pe'aposta!",
     "minigamesTitle": "Ñembosarái Michĩ",
     "versusTextConnectFour": "Irundy rysýi",
     "versusTextConnectFourInfo":
@@ -22973,6 +23014,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "OGANA 1 TRAGO OME'Ẽ HAG̃UA", "other": "OGANA {count} TRAGO OME'Ẽ HAG̃UA"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Trago michĩ",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Apuesta pe oganáva rehe. Mávapa hoy’u? Pe oganáva, umi oha'ãva operdeva'ekue ñembosarái, térã umi oha'ãva operdeva'ekue apuesta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Pe ndoikuaáiva mba'épa he'íta térã he'íva peteĩ respuesta oje'éma va'ekue ho'u opa iváso"
   },
@@ -23253,7 +23297,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "આર્મ રેસલિંગ",
     "versusTextArmWrestleInfo":
       "તમારી કોણીને સ્થિર ટેબલ પર મૂકો, હાથને પકડો અને બીજા ખેલાડીના હાથને નીચે કરવાનો પ્રયાસ કરો. જો દુઃખ થાય તો તરત જ રોકો.",
-    "versusTextBetPrompt": "તમને લાગે છે કે કોણ જીતશે? તમારા બેટ્સ મૂકો!",
     "minigamesTitle": "મિનિગેમ",
     "versusTextConnectFour": "હારબંધ ચાર",
     "versusTextConnectFourInfo": "કોઈ કૉલમમાં સોગઠી નાખો. આડી, ઊભી કે ત્રાંસી હારમાં ચાર સોગઠી ગોઠવનાર જીતે છે.",
@@ -23514,6 +23557,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "વહેંચવા 1 ઘૂંટ જીતો", "other": "વહેંચવા {count} ઘૂંટ જીતો"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "શૉટ્સ",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "વિજેતા પર હોડ. કોણ પીવે છે? વિજેતા, રમત હારી ગયેલા ખેલાડીઓ અથવા શરત હારી ગયેલા ખેલાડીઓ.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "જે નવું નામ ન કહી શકે કે દોહરાવે, પોતાનો ગ્લાસ પૂરો કરે"
   },
@@ -23796,7 +23841,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Sanya gwiwar gwiwar ku akan tebur mai tsayayye, manne hannaye kuma kuyi ƙoƙarin rage hannun sauran ɗan wasan. Tsaya nan da nan idan ya yi zaf"
       "i.",
-    "versusTextBetPrompt": "Wa kuke ganin zai yi nasara? Sanya faren ku!",
     "minigamesTitle": "Ƙananan wasanni",
     "versusTextConnectFour": "Huɗu a jere",
     "versusTextConnectFourInfo": "Jefa dutse cikin ginshiƙi. Ka jera duwatsu huɗu a kwance, a tsaye ko a karkace don cin nasara.",
@@ -24064,6 +24108,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "YA CI KURƁA 1 DON RABAWA", "other": "YA CI KURƁA {count} DON RABAWA"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Ƙananan kofunan giya",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Bet a kan nasara. Wa yake sha? Wanda ya yi nasara, ’yan wasan da suka yi rashin nasara a wasan, ko kuma ’yan wasan da suka yi rashin nasara"
+        " a fare.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Wanda ya kasa ko ya maimaita ya ƙarasa abin shansa"
   },
@@ -24342,7 +24390,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "תורו של:",
     "versusTextArmWrestle": "מאבק בזרועות",
     "versusTextArmWrestleInfo": "הניחו את המרפקים על שולחן יציב, חבקו ידיים ונסו להוריד את היד של השחקן השני. עצור מיד אם זה כואב.",
-    "versusTextBetPrompt": "מי לדעתכם ינצח? שים את ההימורים שלך!",
     "minigamesTitle": "מיני־משחקים",
     "versusTextConnectFour": "ארבעה בשורה",
     "versusTextConnectFourInfo": "הפילו אסימון לעמודה. סדרו ארבעה בשורה אופקית, אנכית או אלכסונית כדי לנצח.",
@@ -24596,6 +24643,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       },
     if (includesDrinkingPrompts)
       "rouletteModeShots": "שוטים",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "המרו על המנצח. המנצח שותה, או שהשחקנים שמפסידים במשחק או בהימור שותים.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "מי שנתקע או חוזר על תשובה שכבר נאמרה — מסיים את הכוס"
   },
@@ -24876,7 +24925,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "हाथ कुश्ती",
     "versusTextArmWrestleInfo":
       "अपनी कोहनियों को एक स्थिर मेज पर रखें, हाथों को पकड़ लें और दूसरे खिलाड़ी का हाथ नीचे करने का प्रयास करें। अगर दर्द हो तो तुरंत रोकें।",
-    "versusTextBetPrompt": "आपको क्या लगता है कौन जीतेगा? अपना दांव लगाएं!",
     "minigamesTitle": "मिनीगेम",
     "versusTextConnectFour": "चार की कतार",
     "versusTextConnectFourInfo": "किसी कॉलम में गोटी डालें। क्षैतिज, लंबवत या तिरछी कतार में चार गोटियाँ लगाने वाला जीतता है।",
@@ -25142,6 +25190,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "बाँटने के लिए 1 घूँट जीतता है", "other": "बाँटने के लिए {count} घूँट जीतता है"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट्स",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "विजेता पर दाँव लगाओ। विजेता पिएगा, या खेल अथवा दाँव हारने वाले खिलाड़ी पिएँगे।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जो नया जवाब न दे पाए या दोहरा दे, अपना गिलास खत्म करे"
   },
@@ -25422,7 +25472,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Obaranje ruke",
     "versusTextArmWrestleInfo":
       "Postavite laktove na stabilan stol, spojite ruke i pokušajte spustiti ruku drugog igrača. Odmah prestanite ako vas boli.",
-    "versusTextBetPrompt": "Što mislite tko će pobijediti? Kladite se!",
     "minigamesTitle": "Miniigre",
     "versusTextConnectFour": "Četiri u nizu",
     "versusTextConnectFourInfo": "Spusti žeton u stupac. Za pobjedu složi četiri vodoravno, okomito ili dijagonalno.",
@@ -25695,6 +25744,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       },
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Čašice",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Kladite se na pobjednika. Pije pobjednik ili oni koji izgube igru ili okladu.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Tko ne zna dalje ili ponovi nešto, ispija čašu"
   },
@@ -25973,7 +26024,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "Se tou pa:",
     "versusTextArmWrestle": "Lit bra",
     "versusTextArmWrestleInfo": "Mete koud ou yo sou yon tab ki estab, agraf men epi eseye bese men lòt jwè a. Sispann imedyatman si li fè mal.",
-    "versusTextBetPrompt": "Kiyès ou panse ki pral genyen? Mete parye ou!",
     "minigamesTitle": "Ti jwèt",
     "versusTextConnectFour": "Kat youn dèyè lòt",
     "versusTextConnectFourInfo": "Lage yon pyès nan yon kolòn. Mete kat pyès nan yon liy orizontal, vètikal oswa dyagonal pou w genyen.",
@@ -26230,6 +26280,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "GENYEN 1 GÒJE POU BAY", "other": "GENYEN {count} GÒJE POU BAY"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Ti vè alkòl",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Parye sou gayan an. Ki moun ki bwè? Gayan an, jwè yo ki pèdi jwèt la, oswa jwè yo ki pèdi parye a.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Moun ki pa jwenn youn oswa ki repete yon repons fini bwason li"
   },
@@ -26510,7 +26562,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Karbirkózás",
     "versusTextArmWrestleInfo":
       "Helyezze a könyökét egy stabil asztalra, kulcsolja össze a kezét, és próbálja leengedni a másik játékos kezét. Azonnal hagyja abba, ha fáj.",
-    "versusTextBetPrompt": "Szerinted ki fog nyerni? Tedd meg a fogadásokat!",
     "minigamesTitle": "Minijátékok",
     "versusTextConnectFour": "Négy egy sorban",
     "versusTextConnectFourInfo": "Dobj egy korongot egy oszlopba. Vízszintesen, függőlegesen vagy átlósan négy egymás mellett nyer.",
@@ -26783,6 +26834,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "1 KORTYOT NYER KIOSZTÁSRA", "other": "{count} KORTYOT NYER KIOSZTÁSRA"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Felesek",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Fogadjatok a győztesre. A győztes iszik, vagy azok, akik elveszítik a játékot vagy a fogadást.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Aki nem tud újat vagy ismétel, kiissza az italát"
   },
@@ -27064,7 +27117,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Բազկամարտ",
     "versusTextArmWrestleInfo":
       "Ձեր արմունկները դրեք կայուն սեղանի վրա, սեղմեք ձեռքերը և փորձեք իջեցնել մյուս խաղացողի ձեռքը: Անմիջապես դադարեցրեք, եթե դա ցավում է:",
-    "versusTextBetPrompt": "Ձեր կարծիքով ո՞վ կհաղթի: Տեղադրեք ձեր խաղադրույքները:",
     "minigamesTitle": "Մինի խաղեր",
     "versusTextConnectFour": "Չորսը շարքով",
     "versusTextConnectFourInfo": "Խաղաքարը գցիր սյունակի մեջ։ Հաղթելու համար չորս խաղաքար դիր հորիզոնական, ուղղահայաց կամ անկյունագծով։",
@@ -27335,6 +27387,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ՇԱՀՈՒՄ ԵՍ 1 ԿՈՒՄ՝ ՏԱԼՈՒ ՀԱՄԱՐ", "other": "ՇԱՀՈՒՄ ԵՍ {count} ԿՈՒՄ՝ ՏԱԼՈՒ ՀԱՄԱՐ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Բաժակներ",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Խաղադրույք կատարեք հաղթողի վրա. Ո՞վ է խմում: Հաղթողը, խաղացողները, ովքեր պարտվում են խաղը, կամ խաղացողները, ովքեր պարտվում են խաղադրույքը:",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Չիմացողը կամ կրկնողը վերջացնում է իր խմիչքը"
   },
@@ -27615,7 +27670,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Gulat lengan",
     "versusTextArmWrestleInfo":
       "Letakkan siku Anda di atas meja yang stabil, genggam tangan Anda dan coba turunkan tangan pemain lain. Segera hentikan jika terasa sakit.",
-    "versusTextBetPrompt": "Menurut Anda siapa yang akan menang? Pasang taruhan Anda!",
     "minigamesTitle": "Gim mini",
     "versusTextConnectFour": "Empat sebaris",
     "versusTextConnectFourInfo": "Jatuhkan keping ke dalam kolom. Susun empat keping mendatar, tegak, atau diagonal untuk menang.",
@@ -27886,6 +27940,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "MENANG 1 TEGUK UNTUK DIBAGIKAN", "other": "MENANG {count} TEGUK UNTUK DIBAGIKAN"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Sloki",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Bertaruhlah pada pemenang. Pemenang minum, atau pemain yang kalah dalam permainan atau taruhan minum.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Yang nggak kepikiran atau mengulang jawaban harus menghabiskan minumannya"
   },
@@ -28167,7 +28223,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Mgba mgba aka",
     "versusTextArmWrestleInfo":
       "Tinye ikpere gị n'elu tebụl kwụsiri ike, jide aka ma gbalịa iwetu aka onye ọkpụkpọ nke ọzọ. Kwụsị ozugbo ma ọ na-ewute ya.",
-    "versusTextBetPrompt": "Kedu onye i chere ga-emeri? Tinye nzọ gị!",
     "minigamesTitle": "Obere egwuregwu",
     "versusTextConnectFour": "Anọ n’ahịrị",
     "versusTextConnectFourInfo":
@@ -28438,6 +28493,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "MERIE ỌṄỤṄỤ NTA 1 IJI KESA", "other": "MERIE ỌṄỤṄỤ NTA {count} IJI KESA"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Obere iko mmanya",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Kụọrọ onye ga-emeri nzọ. Onye mmeri ga-aṅụ, ma ọ bụ ndị egwuregwu tụfuru egwuregwu ma ọ bụ nzọ ga-aṅụ.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Onye enweghị ihe ọzọ ọ ga-ekwu ma ọ bụ kwughachi ihe e kwuru ga-emechaa drink ya niile"
   },
@@ -28731,7 +28788,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "ꏮꇁ",
     "versusTextArmWrestle": "ꇇꃀꇱ",
     "versusTextArmWrestleInfo": "ꇇꃀꏸꑭꌌꈫꈈꌠꇬꄀꄉ，ꇇꋒꇇꒃ，ꇇꋒꌌꇁꌠꋌꁳꄀꄉ。ꀋꄸꄷꆅꌸꇬꎷ，ꋋꇅꃅꇫꎭꅊꇈ。",
-    "versusTextBetPrompt": "ꆏꇬꉚꇬꈀꄸꂷꇫꅐꄎꂯ？ꆏꇁꄉꄐꌐ！",
     "versusTextBlackjack": "ꑍꊰꋍꂷ",
     "versusTextBlackjackHit": "ꄯꒉ",
     "versusTextBlackjackInfo": "ꊿꈧꌠꋍꂷꌠꌌꄀꌠꑍꂷꊌ，ꄚꄉꀱꌊꄀꌠꅀꀋꄐꃅꇫꋒꉆ。ꃷꁨ21ꄩꀋꒉꌠꌋꆀꃷꁨ21ꇬꀋꒉꌠꉬꇮꃅꌌꊿꀋꄐ。",
@@ -29242,7 +29298,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Armbarka",
     "versusTextArmWrestleInfo":
       "Settu olnboga þína á stöðugt borð, taktu saman hendur og reyndu að lækka hönd hins leikmannsins. Hættu strax ef það er sárt.",
-    "versusTextBetPrompt": "Hver heldurðu að vinni? Settu veðmál þín!",
     "minigamesTitle": "Smáleikir",
     "versusTextConnectFour": "Fjögur í röð",
     "versusTextConnectFourInfo": "Slepptu kubbi í dálk. Fjögur í röð lárétt, lóðrétt eða á ská vinna.",
@@ -29507,6 +29562,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"one": "VINNUR {count} SOPA TIL AÐ DREIFA", "other": "VINNUR {count} SOPA TIL AÐ DREIFA"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Skot",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Veðjaðu á sigurvegarann. Hver drekkur? Sigurvegarinn, leikmennirnir sem tapa leiknum eða þeir sem tapa veðmálinu.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Sá sem festist eða endurtekur sig klárar áfengisdrykkinn sinn"
   },
@@ -29788,7 +29845,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "Turno di:",
     "versusTextArmWrestle": "Braccio di ferro",
     "versusTextArmWrestleInfo": "Appoggiate i gomiti su un tavolo stabile e provate ad abbassare la mano avversaria. Fermatevi se fa male.",
-    "versusTextBetPrompt": "Chi pensate che vincerà? Fate le vostre scommesse!",
     "minigamesTitle": "Minigiochi",
     "versusTextConnectFour": "Quattro in fila",
     "versusTextConnectFourInfo": "Fai cadere una pedina in una colonna. Vince chi ne allinea quattro in orizzontale, verticale o diagonale.",
@@ -30047,6 +30103,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "VINCE 1 SORSO DA DISTRIBUIRE", "other": "VINCE {count} SORSI DA DISTRIBUIRE"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Scommettete sul vincitore. Beve il vincitore, oppure bevono i giocatori che perdono la partita o la scommessa.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Chi non ne sa più o ripete una risposta finisce il bicchiere"
   },
@@ -30325,7 +30383,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "次の番：",
     "versusTextArmWrestle": "腕相撲",
     "versusTextArmWrestleInfo": "安定した机に肘を置き、手を組んで相手の手を倒そう。痛みを感じたらすぐにやめてください。",
-    "versusTextBetPrompt": "どちらが勝つと思う？勝者を予想しよう！",
     "minigamesTitle": "ミニゲーム",
     "versusTextConnectFour": "四目並べ",
     "versusTextConnectFourInfo": "列を選んで駒を落とします。縦・横・斜めのいずれかに4つ並べた人の勝ちです。",
@@ -30553,6 +30610,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "配る1口を獲得", "other": "配る{count}口を獲得"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ショット",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "勝者に賭けよう。勝者、またはゲームや賭けに負けた人が飲みます。",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "思いつかないか、既出を言った人は飲み干す"
   },
@@ -30832,7 +30891,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Adu panco",
     "versusTextArmWrestleInfo":
       "Selehna sikutmu ing meja sing kukuh, padha cekelan tangan, banjur coba mudhunake tangane lawan. Mandhega langsung yen krasa lara.",
-    "versusTextBetPrompt": "Sapa sing mbok kira bakal menang? Pasang taruhanmu!",
     "minigamesTitle": "Dolanan cilik",
     "versusTextConnectFour": "Papat jejer",
     "versusTextConnectFourInfo": "Cemplungna siji bidak ing kolom. Sing bisa njejerake papat mendatar, mudhun utawa miring menang.",
@@ -31100,6 +31158,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "MENANG 1 SRUPUTAN KANGGO DIBAGEKAKE", "other": "MENANG {count} SRUPUTAN KANGGO DIBAGEKAKE"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Pasang taruhan marang sing menang. Sing menang, sing kalah ing dolanan, utawa sing kalah taruhan ngombe.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Sapa sing ora bisa mikir jawaban utawa mbaleni jawaban sing wis disebut kudu ngentekake ombene"
   },
@@ -31381,7 +31441,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "მკლავჭიდი",
     "versusTextArmWrestleInfo":
       "მოათავსეთ იდაყვები სტაბილურ მაგიდაზე, მოხვიეთ ხელები და შეეცადეთ მეორე მოთამაშის ხელი დაწიოთ. დაუყოვნებლივ გააჩერეთ, თუ გტკივა.",
-    "versusTextBetPrompt": "თქვენი აზრით ვინ გაიმარჯვებს? განათავსეთ თქვენი ფსონები!",
     "minigamesTitle": "მინი თამაშები",
     "versusTextConnectFour": "ოთხი ერთ ხაზზე",
     "versusTextConnectFourInfo": "ჩააგდე ფიშკა სვეტში. გაიმარჯვებს ის, ვინც ოთხ ფიშკას ჰორიზონტალურად, ვერტიკალურად ან დიაგონალურად გაამწკრივებს.",
@@ -31651,6 +31710,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "იგებ 1 ყლუპს გასაცემად", "other": "იგებ {count} ყლუპს გასაცემად"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "შოტები",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "ფსონი გამარჯვებულზე. ვინ სვამს? გამარჯვებული, მოთამაშეები, რომლებიც წააგებენ თამაშს, ან მოთამაშეები, რომლებიც წააგებენ ფსონს.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ვინც ვერ გაიხსენებს ან გაიმეორებს, თავის ალკოჰოლურ სასმელს ბოლომდე სვამს"
   },
@@ -31949,7 +32011,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Shıǵanaqlarıńızdı bekkem stol ústine qoyıń, qol uslasıń hám qarsılasıńızdıń qolın tómen túsiriwge háreket etiń. Awırıw sezilse, dárriw toqtań"
       ".",
-    "versusTextBetPrompt": "Kim jeńedi dep oylaysań? Pul tik!",
     "versusTextBlackjack": "Blekjek",
     "versusTextBlackjackHit": "Karta al",
     "versusTextBlackjackInfo":
@@ -32519,7 +32580,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "Nnuba n:",
     "versusTextArmWrestle": "Amennuɣ n yifassen",
     "versusTextArmWrestleInfo": "Err tiɣmert-ik ɣef ṭṭabla teqɛed, ṭṭef afus n wayeḍ, ɛreḍ ad tessubbeḍ afus-is. Ḥbes srid ma iqreḥ-ik.",
-    "versusTextBetPrompt": "Anwa i tettɣileḍ ad yerbeḥ? Erret pari-nwen!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Ddem takarḍa",
     "versusTextBlackjackInfo": "Yal amurar ad yaɣ snat n tkarḍiwin. Ddem ugar neɣ ḥbes. Rbeḥen wid yesɛan amḍan ameqqran ma ur iɛeddi ara 21.",
@@ -33092,7 +33152,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Lata hku ni hpe gang ai n-dai kaw tawn nna shada lata rim u. Kaga wa a lata hpe npu de madun na shakut u. Hkrit ai lam nga yang e shawng sha "
       "hkring u.",
-    "versusTextBetPrompt": "Gara wa awng na ngu myit ai? Hkap da mu!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Kahtet la u",
     "versusTextBlackjackInfo":
@@ -33376,6 +33435,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "LANG 1 KAGA WA HPE JAW NA LU SAI", "other": "LANG {count} KAGA WA HPE JAW NA LU SAI"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot ni",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Awng dang ai wa hpe bet galaw u. Kadai lu ai kun? Awng dang ai wa, sum mat ai player ni, shing nrai, bet sum mat ai player ni.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ga n tam lu ai wa shing n rai bai tsun ai wa gaw shi a gawm ngut hkra lu ra ai"
   },
@@ -33671,7 +33733,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "Bês di:",
     "versusTextArmWrestle": "Luta di brasu",
     "versusTextArmWrestleInfo": "Poi kotovelu riba di un meza firmi, djunta mon y tenta baxa mon di otru jogadór. Para logu si ta doi.",
-    "versusTextBetPrompt": "Ken ki bu ta atxa ma ta ganha? Fazi bu aposta!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Tira karta",
     "versusTextBlackjackInfo": "Kada jogadór ta resebi dôs karta. Tira más ô para. Total más altu sen pasa di 21 ta ganha.",
@@ -33938,6 +33999,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "GANHA 1 GOLI PA DISTRIBUI", "other": "GANHA {count} GOLI PA DISTRIBUI"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Aposta na kel ki ta ganha. Ken ki ta bebi? Kel ki ganha, kes ki perde jogu ô kes ki perde aposta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ken ki ka konsigi pensa na un ô ki ripiti un, ta kaba se bebida"
   },
@@ -34240,7 +34303,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Duel ya maboko",
     "versusTextArmWrestleInfo":
       "Tula baluketo ya maboko na mesa ya ngolo, kanga maboko mpi meka kukitisa diboko ya muntu ya nkaka. Yambula mbala mosi kana yo ke pesa mpasi.",
-    "versusTextBetPrompt": "Nani nge ke yindula nde ta nunga? Beno tula bapari!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Baka karte",
     "versusTextBlackjackInfo":
@@ -34526,6 +34588,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Bet na muntu yina nungaka. Nani ke nwaka? Muntu me nunga, ba nsaka yina me konda nsaka, to ba nsaka yina me konda mbongo.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Muntu yina ke mona ve mvutu to ke vutula ngogo ya bo me tuba dezia, fwete manisa kopo na yandi"
   },
   "kk": <String, Object>{
@@ -34805,7 +34870,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Қол күресі",
     "versusTextArmWrestleInfo":
       "Шынтақтарыңызды тұрақты үстелге қойыңыз, қолдарыңызды қысыңыз және басқа ойыншының қолын түсіруге тырысыңыз. Ауырса дереу тоқтатыңыз.",
-    "versusTextBetPrompt": "Кім жеңеді деп ойлайсыз? Ұтыс тігулеріңізді қойыңыз!",
     "minigamesTitle": "Шағын ойындар",
     "versusTextConnectFour": "Қатарынан төрт",
     "versusTextConnectFourInfo": "Фишканы бағанға түсір. Көлденең, тік немесе қиғаш қатарға төрт фишканы бірінші қойған жеңеді.",
@@ -35072,6 +35136,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ТАРАТУҒА 1 ЖҰТЫМ ҰТАДЫ", "other": "ТАРАТУҒА {count} ЖҰТЫМ ҰТАДЫ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Рюмкалар",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Жеңімпазға бәс тігу. Кім ішеді? Жеңімпаз, ойында жеңілген ойыншылар немесе бәс тігуден ұтылған ойыншылар.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Білмей қалған немесе қайталаған адам өз сусынын тауысады"
   },
@@ -35359,7 +35425,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Alkuit bordimut stabilimut inissigukkit, assatit ikkukkit aammalu sungiusaasuup allap assaa allanngortinniarlugu misiliigit. Annilaangappat i"
       "ngerlaannaq unitsiguk.",
-    "versusTextBetPrompt": "Kikkut ajugaassanersut isumaqarpit? Bet-it inissigukkit!",
     "minigamesTitle": "Minispilit",
     "versusTextConnectFour": "Sisamat sanileriit",
     "versusTextConnectFourInfo": "Ujarak kolonnimut nakkartiguk. Sisamat sanileriit, quleriit imaluunniit uingasut inissikkukkit ajugaassaatit.",
@@ -35651,6 +35716,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Immiartuaqqat",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Eqquisoq pillugu bet. Kikkut imigassartortarpat? Eqquisoq, sungiusaasut unamminermi ajugaasut, imaluunniit sungiusaasut ajugaasut.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Taaguisinnaajunnaartoq imaluunniit uteqqittoq imigassani nungullugu imissaaq"
   },
   "km": <String, Object>{
@@ -35929,7 +35997,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "វេនរបស់៖",
     "versusTextArmWrestle": "ចំបាប់ដៃ",
     "versusTextArmWrestleInfo": "ដាក់កែងដៃរបស់អ្នកនៅលើតុដែលមានស្ថេរភាព តោងដៃ ហើយព្យាយាមបន្ថយដៃអ្នកលេងផ្សេងទៀត។ ឈប់ភ្លាមៗប្រសិនបើវាឈឺ។",
-    "versusTextBetPrompt": "តើអ្នកគិតថាអ្នកណានឹងឈ្នះ? ដាក់ការភ្នាល់របស់អ្នក!",
     "minigamesTitle": "ហ្គេមខ្នាតតូច",
     "versusTextConnectFour": "បួនជាប់គ្នា",
     "versusTextConnectFourInfo": "ទម្លាក់កូនអុកក្នុងជួរឈរ។ តម្រៀបឱ្យបានបួនជាប់គ្នាតាមទិសផ្ដេក បញ្ឈរ ឬអង្កត់ទ្រូង ដើម្បីឈ្នះ។",
@@ -36187,6 +36254,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ឈ្នះ 1 ក្រេបសម្រាប់ចែក", "other": "ឈ្នះ {count} ក្រេបសម្រាប់ចែក"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ស្រាមួយកែវតូច",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "ភ្នាល់លើអ្នកឈ្នះ។ អ្នកណាផឹក? អ្នកឈ្នះ អ្នកលេងដែលចាញ់ល្បែង ឬអ្នកលេងដែលចាញ់ការភ្នាល់។",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "អ្នកណាគិតមិនចេញ ឬនិយាយឈ្មោះដដែល ត្រូវផឹកភេសជ្ជៈមានអាល់កុលរបស់ខ្លួនឲ្យអស់។"
   },
@@ -36468,7 +36537,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "ನಿಮ್ಮ ಮೊಣಕೈಗಳನ್ನು ಸ್ಥಿರವಾದ ಮೇಜಿನ ಮೇಲೆ ಇರಿಸಿ, ಕೈಗಳನ್ನು ಹಿಡಿದುಕೊಳ್ಳಿ ಮತ್ತು ಇತರ ಆಟಗಾರನ ಕೈಯನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಿ. ನೋಯುತ್ತಿದ್ದರೆ ತಕ್ಷಣ ನಿಲ್ಲ"
       "ಿಸಿ.",
-    "versusTextBetPrompt": "ಯಾರು ಗೆಲ್ಲುತ್ತಾರೆ ಎಂದು ನೀವು ಭಾವಿಸುತ್ತೀರಿ? ನಿಮ್ಮ ಪಂತಗಳನ್ನು ಇರಿಸಿ!",
     "minigamesTitle": "ಮಿನಿಗೇಮ್‌ಗಳು",
     "versusTextConnectFour": "ಸಾಲಿನಲ್ಲಿ ನಾಲ್ಕು",
     "versusTextConnectFourInfo": "ಒಂದು ಕಾಲಮ್‌ಗೆ ಕಾಯಿಯನ್ನು ಹಾಕಿ. ಅಡ್ಡವಾಗಿ, ಲಂಬವಾಗಿ ಅಥವಾ ಓರೆಯಾಗಿ ನಾಲ್ಕು ಕಾಯಿಗಳನ್ನು ಜೋಡಿಸಿದವರು ಗೆಲ್ಲುತ್ತಾರೆ.",
@@ -36740,6 +36808,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ಹಂಚಲು 1 ಗುಟುಕು ಗೆಲ್ಲಿ", "other": "ಹಂಚಲು {count} ಗುಟುಕುಗಳನ್ನು ಗೆಲ್ಲಿ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ಶಾಟ್‌ಗಳು",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "ವಿಜೇತರ ಮೇಲೆ ಬಾಜಿ. ಯಾರು ಕುಡಿಯುತ್ತಾರೆ? ವಿಜೇತರು, ಆಟದಲ್ಲಿ ಸೋತ ಆಟಗಾರರು ಅಥವಾ ಪಂತವನ್ನು ಕಳೆದುಕೊಳ್ಳುವ ಆಟಗಾರರು.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ಹೊಸದು ಹೇಳಲಾಗದವರು ಅಥವಾ ಪುನರಾವರ್ತಿಸಿದವರು ತಮ್ಮ ಗ್ಲಾಸ್ ಮುಗಿಸಬೇಕು"
   },
@@ -37018,7 +37088,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "차례:",
     "versusTextArmWrestle": "팔씨름",
     "versusTextArmWrestleInfo": "안정적인 탁자에 팔꿈치를 올리고 손을 맞잡은 뒤 상대의 손을 아래로 눌러 보세요. 통증이 느껴지면 즉시 멈추세요.",
-    "versusTextBetPrompt": "누가 이길 것 같나요? 승자를 예상해 보세요!",
     "minigamesTitle": "미니게임",
     "versusTextConnectFour": "사목",
     "versusTextConnectFourInfo": "기둥 하나를 골라 말을 떨어뜨리세요. 가로, 세로 또는 대각선으로 네 개를 먼저 잇는 사람이 이깁니다.",
@@ -37249,6 +37318,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "나눠줄 1모금 획득", "other": "나눠줄 {count}모금 획득"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "샷",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "승자에게 내기를 거세요. 승자가 마시거나 게임 또는 내기에서 진 사람들이 마십니다.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "생각이 안 나거나 이미 나온 걸 말하면 자기 잔을 비워"
   },
@@ -37527,7 +37598,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "पाळी:",
     "versusTextArmWrestle": "भुजांचो कुस्ती",
     "versusTextArmWrestleInfo": "स्थिर मेजाचेर कोंबयो दवरून हात जोडून दुसऱ्या खेळगड्याचो हात सकयल देंवोवपाचो यत्न करचो. दुखल्यार रोखडेंच थांबयात.",
-    "versusTextBetPrompt": "कोण जिखतलो अशें तुमकां दिसता? तुमचे बाजी मारात!",
     "minigamesTitle": "ल्हान खेळ",
     "versusTextConnectFour": "रांगेंत चार",
     "versusTextConnectFourInfo": "एका स्तंभांत सोंगटी सोड. आडवी, उबी वा तिरकी चार सोंगट्यांची रांग करपी जिखता.",
@@ -37793,6 +37863,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "वाटपाक 1 घोट जिखात", "other": "वाटपाक {count} घोट जिखात"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट्स",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "जिखपी मनशाचेर बाजी मारप. कोण पिता? जिखपी, खेळ हारपी खेळगडे वा बाजी हारपी खेळगडे.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जो नवें उत्तर दिवंक शकना वा repeat करता, ताणें आपलो ग्लास सोंपोवचो"
   },
@@ -38088,7 +38160,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "Tai wɔ:",
     "versusTextArmWrestle": "Yee-ma nuu feŋ",
     "versusTextArmWrestleInfo": "Ka yee ma pɛi mesa ɓe a kpɛɛ ma, ka yee la tɔnɔ da ka nuu gbɛtɛ yee pila. Kana a pɛɛ, ka a mɛni pulu tɔɔ.",
-    "versusTextBetPrompt": "Nuu ɓe e yee a lɛɛ baraa lee? Ka sɔ-kau la!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Kɔlɔ siye",
     "versusTextBlackjackInfo": "Pɛlɛ-nuu kele kɔlɔ feere siye. Kɔlɔ gbɛtɛ-ŋai siye loo see. Nuu ɓe a kɛta kpolo a fe 21 ɓuri a baraa lee.",
@@ -38622,7 +38693,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "An fɛt",
     "versusTextArmWrestleInfo":
       "Put una ɛlbow pan sɛbul we no de muv, ol una an togɛda ɛn tray fɔ mek una padi an go dɔŋ. Stɔp wantɛm if i de at yu.",
-    "versusTextBetPrompt": "Udat una tink se go win? Put una bɛt dɛn!",
     "minigamesTitle": "Smɔl gem dɛn",
     "versusTextConnectFour": "Fo na wan layn",
     "versusTextConnectFourInfo": "Lɛ wan pis drɔp go insay kɔlɔm. Mek fo na wan layn go akrɔs, dɔŋ ɔ dayagɔnal fɔ win.",
@@ -38886,6 +38956,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "WIN 1 SIP FƆ GI ƆDA PƆSIN", "other": "WIN {count} SIP DƐN FƆ GI ƆDA PƆSIN DƐN"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shɔt drin dɛn",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Bet pan di wan we win. Udat de drink? Di wan we win, di pleya dɛn we lɔs di gem, ɔ di pleya dɛn we lɔs di bet.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Udat nɔ ebul fɔ tink bɔt wan ɔ de ripit wan we dɛn dɔn tok fɔ dɔn in drin"
   },
@@ -39180,7 +39252,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "پَنٛزٕ لار",
     "versusTextArmWrestleInfo":
       "پنِنۍ کوہِنی مضبوط میزَس پٮ۪ٹھ تھٲوِو، اَتھ رٔٹِو تہٕ بیاکھ کھِلاڑی ہُنٛد اَتھ بۄن کَرنٕچ کوٗشِش کٔرِو۔ اگر درد گژھِ تیلِ نےٚٹھ رُکِو۔",
-    "versusTextBetPrompt": "ژےٚ کُس باسِ زِ جیتِ؟ شرطٕ لاگٲوِو!",
     "versusTextBlackjack": "بلیک جیک",
     "versusTextBlackjackHit": "پَتَر کَڈ",
     "versusTextBlackjackInfo": "ہر کھِلاڑِ مِلِن زٕ پَتَر۔ مزید کَڈِو یا رُکِو۔ 21 کھۄتہٕ زیادٕ نہٕ تہٕ سارِوے زیادٕ کل نمبر وول جیتِ۔",
@@ -39737,7 +39808,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Şerê destan",
     "versusTextArmWrestleInfo":
       "Enîşkên xwe li ser maseyeke saxlem daynin, destên hev bigirin û hewl bidin destê yê din daxînin. Heke êş bike yekser bisekinin.",
-    "versusTextBetPrompt": "Tu difikirî kî bi ser dikeve? Şertên xwe daynin!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Kartekê bikişîne",
     "versusTextBlackjackInfo":
@@ -40011,6 +40081,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "1 QULIK JI BO BELAVKIRINÊ DISTÎNE", "other": "{count} QULIK JI BO BELAVKIRINÊ DISTÎNE"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Bet li ser serketî. Kî vedixwe? Serketî, lîstikvanên ku lîstikê winda dikin, an lîstikvanên ku behîsê winda dikin.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Yê ku nizane an bersivekê dubare dike qedeha xwe vala dike"
   },
@@ -40292,7 +40365,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Чыканагыңызды стабилдүү үстөлдүн үстүнө коюп, колуңузду кармаңыз жана башка оюнчунун колун түшүрүүгө аракет кылыңыз. Эгер ооруса дароо токтот"
       "уңуз.",
-    "versusTextBetPrompt": "Ким жеңет деп ойлойсуз? Коюмуңузду коюңуз!",
     "minigamesTitle": "Чакан оюндар",
     "versusTextConnectFour": "Катарынан төрт",
     "versusTextConnectFourInfo": "Фишканы мамычага сал. Төрт фишканы туурасынан, тигинен же кыйгач катарга тизген оюнчу жеңет.",
@@ -40559,6 +40631,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "БӨЛҮШТҮРҮҮГӨ 1 УУРТАМ УТ", "other": "БӨЛҮШТҮРҮҮГӨ {count} УУРТАМ УТ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Рюмкалар",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Жеңүүчүгө коюм. Ким ичет? Жеңүүчү, оюнду уттурган оюнчулар же коюмду уттурган оюнчулар.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Билбей калган же кайталаган адам стаканын түгөтөт"
   },
@@ -40855,7 +40929,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Aarmdrécken",
     "versusTextArmWrestleInfo":
       "Setzt är Ielebou op e stabillen Dësch, gräift iech bei der Hand a versicht, deem anere seng Hand erofzedrécken. Halt direkt op wann et deet.",
-    "versusTextBetPrompt": "Wien, mengs du, gewënnt? Maacht är Asätz!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Kaart zéien",
     "versusTextBlackjackInfo":
@@ -41131,6 +41204,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "GEWËNNT 1 SCHLUCK FIR ZE VERDEELEN", "other": "GEWËNNT {count} SCHLÉCK FIR ZE VERDEELEN"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Wetten op de Gewënner. Wien drénkt? De Gewënner, d'Spiller déi d'Spill verléieren, oder d'Spiller déi d'Wette verléieren.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Wien näischt weess oder eng Äntwert widderhëlt, drénkt säi Glas eidel"
   },
@@ -41410,7 +41486,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Okuvuganya kw'emikono",
     "versusTextArmWrestleInfo":
       "Mussa enkovu ku mmeeza egumu, mukwatagane emikono era mugezeeko okussa omukono gw'omuvuganyi wammanga. Muyimirire mangu bwe mulumwa.",
-    "versusTextBetPrompt": "Mulowooza ani ajja okuwangula? Muteege!",
     "minigamesTitle": "Emizannyo emitono",
     "versusTextConnectFour": "Bina mu lunyiriri",
     "versusTextConnectFourInfo": "Teeka akabonero mu lunyiriri. Gatta ebina mu lunyiriri olw'obukiika, obuwanvu oba obw'okusala okuwanga.",
@@ -41688,6 +41763,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       },
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Beetingi ku muwanguzi. Ani anywa? Omuwanguzi, abazannyi abafiirwa omuzannyo, oba abazannyi abafiirwa bbeeti.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Buli atamanyi kyakwogera oba addamu okwogera ekyayogeddwa amaliriza ekyokunywa kye"
   },
@@ -41983,7 +42060,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Bras de fer",
     "versusTextArmWrestleInfo":
       "Bótya makugunza na mesa ya makasi, bókangana maboko mpe bómeka kokitisa loboko ya mosani mosusu. Bótika mbala moko soki ezali kosala mpasi.",
-    "versusTextBetPrompt": "Nani okanisi akolonga? Bótya ba pari!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Benda carte",
     "versusTextBlackjackInfo":
@@ -42257,6 +42333,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ALONGI GORGÉE 1 MPO NA KOKABOLA", "other": "ALONGI BA GORGÉE {count} MPO NA KOKABOLA"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Pari na moto oyo alongi. Nani amɛlaka masanga? Molongi, basani oyo balongi lisano, to basani oyo babungi pari.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Moto nyonso oyo azangi eyano to azongeli eyano amɛla verre na ye nyonso"
   },
@@ -42536,7 +42614,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "ຮອບຂອງ:",
     "versusTextArmWrestle": "wrestling ແຂນ",
     "versusTextArmWrestleInfo": "ເອົາສອກຂອງທ່ານວາງໄວ້ເທິງໂຕະທີ່ໝັ້ນຄົງ, ຈັບມືກັນໄວ້ ແລະພະຍາຍາມຫຼຸດມືຂອງຜູ້ນອື່ນ. ຢຸດທັນທີຖ້າມັນເຈັບປວດ.",
-    "versusTextBetPrompt": "ເຈົ້າຄິດວ່າໃຜຈະຊະນະ? ວາງເດີມພັນຂອງທ່ານ!",
     "minigamesTitle": "ມິນິເກມ",
     "versusTextConnectFour": "ສີ່ອັນລຽນກັນ",
     "versusTextConnectFourInfo": "ປ່ອຍໝາກລົງໃນຖັນ. ລຽນໃຫ້ໄດ້ສີ່ອັນທາງນອນ, ທາງຕັ້ງ ຫຼື ທາງຂວາງເພື່ອຊະນະ.",
@@ -42790,6 +42867,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ຊະນະ 1 ຈິບເພື່ອແຈກ", "other": "ຊະນະ {count} ຈິບເພື່ອແຈກ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ເຫຼົ້າຈອກນ້ອຍ",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "ວາງເດີມພັນກັບຜູ້ຊະນະ. ໃຜດື່ມ? ຜູ້ຊະນະ, ຜູ້ນຜູ້ທີ່ສູນເສຍເກມ, ຫຼືຜູ້ນຜູ້ທີ່ສູນເສຍການເດີມພັນ.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ໃຜຄິດບໍ່ອອກ ຫຼືເວົ້າຊ້ຳ ຕ້ອງດື່ມເຫຼົ້າໃນແກ້ວໃຫ້ໝົດ."
   },
@@ -43072,7 +43151,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Rankų lenkimas",
     "versusTextArmWrestleInfo":
       "Padėkite alkūnes ant stabilaus stalo, suglauskite rankas ir pabandykite nuleisti kito žaidėjo ranką. Nedelsdami sustokite, jei skauda.",
-    "versusTextBetPrompt": "Kaip manote, kas laimės? Atlikite statymus!",
     "minigamesTitle": "Minižaidimai",
     "versusTextConnectFour": "Keturi iš eilės",
     "versusTextConnectFourInfo": "Įmesk žetoną į stulpelį. Laimi tas, kuris pirmas sudeda keturis horizontaliai, vertikaliai arba įstrižai.",
@@ -43349,6 +43427,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       },
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Taurelės",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Statykite už nugalėtoją. Geria nugalėtojas, žaidimą pralaimėję žaidėjai arba lažybas pralaimėję žaidėjai.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kas nebesugalvoja arba pakartoja, išgeria visą savo gėrimą."
   },
@@ -43644,7 +43724,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Bras de fer",
     "versusTextArmWrestleInfo":
       "Tulai nkokola yenu pa mesa mukomo, kwatai maboko ne mekai kukitisha kuboko kwa mushani mukwabo. Lekai bukidi shi pamupanga bulanda.",
-    "versusTextBetPrompt": "Ulanga i ani ukakonsha? Tutai ma pari!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Tapa dikadi",
     "versusTextBlackjackInfo":
@@ -44215,7 +44294,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Teeka makokolo a bianza bienu pa mesa mukole, kuatangana ku bianza ne tshisha kupuekesha tshianza tshia munayi mukuabu. Lekelayi musangu umue"
       " biwikala biditu bibaba.",
-    "versusTextBetPrompt": "Nganyi udi wela meji ne neashimune? Enzayi pari yenu!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Bula carte",
     "versusTextBlackjackInfo":
@@ -44501,6 +44579,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Beta pa mutshimuna. Nnganyi udi unua? Mutshimuna, banayi badi bajimija manaya, anyi banayi badi bajimija diteta.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Muntu udi kayi mua kupeta diandamuna to anyi upingana diandamuna udi ne bua kumana dinua diende"
   },
   "lv": <String, Object>{
@@ -44782,7 +44862,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Roku cīkstēšanās",
     "versusTextArmWrestleInfo":
       "Novietojiet elkoņus uz stabila galda, salieciet rokas un mēģiniet nolaist otra spēlētāja roku. Nekavējoties pārtrauciet, ja tas sāp.",
-    "versusTextBetPrompt": "Kurš tavuprāt uzvarēs? Izdari savas likmes!",
     "minigamesTitle": "Minispēles",
     "versusTextConnectFour": "Četri rindā",
     "versusTextConnectFourInfo": "Iemet kauliņu kolonnā. Uzvar tas, kurš pirmais saliek četrus horizontāli, vertikāli vai pa diagonāli.",
@@ -45049,6 +45128,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"one": "LAIMĒ {count} MALKU, KO ATDOT", "other": "LAIMĒ {count} MALKUS, KO ATDOT"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Šoti",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Lie­ciet likmes uz uzvarētāju. Dzer uzvarētājs, spēles zaudētāji vai derību zaudētāji.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kurš nevar nosaukt jaunu vai atkārtojas, izdzer savu dzērienu līdz galam."
   },
@@ -45342,7 +45423,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "के बारी:",
     "versusTextArmWrestle": "पंजा लड़ाई",
     "versusTextArmWrestleInfo": "अपन कुहनी एगो मजबूत मेज पर रखऽ, हाथ पकड़ऽ आउर दोसरा खिलाड़ी के हाथ नीचे करे के कोसिस करऽ। दरद होवे त तुरते रुकऽ।",
-    "versusTextBetPrompt": "तोर हिसाब से के जीततइ? अपन दाँव लगावऽ!",
     "versusTextBlackjack": "ब्लैकजैक",
     "versusTextBlackjackHit": "पत्ता उठावऽ",
     "versusTextBlackjackInfo": "हर खिलाड़ी के दू पत्ता मिलतइ। आउर उठावऽ चाहे रुकऽ। 21 चाहे ओकरा से कम वाला सबसे बड़ जोड़ जीततइ।",
@@ -45603,6 +45683,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "बाँटे खातिर 1 घूँट जीतल", "other": "बाँटे खातिर {count} घूँट जीतल"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "जे जीते के हइ ओकरा पर दाँव लगावऽ। के पीतइ? जीते वाला, खेल हारल खिलाड़ी चाहे दाँव हारल खिलाड़ी।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जे कोनो जवाब नइ सोच सके चाहे दोहरावे, ऊ अपन ड्रिंक खतम करतइ"
   },
@@ -45896,7 +45978,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "क बारी:",
     "versusTextArmWrestle": "पंजा लड़ाइ",
     "versusTextArmWrestleInfo": "अपन कुहनी एक मजबूत टेबुल पर राखू, हाथ पकड़ू आ दोसर खेलाड़ीक हाथ नीचाँ करबाक कोशिश करू। दर्द होय तँ तुरत रुकू।",
-    "versusTextBetPrompt": "तोहर हिसाब सँ के जीतत? अपन दाँव लगाउ!",
     "versusTextBlackjack": "ब्लैकजैक",
     "versusTextBlackjackHit": "पत्ता उठाउ",
     "versusTextBlackjackInfo": "हर खेलाड़ी केँ दू पत्ता भेटैत अछि। आओर उठाउ वा रुकू। 21 वा ओहि सँ कम वला सभसँ पैघ जोड़ जीतत।",
@@ -46155,6 +46236,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "बाँटबाक लेल 1 घूँट जीतल", "other": "बाँटबाक लेल {count} घूँट जीतल"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "विजेता पर दांव लगाउ। के पीबैत अछि ? विजेता, खेल हारय वाला खिलाड़ी, या दांव हारय वाला खिलाड़ी।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जे कोनो जवाब नहि सोचि सकय वा दोहराबय, से अपन पूरा गिलास पीयत"
   },
@@ -46454,7 +46537,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Bulo ñaa kafoo",
     "versusTextArmWrestleInfo":
       "Ali ka kantunku la tabloo keng fato, bulolu mine ñaa ma ka moo were la bulo lafa duguma. Ni a be diming ali la, ali ye a tinna sisaŋ.",
-    "versusTextBetPrompt": "Jumaa de ali hakiloo la bena no? Ali ka pari!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Karti ta",
     "versusTextBlackjackInfo": "Tuloŋkeelaa bee be karti fula soto. Karti were ta walima to. Jate ka ca min ma 21 tambi be no.",
@@ -47018,7 +47100,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "Tour:",
     "versusTextArmWrestle": "Bra defer",
     "versusTextArmWrestleInfo": "Met zot koud lor enn latab solid, atrap lame sakenn ek sey fer lame lot zwer desann. Arete deswit si gagn douler.",
-    "versusTextBetPrompt": "Kisannla to panse pou gagne? Fer to bann paryaz!",
     "versusTextBlackjack": "Blakzak",
     "versusTextBlackjackHit": "Tir enn kart",
     "versusTextBlackjackInfo": "Sak zwer gagn de kart. Tir plis ouswa arete. Total pli ot ki pa depas 21 gagne.",
@@ -47283,6 +47364,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "GAGN 1 GORZE POU DISTRIBIE", "other": "GAGN {count} GORZE POU DISTRIBIE"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Parye lor gagnan. Kisannla bwar? Gagnan, bann zwer ki perdi zwe-la, ouswa bann zwer ki perdi paryaz-la.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Seki pa trouv enn repons ouswa repet enn repons bizin fini so ver"
   },
@@ -47583,7 +47666,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Fifanandrinana an-tanana",
     "versusTextArmWrestleInfo":
       "Apetraho eo ambony latabatra mafy ny kiho, mifamihina tanana ary andramo ampidinina ny tanan’ny iray hafa. Mijanòna avy hatrany raha marary.",
-    "versusTextBetPrompt": "Iza no heverinareo fa handresy? Apetraho ny filokanareo!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Makà karatra",
     "versusTextBlackjackInfo":
@@ -47873,6 +47955,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Miloka amin'ny mpandresy. Iza no misotro? Ny mpandresy, ny mpilalao resy amin'ny lalao, na ny mpilalao very ny filokana.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Izay tsy mahita valiny na mamerina azy dia manapitra ny vera fisotrony"
   },
   "mk": <String, Object>{
@@ -48152,7 +48237,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Борење со рака",
     "versusTextArmWrestleInfo":
       "Ставете ги лактите на стабилна маса, спојте ги рацете и обидете се да ја спуштите раката на другиот играч. Веднаш прекинете ако ве боли.",
-    "versusTextBetPrompt": "Кој мислите дека ќе победи? Ставете ги вашите облози!",
     "minigamesTitle": "Миниигри",
     "versusTextConnectFour": "Четири во низа",
     "versusTextConnectFourInfo": "Пушти жетон во колона. За победа нареди четири хоризонтално, вертикално или дијагонално.",
@@ -48418,6 +48502,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"one": "ДОБИВА {count} ГОЛТКА ЗА ДА ЈА ДАДЕ", "other": "ДОБИВА {count} ГОЛТКИ ЗА ДА ГИ ДАДЕ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Чашки",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Обложувајте се на победникот. Кој пие? Победникот, играчите кои ја губат играта или играчите кои го губат облогот.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Кој ќе заглави или повтори, ја пие чашата до крај."
   },
@@ -48701,7 +48788,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "നിങ്ങളുടെ കൈമുട്ടുകൾ സ്ഥിരതയുള്ള മേശപ്പുറത്ത് വയ്ക്കുക, കൈകൾ മുറുകെ പിടിച്ച് മറ്റേ കളിക്കാരൻ്റെ കൈ താഴ്ത്താൻ ശ്രമിക്കുക. വേദനിച്ചാൽ ഉടൻ നിർത്"
       "തുക.",
-    "versusTextBetPrompt": "ആരാണ് വിജയിക്കുമെന്ന് നിങ്ങൾ കരുതുന്നു? നിങ്ങളുടെ പന്തയങ്ങൾ സ്ഥാപിക്കുക!",
     "minigamesTitle": "മിനിഗെയിമുകൾ",
     "versusTextConnectFour": "നാല് നിരയിൽ",
     "versusTextConnectFourInfo": "ഒരു നിരയിലേക്ക് കരുനീക്കുക. തിരശ്ചീനമായോ ലംബമായോ ചരിഞ്ഞോ നാല് കരുക്കൾ നിരത്തുന്നയാൾ ജയിക്കും.",
@@ -48975,6 +49061,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "നൽകാൻ 1 സിപ്പ് നേടൂ", "other": "നൽകാൻ {count} സിപ്പ് നേടൂ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ഷോട്ടുകൾ",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "വിജയിയെ വാതുവെയ്ക്കുക. ആരാണ് കുടിക്കുന്നത്? വിജയി, കളിയിൽ തോറ്റ കളിക്കാർ, അല്ലെങ്കിൽ പന്തയത്തിൽ തോറ്റ കളിക്കാർ.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "പുതിയത് പറയാനാകാത്തവരോ ആവർത്തിക്കുന്നവരോ സ്വന്തം ഗ്ലാസ് തീർക്കണം"
   },
@@ -49255,7 +49343,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Гар барилдаан",
     "versusTextArmWrestleInfo":
       "Тохойгоо тогтвортой ширээн дээр тавиад гараа тэврээд нөгөө тоглогчийн гарыг доошлуулахыг хичээ. Өвдөж байвал шууд зогсоо.",
-    "versusTextBetPrompt": "Хэн ялна гэж бодож байна? Бооцоо тавь!",
     "minigamesTitle": "Бичил тоглоомууд",
     "versusTextConnectFour": "Дөрвийг эгнүүлэх",
     "versusTextConnectFourInfo": "Дүрсээ нэг баганад унагаа. Дөрвийг хэвтээ, босоо эсвэл ташуу эгнүүлбэл хожно.",
@@ -49522,6 +49609,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ТАРААХ 1 БАЛГА ХОЖЛОО", "other": "ТАРААХ {count} БАЛГА ХОЖЛОО"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Хундага",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Ялагч дээр бооцоо тавих. Хэн уух вэ? Ялагч, тоглоомд хожигдсон тоглогчид эсвэл бооцоо алдсан тоглогчид.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Мэдэхгүй эсвэл давтсан хүн ундаагаа дуусгана"
   },
@@ -49816,7 +49905,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "খুৎ চান্নবা",
     "versusTextArmWrestleInfo":
       "শোয়দবা তেবিল মথক্তা নখোয়গী খুত্থোং থম্মু, খুৎ পায়নরো অমসুং অতোপ্পা শান্নরোয়গী খুৎ অদু মখাদা নন্থবা হোৎনরো। নাবা ফাওরবদি খুদক্তা লেপ্লু।",
-    "versusTextBetPrompt": "কনা মায় পাক্কনি খল্লিবনো? পৈশা থারো!",
     "versusTextBlackjack": "ব্লেকজেক",
     "versusTextBlackjackHit": "তাস অমুক লৌরো",
     "versusTextBlackjackInfo": "মী অমমম্না তাস ২টা ফংগনি। হেন্না লৌরো নত্রগা লেপ্লু। ২১ নত্রগা মসিদগী তম্বদা খ্বাইদগী হেনবা মায় পাক্কনি।",
@@ -50087,6 +50175,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "য়েন্দোক্নবা মথক অমুক ফংলে", "other": "য়েন্দোক্নবা মথক {count}রক ফংলে"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "শটশিং",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "ꯃꯥꯏꯄꯥꯛꯂꯕꯥ ꯃꯤꯑꯣꯏ ꯑꯗꯨꯗꯥ ꯕꯦꯠ ꯇꯧꯕꯥ꯫ ꯀꯅꯥꯅꯥ ꯊꯀꯏ? ꯃꯥꯏꯄꯥꯀꯄꯥ, ꯒꯦꯝ ꯑꯗꯨ ꯃꯥꯏꯊꯤꯕꯥ ꯄꯤꯕꯥ ꯄ꯭ꯂꯦꯌꯔꯁꯤꯡ ꯅꯠꯠꯔꯒꯥ ꯕꯦꯠ ꯑꯗꯨ ꯃꯥꯏꯊꯤꯕꯥ ꯄꯤꯕꯥ ꯄ꯭ꯂꯦꯌꯔꯁꯤꯡ꯫",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "হায়বা ঙমদবা নত্রগা হান্না হায়খ্রবা হায়বা মীনা মহাক্কী য়ু মথক লোইশিল্লু"
   },
@@ -50380,7 +50471,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "အလန်:",
     "versusTextArmWrestle": "ပေါဲပြိုၚ်ဇၞးတဲ",
     "versusTextArmWrestleInfo": "စွံက္ဍိုပ်တဲၜါတၠ လ္တူခုၚ်မကြံၚ်မ္ၚိုဟ်၊ ရပ်တဲညးသ္ကံတုဲ ဂစာန်ကဵုတဲညးမွဲလ္ပာ်ဂှ်စှ်ေ။ ယဝ်ဂိမ္ဂး ဒေါံလွာဲဂှ်။",
-    "versusTextBetPrompt": "ဗှေ်ချပ်ညးလဵုအံၚ်ဇၞး? စွံသြန်ညိ!",
     "versusTextBlackjack": "ဗၠက်ဂျက်",
     "versusTextBlackjackHit": "ကေတ်ကာတ်",
     "versusTextBlackjackInfo":
@@ -50932,7 +51022,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Nug-taab tõogre",
     "versusTextArmWrestleInfo":
       "Zĩndg nus gilsgã ne tablg sẽn tar pãnga, yõk-y taab nus n mak n sigs ned a to wã nugã. Bas-y a soab-soab tɩ a sã n zabd-y ye.",
-    "versusTextBetPrompt": "Yam tags tɩ ned bʋg na n tõog? Maan-y pari!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Dɩk kart",
     "versusTextBlackjackInfo": "Reemda fãa deegd kart a yiib. Dɩk a taab wall basi. Ned sẽn tar sõor sẽn yɩɩd n ka yɩɩd 21 ye tõogda.",
@@ -51474,7 +51563,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "हातांची कुस्ती",
     "versusTextArmWrestleInfo":
       "आपल्या कोपर एका स्थिर टेबलवर ठेवा, हात पकडा आणि इतर खेळाडूचा हात खाली करण्याचा प्रयत्न करा. दुखत असल्यास ताबडतोब थांबवा.",
-    "versusTextBetPrompt": "कोण जिंकेल असे तुम्हाला वाटते? तुमची पैज लावा!",
     "minigamesTitle": "मिनीगेम",
     "versusTextConnectFour": "एका ओळीत चार",
     "versusTextConnectFourInfo": "एका स्तंभात सोंगटी टाका. आडव्या, उभ्या किंवा तिरक्या ओळीत चार सोंगट्या लावणारा जिंकतो.",
@@ -51738,6 +51826,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "वाटण्यासाठी 1 घोट जिंका", "other": "वाटण्यासाठी {count} घोट जिंका"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट्स",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "विजेत्यावर पैज लावा. कोण पितो? विजेता, गेम गमावणारे खेळाडू किंवा पैज गमावणारे खेळाडू.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जो नवं सांगू शकणार नाही किंवा रिपीट करेल, त्याने आपला ग्लास संपवायचा"
   },
@@ -52018,7 +52108,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Gusti lengan",
     "versusTextArmWrestleInfo":
       "Letakkan siku anda di atas meja yang stabil, genggam tangan dan cuba turunkan tangan pemain lain. Hentikan segera jika ia menyakitkan.",
-    "versusTextBetPrompt": "Siapa yang anda fikir akan menang? Letakkan pertaruhan anda!",
     "minigamesTitle": "Permainan mini",
     "versusTextConnectFour": "Empat sebaris",
     "versusTextConnectFourInfo": "Jatuhkan buah ke dalam lajur. Susun empat buah secara mendatar, menegak atau menyerong untuk menang.",
@@ -52290,6 +52379,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "MENANG 1 TEGUK UNTUK DIBAHAGIKAN", "other": "MENANG {count} TEGUK UNTUK DIBAHAGIKAN"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Teguk arak",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Bertaruh pada pemenang. Pemenang minum, atau pemain yang kalah dalam permainan atau pertaruhan minum.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Siapa yang tak dapat fikir jawapan lain atau ulang jawapan mesti habiskan minuman"
   },
@@ -52570,7 +52661,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Lotta bid-driegħ",
     "versusTextArmWrestleInfo":
       "Poġġi l-minkbejn tiegħek fuq mejda stabbli, agħfas l-idejn u ipprova tbaxxi l-idejn tal-plejer l-ieħor. Waqqaf immedjatament jekk tweġġa'.",
-    "versusTextBetPrompt": "Min taħseb li se jirbaħ? Poġġi l-imħatri tiegħek!",
     "minigamesTitle": "Minilogħob",
     "versusTextConnectFour": "Erbgħa wara xulxin",
     "versusTextConnectFourInfo":
@@ -52840,6 +52930,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "TIRBAĦ BELGĦA 1 BIEX TAGĦTIHA", "other": "TIRBAĦ {count} BELGĦAT BIEX TAGĦTIHOM"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Imħatri fuq ir-rebbieħ. Min jixrob? Ir-rebbieħ, il-plejers li jitilfu l-logħba, jew il-plejers li jitilfu l-imħatra.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Min jeħel jew jirrepeti jispiċċa t-tazza."
   },
@@ -53123,7 +53216,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "လက်နပမ်းလုံး",
     "versusTextArmWrestleInfo":
       "သင့်တံတောင်ဆစ်များကို စားပွဲပေါ်တင်၍ လက်နှစ်ဖက်ကို ဆုပ်ကိုင်ကာ အခြားကစားသမား၏လက်ကို နှိမ့်ချရန် ကြိုးစားပါ။ နာကျင်ရင် ချက်ချင်းရပ်လိုက်ပါ။",
-    "versusTextBetPrompt": "ဘယ်သူအနိုင်ရမယ်ထင်လဲ။ သင်၏အလောင်းအစားများကိုထည့်ပါ။",
     "minigamesTitle": "မီနီဂိမ်းများ",
     "versusTextConnectFour": "လေးတန်းစီ",
     "versusTextConnectFourInfo":
@@ -53397,6 +53489,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ပေးဖို့ 1 ငုံ နိုင်", "other": "ပေးဖို့ {count} ငုံ နိုင်"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "အရက်တစ်ခွက်စာ",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "အနိုင်ရသူကို လောင်းပါ။ ဘယ်သူသောက်လဲ အနိုင်ရရှိသူ၊ ဂိမ်းရှုံးသောကစားသမားများ၊ သို့မဟုတ် လောင်းကြေးဆုံးရှုံးသောကစားသမားများ။",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "စဉ်းစားမရသူ ဒါမှမဟုတ် ထပ်ပြောမိသူ ကိုယ့်ခွက်ကိုကုန်အောင်သောက်။"
   },
@@ -53678,7 +53773,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Håndbak",
     "versusTextArmWrestleInfo":
       "Sett albuene på et stødig bord, ta tak i hverandres hender og prøv å presse motstanderens hånd ned. Stopp straks hvis det gjør vondt.",
-    "versusTextBetPrompt": "Hvem tror dere vinner? Plasser innsatsene deres!",
     "minigamesTitle": "Minispill",
     "versusTextConnectFour": "Fire på rad",
     "versusTextConnectFourInfo": "Slipp en brikke i en kolonne. Fire på rad vannrett, loddrett eller diagonalt vinner.",
@@ -53942,6 +54036,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "VINNER 1 SLURK Å DELE UT", "other": "VINNER {count} SLURKER Å DELE UT"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Sats på vinneren. Vinneren drikker, eller de som taper spillet eller veddemålet drikker.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Den som ikke kommer på noe nytt eller gjentar noe som allerede er sagt, tømmer glasset"
   },
@@ -54240,7 +54336,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Kukurwisana ngenyara",
     "versusTextArmWrestleInfo":
       "Isa magokora enyu patafura yakasimba, batanidzai nyara uye edzai kutsikirira nyara yomumweni. Mira pakarepo kana zvichirwadza.",
-    "versusTextBetPrompt": "Munofunga kuti ndiani anozokunda? Bhejai!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Tora kadhi",
     "versusTextBlackjackInfo": "Mutambi umwe ngaumwe unopuwa makadhi maviri. Tora amweni kana kuti mira. Une nhamba huru isingapindi 21 unokunda.",
@@ -54514,6 +54609,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "UNOHWINA MUGWASHO 1 WOKUPA", "other": "UNOHWINA MIGWASHO {count} YOKUPA"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Mashoti",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Bheja pane anokunda. Ndiani anomwa? Mukundi, vatambi vanokundwa mumutambo, kana vatambi vanokundwa bheji.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Munhu usikakwanisi kufunga chimwe kana anodzokorora chimwe unopedza chinwiwa chake"
   },
@@ -54794,7 +54891,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "हात कुश्ती",
     "versusTextArmWrestleInfo":
       "आफ्नो कुहिनोलाई स्थिर टेबलमा राख्नुहोस्, हातहरू समात्नुहोस् र अर्को खेलाडीको हात तल राख्न प्रयास गर्नुहोस्। दुख्यो भने तुरुन्तै रोक्नुहोस्।",
-    "versusTextBetPrompt": "कसले जित्ला जस्तो लाग्छ ? आफ्नो शर्त राख्नुहोस्!",
     "minigamesTitle": "मिनिगेमहरू",
     "versusTextConnectFour": "लहरमा चार",
     "versusTextConnectFourInfo": "एउटा गोटी स्तम्भमा खसाल्नुहोस्। तेर्सो, ठाडो वा छड्के लहरमा चार गोटी मिलाए जितिन्छ।",
@@ -55058,6 +55154,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "बाँड्न १ घुट्को जित्यौ", "other": "बाँड्न {count} घुट्को जित्यौ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "सटहरू",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "विजेता मा शर्त। कसले पिउने ? विजेता, खेल हारेका खेलाडीहरू, वा बाजी हार्ने खेलाडीहरू।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "केही भन्न नसके वा दोहोर्‍याए आफ्नो गिलास सकाऊ"
   },
@@ -55353,7 +55451,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "ल्हाःया कुस्ती",
     "versusTextArmWrestleInfo":
       "छिगु ल्हाःया कुइना बँलाःगु टेबुलय् तय, ल्हाः ज्यना अले मेम्ह कासामिया ल्हाः क्वहां याके प्रयास या। दुखासां तुरुन्त रोकय् या।",
-    "versusTextBetPrompt": "सुं जित याइ थें छन्त लागी? बाजी तय!",
     "versusTextBlackjack": "ब्ल्याकज्याक",
     "versusTextBlackjackHit": "तास का",
     "versusTextBlackjackInfo": "हरेक कासामियात निगू तास दइ। मेगु तास का वा रोकय् या। 21 स्वयां अप्वः मजूसे दकले अप्वः अङ्क दुम्हं जित याइ।",
@@ -55615,6 +55712,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "बाकेगु निंतिं 1 घुट दइ", "other": "बाकेगु निंतिं {count} घुट दइ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शट",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "त्याःम्हसित बाजि तयादिसँ । सुनां त्वनी ? त्याःम्ह, कासा बुइपिं कासामित, बाय् बाजि तइपिं कासामित ।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जवाफ मनासम्ह वा निकः धयाम्हं थःगु गिलास फुक्क त्वनेमा"
   },
@@ -55897,7 +55996,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Zet je ellebogen op een stevige tafel, pak elkaars hand vast en probeer de hand van de ander omlaag te drukken. Stop meteen als het pijn doet"
       ".",
-    "versusTextBetPrompt": "Wie denken jullie dat er wint? Plaats je inzetten!",
     "minigamesTitle": "Minigames",
     "versusTextConnectFour": "Vier op een rij",
     "versusTextConnectFourInfo": "Laat een steen in een kolom vallen. Maak vier op een rij, horizontaal, verticaal of diagonaal.",
@@ -56161,6 +56259,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "WINT 1 SLOK OM UIT TE DELEN", "other": "WINT {count} SLOKKEN OM UIT TE DELEN"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shotjes",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Wed op de winnaar. De winnaar drinkt, of de spelers die het spel of de weddenschap verliezen drinken.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Wie niets meer weet of iets herhaalt, drinkt zijn glas leeg"
   },
@@ -56458,7 +56558,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Mpikisano wa mikono",
     "versusTextArmWrestleInfo":
       "Ikani zigongono zanu patebulo lolimba, gwiranani manja ndipo yesetsani kutsitsa dzanja la winayo. Imani nthawi yomweyo mukamva kupweteka.",
-    "versusTextBetPrompt": "Mukuganiza kuti ndani apambana? Ikani mabetchi anu!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Tengani kadi",
     "versusTextBlackjackInfo":
@@ -56744,6 +56843,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "WAPAMBANA KAMODZI PANG'ONO KOPEREKA", "other": "WAPAMBANA MAULENDO {count} PANG'ONO OPEREKA"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Mashoti",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Kubetcherana wopambana. Ndani amamwa? Wopambana, osewera omwe ataya masewerawo, kapena osewera omwe ataya kubetcha.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Aliyense amene walephera kupeza yankho kapena wabwereza yankho amalize chakumwa chake"
   },
@@ -57045,7 +57147,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Ciqqilee keessan minjaala jabaataa irra kaa'aa, harka wal qabadhaa fi harka isa kaanii gadi buusuuf yaalaa. Yoo isin dhukkube yeruma sana dha"
       "abbadhaa.",
-    "versusTextBetPrompt": "Eenyutu mo'ata jettanii yaaddu? Betii keessan kaa'aa!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Kaardii fudhadhu",
     "versusTextBlackjackInfo":
@@ -57330,6 +57431,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shoota",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Kan injifate irratti bet godhi. Eenyutu dhuga? Kan mo'ate, taphattoota tapha mo'aman, ykn taphattoota bet mo'aman.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Namni tokko yaaduu hin dandeenye ykn irra deebi'e dhugaatii isaa haa fixu"
   },
   "or": <String, Object>{
@@ -57610,7 +57714,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "ବାହୁ କୁସ୍ତି |",
     "versusTextArmWrestleInfo":
       "ତୁମର କୋଣକୁ ଏକ ସ୍ଥିର ଟେବୁଲ ଉପରେ ରଖ, ହାତ ବାନ୍ଧ ଏବଂ ଅନ୍ୟ ଖେଳାଳିଙ୍କ ହାତକୁ ତଳକୁ କରିବାକୁ ଚେଷ୍ଟା କର | ଯଦି ଏହା କଷ୍ଟ ଦିଏ ତୁରନ୍ତ ବନ୍ଦ କର |",
-    "versusTextBetPrompt": "ଆପଣ ଭାବୁଥିବେ କିଏ ଜିତିବ? ତୁମର ବେଟ୍ ରଖ!",
     "minigamesTitle": "ମିନିଗେମ୍",
     "versusTextConnectFour": "ଧାଡ଼ିରେ ଚାରି",
     "versusTextConnectFourInfo": "ଗୋଟିଏ ସ୍ତମ୍ଭରେ ଗୋଟି ପକାନ୍ତୁ। ଆଡ଼, ଲମ୍ବ କିମ୍ବା ତେରଛା ଧାଡ଼ିରେ ଚାରିଟି ଗୋଟି ରଖିଥିବା ଖେଳାଳି ଜିତିବେ।",
@@ -57874,6 +57977,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ବାଣ୍ଟିବାକୁ 1 ଚୁମୁକ ଜିତନ୍ତୁ", "other": "ବାଣ୍ଟିବାକୁ {count} ଚୁମୁକ ଜିତନ୍ତୁ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ଶଟ୍",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "ବିଜେତାଙ୍କ ଉପରେ ବାଜି ଲଗାନ୍ତୁ। ବିଜେତା, ଖେଳରେ ହାରିଥିବା ଖେଳାଳି କିମ୍ବା ବାଜି ହାରିଥିବା ଖେଳାଳି ପିଅନ୍ତୁ।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ଯିଏ ନୂଆ ଗୋଟିଏ କହିପାରିବ ନାହିଁ କିମ୍ବା ପୁଣି କହିବ, ନିଜ ଗ୍ଲାସ ଶେଷ କରିବ"
   },
@@ -58153,7 +58258,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "ਬਾਂਹ ਦੀ ਕੁਸ਼ਤੀ",
     "versusTextArmWrestleInfo":
       "ਆਪਣੀ ਕੂਹਣੀ ਨੂੰ ਇੱਕ ਸਥਿਰ ਮੇਜ਼ 'ਤੇ ਰੱਖੋ, ਹੱਥਾਂ ਨੂੰ ਫੜੋ ਅਤੇ ਦੂਜੇ ਖਿਡਾਰੀ ਦੇ ਹੱਥ ਨੂੰ ਹੇਠਾਂ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ। ਜੇ ਇਹ ਦਰਦ ਕਰਦਾ ਹੈ ਤਾਂ ਤੁਰੰਤ ਰੋਕੋ.",
-    "versusTextBetPrompt": "ਤੁਹਾਡੇ ਖ਼ਿਆਲ ਵਿਚ ਕੌਣ ਜਿੱਤੇਗਾ? ਆਪਣੀ ਸੱਟਾ ਲਗਾਓ!",
     "minigamesTitle": "ਮਿੰਨੀ-ਗੇਮਾਂ",
     "versusTextConnectFour": "ਕਤਾਰ ਵਿੱਚ ਚਾਰ",
     "versusTextConnectFourInfo": "ਇੱਕ ਕਾਲਮ ਵਿੱਚ ਗੋਟੀ ਸੁੱਟੋ। ਜਿਹੜਾ ਖਿਡਾਰੀ ਖਿਤਿਜੀ, ਲੰਬਕਾਰੀ ਜਾਂ ਤਿਰਛੀ ਕਤਾਰ ਵਿੱਚ ਪਹਿਲਾਂ ਚਾਰ ਗੋਟੀਆਂ ਜੋੜੇ, ਉਹ ਜਿੱਤਦਾ ਹੈ।",
@@ -58417,6 +58521,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ਵੰਡਣ ਲਈ 1 ਘੁੱਟ ਜਿੱਤੋ", "other": "ਵੰਡਣ ਲਈ {count} ਘੁੱਟ ਜਿੱਤੋ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ਸ਼ਾਟ",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "ਜੇਤੂ 'ਤੇ ਸੱਟਾ. ਕੌਣ ਪੀਂਦਾ ਹੈ? ਜੇਤੂ, ਉਹ ਖਿਡਾਰੀ ਜੋ ਖੇਡ ਹਾਰ ਜਾਂਦੇ ਹਨ, ਜਾਂ ਉਹ ਖਿਡਾਰੀ ਜੋ ਬਾਜ਼ੀ ਹਾਰ ਜਾਂਦੇ ਹਨ।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ਜੋ ਨਵਾਂ ਨਾ ਦੱਸ ਸਕੇ ਜਾਂ ਦੁਹਰਾ ਦੇਵੇ, ਆਪਣਾ ਗਲਾਸ ਖਤਮ ਕਰੇ"
   },
@@ -58698,7 +58804,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Hand wrestling",
     "versusTextArmWrestleInfo":
       "Put una elbows for table wey strong, hold each other's hand, then try push the other person's hand down. Stop sharp-sharp if e pain.",
-    "versusTextBetPrompt": "Who you think go win? Make una place una bets!",
     "minigamesTitle": "Mini-games",
     "versusTextConnectFour": "Four for one line",
     "versusTextConnectFourInfo": "Drop one piece for one column. The first person wey line up four pieces across, up or slant win.",
@@ -58963,6 +59068,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "WIN 1 SIP TO GIVE PERSON", "other": "WIN {count} SIPS TO GIVE PEOPLE"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Bet for who go win. Na di winner, di people wey lose di game, or di people wey lose di bet go drink.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Anybody wey no fit think of another one, or repeat one, finish im drink"
   },
@@ -59249,7 +59356,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Siłowanie się na rękę",
     "versusTextArmWrestleInfo":
       "Połóż łokcie na stabilnym stole, spleć dłonie i spróbuj opuścić rękę drugiego gracza. Natychmiast przestań, jeśli boli.",
-    "versusTextBetPrompt": "Jak myślisz, kto wygra? Obstawiaj swoje zakłady!",
     "minigamesTitle": "Minigry",
     "versusTextConnectFour": "Cztery w rzędzie",
     "versusTextConnectFourInfo": "Wrzuć pionek do kolumny. Ułóż cztery w poziomie, pionie lub po skosie, aby wygrać.",
@@ -59532,6 +59638,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Kieliszki",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Postawcie na zwycięzcę. Pije zwycięzca albo piją gracze, którzy przegrali grę lub zakład.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kto nie potrafi podać kolejnego albo się powtórzy, dopija swój napój"
   },
   "ps": <String, Object>{
@@ -59810,7 +59918,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "د بازو کشتۍ",
     "versusTextArmWrestleInfo":
       "خپل کنډکونه په مستحکم میز کې ځای په ځای کړئ، لاسونه یې ونیسئ او د بل لوبغاړي لاس ښکته کولو هڅه وکړئ. که درد کوي سمدلاسه ودروئ.",
-    "versusTextBetPrompt": "ستاسو په اند څوک به وګټي؟ خپل شرطونه ځای په ځای کړئ!",
     "minigamesTitle": "وړې لوبې",
     "versusTextConnectFour": "څلور په یوه لیکه کې",
     "versusTextConnectFourInfo": "یوه مهره په یوه ستون کې واچوئ. څوک چې په افقي، عمودي یا کږه لیکه کې څلور مهرې سره نښلوي، ګټي.",
@@ -60071,6 +60178,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "د ورکولو لپاره ۱ غوړپ ګټي", "other": "د ورکولو لپاره {count} غوړپونه ګټي"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "کوچني جامونه",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "په ګټونکي شرط. څوک څښي؟ ګټونکي، هغه لوبغاړي چې لوبه یې بایللې، یا هغه لوبغاړي چې شرط یې بایللی.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "څوک چې ونه پوهېږي یا تکرار وکړي، خپل ګیلاس دې خلاص کړي"
   },
@@ -60351,7 +60460,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "Vez de:",
     "versusTextArmWrestle": "Queda de braço",
     "versusTextArmWrestleInfo": "Apoiem os cotovelos numa mesa estável e tentem baixar a mão adversária. Parem se houver dor.",
-    "versusTextBetPrompt": "Quem acham que vai ganhar? Façam as vossas apostas!",
     "minigamesTitle": "Minijogos",
     "versusTextConnectFour": "Quatro em linha",
     "versusTextConnectFourInfo": "Deixe cair uma peça numa coluna. Alinhe quatro na horizontal, na vertical ou na diagonal para ganhar.",
@@ -60607,6 +60715,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "GANHA 1 GOLE PARA DISTRIBUIR", "other": "GANHA {count} GOLES PARA DISTRIBUIR"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Apostem no vencedor. Bebe o vencedor, ou bebem os jogadores que perderem o jogo ou a aposta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quem não souber ou repetir acaba o copo"
   },
@@ -60900,7 +61010,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "इण री बारी:",
     "versusTextArmWrestle": "पंजा लड़ाई",
     "versusTextArmWrestleInfo": "मजबूत मेज पर कोहणी टिकाओ, हाथ पकड़ो अर दूजै खेलाड़ी रो हाथ नीचै दबावण री कोसिस करो। दरद होवै तो झट रुक जाओ।",
-    "versusTextBetPrompt": "थानै कुण जीततो लागै? दांव लगाओ!",
     "versusTextBlackjack": "ब्लैकजैक",
     "versusTextBlackjackHit": "और पत्तो",
     "versusTextBlackjackInfo": "हरेक खेलाड़ी नै दो पत्ता मिलै। और खींचो या रुको। 21 या उण सूं कम रा सगळां सूं ज्यादा अंक आळो जीतै।",
@@ -61161,6 +61270,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "बांटण खातर 1 घूंट जीतै", "other": "बांटण खातर {count} घूंट जीतै"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "जीतण आळा पर दांव लगाओ। कुण पीवै? जीतण आळो, खेल हारण आळा खिलाड़ी या दांव हारण आळा खिलाड़ी।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जिण नै कोई याद नीं आवै या पैली बोली बात बोलै वो आपरी दारू खत्म करै"
   },
@@ -61457,7 +61568,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Hátor mukabela",
     "versusTextArmWrestleInfo":
       "Kolba ókkol ekkuán mozbut mez or uore raikkó, hát loi hát dóro ar ar kéloyar hát nise lamaibar kucíc goró. Betá óile loge loge támo.",
-    "versusTextBetPrompt": "Tuáñr háiyal ot hon zitibou? Bazi dóro!",
     "versusTextBlackjack": "Blakjak",
     "versusTextBlackjackHit": "Card tule loí",
     "versusTextBlackjackInfo": "Harek kéloyai dui card faibou. Aro loí ya támo. 21 ottú bicí no óiye bicí ottú bicí zoma ziti zaibou.",
@@ -62019,7 +62129,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Amennuɣ n ufus",
     "versusTextArmWrestleInfo":
       "Sers iɣiyalen nwem x ṭṭabřa tneqmen, qqnem ifassen u jarrabem ad thwennem afus n umurar niḍen. Ḥebsem deɣya ma iqqareḥ.",
-    "versusTextBetPrompt": "Wi i teɣřim ad irbeḥ? Ggem rrahanat!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Kkes lkarṭa niḍen",
     "versusTextBlackjackInfo": "Kuř amurar ɣares tnayen n lkarṭat. Kkes niḍen neɣ ḥbes. Wenni ɣares řmejmuɛ ameqqran, bla ma ifut 21, ad irbeḥ.",
@@ -62562,7 +62671,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Mushire inkokora zanyu ku meza akomeye, mufatane ibiganza, umwe agerageze kumanura ukuboko kw'uwundi. Muhagarare ubwo nyene nimwumva ububabar"
       "e.",
-    "versusTextBetPrompt": "Mwiyumvira ko ari nde azotsinda? Mutege!",
     "minigamesTitle": "Udukino",
     "versusTextConnectFour": "Utune ku murongo",
     "versusTextConnectFourInfo":
@@ -62842,6 +62950,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ATSINDIRA AGATAMA 1 KO GUHA UWUNDI", "other": "ATSINDIRA UDUTAMA {count} TWO GUHA ABANDI"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Uturahuri tw'inzoga",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Bet ku wutsinda. Ni nde anywa? Uwutsinda, abakinyi batsinzwe urukino, canke abakinyi batsinzwe urukino.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Uwubuze ico avuga canke asubiyemwo icavuzwe aramara ico ariko aranywa"
   },
@@ -63123,7 +63233,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Lupte de brațe",
     "versusTextArmWrestleInfo":
       "Puneți coatele pe o masă stabilă, strângeți mâinile și încercați să coborâți mâna celuilalt jucător. Opriți imediat dacă vă doare.",
-    "versusTextBetPrompt": "Cine crezi că va câștiga? Puneți pariurile!",
     "minigamesTitle": "Minijocuri",
     "versusTextConnectFour": "Patru în linie",
     "versusTextConnectFourInfo": "Lasă o piesă să cadă într-o coloană. Patru în linie orizontal, vertical sau diagonal câștigă.",
@@ -63399,6 +63508,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       },
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shoturi",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Pariați pe câștigător. Bea câștigătorul sau beau cei care pierd jocul ori pariul.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Cine nu mai știe sau repetă ceva își golește paharul"
   },
@@ -63687,7 +63798,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Армрестлинг",
     "versusTextArmWrestleInfo":
       "Поставьте локти на устойчивый стол, сцепите руки и попытайтесь опустить руку соперника. При боли немедленно остановитесь.",
-    "versusTextBetPrompt": "Как думаете, кто победит? Делайте ставки!",
     "minigamesTitle": "Мини-игры",
     "versusTextConnectFour": "Четыре в ряд",
     "versusTextConnectFourInfo": "Брось фишку в столбец. Побеждают четыре в ряд по горизонтали, вертикали или диагонали.",
@@ -63975,6 +64085,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Шоты",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Сделайте ставку на победителя. Пьёт победитель или те, кто проиграл игру или пари.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Кто не сможет продолжить или повторится, допивает до дна"
   },
   "rw": <String, Object>{
@@ -64255,7 +64367,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Kurwana",
     "versusTextArmWrestleInfo":
       "Shira inkokora yawe kumeza ihamye, fata amaboko hanyuma ugerageze kumanura ukuboko kwundi mukinnyi. Hagarara ako kanya niba bikubabaje.",
-    "versusTextBetPrompt": "Utekereza ko ari nde uzatsinda? Shira inshuti zawe!",
     "minigamesTitle": "Imikino mito",
     "versusTextConnectFour": "Utune ku murongo",
     "versusTextConnectFourInfo": "Shyira akabuye mu nkingi. Ushyize utubuye tune ku murongo ugororotse, uhagaze cyangwa uberamye ni we utsinda.",
@@ -64520,6 +64631,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ATSINDIRA AGATAMA 1 KO GUTANGA", "other": "ATSINDIRA UDUTAMA {count} TWO GUTANGA"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Uturahuri tw’inzoga",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Tega ku uzatsinda. Uwatsinze, abatsinzwe umukino cyangwa abatsinzwe mu gutega baranywa.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Utabona ikindi cyangwa usubiramo icyavuzwe arangize icyo anywa"
   },
@@ -64814,7 +64927,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "ᱛᱤ ᱞᱟᱲᱦᱟᱭ",
     "versusTextArmWrestleInfo":
       "ᱢᱚᱡᱵᱩᱛ ᱴᱮᱵᱩᱞ ᱨᱮ ᱛᱤ ᱢᱩᱪ ᱫᱚᱦᱚᱭ ᱢᱮ, ᱛᱤ ᱥᱟᱵ ᱠᱟᱛᱮ ᱮᱴᱟᱜ ᱠᱷᱮᱞᱚᱰᱤᱭᱟᱹ ᱨᱤᱱ ᱛᱤ ᱞᱟᱛᱟᱨ ᱚᱛᱟ ᱠᱩᱨᱩᱢᱩᱴᱩ ᱢᱮ᱾ ᱦᱟᱥᱚ ᱞᱮᱱ ᱠᱷᱟᱱ ᱡᱚᱞᱫᱤ ᱛᱷᱤᱨᱚᱜ ᱢᱮ᱾",
-    "versusTextBetPrompt": "ᱚᱠᱚᱭ ᱡᱤᱛᱠᱟᱹᱨᱚᱜ ᱢᱮᱱ ᱩᱭᱦᱟᱹᱨᱮᱫᱟᱢ? ᱵᱟᱹᱡᱤ ᱫᱚᱦᱚᱭ ᱢᱮ!",
     "versusTextBlackjack": "ᱵᱞᱮᱠᱡᱮᱠ",
     "versusTextBlackjackHit": "ᱟᱨᱦᱚᱸ ᱛᱟᱥ",
     "versusTextBlackjackInfo":
@@ -65087,6 +65199,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ᱦᱟᱹᱴᱤᱧ ᱞᱟᱹᱜᱤᱫ 1 ᱜᱷᱩᱱᱴ ᱡᱤᱛᱠᱟᱹᱨ", "other": "ᱦᱟᱹᱴᱤᱧ ᱞᱟᱹᱜᱤᱫ {count} ᱜᱷᱩᱱᱴ ᱡᱤᱛᱠᱟᱹᱨ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ᱥᱚᱴ",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "ᱡᱤᱛᱠᱟᱹᱨᱤᱡ ᱪᱮᱛᱟᱱ ᱨᱮ ᱵᱟᱹᱡᱤ ᱢᱮ ᱾ ᱚᱠᱚᱭ ᱧᱩᱭᱟᱭ? ᱡᱤᱛᱠᱟᱹᱨᱤᱡ, ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱠᱚ ᱡᱟᱦᱟᱸᱭ ᱠᱚ ᱠᱷᱮᱞ ᱠᱚ ᱦᱟᱨᱟᱣ ᱮᱫᱟ, ᱟᱨ ᱵᱟᱝ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱠᱚ ᱡᱟᱦᱟᱸᱭ ᱵᱟᱹᱡᱤ ᱠᱚ ᱦᱟᱨᱟᱣ "
+        "ᱮᱫᱟ᱾",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ᱚᱠᱚᱭ ᱵᱟᱭ ᱩᱭᱦᱟᱹᱨ ᱫᱟᱲᱮ ᱥᱮ ᱢᱟᱲᱟᱝ ᱨᱚᱲ ᱫᱚᱦᱲᱟᱭᱟᱭ, ᱩᱱᱤ ᱟᱡᱟᱜ ᱫᱟᱨᱩ ᱧᱩ ᱪᱟᱵᱟ ᱢᱟᱭ"
   },
@@ -65366,7 +65482,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "بازو ڪشتي",
     "versusTextArmWrestleInfo":
       "پنهنجي ڪلهن کي هڪ مستحڪم ميز تي رکو، هٿن کي پڪڙيو ۽ ٻئي رانديگر جي هٿ کي هيٺ ڪرڻ جي ڪوشش ڪريو. فوري طور تي روڪيو جيڪڏهن اهو درد ٿئي ٿو.",
-    "versusTextBetPrompt": "توهان سوچيو ڪير کٽندو؟ پنهنجو شرط رکو!",
     "minigamesTitle": "ننڍيون رانديون",
     "versusTextConnectFour": "قطار ۾ چار",
     "versusTextConnectFourInfo": "هڪ ڪالم ۾ مهرُو وجهو. جيڪو آڏي، سڌي يا ترڇي قطار ۾ چار مهرا ملائي، سو کٽي ٿو.",
@@ -65627,6 +65742,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ورهاڻ لاءِ 1 ڍڪ کٽو", "other": "ورهاڻ لاءِ {count} ڍڪ کٽو"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شاٽس",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "فاتح تي شرط رکو. ڪير پيئندو؟ فاتح، رانديگرن جيڪي راند کي وڃائي ڇڏيو، يا رانديگرن کي جيڪي شرط وڃائي.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "جنهن کي نئون جواب نه سُجهي يا جواب ورجائي، پنهنجو ڊرنڪ ختم ڪري"
   },
@@ -65924,7 +66041,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Giehtagilvu",
     "versusTextArmWrestleInfo":
       "Bija čibbiideaskka nannos beavdái, doalle gieđain ja geahččal vuolidit vuostálas spealli gieđa. Bisánet dakkaviđe jus šaddá bávččas.",
-    "versusTextBetPrompt": "Gii jáhkát vuoitit? Bija vuorbádahttinruđaid!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Váldde koartta",
     "versusTextBlackjackInfo": "Juohke spealli oažžu guokte koartta. Váldde eanet dahje bisán. Vuoitá stuorimus supmi mii ii mana badjel 21.",
@@ -66498,7 +66614,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Bata coude ti ala na table so ayeke ngangu, gbu maboko oko na oko na meka sigigi maboko ti zo nde na sese. Lûngula na ngoi ni so tongana ala "
       "ma pasi.",
-    "versusTextBetPrompt": "Ala tene zo wa fade agagne? Sala pari ti ala!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Mû carte",
     "versusTextBlackjackInfo": "Joueur oko oko amû carte use. Mû carte nde wala lungula. Nombre so ayeke kota mingi na ahon 21 pepe agagne.",
@@ -67072,7 +67187,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "ⵏⵏⵓⴱⵜ ⵏ:",
     "versusTextArmWrestle": "ⴰⵎⴻⵏⵏⵓⵖ ⵏ ⵓⴼⵓⵙ",
     "versusTextArmWrestleInfo": "ⵙⴻⵔⵙⵎ ⵉⵖⵉⵢⴰⵍⵏ ⵏⵏⵓⵏ ⵖⴼ ⵟⵟⴰⴱⵍⴰ, ⵇⵇⵏⵎ ⵉⴼⴰⵙⵙⵏ ⵓ ⵊⵔⵔⴱⵎ ⴰⴷ ⵜⴻⵙⵙⵡⴹⵎ ⴰⴼⵓⵙ ⵏ ⵡⴰⴹⵏⵉⵏ ⵙ ⵡⴰⴷⴷⴰⵢ. ⵃⴱⵙⵎ ⴷⴰⵖ ⵉⵖ ⵉⴷⴷⵔ.",
-    "versusTextBetPrompt": "ⵎⴰ ⵉ ⵜⵖⵉⵍⵎ ⵔⴰⴷ ⵉⵔⴱⵃ? ⵙⴽⵔⵜ ⵔⵔⴰⵀⴰⵏⴰⵜ!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "ⴽⴽⵙ ⵜⴰⴽⴰⵔⴹⵉⵜ ⵢⴰⴹⵏ",
     "versusTextBlackjackInfo": "ⴽⵓⵍⵍⵓ ⴰⵎⵓⵔⴰⵔ ⵖⵓⵔ-ⵙ ⵙⵏⴰⵜ ⵜⴽⴰⵔⴹⵉⵡⵉⵏ. ⴽⴽⵙ ⵜⵉⵢⴰⴹ ⵏⵖ ⵃⴱⵙ. ⵍⵎⵊⵎⵓⵄ ⴰⵎⵇⵇⵔⴰⵏ ⵓⵔ ⵉⴼⵓⵜ 21 ⵔⴰⴷ ⵉⵔⴱⵃ.",
@@ -67611,7 +67725,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "ဢဝ်ၶွၼ်ႉၸဝ်ႈၵဝ်ႇ တမ်းဝႆႉၼိူဝ်ၽိူၼ်ဢၼ်ၼိမ်သဝ်းသေ ၵမ်ႉမိုဝ်းၵၼ်သေ ၶတ်းၸႂ်ႁႂ်ႈမိုဝ်းၽူႈလဵၼ်ႈထႅင်ႈၵေႃႉၼိုင်ႈ လူင်း။ ပေႃးၸဵပ်းၼႆ ၵိုတ်းပႅတ်ႈၵမ်းလဵ"
       "ဝ်။",
-    "versusTextBetPrompt": "ထၢင်ႇဝႃႈၽႂ်တေပေႉ၊ ဝၢင်းငိုၼ်းသူ!",
     "minigamesTitle": "ဂိမ်းလဵၵ်ႉ",
     "versusTextConnectFour": "သီႇဢၼ်သိုပ်ႇၵၼ်",
     "versusTextConnectFourInfo":
@@ -68163,7 +68276,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "අත් පොර",
     "versusTextArmWrestleInfo":
       "ඔබේ වැලමිට ස්ථාවර මේසයක් මත තබා, අත් අල්ලාගෙන අනෙක් ක්‍රීඩකයාගේ අත පහත් කිරීමට උත්සාහ කරන්න. එය රිදෙනවා නම් වහාම නවත්වන්න.",
-    "versusTextBetPrompt": "ඔබ හිතන්නේ කවුරු දිනයිද? ඔබේ ඔට්ටු අල්ලන්න!",
     "minigamesTitle": "කුඩා ක්‍රීඩා",
     "versusTextConnectFour": "පෙළට හතරක්",
     "versusTextConnectFourInfo": "තීරුවකට ඉත්තෙක් දමන්න. තිරස්, සිරස් හෝ විකර්ණ පෙළකට ඉත්තන් හතරක් තබන කෙනා දිනයි.",
@@ -68428,6 +68540,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "බෙදන්න උගුරක් 1 දිනයි", "other": "බෙදන්න උගුරු {count} දිනයි"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ෂොට්",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "ජයග්රාහකයා මත ඔට්ටු අල්ලන්න. කවුද බොන්නේ? ජයග්‍රාහකයා, ක්‍රීඩාවෙන් පැරදුණු ක්‍රීඩකයින් හෝ ඔට්ටුව පැරදුණු ක්‍රීඩකයින්.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "අලුත් එකක් කියන්න බැරි වුණොත් හෝ නැවත කිව්වොත් තමන්ගේ වීදුරුව ඉවර කරන්න"
   },
@@ -68707,7 +68822,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "Na ťahu:",
     "versusTextArmWrestle": "Pretláčanie rukou",
     "versusTextArmWrestleInfo": "Položte lakte na stabilný stôl, spojte ruky a pokúste sa znížiť ruku druhého hráča. Okamžite zastavte, ak to bolí.",
-    "versusTextBetPrompt": "Kto podľa vás vyhrá? Umiestnite svoje stávky!",
     "minigamesTitle": "Minihry",
     "versusTextConnectFour": "Štyri v rade",
     "versusTextConnectFourInfo": "Vhoď žetón do stĺpca. Vyhrávajú štyri v rade vodorovne, zvislo alebo šikmo.",
@@ -68981,6 +69095,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       },
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Poldecáky",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Stavte na víťaza. Pije víťaz alebo tí, ktorí prehrajú hru či stávku.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kto si nespomenie na nič nové alebo niečo zopakuje, vypije pohár do dna"
   },
@@ -69275,7 +69391,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "پنجہ لڑائی",
     "versusTextArmWrestleInfo":
       "آپݨیاں کہنیاں مضبوط میز اُتے رکھو، ہتھ پھڑو تے ٻئے کھیڈاری دا ہتھ تھلے کرݨ دی کوشش کرو۔ جے درد تھیوے تاں جھٹ رک ون٘ڄو۔",
-    "versusTextBetPrompt": "تہاݙے خیال وچ کون جتسی؟ آپݨیاں شرطاں لاوو!",
     "versusTextBlackjack": "بلیک جیک",
     "versusTextBlackjackHit": "پتہ چاوو",
     "versusTextBlackjackInfo": "ہر کھیڈاری کوں ٻہ پتے ملدن۔ ہور پتہ چاوو یا رک ون٘ڄو۔ ۲۱ یا اون٘دے توں گھٹ سبھ توں وݙا جوڑ جتسی۔",
@@ -69822,7 +69937,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Rokoborba",
     "versusTextArmWrestleInfo":
       "Komolce položite na stabilno mizo, sklenite dlani in poskusite spustiti roko drugega igralca. Takoj prenehajte, če boli.",
-    "versusTextBetPrompt": "Kdo misliš, da bo zmagal? Stavite!",
     "minigamesTitle": "Miniigre",
     "versusTextConnectFour": "Štiri v vrsto",
     "versusTextConnectFourInfo": "Spusti žeton v stolpec. Zmaga tisti, ki prvi sestavi štiri v vrsto vodoravno, navpično ali poševno.",
@@ -70107,6 +70221,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Šilca",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Stavite na zmagovalca. Pije zmagovalec ali pa tisti, ki izgubijo igro ali stavo.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kdor se ne spomni novega odgovora ali ponovi že povedano, izprazni kozarec"
   },
   "sn": <String, Object>{
@@ -70387,7 +70503,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Kukwikwidzana nekutsikirirana maoko",
     "versusTextArmWrestleInfo":
       "Isai magokora enyu patafura yakasimba, batanidzai zvanza zvenyu uye edzai kutsikirira ruoko rwemupikisi pasi. Mirai ipapo kana muchirwadziwa.",
-    "versusTextBetPrompt": "Munofunga kuti ndiani achakunda? Isai mabheti enyu!",
     "minigamesTitle": "Mitambo midiki",
     "versusTextConnectFour": "Zvina mumutsetse",
     "versusTextConnectFourInfo":
@@ -70674,6 +70789,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Magirazi madiki edoro",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Bet pane anokunda. Ndiani anonwa? Mukundi, vatambi vanorasikirwa nemutambo, kana vatambi vanorasikirwa nebheji.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Anotadza kufunga nezvechimwe kana kudzokorora zvataurwa anopedza chinwiwa chake"
   },
   "so": <String, Object>{
@@ -70958,7 +71075,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Suxuladaada saar miis degan, gacmaha isku qabso oo isku day inaad hoos u dhigto gacanta ciyaaryahanka kale. Isla markiiba jooji haddii ay ku "
       "xanuunayso.",
-    "versusTextBetPrompt": "Yaad u malaynaysaa inuu guulaysan doono? Dhig sharadkaaga!",
     "minigamesTitle": "Ciyaaro yaryar",
     "versusTextConnectFour": "Afar isku xiga",
     "versusTextConnectFourInfo": "Xabbad ku rid tiir. Qofkii afar xabbadood isku xigsiiyo si siman, toosan ama dadab ah ayaa guuleysta.",
@@ -71240,6 +71356,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Koobab yaryar",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "sharad ku guulaysta Yaa cabba Guuleystaha, ciyaartoyda laga badiyay ciyaarta, ama ciyaartoyda lumiyay sharadka.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Qofkii wax kale waaya ama wax hore loo sheegay ku celceliya, cabitaankiisa ha dhammeeyo"
   },
   "sq": <String, Object>{
@@ -71519,7 +71637,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Mundje krahu",
     "versusTextArmWrestleInfo":
       "Vendosni bërrylat në një tavolinë të qëndrueshme, shtrëngoni duart dhe përpiquni të ulni dorën e lojtarit tjetër. Ndalo menjëherë nëse dhemb.",
-    "versusTextBetPrompt": "Kush mendoni se do të fitojë? Vendosni bastet tuaja!",
     "minigamesTitle": "Minilojëra",
     "versusTextConnectFour": "Katër në rresht",
     "versusTextConnectFourInfo": "Hidh një gur në një kolonë. Fiton ai që rreshton katër gurë horizontalisht, vertikalisht ose diagonalisht.",
@@ -71787,6 +71904,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "FITON 1 GLLËNJKË PËR TA SHPËRNDARË", "other": "FITON {count} GLLËNJKA PËR T’I SHPËRNDARË"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Gota të vogla",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Bast për fituesin. Kush pi? Fituesi, lojtarët që humbasin lojën, ose lojtarët që humbin bastin.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kush ngec ose përsërit, mbaron gotën."
   },
@@ -72067,7 +72186,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "рвање руку",
     "versusTextArmWrestleInfo":
       "Поставите лактове на стабилан сто, спојите руке и покушајте да спустите руку другог играча. Престаните одмах ако боли.",
-    "versusTextBetPrompt": "Шта мислите ко ће победити? Ставите своје опкладе!",
     "minigamesTitle": "Мини-игре",
     "versusTextConnectFour": "Четири у низу",
     "versusTextConnectFourInfo": "Спусти жетон у колону. Побеђује онај ко први споји четири жетона водоравно, усправно или дијагонално.",
@@ -72338,6 +72456,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       },
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Чашице",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Кладите се на победника. Пије победник или они који изгубе игру или опкладу.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ко не зна даље или понови нешто, испија чашу"
   },
@@ -72620,7 +72740,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Bekani tindololwane etafuleni lelizinzile, nibambane ngetandla bese nitama kwehlisa sandla salomunye umdlali. Yimani masinyane uma kubuhlungu"
       ".",
-    "versusTextBetPrompt": "Ucabanga kutsi ngubani lotawuwina? Bhejisani!",
     "minigamesTitle": "Imidlalo lemincane",
     "versusTextConnectFour": "Lokune emgceni",
     "versusTextConnectFourInfo": "Faka incetu kukholomu. Wina ngekuhlanganisa tincetu letine emgceni lovundlile, lomile noma lotsambekele.",
@@ -72908,6 +73027,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Ema-shot",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Bheja kuloyo lophumelelako. Ngubani lonatsako? Lophumelelako, badlali labalahlekelwa ngumdlalo, noma badlali labalahlekelwa kubheja.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Lowehluleka kucabanga ngemphendvulo noma lophindza leyashiwo ucedza sinatselo sakhe"
   },
   "st": <String, Object>{
@@ -73189,7 +73311,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Behang litsoe tsa lona tafoleng e tiileng, tšoaranang ka matsoho 'me le leke ho theolela letsoho la mohanyetsi fatše. Emang hang-hang haeba l"
       "e utloa bohloko.",
-    "versusTextBetPrompt": "Le nahana hore ke mang ea tla hlōla? Bechang!",
     "minigamesTitle": "Lipapali tse nyenyane",
     "versusTextConnectFour": "Tse 'nè moleng",
     "versusTextConnectFourInfo": "Kenya letšoao kholomong. Beha matšoao a mane moleng o rapameng, o emeng kapa o sekameng ho hlōla.",
@@ -73759,7 +73880,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Adu panco",
     "versusTextArmWrestleInfo":
       "Simpen siku dina méja nu pageuh, silih cekel leungeun, tuluy coba nurunkeun leungeun lawan. Geuwat eureun lamun karasa nyeri.",
-    "versusTextBetPrompt": "Saha nu dikira bakal meunang? Pasang taruhan!",
     "minigamesTitle": "Kaulinan leutik",
     "versusTextConnectFour": "Opat ngaréndéng",
     "versusTextConnectFourInfo": "Asupkeun hiji biji kana kolom. Nu bisa ngajajarkeun opat ngadatar, nangtung atawa miring nu meunang.",
@@ -74026,6 +74146,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "MEUNANG 1 TEGUKAN KEUR DIBAGIKEUN", "other": "MEUNANG {count} TEGUKAN KEUR DIBAGIKEUN"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Bet dina meunangna. Saha anu nginum? Tien Juara, pamaén anu kaleungitan pertandingan, atanapi pamaén anu kaleungitan taruhan.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Saha nu teu bisa mikir jawaban atawa malikan jawaban nu geus disebut kudu ngabéakkeun inumanana"
   },
@@ -74327,7 +74450,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Wo xa wo bɛlɛxɛ bɔtɛe sa tabali sɛnbɛma fari, wo bɛlɛxɛ suxu e boore ra, wo kata wo xa mixi gbɛtɛ bɛlɛxɛ ragorolɔn. Xa wo ma dɛntɛ, wo xa tu "
       "a ra keren na.",
-    "versusTextBetPrompt": "Wo ma xaxili ra nde nɔma nɔde? Wo xa pari sa!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Carte tongo",
     "versusTextBlackjackInfo":
@@ -74891,7 +75013,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Armbrytning",
     "versusTextArmWrestleInfo":
       "Sätt armbågarna på ett stadigt bord, greppa varandras händer och försök trycka ned motståndarens hand. Sluta direkt om det gör ont.",
-    "versusTextBetPrompt": "Vem tror ni vinner? Lägg era vad!",
     "minigamesTitle": "Minispel",
     "versusTextConnectFour": "Fyra i rad",
     "versusTextConnectFourInfo": "Släpp en bricka i en kolumn. Fyra i rad vågrätt, lodrätt eller diagonalt vinner.",
@@ -75152,6 +75273,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "VINNER 1 KLUNK ATT DELA UT", "other": "VINNER {count} KLUNKAR ATT DELA UT"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Satsa på vinnaren. Vinnaren dricker, eller så dricker de som förlorar spelet eller vadet.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Den som inte kommer på något eller upprepar ett sveper glaset"
   },
@@ -75432,7 +75555,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Mieleka ya mkono",
     "versusTextArmWrestleInfo":
       "Weka viwiko vyako kwenye meza thabiti, funga mikono na ujaribu kupunguza mkono wa mchezaji mwingine. Acha mara moja ikiwa huumiza.",
-    "versusTextBetPrompt": "Unadhani nani atashinda? Weka dau zako!",
     "minigamesTitle": "Michezo midogo",
     "versusTextConnectFour": "Nne mfululizo",
     "versusTextConnectFourInfo": "Dondosha kijiwe kwenye safu wima. Anayeweka vijiwe vinne mfululizo kwa mlalo, wima au mshazari hushinda.",
@@ -75705,6 +75827,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ANASHINDA FUNDA 1 LA KUTOA", "other": "ANASHINDA MAFUNDA {count} YA KUTOA"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Glasi ndogo za pombe",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Wekeni dau kwa mshindi. Mshindi, wanaoshindwa katika mchezo au wanaoshindwa katika dau wanakunywa.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Anayeshindwa kutaja mpya au akarudia, amalize kinywaji chake."
   },
@@ -76001,7 +76125,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Bras de fer",
     "versusTextArmWrestleInfo":
       "Weka viwiko vyenu juu ya meza imara, shikeni mihono na jaribuni kushusha muhono wa mwangadzaji mwingine. Simameni mara moja ikiuma.",
-    "versusTextBetPrompt": "Unafikiri nani atashinda? Wekeni paris zenu!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Hewa carte",
     "versusTextBlackjackInfo": "Kila mwangadzaji apara cartes mbili. Hewa zaidi au simama. Jumla kubwa zaidi isiyozidi 21 ishinda.",
@@ -76550,7 +76673,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "கை மல்யுத்தம்",
     "versusTextArmWrestleInfo":
       "உங்கள் முழங்கைகளை ஒரு நிலையான மேசையில் வைத்து, கைகளைப் பிடித்து மற்ற வீரரின் கையைக் குறைக்க முயற்சிக்கவும். வலித்தால் உடனே நிறுத்துங்கள்.",
-    "versusTextBetPrompt": "யார் வெற்றி பெறுவார்கள் என்று நினைக்கிறீர்கள்? உங்கள் சவால்களை வைக்கவும்!",
     "minigamesTitle": "சிறு விளையாட்டுகள்",
     "versusTextConnectFour": "வரிசையில் நான்கு",
     "versusTextConnectFourInfo":
@@ -76834,6 +76956,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ஷாட்கள்",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "வெற்றியாளர் மீது பந்தயம் கட்டுங்கள். வெற்றியாளர் குடிப்பார், அல்லது விளையாட்டிலோ பந்தயத்திலோ தோற்றவர்கள் குடிப்பார்கள்.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "புதிதாக ஒன்றை சொல்ல முடியாவிட்டாலும் அல்லது மீண்டும் சொன்னாலும், தங்கள் கோப்பையை முழுவதும் குடிக்க வேண்டும்"
   },
   "te": <String, Object>{
@@ -77113,7 +77238,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "ఆర్మ్ రెజ్లింగ్",
     "versusTextArmWrestleInfo":
       "మీ మోచేతులను స్థిరమైన టేబుల్‌పై ఉంచండి, చేతులు పట్టుకుని, ఇతర ఆటగాడి చేతిని తగ్గించడానికి ప్రయత్నించండి. నొప్పిగా ఉంటే వెంటనే ఆపండి.",
-    "versusTextBetPrompt": "ఎవరు గెలుస్తారని అనుకుంటున్నారు? మీ పందెం వేయండి!",
     "minigamesTitle": "మినీగేమ్‌లు",
     "versusTextConnectFour": "వరుసలో నాలుగు",
     "versusTextConnectFourInfo": "ఒక నిలువు వరుసలో పావును వేయండి. అడ్డంగా, నిలువుగా లేదా వాలుగా నాలుగు పావులను వరుసలో పెట్టినవారు గెలుస్తారు.",
@@ -77384,6 +77508,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "పంచడానికి 1 గుటక గెలుచుకో", "other": "పంచడానికి {count} గుటకలు గెలుచుకో"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "షాట్లు",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "విజేతపై పందెం వేయండి. ఎవరు తాగుతారు? విజేత, ఆటలో ఓడిపోయిన ఆటగాళ్ళు లేదా పందెం ఓడిపోయిన ఆటగాళ్ళు.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "కొత్తది చెప్పలేకపోయినా లేదా మళ్లీ చెప్పినా, తమ గ్లాస్ మొత్తం తాగాలి"
   },
@@ -77679,7 +77805,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Luta liman",
     "versusTextArmWrestleInfo":
       "Tau imi-nia sikun iha meza ne'ebé metin, kaer malu nia liman no koko atu hatuun jogadór seluk nia liman. Para kedas se moras.",
-    "versusTextBetPrompt": "Sé mak ó hanoin sei manaán? Tau imi-nia aposta!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Foti karta",
     "versusTextBlackjackInfo": "Jogadór ida-idak hetan karta rua. Foti tan ka para. Totál ne'ebé aas liu, maibé la liu 21, mak manaán.",
@@ -77952,6 +78077,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "MANAÁN HEMU DALA 1 ATU FAHE", "other": "MANAÁN HEMU DALA {count} ATU FAHE"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Aposta ba manan-na'in. Sé mak hemu? Manán-na'in, jogadór sira ne'ebé lakon jogu, ka jogadór sira ne'ebé lakon aposta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ema ne'ebé la hatene ka repete resposta ida tenke hemu nia bebida hotu"
   },
@@ -78234,7 +78362,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Оринҷҳои худро дар болои мизи устувор ҷойгир кунед, дастҳоро бандед ва кӯшиш кунед, ки дасти бозигари дигарро паст кунед. Агар дард кунад, фа"
       "вран бас кунед.",
-    "versusTextBetPrompt": "Ба фикри шумо кӣ пирӯз мешавад? Шартгузориҳои худро ҷойгир кунед!",
     "minigamesTitle": "Бозиҳои хурд",
     "versusTextConnectFour": "Чорто дар як қатор",
     "versusTextConnectFourInfo": "Мӯҳраро ба сутун партоед. Касе, ки аввал чор мӯҳраро ба таври уфуқӣ, амудӣ ё моил қатор мекунад, ғолиб мешавад.",
@@ -78506,6 +78633,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "1 ҚУЛТ БАРОИ ТАҚСИМ БУРДӢ", "other": "{count} ҚУЛТ БАРОИ ТАҚСИМ БУРДӢ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Қадаҳҳо",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Шартгузорӣ ба ғолиб. Кӣ менӯшад? Ғолиб, бозигароне, ки бозиро аз даст медиҳанд, ё бозигароне, ки шартро аз даст медиҳанд.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Касе, ки дигар чизе ба ёдаш наояд ё ҷавобро такрор кунад, нӯшокиашро то охир менӯшад"
   },
@@ -78784,7 +78914,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "ตาของ:",
     "versusTextArmWrestle": "มวยปล้ำแขน",
     "versusTextArmWrestleInfo": "วางข้อศอกของคุณบนโต๊ะที่มั่นคง ประสานมือแล้วพยายามลดมือของผู้เล่นอีกฝ่ายลง หยุดทันทีหากรู้สึกเจ็บ",
-    "versusTextBetPrompt": "คุณคิดว่าใครจะชนะ? วางเดิมพันของคุณ!",
     "minigamesTitle": "มินิเกม",
     "versusTextConnectFour": "สี่ตัวเรียงกัน",
     "versusTextConnectFourInfo": "หย่อนหมากลงในคอลัมน์ ใครเรียงหมากได้สี่ตัวในแนวนอน แนวตั้ง หรือแนวทแยงก่อนชนะ",
@@ -79040,6 +79169,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ชนะ 1 อึกเพื่อแจก", "other": "ชนะ {count} อึกเพื่อแจก"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ช็อต",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "เดิมพันที่ผู้ชนะ ผู้ชนะดื่ม หรือผู้ที่แพ้เกมหรือแพ้เดิมพันดื่ม",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ใครคิดไม่ออกหรือพูดซ้ำ ต้องดื่มให้หมดแก้ว"
   },
@@ -79333,7 +79464,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "बारी:",
     "versusTextArmWrestle": "पञ्जा लड़ाई",
     "versusTextArmWrestleInfo": "आपन केहुनी मजबूत टेबुलपर रख, हाथ पकड़ आ दोसरा खेलाड़ीके हाथ नीचे दबावेके कोसिस कर। दुखले तुरन्त रोक।",
-    "versusTextBetPrompt": "तोर बिचारमे के जितै? बाजी लगाउ!",
     "versusTextBlackjack": "ब्ल्याकज्याक",
     "versusTextBlackjackHit": "तास खिच",
     "versusTextBlackjackInfo": "हरेक खेलाड़ी दू तास पाई। अउर तास खिच कि रुक। जेकर गिनती 21 से जादा नै होइ आ सबसे जादा होइ उ जितै।",
@@ -79876,7 +80006,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "बारी:",
     "versusTextArmWrestle": "पंजा लड़ाई",
     "versusTextArmWrestleInfo": "अपनी कोहनी मजबूत टेबुलपर रखो, हाथ पकड़ो और दुसरे खिलाड़ीको हाथ नीचे दबानकी कोसिस करो। दर्द होए तव तुरन्त रोको।",
-    "versusTextBetPrompt": "तिर बिचारमे कौन जीतैगो? बाजी लगाओ!",
     "versusTextBlackjack": "ब्लैकजैक",
     "versusTextBlackjackHit": "तास खींचो",
     "versusTextBlackjackInfo": "हर खिलाड़ी दुई तास पाइगो। और तास खींचो या रुको। जौनकी गिनती 21 से जादा ना होए और सबसे जादा होए बो जीतैगो।",
@@ -80409,7 +80538,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "ተራ:",
     "versusTextArmWrestle": "ቅልስ ቅልጽም",
     "versusTextArmWrestleInfo": "ብርኪኻ ኣብ ርጉእ ጠረጴዛ ኣቐምጥ፡ ኣእዳውካ ጨቢጥካ ኢድ እቲ ካልእ ተጻዋታይ ከተውርድ ፈትን። እንተጎዲኡ ብቕልጡፍ ደው በል።",
-    "versusTextBetPrompt": "መን ይዕወት ትብሉ? ውርርድካ ኣቐምጥ!",
     "minigamesTitle": "ንኣሽቱ ጸወታታት",
     "versusTextConnectFour": "ኣርባዕተ ኣብ መስመር",
     "versusTextConnectFourInfo": "ሓደ ፍረ ኣብ ዓምዲ ኣውርድ። ኣርባዕተ ፍረታት ብጋድም፣ ብቐጥታ ወይ ብሰያፍ እቲ ቀዲሙ ዘሰለፈ ይዕወት።",
@@ -80652,6 +80780,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "1 ምጥጣይ ንምዕዳል ይዕወት", "other": "{count} ምጥጣይ ንምዕዳል ይዕወት"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ንኣሽቱ ብርጭቆታት",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "ኣብቲ ዝሰዓረ ውርርድ። መን ይሰቲ? እቲ ዝሰዓረ፡ እቶም ኣብቲ ጸወታ ዝስዓሩ ተጻወትቲ፡ ወይ ድማ እቶም ኣብ ውርርድ ዝሰዓሩ ተጻወትቲ።",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "መልሲ ዝሰኣነ ወይ ዝደገመ መስተኡ ይወድእ"
   },
@@ -80945,7 +81075,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "ተራ ናይ፦",
     "versusTextArmWrestle": "ግበሮት ኢድ",
     "versusTextArmWrestleInfo": "ናይ ኢድኩም ኩርናዕ ዲበ ጽኑዕ መኣዲ ደው፣ ኢድኩም ጽበጦ ወኢድ ለካልእ ለዓቢ እግል ታወርዶ ጀርቦ። እን አዐምመ ወደጊም ደው በሎ።",
-    "versusTextBetPrompt": "ማን ከም ልስዔር ትሐስብ? ውርርድኩም ወደው!",
     "versusTextBlackjack": "ብላክጃክ",
     "versusTextBlackjackHit": "ካርታ አንስእ",
     "versusTextBlackjackInfo": "ክል ለዓቢ ክልኤ ካርታ ልረከብ። አክተር ካርታ አንስኦ አው ደው በሎ። ምን 21 እንዴ ኢበዝሐ አክተር ሕሳብ ለህላ ሰብ ልስዔር።",
@@ -81462,7 +81591,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Tirsekleriňizi durnukly stoluň üstünde goýuň, elleriňizi gysyň we beýleki oýunçynyň elini aşak düşürmäge synanyşyň. Agyrýan bolsa derrew sakl"
       "aň.",
-    "versusTextBetPrompt": "Siziň pikiriňizçe kim ýeňer? Jedelleriňizi ýerleşdiriň!",
     "minigamesTitle": "Kiçi oýunlar",
     "versusTextConnectFour": "Bir hatarda dört",
     "versusTextConnectFourInfo": "Daşy sütüne goý. Ilki bolup keseligine, dikligine ýa-da gyýtaklaýyn dört daşy bir hatara düzen ýeňýär.",
@@ -81723,6 +81851,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "PAÝLAMAK ÜÇIN 1 OWURT UTÝAR", "other": "PAÝLAMAK ÜÇIN {count} OWURT UTÝAR"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Bulgarçalar",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Winnereňiji üçin jedel. Kim içýär? Winnereňiji, oýunda utulan oýunçylar ýa-da jedelini ýitiren oýunçylar.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Bilmedik ýa-da gaýtalap aýdan adam stakanyny gutarsyn"
   },
@@ -82018,7 +82148,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Dəst guleş",
     "versusTextArmWrestleInfo":
       "Əştə dirsəğon möhkəm miz sərədə bının, dəston i-birə bıgirən iyən qarşı oyunçiyə dəsti jində karde sınən. Dərd bəka, dərhal dayanən.",
-    "versusTextBetPrompt": "Eşte fikri bilə ki qələbə bəkə? Mərc bıkə!",
     "versusTextBlackjack": "Blekcek",
     "versusTextBlackjackHit": "Kart bıgi",
     "versusTextBlackjackInfo": "Har oyunçu du kart gıte. Ziodə kart bıgi ya dayan. 21-dən ziodə nıbə ən bılyand cəm qələbə bəka.",
@@ -82576,7 +82705,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Ăməqqən n-ăfus",
     "versusTextArmWrestleInfo":
       "Əssərsăt iɣeylan-năwăn fəl tablăt iqqănăt, əqqənăt ifăssăn-năwăn d əgăt aram ad təssənsăm ăfus n-amuddan ayyăḍ. Əbəsăt dimar ma iqri.",
-    "versusTextBetPrompt": "Mi wa təxsăbăm ad irbəḥ? Əssərsăt azrəf-năwăn!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Əkkəs takarḍit ayyăḍ",
     "versusTextBlackjackInfo": "Kul amuddan ad igraw snat tikarḍiwen. Əkkəs həḍăn meɣ əbəs. Amḍan aməqqar wa wăr ogăr 21 ad irbəḥ.",
@@ -83124,7 +83252,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Bayang dikgono tsa lona mo tafoleng e e tiileng, tshwaranang ka diatla mme lo leke go isa seatla sa moganetsi kwa tlase. Emang ka bonako fa l"
       "o utlwa botlhoko.",
-    "versusTextBetPrompt": "Lo akanya gore ke mang yo o tla fenyang? Betšhang!",
     "minigamesTitle": "Metshameko e mennye",
     "versusTextConnectFour": "Tse nne mo moleng",
     "versusTextConnectFourInfo":
@@ -83420,6 +83547,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Digalase tse dinnye tsa bojalwa",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Bet ka mofenyi. Ke mang yo o nwang? Mofenyi, batshameki ba ba latlhegelwang ke motshameko, kgotsa batshameki ba ba latlhegelwang ke go betš"
+        "ha.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Mongwe le mongwe yo o sa itseng karabo kgotsa yo o ipoeletsang karabo e e setseng e builwe o fetsa senô sa gagwe"
   },
   "tpi": <String, Object>{
@@ -83703,7 +83834,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Pait han",
     "versusTextArmWrestleInfo":
       "Putim skru bilong han long tebol i stap strong, holim han bilong narapela na traim daunim han bilong em. Sapos yu pilim pen, stop wantu.",
-    "versusTextBetPrompt": "Yu ting husat bai win? Putim ol bet bilong yupela!",
     "minigamesTitle": "Ol liklik pilai",
     "versusTextConnectFour": "Fopela long wanpela lain",
     "versusTextConnectFourInfo":
@@ -83987,6 +84117,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Ol liklik glas alkohol",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Bet long wina. Husat i save dring? Wina, ol pilaia husat i lus long gem, o ol pilaia husat i lus long bet.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Husat i no inap tingim wanpela o i kolim samting ol i kolim pinis, em i pinisim dring bilong em"
   },
   "tr": <String, Object>{
@@ -84267,7 +84399,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Bilek güreşi",
     "versusTextArmWrestleInfo":
       "Dirseklerinizi sabit bir masaya yerleştirin, ellerinizi sıkın ve diğer oyuncunun elini indirmeye çalışın. Acı verirse hemen durun.",
-    "versusTextBetPrompt": "Sizce kim kazanacak? Bahislerinizi yapın!",
     "minigamesTitle": "Mini oyunlar",
     "versusTextConnectFour": "Dört bir sırada",
     "versusTextConnectFourInfo": "Bir sütuna pul bırak. Yatay, dikey veya çapraz dört pulu sıralayan kazanır.",
@@ -84531,6 +84662,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "DAĞITMAK İÇİN 1 YUDUM KAZANIR", "other": "DAĞITMAK İÇİN {count} YUDUM KAZANIR"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shotlar",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Kazanana bahis oynayın. Kazanan ya da oyunu veya bahsi kaybeden oyuncular içer.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Bulamayan ya da tekrar eden içkisini bitirir."
   },
@@ -84832,7 +84965,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Vekani swikokola swa n'wina etafuleni ro tiya, khomanani mavoko kutani mi ringeta ku susumeta voko ra mutlangi un'wana ri ya ehansi. Yimani h"
       "i ku hatlisa loko swi vava.",
-    "versusTextBetPrompt": "U anakanya leswaku i mani a nga ta hlula? Becha!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Teka khadi",
     "versusTextBlackjackInfo":
@@ -85123,6 +85255,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "HLULA KU NYIKA UN'WANA A NWA KAN'WE", "other": "HLULA {count} WA MINKARHI YO AVA"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Becha eka muhluri. Who drinks? The winner, the players who lose the game, or the players who lose the bet.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Loyi a nga kotiki ku ehleketa hi nhlamulo kumbe a vuyelela yin'wana u nwa a heta swo nwa swa yena"
   },
@@ -85423,7 +85557,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Nashi niktsing ga gadang ga zhuwa table pa thungka bini gadang dzin-nyi songo bra ga gadang raga thenpe try phi. Na tsha ongpa na go-dam da c"
       "hangcho.",
-    "versusTextBetPrompt": "Nan-gi ibi zakpe daknyi mi-le mo? Bet phi!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Card lencho",
     "versusTextBlackjackInfo":
@@ -85993,7 +86126,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Терсәкләрегезне нык өстәлгә куегыз, кулга-кул тотынышыгыз һәм көндәшегезнең кулын аска төшерергә тырышыгыз. Авырта башласа, шунда ук туктагыз"
       ".",
-    "versusTextBetPrompt": "Кем җиңәр дип уйлыйсың? Ставка яса!",
     "versusTextBlackjack": "Блэкджек",
     "versusTextBlackjackHit": "Карта алу",
     "versusTextBlackjackInfo": "Һәр уенчы ике карта ала. Тагын ал яки тукта. Суммасы 21 дән артмаган иң зур сан җиңә.",
@@ -86264,6 +86396,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "БҮЛЕП БИРҮ ӨЧЕН 1 ЙОТЫМ ОТА", "other": "БҮЛЕП БИРҮ ӨЧЕН {count} ЙОТЫМ ОТА"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Шотлар",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Җиңүчегә акча куегыз. Җиңүче эчә, яки уенда йә бәхәстә оттырганнар эчә.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Берәр җавап таба алмаган яки кабатлаган кеше эчемлеген эчеп бетерә"
   },
@@ -86558,7 +86692,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "Nnuba n:",
     "versusTextArmWrestle": "Amizzwer n ufus",
     "versusTextArmWrestleInfo": "Serset iɣiyalen-nnwen ɣf lmida, qqnet ifassen u jarrebet ad thudem afus n waḍn. Ḥebset deɣya ma iqqareḥ.",
-    "versusTextBetPrompt": "Manwa i teɣlem ad irbeḥ? Gget rrahanat!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Kkes takarḍit yaḍn",
     "versusTextBlackjackInfo": "Yal amurar ɣur-s snat n tkarḍiwin. Kkes tiyaḍ nɣ ḥbes. Win ɣur lmjmuɛ ameqqran bla ma ifut 21 ad irbeḥ.",
@@ -87118,7 +87251,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "قول چېلىشىش",
     "versusTextArmWrestleInfo":
       "جەينەكلىرىڭلارنى مۇقىم ئۈستەلگە قويۇڭلار، قوللىرىڭلارنى تۇتۇشۇپ، قارشى تەرەپنىڭ قولىنى ياتقۇزۇشقا تىرىشىڭلار. ئاغرىسا دەرھال توختاڭلار.",
-    "versusTextBetPrompt": "كىم ئۇتىدۇ دەپ ئويلايسەن؟ دو تىكىڭلار!",
     "versusTextBlackjack": "بىلاكجەك",
     "versusTextBlackjackHit": "يەنە بىر كارتا ئال",
     "versusTextBlackjackInfo":
@@ -87403,6 +87535,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       },
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شوت",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "يەڭگۈچىگە ياخشى. كىم ئىچىدۇ؟ يەڭگۈچى ، مۇسابىقىدە ئۇتتۇرغان توپچىلار ياكى دو تىكىشتە مەغلۇپ بولغان توپچىلار.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ھېچنېمە تاپالمىغان ياكى بۇرۇن ئېيتىلغاننى تەكرارلىغان كىشى ئىچىملىكىنى تۈگەتسۇن"
   },
@@ -87689,7 +87823,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Армреслінг",
     "versusTextArmWrestleInfo":
       "Поставте лікті на стійкий стіл, зчепіть руки і спробуйте опустити руку іншого гравця. Негайно зупиніться, якщо боляче.",
-    "versusTextBetPrompt": "Як ви думаєте, хто переможе? Робіть ставки!",
     "minigamesTitle": "Мініігри",
     "versusTextConnectFour": "Чотири в ряд",
     "versusTextConnectFourInfo": "Опустіть фішку в стовпець. Перемагає той, хто зʼєднає чотири фішки по горизонталі, вертикалі або діагоналі.",
@@ -87973,6 +88106,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Шоти",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Зробіть ставку на переможця. П’є переможець або ті, хто програв гру чи парі.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Хто не зможе відповісти або повториться, допиває до дна"
   },
   "ur": <String, Object>{
@@ -88252,7 +88387,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "بازو کی کشتی",
     "versusTextArmWrestleInfo":
       "اپنی کہنیوں کو ایک مستحکم میز پر رکھیں، ہاتھ پکڑیں اور دوسرے کھلاڑی کا ہاتھ نیچے کرنے کی کوشش کریں۔ اگر درد ہوتا ہے تو فوراً رک جائیں۔",
-    "versusTextBetPrompt": "آپ کے خیال میں کون جیتے گا؟ اپنی شرط لگائیں!",
     "minigamesTitle": "منی گیمز",
     "versusTextConnectFour": "قطار میں چار",
     "versusTextConnectFourInfo": "ایک کالم میں مہرہ ڈالیں۔ افقی، عمودی یا ترچھی قطار میں چار مہرے جوڑنے والا جیتتا ہے۔",
@@ -88518,6 +88652,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "بانٹنے کے لیے 1 گھونٹ جیتا", "other": "بانٹنے کے لیے {count} گھونٹ جیتے"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شاٹس",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "جیتنے والے پر شرط لگاؤ۔ جیتنے والا، کھیل ہارنے والے یا شرط ہارنے والے پیتے ہیں۔",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "جسے کچھ نہ سوجھے یا بات دہرائے، اپنا ڈرنک ختم کرے"
   },
@@ -88800,7 +88936,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Tirsaklaringizni barqaror stolga qo'ying, qo'llaringizni mahkam bog'lang va boshqa o'yinchining qo'lini tushirishga harakat qiling. Agar og'r"
       "iyotgan bo'lsa, darhol to'xtating.",
-    "versusTextBetPrompt": "Sizningcha, kim g'alaba qozonadi? Tikishlaringizni joylashtiring!",
     "minigamesTitle": "Mini-o‘yinlar",
     "versusTextConnectFour": "Qatorda to‘rtta",
     "versusTextConnectFourInfo":
@@ -89075,6 +89210,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "TARQATISH UCHUN 1 QULTUM YUTADI", "other": "TARQATISH UCHUN {count} QULTUM YUTADI"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Qadahlar",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "G'olibga tikish. Kim ichadi? G'olib, o'yinni yo'qotgan o'yinchilar yoki garovni yo'qotgan o'yinchilar.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Bilmay qolgan yoki takrorlagan o‘z ichimligini tugatadi"
   },
@@ -89355,7 +89492,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Vật tay",
     "versusTextArmWrestleInfo":
       "Đặt khuỷu tay của bạn lên bàn ổn định, chắp tay và cố gắng hạ tay người chơi khác xuống. Dừng lại ngay lập tức nếu nó đau.",
-    "versusTextBetPrompt": "Bạn nghĩ ai sẽ thắng? Đặt cược của bạn!",
     "minigamesTitle": "Trò chơi nhỏ",
     "versusTextConnectFour": "Bốn quân thẳng hàng",
     "versusTextConnectFourInfo": "Thả một quân vào một cột. Ai xếp được bốn quân liền nhau theo hàng ngang, dọc hoặc chéo sẽ thắng.",
@@ -89622,6 +89758,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "THẮNG 1 NGỤM ĐỂ CHIA", "other": "THẮNG {count} NGỤM ĐỂ CHIA"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Ly rượu nhỏ",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Đặt cược vào người thắng. Người thắng uống, hoặc những người thua trò chơi hay thua cược uống.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ai không nghĩ ra hoặc nói trùng thì phải uống cạn ly"
   },
@@ -89921,7 +90059,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Mukhaviherye makokolo a mata anyu va meesa yoovara, mvarane ntata ni mwere okhuruxa ntata na mutthu mukina. Mukhootteke moohipisa vakhala wir"
       "a munoona wiira woniwiisha.",
-    "versusTextBetPrompt": "Ti pani munikoole anyu wiira onrowa oxintta? Mpake aposta sanyu!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Mukuxe ikarta",
     "versusTextBlackjackInfo":
@@ -90493,7 +90630,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Bërëlu loxo",
     "versusTextArmWrestleInfo":
       "Tegleen seen ponki loxo ci taabal bu dëgër, jàppante loxo yi te jéem a wàcce loxoy ki ci des. Taxawleen ci saa si bu metitee.",
-    "versusTextBetPrompt": "Kan ngeen foog ne dina daan? Defleen seen pariyaas!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Jëlal kart",
     "versusTextBlackjackInfo": "Fokat bu nekk dina jot ñaari kart. Jëlal yeneen wala taxaw. Ku am lim bi gën a kawe te ëppul 21 daan.",
@@ -90768,6 +90904,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "DAAN NA 1 YOON NGIR JOXE", "other": "DAAN NA {count} YOON NGIR JOXE"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot yi",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Bet ci ki raw. Kan mooy naan? Ki jël raw-gàddu gi, joueur yi ñàkk match bi, wala joueur yi ñàkk pari bi.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ku xamul lenn wala baamtu lenn lu ñu waxoon ba noppi, na jeexal sa naan"
   },
@@ -91049,7 +91187,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Ukubambana ngeengalo",
     "versusTextArmWrestleInfo":
       "Bekani iingqiniba etafileni ezinzileyo, nibambane ngezandla, nize nizame ukuthoba isandla somnye umdlali. Yekani kwangoko xa kubuhlungu.",
-    "versusTextBetPrompt": "Ucinga ukuba ngubani oza kuphumelela? Bhejini!",
     "minigamesTitle": "Imidlalo emincinane",
     "versusTextConnectFour": "Zine emgceni",
     "versusTextConnectFourInfo":
@@ -91338,6 +91475,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Ii-shot",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "Betha ophumeleleyo. Ngubani oselayo? Ophumeleleyo, abadlali abaphulukene nomdlalo, okanye abadlali abaphulukene nokubheja.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ongakwazi ukucinga ngempendulo okanye ophinda esele ithethiwe ugqiba isiselo sakhe"
   },
   "yo": <String, Object>{
@@ -91618,7 +91758,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Ijakadi apa",
     "versusTextArmWrestleInfo":
       "Gbe awọn igbonwo rẹ sori tabili iduro, di ọwọ ki o gbiyanju lati sokale ọwọ ẹrọ orin miiran. Duro lẹsẹkẹsẹ ti o ba dun.",
-    "versusTextBetPrompt": "Tani o ro pe yoo ṣẹgun? Gbe rẹ bets!",
     "minigamesTitle": "Eré kéékèèké",
     "versusTextConnectFour": "Mẹ́rin ní ìlà",
     "versusTextConnectFourInfo": "Ju ẹyọ kan sínú ọ̀wọ̀n. Ẹni tó bá kọ́kọ́ tò mẹ́rin sí ìlà petele, dúró tàbí onígun ló ṣẹ́gun.",
@@ -91884,6 +92023,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ṢẸ́GUN ÌMÚ KÉKERÉ 1 LÁTI PÍN", "other": "ṢẸ́GUN ÌMÚ KÉKERÉ {count} LÁTI PÍN"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Àwọn ife ọtí kéékèèké",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Ẹ tẹtẹ fún ẹni tí yóò ṣẹ́gun. Ẹni tó ṣẹ́gun ló máa mu, tàbí àwọn tó pàdánù eré tàbí tẹ́tẹ́ náà ni yóò mu.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ẹnikẹ́ni tí kò bá rí ọ̀kan sọ tàbí tó tún ọ̀kan sọ gbọ́dọ̀ mu ohun mímu rẹ tán"
   },
@@ -92162,7 +92303,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "輪到：",
     "versusTextArmWrestle": "臂摔跤",
     "versusTextArmWrestleInfo": "將你嘅手肘放喺一張穩定嘅枱上面，握住雙手，然後嘗試將對方嘅手放低。如果痛就即刻停。",
-    "versusTextBetPrompt": "你覺得邊個會贏？下你嘅賭注！",
     "minigamesTitle": "小遊戲",
     "versusTextConnectFour": "四子連線",
     "versusTextConnectFourInfo": "揀一欄落棋。打橫、打直或者打斜最先連到四粒就贏。",
@@ -92388,6 +92528,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "贏 1 啖畀你派", "other": "贏 {count} 啖畀你派"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "一口酒",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "賭贏家。邊個飲酒？贏家、輸咗個遊戲嘅玩家，或者係輸咗個賭注嘅玩家。",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "諗唔到或者講重複嘅人飲晒自己杯酒"
   },
@@ -92673,7 +92815,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Beg fwngz",
     "versusTextArmWrestleInfo":
       "Cuengq gennou youq gwnz daiz maenh, song boux doxgaem fwngz, sawq aeu fwngz bouxwnq roengz. Danghnaeuz get, dingz sikhaek.",
-    "versusTextBetPrompt": "Byawz ndaej gvaq? Cuengq gij cawjduz!",
     "minigamesTitle": "Youxhi iq",
     "versusTextConnectFour": "Seiq aen diuz ndeu",
     "versusTextConnectFourInfo":
@@ -93230,7 +93371,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Bras de fer",
     "versusTextArmWrestleInfo":
       "Wekani viwiko vya nguzo ho meza imara, kazeni mihono na jaribuni kushusha muhono wa mtshezadji mwingine. Simameni mara moja eka yauma.",
-    "versusTextBetPrompt": "Huona ndo nge atshinda? Wekani pari zenu!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "Hea karti",
     "versusTextBlackjackInfo": "Haina mtshezadji apara karti mbili. Hea zaidi au simama. Jumla kubwa zaidi bila kuzidi 21 ishinda.",
@@ -93789,7 +93929,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "ⵏⵏⵓⴱⴰ ⵏ:",
     "versusTextArmWrestle": "ⴰⵎⵉⵣⵣⵡⴻⵔ ⵏ ⵓⴼⵓⵙ",
     "versusTextArmWrestleInfo": "ⵙⴻⵔⵙ ⵉⵖⵉⵢⴰⵍⴻⵏ ⵏⵏⵓⵏ ⵖⴼ ⵜⴰⴹⴱⴹⴰⵜ ⵏⵏⵉ, ⵇⵇⵏⴻⵜ ⵉⴼⴰⵙⵙⴻⵏ ⵏⵏⵓⵏ, ⴰⵔⵎ ⴰⴷ ⵜⴻⵙⵙⴻⵔⵙⴷ ⴰⴼⵓⵙ ⵏ ⵡⴰⴹⵏⵉⵏ. ⵃⴱⴻⵙ ⴷⴻⵖⵢⴰ ⵎⴽ ⵉⴷⴷⴻⵔ.",
-    "versusTextBetPrompt": "ⵎⴰ ⵜⵖⵉⵍⴷ ⵉⵣⵎⴻⵔⵏ ⴰⴷ ⵉⵔⴱⴻⵃ? ⵙⴽⴻⵔⵜ ⵔⵔⴰⵀⴰⵏⴰⵜ!",
     "versusTextBlackjack": "Blackjack",
     "versusTextBlackjackHit": "ⴽⴽⴻⵙ ⵜⴰⴽⴰⵔⴹⵉⵜ ⵢⴰⴹⵏⵉⵏ",
     "versusTextBlackjackInfo": "ⵢⴰⵍ ⴰⵎⵓⵔⴰⵔ ⴷⴰⵔⴽ ⵙⵏⴰⵜ ⵏ ⵜⴽⴰⵔⴹⵉⵡⵉⵏ. ⴽⴽⴻⵙ ⵜⵉⵢⴰⴹ ⵏⵉⵖ ⵃⴱⴻⵙ. ⵍⵎⵊⵎⵓⵄ ⴰⵎⴻⵇⵇⵔⴰⵏ ⵓⵔ ⵉⴼⵓⵜ 21 ⴰⴷ ⵉⵔⴱⴻⵃ.",
@@ -94327,7 +94466,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "轮到：",
     "versusTextArmWrestle": "掰手腕",
     "versusTextArmWrestleInfo": "把手肘放在稳固的桌子上，双手相握，尝试压下对方的手。如果感到疼痛，请立即停止。",
-    "versusTextBetPrompt": "你觉得谁会赢？快来下注！",
     "minigamesTitle": "小游戏",
     "versusTextConnectFour": "四子连线",
     "versusTextConnectFourInfo": "选择一列落子。横向、纵向或斜向最先连成四子的人获胜。",
@@ -94550,6 +94688,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "赢得1口，可分配", "other": "赢得{count}口，可分配"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "小杯酒",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "押注赢家。由赢家喝，或由输掉游戏或赌注的人喝。",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "想不到或重复的人把自己的酒喝完"
   },
@@ -94832,7 +94972,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "Beka izindololwane zakho phezu kwetafula elizinzile, hlanganisa izandla bese uzama ukwehlisa isandla somunye umdlali. Yeka ngokushesha uma ku"
       "buhlungu.",
-    "versusTextBetPrompt": "Ucabanga ukuthi ubani ozowina? Beka ukubheja kwakho!",
     "minigamesTitle": "Imidlalo emincane",
     "versusTextConnectFour": "Okune emgqeni",
     "versusTextConnectFourInfo": "Dedela ucezu kukholomu. Owokuqala ukuhlanganisa izingcezu ezine zivundlile, zime mpo noma zitsheke uyawina.",
@@ -95112,6 +95251,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       },
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Amashothi",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Ukubhejwa owinile. Ubani ophuzayo? Owinile, abadlali abahlulwa umdlalo, noma abadlali abahlulwa ukubheja.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ongakwazi ukuphendula noma ophinda impendulo uqeda isiphuzo sakhe"
   },
@@ -95407,7 +95548,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "aapan kohani majabut tebal par raakha, ek dosaraa ke haath pakara aa dusarakaa khilaari ke haath niche jhukaawe ke koshish kara. darad hokhe "
       "t turant ruk jaiha.",
-    "versusTextBetPrompt": "kaa laagat ba, ke jiti? daanv lagaawa!",
     "versusTextBlackjack": "blackjack",
     "versusTextBlackjackHit": "auri patta la",
     "versusTextBlackjackInfo":
@@ -95675,6 +95815,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "baante khatir 1 ghunt jital", "other": "baante khatir {count} ghunt jital"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "shot",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Vijeta par daav lagaain. Jeetewaala piye, ya khel athva daav haare waale khilaadi pien.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "jekaraa jawaab na sujhe chaahe puraan jawaab pher bole u aapan gilaas khatam kari"
   },
@@ -95971,7 +96113,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "ߊߥ ߓߍ ߊߥ ߞߎߣߓߍߣ ߓߏߟߏ ߞߎߣߥ ߓߌߟߊ ߕߊߓߊߟߌ ߛߊߓߊߕߌߟߋߣ ߞߊߣ, ߊߥ ߓߏߟߏ ߡߌߣߍ ߢߐߜ߭ߐߣ ߣߊ ߞߊ ߊߥ ߢߐߜ߭ߐߣ ߞߊ ߓߏߟߏ ߖߌߜ߭ߌߣ. ߣߌ ߊ ߓߍ ߌ ߘߌߡߌ, ߊ ߘߊߓߌߟߊ ߦߐߙߐߣߌߣ ߓߍߍ"
       ".",
-    "versusTextBetPrompt": "ߌ ߤߊߞߌߟߌ ߟߊ ߖߐߣ ߓߍ ߛߋ ߛߐߙߐ? ߥߊߙߌ ߓߟߊ!",
     "versusTextBlackjack": "ߓߊߟߍߞߌ ߖߊߞߌ",
     "versusTextBlackjackHit": "ߞߊߙߊߕߋ ߥߍߙߍ ߕߊ",
     "versusTextBlackjackInfo":
@@ -96291,9 +96432,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "winsHidalgosToDistribute": <String, String>{"=1": "GANÁ 1 COPA PARA REPARTIR", "other": "GANÁ {count} COPAS PARA REPARTIR"},
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Apuesten por el ganador. Bebe el ganador, o beben quienes pierdan el juego o la apuesta.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago"
   },
   "block:es_CL": <String, Object>{
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Apuesten por el ganador. Bebe el ganador, o beben quienes pierdan el juego o la apuesta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago"
   },
@@ -96301,9 +96446,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "deck": "Baraja",
     "webLoadGamesFailed": "No se pudieron cargar los juegos. Revisa tu conexión.",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Apuesten por el ganador. Bebe el ganador, o beben quienes pierdan el juego o la apuesta.",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago"
   },
   "block:es_US": <String, Object>{
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Apuesten por el ganador. Bebe el ganador, o beben quienes pierdan el juego o la apuesta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago"
   },
@@ -96593,7 +96742,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "𞤆𞤢𞥄𞤼𞤢𞤤 𞤶𞤵𞥅𞤯𞤫",
     "versusTextArmWrestleInfo":
       "𞤏𞤢𞤯 𞤳𞤮𞤳𞥆𞤭 𞤥𞤮𞤲 𞤫 𞤣𞤮𞤱 𞤼𞤢𞥄𞤦𞤢𞤤 𞤣𞤢𞥄𞤪𞤼𞤭𞥅𞤯𞤮, 𞤲𞤢𞤲𞥆𞤣𞤭𞤲 𞤶𞤵𞥅𞤯𞤫 𞤳𞤢𞤣𞤭 𞤫𞤼𞤮 𞤤𞤫𞤧𞤯𞤭𞤲𞤣𞤫 𞤶𞤵𞤲𞤺𞤮 𞤮𞤴𞤢 𞤬𞤭𞤶𞤮𞥅𞤯𞤮. 𞤁𞤢𞤪𞤼𞤭𞤲𞤫 𞤯𞤮𞥅𞤲 𞤫 𞤯𞤮𞥅𞤲 𞤧𞤮 𞤯𞤵𞤥 𞤥𞤫𞤼𞥆𞤭 𞤥𞤮𞤲.",
-    "versusTextBetPrompt": "𞤖𞤮𞤤 𞤥𞤮 𞤢 𞤥𞤭𞥅𞤶𞤭 𞤳𞤮 𞤶𞤢𞥄𞤤𞤢𞤼𞤢؟ 𞤏𞤢𞤯 𞤷𞤫𞥅𞤣𞤫 𞤥𞤮𞤲!",
     "versusTextBlackjackHit": "𞤋𞤼𞥆𞤵 𞤳𞤢𞤪𞤼𞤵 𞤺𞤮𞤯𞥆𞤮",
     "versusTextBlackjackInfo": "𞤊𞤭𞤶𞤮𞥅𞤯𞤮 𞤳𞤢𞤤𞤢 𞤸𞤫𞤩𞤢𞤼𞤢 𞤳𞤢𞤪𞤼𞤵𞥅𞤶𞤭 𞤯𞤭𞤯𞤭. 𞤋𞤼𞥆𞤵 𞤺𞤮𞤯𞥆𞤭 𞤱𞤢𞤤𞥆𞤢 𞤣𞤢𞤪𞤼𞤮. 𞤂𞤭𞤥𞤪𞤫 𞤩𞤵𞤪𞤲𞤣𞤫 𞤥𞤢𞤱𞤲𞤵𞤣𞤫 𞤼𞤢𞤱𞤢 𞤩𞤵𞤪𞤢𞤼𞤢𞥄 𞥒𞥑 𞤶𞤢𞥄𞤤𞤢𞤼𞤢.",
     "minigamesTitle": "𞤊𞤭𞤶𞤭𞤪𞤯𞤫 𞤨𞤢𞤥𞤢𞤪𞤫",
@@ -96853,6 +97001,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "𞤔𞤀𞥄𞤂𞤋𞥅 𞤒𞤀𞤈𞤓𞤘𞤌𞤂 𞥑 𞤐𞤘𞤀𞤃 𞤅𞤉𞤐𞥆𞤁𞤋𞤈𞤁𞤉", "other": "𞤔𞤀𞥄𞤂𞤋𞥅 𞤒𞤀𞤈𞤓𞤘𞤌𞤂 {count} 𞤐𞤘𞤀𞤃 𞤅𞤉𞤐𞥆𞤁𞤋𞤈𞤁𞤉"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "𞤑𞤢𞥄𞤧𞤵𞥅𞤶𞤭 𞤨𞤢𞤥𞤢𞤪𞤭",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "𞤦𞤫𞤼 𞤫 𞤣𞤮𞤱 𞤳𞤫𞤩𞤯𞤮. 𞤸𞤮𞤤 𞤴𞤢𞤪𞤮𞤮𞤱𞤮? 𞤶𞤢𞤢𞤤𞤭𞤭𞤯𞤮, 𞤬𞤭𞤴𞤮𞤮𞤩𞤫 𞤩𞤫 𞤲𞤺𞤢𞤳𞤳𞤭𞤪𞤢𞤢 𞤬𞤭𞤶𞤮 𞤲𞤺𞤮𞤮, 𞤱𞤢𞤤𞤤𞤢 𞤬𞤭𞤴𞤮𞤮𞤩𞤫 𞤩𞤫 𞤲𞤺𞤢𞤳𞤳𞤭𞤪𞤢𞤢 𞤦𞤫𞤼𞤼𞤫𞤪𞤫 𞤲𞤣𞤫𞤫.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "𞤑𞤢𞤤𞤢 𞤥𞤮 𞤱𞤢𞥄𞤱𞤢𞥄 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤺𞤮𞥅𞤼𞤮 𞤱𞤢𞤤𞥆𞤢 𞤪𞤵𞤼𞥆𞤭𞤲𞤭𞥅 𞤺𞤮𞥅𞤼𞤮 𞤬𞤮𞤬 𞤺𞤢𞤧𞤲𞤢𞤼𞤢 𞤴𞤢𞤪𞤮𞥅𞤶𞤫 𞤥𞤵𞤥"
   },
@@ -97164,7 +97314,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "قول كۇرەسى",
     "versusTextArmWrestleInfo":
       "شىنتاقتارىڭىزدى تۇراقتى ۇستەلگە قويىڭىز, قولدارىڭىزدى قىسىڭىز جانە باسقا ويىنشىنىڭ قولىن تۇسىرۋگە تىرىسىڭىز. اۋىرسا دەرەۋ توقتاتىڭىز.",
-    "versusTextBetPrompt": "كىم جەڭەدى دەپ ويلايسىز? ۇتىس تىگۋلەرىڭىزدى قويىڭىز!",
     "versusTextBlackjack": "بلەكدجەك",
     "versusTextBlackjackHit": "كارتا الۋ",
     "versusTextBlackjackInfo": "ٴار ويىنشى ەكى كارتا الادى. تاغى كارتا الۋغا نەمەسە توقتاۋغا بولادى. 21-دەن اسپايتىن ەڭ جوغارى ۇپاي جەڭەدى.",
@@ -97787,7 +97936,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "شەرێ دەستان",
     "versusTextArmWrestleInfo":
       "ئەنیشکێن خوە ل سەر ماسەیەکە ساخلەم داینن, دەستێن هەڤ بگرن ئوو هەول بدن دەستێ یێ دن داخینن. هەکە ئێش بکە یەکسەر بسەکنن.",
-    "versusTextBetPrompt": "تو دفکری کی ب سەر دکەڤە؟ شەرتێن خوە داینن!",
     "versusTextBlackjack": "بلەکجاک",
     "versusTextBlackjackHit": "کارتەکێ بکشینە",
     "versusTextBlackjackInfo":
@@ -98343,7 +98491,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "ߊߟߎ߫ ߞߊ߬ ߞߊ߲ߕߎ߲ߞߎ ߟߊ߫ ߕߊߓߟߏ ߞߋ߲ߜ߭ ߝߊߕߏ߸ ߓߎߟߏߟߎ ߡߌߣߋ ߢߊ߯ ߡߊ߫ ߞߊ߬ ߡߐ߱ ߥߋߙߋ ߟߊ߫ ߓߎߟߏ ߟߊߝߊ ߘߎߜ߭ߎߡߊ. ߣߌ߫ ߊ߬ ߓߍ߫ ߘߌߡߌ߲ߜ߭ ߊߟߎ߫ ߟߊ߫߸ ߊߟߎ߫ ߦߋ߫ ߊ߬ ߟߐ߬ "
       "ߛߌߛߊ߲.",
-    "versusTextBetPrompt": "ߖߎߡߊ߯ ߘߋ ߊߟߎ߫ ߤߊߞߌߟߌ ߟߊ߫ ߓߋߣߊ ߣߏ؟ ߊߟߎ߫ ߞߊ߬ ߔߊߙߌ߹",
     "versusTextBlackjack": "ߓߟߊߗߞߖߊߗߞ",
     "versusTextBlackjackHit": "ߞߊߙߕߏ߯ ߕߊ",
     "versusTextBlackjackInfo": "ߕߏߟߏ߲ߠߊ ߓߍ߯ ߓߍ߫ ߞߊߙߕߏ߯ ߝߌ߬ߟߊ߬ ߛߐ߬ߘߐ߲߬. ߞߊߙߕߏ߯ ߥߋߙߋ ߕߊ ߥߊߟߌߡߊ ߕߏ. ߖߊߕߋ ߞߊ߬ ߗߊ ߡߍ߲ ߡߊ߫ 21 ߕߊߡߓߌ ߓߍ߫ ߛߋ߫ ߛߐߘߐ߲.",
@@ -98913,7 +99060,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "ᠲᠣᠬᠤᠢ᠎ᠪᠠᠨ ᠲᠣᠭᠲᠠᠪᠤᠷᠢᠲᠠᠢ ᠰᠢᠷᠡᠭᠡᠨ ᠳᠡᠭᠡᠷ᠎ᠡ ᠲᠠᠯᠪᠢᠭᠠᠳ ᠭᠠᠷ᠎ᠢᠶᠠᠨ ᠲᠡᠪᠡᠷᠢᠭᠡᠳ ᠨᠥᠭᠦᠭᠡ ᠲᠣᠭᠯᠠᠭᠴᠢ᠎ᠶᠢᠨ ᠭᠠᠷ᠎ᠢ ᠳᠣᠭᠤᠭᠰᠢᠯᠠᠭᠤᠯᠬᠤ᠎ᠶᠢ ᠬᠢᠴᠢ᠎ᠪᠡᠨ. ᠥᠪᠳᠦᠵᠢ ᠪᠠᠢᠪᠠᠯ ᠰᠢᠭᠤᠳ "
       "ᠵᠣᠭᠰᠤᠭ᠎ᠠ.",
-    "versusTextBetPrompt": "ᠬᠡᠨ ᠢᠯᠠᠨ᠎ᠠ ᠭᠡᠵᠦ ᠪᠣᠳᠤᠵᠤ ᠪᠠᠢᠨ᠎ᠠ? ᠪᠣᠭᠤᠴᠠᠭ᠎ᠠ ᠲᠠᠪᠢ!",
     "versusTextBlackjack": "ᠪᠯᠡᠬᠵᠡᠬ",
     "versusTextBlackjackHit": "ᠬᠥᠵᠦᠷ ᠠᠪᠬᠤ",
     "versusTextBlackjackInfo":
@@ -99481,7 +99627,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "ꯈꯨꯠ ꯆꯥꯟꯅꯕꯥ",
     "versusTextArmWrestleInfo":
       "ꯁꯣꯌꯗꯕꯥ ꯇꯦꯕꯤꯜ ꯃꯊꯛꯇꯥ ꯅꯈꯣꯌꯒꯤ ꯈꯨꯠꯊꯣꯡ ꯊꯝꯃꯨ, ꯈꯨꯠ ꯄꯥꯌꯅꯔꯣ ꯑꯝꯁꯨꯡ ꯑꯇꯣꯞꯄꯥ ꯁꯥꯟꯅꯔꯣꯌꯒꯤ ꯈꯨꯠ ꯑꯗꯨ ꯃꯈꯥꯗꯥ ꯅꯟꯊꯕꯥ ꯍꯣꯠꯅꯔꯣ꯫ ꯅꯥꯕꯥ ꯐꯥꯑꯣꯔꯕꯗꯤ ꯈꯨꯗꯛꯇꯥ ꯂꯦꯞꯂꯨ꯫",
-    "versusTextBetPrompt": "ꯀꯅꯥ ꯃꯥꯢ ꯄꯥꯛꯀꯅꯤ ꯈꯜꯂꯤꯕꯅꯣ? ꯄꯩꯁꯥ ꯊꯥꯔꯣ!",
     "versusTextBlackjack": "ꯕ꯭ꯂꯦꯀꯖꯦꯛ",
     "versusTextBlackjackHit": "ꯇꯥꯁ ꯑꯃꯨꯛ ꯂꯧꯔꯣ",
     "versusTextBlackjackInfo": "ꯃꯤ ꯑꯃꯃꯝꯅꯥ ꯇꯥꯁ ꯲ꯇꯥ ꯐꯪꯒꯅꯤ꯫ ꯍꯦꯟꯅꯥ ꯂꯧꯔꯣ ꯅꯇ꯭ꯔꯒꯥ ꯂꯦꯞꯂꯨ꯫ ꯲꯱ ꯅꯇ꯭ꯔꯒꯥ ꯃꯁꯤꯗꯒꯤ ꯇꯝꯕꯗꯥ ꯈ꯭ꯋꯥꯢꯗꯒꯤ ꯍꯦꯅꯕꯥ ꯃꯥꯢ ꯄꯥꯛꯀꯅꯤ꯫",
@@ -99738,6 +99883,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsSipsToDistribute": <String, String>{"=1": "ꯌꯦꯟꯗꯣꯛꯅꯕꯥ ꯃꯊꯛ ꯑꯃꯨꯛ ꯐꯪꯂꯦ", "other": "ꯌꯦꯟꯗꯣꯛꯅꯕꯥ ꯃꯊꯛ {count}ꯔꯛ ꯐꯪꯂꯦ"},
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ꯁꯇꯁꯤꯡ",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "ꯃꯥꯏꯄꯥꯛꯂꯕꯥ ꯃꯤꯑꯣꯏ ꯑꯗꯨꯗꯥ ꯕꯦꯠ ꯇꯧꯕꯥ꯫ ꯀꯅꯥꯅꯥ ꯊꯀꯏ? ꯃꯥꯏꯄꯥꯀꯄꯥ, ꯒꯦꯝ ꯑꯗꯨ ꯃꯥꯏꯊꯤꯕꯥ ꯄꯤꯕꯥ ꯄ꯭ꯂꯦꯌꯔꯁꯤꯡ ꯅꯠꯠꯔꯒꯥ ꯕꯦꯠ ꯑꯗꯨ ꯃꯥꯏꯊꯤꯕꯥ ꯄꯤꯕꯥ ꯄ꯭ꯂꯦꯌꯔꯁꯤꯡ꯫",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ꯍꯥꯢꯕꯥ ꯉꯝꯗꯕꯥ ꯅꯇ꯭ꯔꯒꯥ ꯍꯥꯟꯅꯥ ꯍꯥꯢꯈ꯭ꯔꯕꯥ ꯍꯥꯢꯕꯥ ꯃꯤꯅꯥ ꯃꯍꯥꯛꯀꯤ ꯌꯨ ꯃꯊꯛ ꯂꯣꯏꯁꯤꯜꯂꯨ"
   },
@@ -100029,7 +100177,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "باںہ دی کشتی",
     "versusTextArmWrestleInfo":
       "آپنی کوہنی نوں اک ستھر مےز 'تے رکھو, ہتھاں نوں پھڑو اتے دوجے کھڈاری دے ہتھ نوں ہےٹھاں کرن دی کوشش کرو۔ جے اہ درد کردا ہے تاں ترںت روکو.",
-    "versusTextBetPrompt": "تہاڈے خآل وچ کون جتےگا? آپنی سٹا لگااو!",
     "versusTextBlackjack": "بلیک جیک",
     "versusTextBlackjackHit": "پتا لوو",
     "versusTextBlackjackInfo": "ہر کھڈاری نوں دو پتے ملدے نیں۔ ہور پتے لوو یا رک جاؤ۔ 21 توں ودھ نہ ہون والا سبھ توں وڈا جوڑ جتدا اے۔",
@@ -100293,6 +100440,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شاٹس",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "فاتح تے شرط لاو۔ فاتح، کھیڈ ہارن آلے کھڈاری یا شرط ہارن آلے کھڈاری پیندے نیں۔",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "جو نواں نہ دس سکے یا دہرا دیوے، اپنا گلاس ختم کرے"
   },
   "block:pt_BR": <String, Object>{
@@ -100390,6 +100539,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "losingTeamDrinks": "O time que perde bebe",
     if (includesDrinkingPrompts)
       "thoseWhoDidDrink": "Quem já fez isso ou passou por isso bebe! 🍻",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Apostem no vencedor. O vencedor bebe, ou bebem os jogadores que perderem o jogo ou a aposta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quem não souber ou repetir termina o drink"
   },
@@ -100679,7 +100830,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "ⴰⵎⴻⵏⵏⵓⵖ ⵏ ⵓⴼⵓⵙ",
     "versusTextArmWrestleInfo":
       "ⵙⴻⵔⵙ ⵉⵖⵉⵢⴰⵍⴻⵏ ⵏⵡⴻⵎ ⵅ ⵟⵟⴰⴱⵔⴰ ⵜⵏⴻⵇⵎⴻⵏ, ⵇⵇⵏⴻⵎ ⵉⴼⴰⵙⵙⴻⵏ ⵓ ⵊⴰⵔⵔⴰⴱⴻⵎ ⴰⴷ ⵜⵀⵡⴻⵏⵏⴻⵎ ⴰⴼⵓⵙ ⵏ ⵓⵎⵓⵔⴰⵔ ⵏⵉⴹⴻⵏ. ⵃⴻⴱⵙⴻⵎ ⴷⴻⵖⵢⴰ ⵎⴰ ⵉⵇⵇⴰⵔⴻⵃ.",
-    "versusTextBetPrompt": "ⵡⵉ ⵉ ⵜⴻⵖⵔⵉⵎ ⴰⴷ ⵉⵔⴱⴻⵃ? ⴳⴳⴻⵎ ⵔⵔⴰⵀⴰⵏⴰⵜ!",
     "versusTextBlackjackHit": "ⴽⴽⴻⵙ ⵍⴽⴰⵔⵟⴰ ⵏⵉⴹⴻⵏ",
     "versusTextBlackjackInfo": "ⴽⵓⵔ ⴰⵎⵓⵔⴰⵔ ⵖⴰⵔⴻⵙ ⵜⵏⴰⵢⴻⵏ ⵏ ⵍⴽⴰⵔⵟⴰⵜ. ⴽⴽⴻⵙ ⵏⵉⴹⴻⵏ ⵏⴻⵖ ⵃⴱⴻⵙ. ⵡⴻⵏⵏⵉ ⵖⴰⵔⴻⵙ ⵔⵎⴻⵊⵎⵓⵄ ⴰⵎⴻⵇⵇⵔⴰⵏ, ⴱⵍⴰ ⵎⴰ ⵉⴼⵓⵜ 21, ⴰⴷ ⵉⵔⴱⴻⵃ.",
     "minigamesTitle": "ⵔⵓⵔⴰⵔⴰⵜ ⵉⵎⴻⵥⵥⵢⴰⵏⴻⵏ",
@@ -101231,7 +101381,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "मोड़णुः",
     "versusTextArmWrestle": "हथ जी कुश्ती",
     "versusTextArmWrestleInfo": "तवहां जी कोहनी खे हिक मज़बूतु मेज़ ते रखियो ऐं ॿिऐ प्लेयर जे हथ खे नीचु करणु जी कोशिशु कर्यो",
-    "versusTextBetPrompt": "तवहां जो ख़्याल आहे त कोन जीतियो वेंदो प्री प्लेस तवहां जी बाजी ब्रोक",
     "versusTextBlackjack": "ब्लैक जैक",
     "versusTextBlackjackHit": "मारियो",
     "versusTextBlackjackInfo": "हर हिकु रांदीगर खे ब॒ कार्ड मिलंदा आहिनि वधीक ड्रा कर्यो या ठहियो सभ खां वधीक कुल 21 जीतनि ते या घटि",
@@ -101787,7 +101936,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "Nnubt n:",
     "versusTextArmWrestle": "Amennuɣ n ufus",
     "versusTextArmWrestleInfo": "Sersm iɣiyaln nnun ɣf ṭṭabla, qqnm ifassn u jrrbm ad tesswḍm afus n waḍnin s wadday. Ḥbsm daɣ iɣ iddr.",
-    "versusTextBetPrompt": "Ma i tɣilm rad irbḥ? Skrt rrahanat!",
     "versusTextBlackjackHit": "Kks takarḍit yaḍn",
     "versusTextBlackjackInfo": "Kullu amurar ɣur-s snat tkarḍiwin. Kks tiyaḍ nɣ ḥbs. Lmjmuɛ amqqran ur ifut 21 rad irbḥ.",
     "minigamesTitle": "Urarn imẓyan",
@@ -102327,7 +102475,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "rvanje ruku",
     "versusTextArmWrestleInfo":
       "Postavite laktove na stabilan sto, spojite ruke i pokušajte da spustite ruku drugog igrača. Prestanite odmah ako boli.",
-    "versusTextBetPrompt": "Šta mislite ko će pobediti? Stavite svoje opklade!",
     "versusTextBlackjack": "Blekdžek",
     "versusTextBlackjackHit": "Uzmi kartu",
     "versusTextBlackjackInfo": "Svaki igrač dobija dve karte. Može da uzme još jednu ili da stane. Pobeđuje najveći zbir koji ne prelazi 21.",
@@ -102608,6 +102755,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       },
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Čašice",
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "Kladite se na pobednika. Pije pobednik ili oni koji izgube igru ili opkladu.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ko ne zna dalje ili ponovi nešto, ispija čašu"
   },
@@ -102899,7 +103048,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "تیرسېکلېریڭیزی دۇرنۇکلی ستولۇڭ ۈستۈندې گویۇڭ, ېللېریڭیزی گیسیڭ وې بېیلېکی ویۇنچىنىڭ ېلینی اشاک دۈشۈرمەگې سینانیشیڭ. اگیریان بولسا دېررېو ساکل"
       "اڭ.",
-    "versusTextBetPrompt": "سیزیڭ پیکیریڭیزچې کیم یېڭېر? جېدېللېریڭیزی یېرلېشدیریڭ!",
     "versusTextBlackjack": "بلېکجېک",
     "versusTextBlackjackHit": "کارتوچکا ال",
     "versusTextBlackjackInfo": "حېر ویۇنچى یکی کارتوچکا الیار. یېنې کارتوچکا الىپ یا-دا دۇرۇپ بولیار. 21-دېن گېچمېیەن یڭ یوکارى جېم یېڭیەر.",
@@ -103455,7 +103603,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestle": "Қол челишиш",
     "versusTextArmWrestleInfo":
       "Җәйнәклириңларни муқим үстәлгә қоюңлар, қоллириңларни тутушуп, қарши тәрәпниң қолини ятқузушқа тиришиңлар. Ағриса дәрһал тохтаңлар.",
-    "versusTextBetPrompt": "Ким утиду дәп ойлайсән? До тикиңлар!",
     "versusTextBlackjack": "Блэкджек",
     "versusTextBlackjackHit": "Йәнә бир карта ал",
     "versusTextBlackjackInfo": "Һәр ойниғучи икки карта алиду. Йәнә карта елиңлар яки тохтаңлар. 21 дин ашмиған әң юқири җәмий номур утиду.",
@@ -104023,7 +104170,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextArmWrestleInfo":
       "تیرساکلارینگیزنی بارقارار ستالگا قۉیینگ, قۉللارینگیزنی ماهکام باغلانگ وا باشقه اۉیینچینینگ قۉلینی توشیریشگا هاراکات قیلینگ. اگار اغرییاتگان ب"
       "ۉلسا, دارهال تۉختاتینگ.",
-    "versusTextBetPrompt": "سیزنینگچا, کِم غالابا قازانادی? تیکیشلارینگیزنی جایلاشتیرینگ!",
     "versusTextBlackjack": "بلېکجېک",
     "versusTextBlackjackHit": "کارتا الیش",
     "versusTextBlackjackInfo": "هر بیر اۉیینچی یککیتا کارتا الادی. یانا کارتا الیش یاکی تۉختاش ممکن. 21 دن اشماگان ېنگ یوقاری جامی یوتادی.",
@@ -104561,7 +104707,6 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "turnOf": "輪到：",
     "versusTextArmWrestle": "扳手腕",
     "versusTextArmWrestleInfo": "把手肘放在穩固的桌子上，雙手相握，嘗試壓下對方的手。如果感到疼痛，請立即停止。",
-    "versusTextBetPrompt": "你覺得誰會贏？快來下注！",
     "versusTextBlackjack": "二十一點",
     "versusTextBlackjackInfo": "每位玩家獲得兩張牌，可以繼續要牌或停牌。點數不超過21且最高者獲勝。",
     "minigamesTitle": "小遊戲",
@@ -104769,6 +104914,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "winsHidalgosToDistribute": <String, String>{"=1": "贏得1杯，可分配", "other": "贏得{count}杯，可分配"},
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "贏得1口，可分配", "other": "贏得{count}口，可分配"},
+    if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt": "押注獲勝者。獲勝者、遊戲的輸家或輸掉賭注的人喝飲料。",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "想不到或講重複的人把自己的酒喝完"
   }

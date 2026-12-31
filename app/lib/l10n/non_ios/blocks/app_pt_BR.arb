@@ -5,5 +5,6 @@
   "everyoneFinishesDrink": "Todos terminam a bebida!",
   "frikiQuestionPenalty": "Quem não souber ou repetir termina o drink",
   "losingTeamDrinks": "O time que perde bebe",
-  "thoseWhoDidDrink": "Quem já fez isso ou passou por isso bebe! 🍻"
+  "thoseWhoDidDrink": "Quem já fez isso ou passou por isso bebe! 🍻",
+  "versusTextDrinkingPrompt": "Apostem no vencedor. O vencedor bebe, ou bebem os jogadores que perderem o jogo ou a aposta."
 }

@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shot"
+  "rouletteModeShots": "Shot",
+  "versusTextDrinkingPrompt": "Beetingi ku muwanguzi. Ani anywa? Omuwanguzi, abazannyi abafiirwa omuzannyo, oba abazannyi abafiirwa bbeeti."
 }

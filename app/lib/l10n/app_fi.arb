@@ -412,7 +412,6 @@
   "turnOf": "Vuoro:",
   "versusTextArmWrestle": "Käsipaini",
   "versusTextArmWrestleInfo": "Aseta kyynärpääsi vakaalle pöydälle, kiinnitä kädet ja yritä laskea toisen pelaajan kättä. Lopeta heti, jos sattuu.",
-  "versusTextBetPrompt": "Kenen luulet voittavan? Aseta panoksesi!",
   "versusTextBlackjack": "Blackjack",
   "versusTextBlackjackHit": "Ota kortti",
   "versusTextBlackjackInfo": "Jokainen pelaaja saa kaksi korttia. Ota lisää kortteja tai jää. Suurin pistemäärä, joka ei ylitä 21:tä, voittaa.",

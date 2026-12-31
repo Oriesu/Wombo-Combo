@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "शॉट"
+  "rouletteModeShots": "शॉट",
+  "versusTextDrinkingPrompt": "विजेता पर दांव लगाओ। कुन पींदा ऐ? विजेता, खेल हारने आले खिडाड़ी, या दांव हारने आले खिडाड़ी।"
 }

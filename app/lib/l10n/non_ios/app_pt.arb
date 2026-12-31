@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shots"
+  "rouletteModeShots": "Shots",
+  "versusTextDrinkingPrompt": "Apostem no vencedor. Bebe o vencedor, ou bebem os jogadores que perderem o jogo ou a aposta."
 }

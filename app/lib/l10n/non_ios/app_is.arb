@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Skot"
+  "rouletteModeShots": "Skot",
+  "versusTextDrinkingPrompt": "Veðjaðu á sigurvegarann. Hver drekkur? Sigurvegarinn, leikmennirnir sem tapa leiknum eða þeir sem tapa veðmálinu."
 }

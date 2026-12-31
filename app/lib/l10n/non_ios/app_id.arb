@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Sloki"
+  "rouletteModeShots": "Sloki",
+  "versusTextDrinkingPrompt": "Bertaruhlah pada pemenang. Pemenang minum, atau pemain yang kalah dalam permainan atau taruhan minum."
 }

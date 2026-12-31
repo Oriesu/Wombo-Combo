@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "كؤوس صغيرة"
+  "rouletteModeShots": "كؤوس صغيرة",
+  "versusTextDrinkingPrompt": "راهنوا على الفائز. يشرب الفائز، أو يشرب اللاعبون الذين يخسرون اللعبة أو الرهان."
 }

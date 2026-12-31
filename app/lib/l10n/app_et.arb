@@ -412,7 +412,6 @@
   "turnOf": "Käik:",
   "versusTextArmWrestle": "Käte maadlus",
   "versusTextArmWrestleInfo": "Asetage küünarnukid stabiilsele lauale, pange käed kinni ja proovige teise mängija käsi alla lasta. Lõpetage kohe, kui see valutab.",
-  "versusTextBetPrompt": "Mis sa arvad, kes võidab? Tehke oma panused!",
   "versusTextBlackjack": "Blackjack",
   "versusTextBlackjackHit": "Võta kaart",
   "versusTextBlackjackInfo": "Iga mängija saab kaks kaarti. Võta lisakaarte või peatu. Võidab suurim summa, mis ei ületa 21.",

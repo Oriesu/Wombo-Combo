@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Рюмкалар"
+  "rouletteModeShots": "Рюмкалар",
+  "versusTextDrinkingPrompt": "Жеңүүчүгө коюм. Ким ичет? Жеңүүчү, оюнду уттурган оюнчулар же коюмду уттурган оюнчулар."
 }

@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shot"
+  "rouletteModeShots": "Shot",
+  "versusTextDrinkingPrompt": "Parye lor gagnan. Kisannla bwar? Gagnan, bann zwer ki perdi zwe-la, ouswa bann zwer ki perdi paryaz-la."
 }

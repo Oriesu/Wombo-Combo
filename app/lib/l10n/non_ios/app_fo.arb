@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Sjussar"
+  "rouletteModeShots": "Sjussar",
+  "versusTextDrinkingPrompt": "Vedda uppá vinnaran. Hvør drekkur? Vinnarin, leikararnir, sum tapa dystin, ella leikararnir, sum tapa veddingina."
 }

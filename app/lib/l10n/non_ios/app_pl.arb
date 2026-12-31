@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Kieliszki"
+  "rouletteModeShots": "Kieliszki",
+  "versusTextDrinkingPrompt": "Postawcie na zwycięzcę. Pije zwycięzca albo piją gracze, którzy przegrali grę lub zakład."
 }

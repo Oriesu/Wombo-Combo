@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Шотлар"
+  "rouletteModeShots": "Шотлар",
+  "versusTextDrinkingPrompt": "Җиңүчегә акча куегыз. Җиңүче эчә, яки уенда йә бәхәстә оттырганнар эчә."
 }

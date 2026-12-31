@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "שוטים"
+  "rouletteModeShots": "שוטים",
+  "versusTextDrinkingPrompt": "המרו על המנצח. המנצח שותה, או שהשחקנים שמפסידים במשחק או בהימור שותים."
 }

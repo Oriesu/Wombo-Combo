@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shots"
+  "rouletteModeShots": "Shots",
+  "versusTextDrinkingPrompt": "Satsa på vinnaren. Vinnaren dricker, eller så dricker de som förlorar spelet eller vadet."
 }

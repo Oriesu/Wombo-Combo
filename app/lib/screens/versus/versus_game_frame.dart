@@ -7,6 +7,9 @@ import '../../common/event_theme.dart';
 import '../../top_bar/audio/app_audio_controller.dart';
 import '../../common/ad_banner.dart';
 import '../../common/platform_configuration.dart';
+import '../../common/drinking_prompts.dart';
+import '../../top_bar/appearance/app_drinking_rules_controller.dart';
+import 'versus_drinking_prompt.dart';
 import '../../l10n/l10n.dart';
 import 'versus_text.dart';
 
@@ -23,9 +26,10 @@ class VersusBannerHost extends InheritedWidget {
 
 /// Presentation of random Versus without named participants.
 class VersusPresentationScope extends InheritedWidget {
-  const VersusPresentationScope({super.key, required this.anonymous, this.onPlayed, required super.child});
+  const VersusPresentationScope({super.key, required this.anonymous, this.onPlayed, this.drinkingEnabled, required super.child});
 
   final bool anonymous;
+  final bool? drinkingEnabled;
   final VoidCallback? onPlayed;
 
   static void recordPlayed(BuildContext context) =>
@@ -34,8 +38,12 @@ class VersusPresentationScope extends InheritedWidget {
   static bool isAnonymous(BuildContext context) =>
       context.dependOnInheritedWidgetOfExactType<VersusPresentationScope>()?.anonymous ?? false;
 
+  static bool? drinkingOverride(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<VersusPresentationScope>()?.drinkingEnabled;
+
   @override
-  bool updateShouldNotify(VersusPresentationScope oldWidget) => anonymous != oldWidget.anonymous;
+  bool updateShouldNotify(VersusPresentationScope oldWidget) =>
+      anonymous != oldWidget.anonymous || drinkingEnabled != oldWidget.drinkingEnabled;
 }
 
 /// Full-screen game layout with GamePanel surfaces and bottom actions. Next is supplied only after a game ends.
@@ -80,11 +88,17 @@ class VersusGameFrame extends StatelessWidget {
   final String? status;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: AppDrinkingRulesController.instance,
+    builder: (context, _) => _build(context)
+  );
+
+  Widget _build(BuildContext context) {
     final t = VersusText.of(context);
     final anonymous = VersusPresentationScope.isAnonymous(context);
     final displayPlayers = showPlayers && !anonymous;
-    final displayBetPrompt = showBetPrompt && !anonymous;
+    final displayDrinkingPrompt = includesDrinkingPrompts && showBetPrompt && !anonymous &&
+        (VersusPresentationScope.drinkingOverride(context) ?? AppDrinkingRulesController.instance.enabled);
     final highContrast = AppAccessibility.highContrast(context);
     final largeText = AppAccessibility.largeText(context);
     final maxWidth = LayoutMetrics.screenWidth(context);
@@ -299,19 +313,12 @@ class VersusGameFrame extends StatelessWidget {
                               ),
                               padding: const EdgeInsets.symmetric(horizontal: 52, vertical: 14)
                             ),
-                            if (displayBetPrompt || (instructions?.isNotEmpty ?? false) || instructionsContent != null) ...[
+                            if ((instructions?.isNotEmpty ?? false) || instructionsContent != null) ...[
                               const SizedBox(height: 12),
                               panel(
                                 child: Column(
                                   mainAxisSize: MainAxisSize.min,
                                   children: [
-                                    if (displayBetPrompt)
-                                      Text(t.value('betPrompt'), textAlign: TextAlign.center, style: TextStyle(
-                                          color: AppAccessibility.readableAccentText(context, const Color(0xFFFFDB77)),
-                                          fontSize: LayoutMetrics.font(context, 15),
-                                          fontWeight: FontWeight.w700)),
-                                    if (displayBetPrompt && (instructions?.isNotEmpty ?? false))
-                                      const SizedBox(height: 12),
                                     if (instructions?.isNotEmpty ?? false)
                                       Text(instructions!, textAlign: TextAlign.center, style: TextStyle(
                                           color: AppEventPalette.lightTextColor(Colors.white),
@@ -321,6 +328,10 @@ class VersusGameFrame extends StatelessWidget {
                                   ]
                                 )
                               )
+                            ],
+                            if (displayDrinkingPrompt) ...[
+                              const SizedBox(height: 12),
+                              const VersusDrinkingPrompt()
                             ],
                             if (status != null || result != null) ...[
                               const SizedBox(height: 12),

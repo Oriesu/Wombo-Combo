@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "सटहरू"
+  "rouletteModeShots": "सटहरू",
+  "versusTextDrinkingPrompt": "विजेता मा शर्त। कसले पिउने ? विजेता, खेल हारेका खेलाडीहरू, वा बाजी हार्ने खेलाडीहरू।"
 }
