@@ -132,7 +132,7 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
     setState(() => _selecting = true);
     try {
       await widget.onLocaleSelected(SystemLocaleResolver.localeFromTag(tag));
-      if (mounted) Navigator.of(context).pop();
+      if (mounted && ModalRoute.of(context)?.isCurrent == true) Navigator.of(context).pop();
     } finally {
       if (mounted) setState(() => _selecting = false);
     }
@@ -144,7 +144,7 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
     final languages = _languages;
 
     return Material(
-      color: Colors.transparent,
+      type: MaterialType.transparency,
       child: SafeArea(
         minimum: const EdgeInsets.symmetric(horizontal: 16, vertical: 20),
         child: Center(

@@ -226,7 +226,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
     final title = context.l10n.shopText(RewardShop.bottle);
     final accent = AppEventPalette.overlayAccent(context);
     return Material(
-      color: Colors.transparent,
+      type: MaterialType.transparency,
       child: SafeArea(
         minimum: const EdgeInsets.all(16),
         child: Center(
@@ -238,23 +238,23 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Row(children: [
-                    IconButton(
-                      tooltip: context.l10n.back,
-                      onPressed: () {
-                        AppAudioController.instance.playTick();
-                        Navigator.of(context).pop();
-                      },
-                      color: accent,
-                      icon: const BackButtonIcon(),
-                      constraints: AppAccessibility.tapTarget
-                    ),
+                  Row(textDirection: TextDirection.ltr, children: [
+                    const SizedBox(width: 48),
                     Expanded(child: Semantics(header: true, child: Text(
                       title, textAlign: TextAlign.center,
                       style: TextStyle(color: accent, fontSize: LayoutMetrics.font(context, 20),
                         fontWeight: FontWeight.w600)
                     ))),
-                    const SizedBox(width: 48)
+                    IconButton(
+                      tooltip: MaterialLocalizations.of(context).closeButtonTooltip,
+                      onPressed: () {
+                        AppAudioController.instance.playTick();
+                        Navigator.of(context).pop();
+                      },
+                      color: accent,
+                      icon: const Icon(Icons.close),
+                      constraints: AppAccessibility.tapTarget
+                    )
                   ]),
                   const SizedBox(height: 8),
                   Flexible(child: LayoutBuilder(builder: (context, constraints) {

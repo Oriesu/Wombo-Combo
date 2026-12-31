@@ -143,7 +143,7 @@ class _FortuneWheelOverlayState extends State<_FortuneWheelOverlay> with SingleT
     final resultStyle = TextStyle(color: AppEventPalette.overlayAccent(context), fontWeight: FontWeight.w700);
 
     return Material(
-      color: Colors.transparent,
+      type: MaterialType.transparency,
       child: SafeArea(
         minimum: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
         child: Center(

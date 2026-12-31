@@ -19,7 +19,7 @@ Future<void> showSupportOverlay(BuildContext context) {
 
   final route = showGameOverlay(context,
     pageBuilder: (context, animation, secondaryAnimation) {
-      return GestureDetector(behavior: HitTestBehavior.opaque, onTap: () => Navigator.of(context).pop(), child: const _SupportOverlay());
+      return const _SupportOverlay();
     }
   );
   FirstVisitNotices.instance.opened(TopBarSection.support);
@@ -77,7 +77,7 @@ class _SupportOverlay extends StatelessWidget {
     final screenHeight = MediaQuery.sizeOf(context).height;
 
     return Material(
-      color: Colors.transparent,
+      type: MaterialType.transparency,
       child: SafeArea(
         minimum: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
         child: Center(

@@ -21,6 +21,10 @@ void main() {
       builder: (_, child) => DefaultAssetBundle(bundle: AppEventThemeController.instance.bundle, child: child!),
       home: const GamesScreen()
     ));
+    final grid = tester.widget<GridView>(find.byKey(const ValueKey('games_minigames_grid')));
+    expect(VersusChallenge.values.where((game) => game.onPhone).length, 21);
+    expect((grid.gridDelegate as SliverGridDelegateWithFixedCrossAxisCount).crossAxisCount, 3);
+    expect((grid.childrenDelegate as SliverChildBuilderDelegate).estimatedChildCount, 21);
     for (final (title, game, screen) in [
       ('Four in a row', VersusChallenge.connectFour, VersusLineGamesScreen),
       ('Sliding tic-tac-toe', VersusChallenge.slidingTicTacToe, VersusLineGamesScreen),

@@ -112,7 +112,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     final label = _label(id);
     var purchasing = false;
     var purchaseFailed = false;
-    showGameOverlay(context, barrierDismissible: !mechanic,
+    showGameOverlay(context,
       pageBuilder: (context, animation, secondaryAnimation) => ListenableBuilder(
       listenable: service, builder: (context, _) => StatefulBuilder(
         builder: (context, setDialogState) {
@@ -154,7 +154,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                         try {
                           await service.purchase(id);
                           if (mounted && _selection != null && !DateTime.now().isBefore(_selection!.expiresAt)) await _refresh();
-                          if (!context.mounted) return;
+                          if (!context.mounted || ModalRoute.of(context)?.isCurrent != true) return;
                           if (service.owns(id)) {
                             Navigator.of(context).pop();
                             return;

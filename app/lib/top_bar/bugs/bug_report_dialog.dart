@@ -136,7 +136,7 @@ class _BugReportDialogState extends State<BugReportDialog> {
     final size = MediaQuery.sizeOf(context);
 
     return Material(
-      color: Colors.transparent,
+      type: MaterialType.transparency,
       child: SafeArea(
         minimum: const EdgeInsets.symmetric(horizontal: 16, vertical: 20),
         child: Center(

@@ -169,42 +169,20 @@ class GamesScreen extends StatelessWidget {
                           christmasRed: true,
                           padding: const EdgeInsets.all(12),
                           child: LayoutBuilder(
-                            builder: (context, gridBounds) {
+                            builder: (context, _) {
                               const spacing = 10.0;
-                              final fullWidthLast = _games.length.isOdd;
-                              final pairedCount = fullWidthLast
-                                  ? _games.length - 1
-                                  : _games.length;
-                              final cardWidth = (gridBounds.maxWidth - spacing) / 2;
-                              final cardHeight = cardWidth / (largeText ? 0.83 : 1.03);
-
-                              return Column(
-                                children: [
-                                  GridView.builder(
-                                    key: const ValueKey('games_minigames_grid'),
-                                    shrinkWrap: true,
-                                    physics:
-                                        const NeverScrollableScrollPhysics(),
-                                    itemCount: pairedCount,
-                                    gridDelegate:
-                                        SliverGridDelegateWithFixedCrossAxisCount(
-                                      crossAxisCount: 2,
-                                      crossAxisSpacing: spacing,
-                                      mainAxisSpacing: spacing,
-                                      childAspectRatio:
-                                          largeText ? 0.83 : 1.03
-                                    ),
-                                    itemBuilder: (context, index) => _buildCard(context, _games[index])
-                                  ),
-                                  if (fullWidthLast) ...[
-                                    const SizedBox(height: spacing),
-                                    SizedBox(
-                                      width: double.infinity,
-                                      height: cardHeight,
-                                      child: _buildCard(context, _games.last)
-                                    )
-                                  ]
-                                ]
+                              return GridView.builder(
+                                key: const ValueKey('games_minigames_grid'),
+                                shrinkWrap: true,
+                                physics: const NeverScrollableScrollPhysics(),
+                                itemCount: _games.length,
+                                gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                                  crossAxisCount: 3,
+                                  crossAxisSpacing: spacing,
+                                  mainAxisSpacing: spacing,
+                                  childAspectRatio: largeText ? 0.70 : 1.03
+                                ),
+                                itemBuilder: (context, index) => _buildCard(context, _games[index])
                               );
                             }
                           )

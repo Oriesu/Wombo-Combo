@@ -209,10 +209,8 @@ void main() {
     expect(find.descendant(of: overlay, matching: find.text('250')), findsOneWidget);
     expect(tester.widget<ElevatedButton>(buy).onPressed, isNotNull);
     await tester.tapAt(const Offset(12, 12));
-    await tester.pump(const Duration(milliseconds: 250));
-    expect(overlay, findsOneWidget);
-    await tester.tap(find.descendant(of: overlay, matching: find.byIcon(Icons.close)));
     await tester.pumpAndSettle();
+    expect(overlay, findsNothing);
     await tester.ensureVisible(imageCard);
     await tester.pumpAndSettle();
     await tester.tap(imageCard);
