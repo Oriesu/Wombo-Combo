@@ -61,6 +61,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
   late PromptGameLogic logic;
   List<String> _teamsPrompts = const [];
   bool _waitingToStartTimer = false;
+  bool _generating123 = false;
   bool _statisticsGroupRecorded = false;
 
   bool get _isTruthDare => widget.game == SimplePromptGame.verdadReto;
@@ -289,8 +290,6 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     SimplePromptGame.yoNunca => (context.l10n.yoNuncaUpper, null),
     SimplePromptGame.quienMasProbable => (context.l10n.mostLikelyUpper, null),
     SimplePromptGame.terriblesDecisiones => (context.l10n.whatDoYouPreferUpper, null),
-    SimplePromptGame.oneTwoThree when _waitingToStartTimer => (context.l10n.startTimer, null),
-    SimplePromptGame.oneTwoThree when logic.showContent && _hasPlayers => (context.l10n.nextPlayer, null),
     SimplePromptGame.oneTwoThree => (context.l10n.nextChallenge, null),
     SimplePromptGame.equipos => (context.l10n.nextChallenge, LightButtonTone.first),
     SimplePromptGame.verdadReto => ('', null)
@@ -435,10 +434,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     if (_isTruthDare) return _buildTruthDareChoices(metrics);
 
     final (label, tone) = _mainAction();
-    final style = _isOneTwoThree && _waitingToStartTimer
-        ? GameActionButton.actionStyle(context, minimumSize: const Size(0, 50),
-            side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context) : AppEventPalette.neutralInk(Colors.white24)))
-        : tone != null && !AppEventPalette.isSeasonal
+    final style = tone != null && !AppEventPalette.isSeasonal
         ? GameActionButton.actionStyle(context, tone: tone)
         : ElevatedButton.styleFrom(
             backgroundColor: _accentColor(),
@@ -453,16 +449,18 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
       width: double.infinity,
       height: metrics.mainActionHeight,
       child: ElevatedButton(
-        onPressed: () {
+        onPressed: _isOneTwoThree && (_waitingToStartTimer || _generating123) ? null : () async {
           AppAudioController.instance.playTick();
-          if (_isOneTwoThree && _waitingToStartTimer) {
-            setState(() {
-              _waitingToStartTimer = false;
-            });
-            logic.startTimer();
+          if (!_isOneTwoThree) {
+            await _generatePrompt();
             return;
           }
-          _generatePrompt();
+          setState(() => _generating123 = true);
+          try {
+            await _generatePrompt();
+          } finally {
+            if (mounted) setState(() => _generating123 = false);
+          }
         },
         style: style.merge(ElevatedButton.styleFrom(
           padding: EdgeInsets.symmetric(horizontal: metrics.mainActionHeight * 0.08),
@@ -470,10 +468,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
           elevation: 6,
           shadowColor: Colors.black.withValues(alpha: 0.4)
         )),
-        child: _isOneTwoThree && _waitingToStartTimer
-            ? Text(label, textAlign: TextAlign.center, style: TextStyle(
-                fontWeight: FontWeight.w700, fontSize: metrics.mainLabelFontSize))
-            : LayoutBuilder(
+        child: LayoutBuilder(
           builder: (context, button) {
             final side = metrics.mainIconSide;
             final icon = Image.asset(_iconPath(), width: side, height: side, fit: BoxFit.contain, excludeFromSemantics: true);
@@ -962,6 +957,28 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
 
   Widget _buildFooter() {
     final backButton = _buildBackButton();
+
+    if (_isOneTwoThree) {
+      return Padding(
+        padding: const EdgeInsets.fromLTRB(16, 6, 16, 12),
+        child: Row(children: [
+          backButton,
+          const SizedBox(width: 10),
+          Expanded(child: ElevatedButton(
+            onPressed: _waitingToStartTimer && !_generating123 ? () {
+              AppAudioController.instance.playTick();
+              setState(() => _waitingToStartTimer = false);
+              logic.startTimer();
+            } : null,
+            style: GameActionButton.actionStyle(context, minimumSize: const Size(0, 50),
+              side: BorderSide(color: AppEventPalette.isSeasonal
+                ? AppEventPalette.actionBorder(context) : AppEventPalette.neutralInk(Colors.white24))),
+            child: Text(context.l10n.startTimer, textAlign: TextAlign.center,
+              style: TextStyle(fontWeight: FontWeight.w700, fontSize: LayoutMetrics.font(context, 15)))
+          ))
+        ])
+      );
+    }
 
     if (!_canViewTeams) {
       return Align(alignment: Alignment.centerLeft, child: backButton);

@@ -17,7 +17,7 @@ void main() {
     supportedLocales: AppLocalizations.supportedLocales,
     builder: (_, child) => DefaultAssetBundle(bundle: AppEventThemeController.instance.bundle, child: child!),
     home: VersusBannerHost(child: VersusPresentationScope(
-      anonymous: false, drinkingEnabled: true,
+      anonymous: false, drinkingEnabled: true, onNextChallenge: rules ? () {} : null,
       child: VersusGameFrame(
         title: 'Test', players: const ['Ana', 'Bea'], onBack: () {},
         content: const SizedBox.shrink(), instructions: 'Rules', showBetPrompt: true,

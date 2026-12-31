@@ -44,15 +44,25 @@ void main() {
         expectNextChallenge(tester);
       } else {
         expect(style(tester, 'Next Challenge').backgroundColor!.resolve({}), const Color(0xFFE68F2C));
+        ElevatedButton action(String label) => tester.widget<ElevatedButton>(find.widgetWithText(ElevatedButton, label));
+        expect(action('Next Challenge').onPressed, isNotNull);
+        expect(action('Start Timer').onPressed, isNull);
         tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(const MethodChannel('home_widget'),
           (call) async => call.method == 'saveWidgetData' ? true : null);
         await tester.tap(find.text('Next Challenge'));
         await tester.pumpAndSettle();
-        final timerColor = style(tester, 'Start Timer').backgroundColor!.resolve({});
-        expect(timerColor, first);
+        expect(action('Next Challenge').onPressed, isNull);
+        expect(action('Start Timer').onPressed, isNotNull);
+        expect(style(tester, 'Start Timer').backgroundColor!.resolve({}), first);
         await tester.tap(find.text('Start Timer'));
         await tester.pump(Duration.zero);
-        expect(style(tester, 'Next Player').backgroundColor!.resolve({}), const Color(0xFFE68F2C));
+        expect(action('Start Timer').onPressed, isNull);
+        expect(action('Next Challenge').onPressed, isNotNull);
+        expect(style(tester, 'Next Challenge').backgroundColor!.resolve({}), const Color(0xFFE68F2C));
+        await tester.tap(find.text('Next Challenge'));
+        await tester.pumpAndSettle();
+        expect(action('Next Challenge').onPressed, isNull);
+        expect(action('Start Timer').onPressed, isNotNull);
         await tester.pumpWidget(const SizedBox.shrink());
       }
     });

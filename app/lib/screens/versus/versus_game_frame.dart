@@ -12,6 +12,7 @@ import '../../top_bar/appearance/app_drinking_rules_controller.dart';
 import 'versus_drinking_prompt.dart';
 import '../../l10n/l10n.dart';
 import 'versus_text.dart';
+import '../generic/generic_layout_metrics.dart';
 
 /// Marks a Versus route whose banner is owned by the round-independent shell.
 /// This keeps the mounted AdWidget alive when the minigame changes.
@@ -26,12 +27,15 @@ class VersusBannerHost extends InheritedWidget {
 
 /// Presentation of random Versus without named participants.
 class VersusPresentationScope extends InheritedWidget {
-  const VersusPresentationScope({super.key, required this.anonymous, this.onPlayed, this.onRules, this.drinkingEnabled, required super.child});
+  const VersusPresentationScope({super.key, required this.anonymous, this.onPlayed, this.onRules, this.onNextChallenge,
+    this.fixed = false, this.drinkingEnabled, required super.child});
 
   final bool anonymous;
   final bool? drinkingEnabled;
   final VoidCallback? onPlayed;
   final VoidCallback? onRules;
+  final VoidCallback? onNextChallenge;
+  final bool fixed;
 
   static VoidCallback? rulesAction(BuildContext context) =>
       context.dependOnInheritedWidgetOfExactType<VersusPresentationScope>()?.onRules;
@@ -47,7 +51,8 @@ class VersusPresentationScope extends InheritedWidget {
 
   @override
   bool updateShouldNotify(VersusPresentationScope oldWidget) =>
-      anonymous != oldWidget.anonymous || drinkingEnabled != oldWidget.drinkingEnabled || onRules != oldWidget.onRules;
+      anonymous != oldWidget.anonymous || drinkingEnabled != oldWidget.drinkingEnabled || onRules != oldWidget.onRules ||
+      onNextChallenge != oldWidget.onNextChallenge || fixed != oldWidget.fixed;
 }
 
 /// Full-screen game layout with GamePanel surfaces and bottom actions. Next is supplied only after a game ends.
@@ -124,8 +129,10 @@ class VersusGameFrame extends StatelessWidget {
         : AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.lightPrimaryText
         : (AppEventPalette.isSeasonal ? AppEventPalette.secondary(context)
             : AppAccessibility.readableAccentText(context, const Color(0xFFFFA9DA)));
-    final rulesNext = !showContent && instructions != null && next != null;
-    final buttonLabel = next != null
+    final scope = context.dependOnInheritedWidgetOfExactType<VersusPresentationScope>();
+    final rulesNext = !showContent && instructions != null ? (scope == null ? next : scope.onNextChallenge) : null;
+    final footerNext = showContent && !(scope?.fixed ?? false) ? next : null;
+    final buttonLabel = footerNext != null
         ? context.l10n.nextChallenge
         : start != null ? t.value('start') : null;
 
@@ -178,32 +185,16 @@ class VersusGameFrame extends StatelessWidget {
                           child: ElevatedButton(
                             onPressed: () {
                               AppAudioController.instance.playTick();
-                              if (start != null || (next != null && !showContent && result == null)) {
+                              if (start != null) {
                                 VersusPresentationScope.recordPlayed(context);
                               }
-                              (next ?? start)?.call();
+                              (footerNext ?? start)?.call();
                             },
-                            style: rulesNext
-                                ? LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-                                    backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : AppEventPalette.versusCellColor,
-                                    foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
-                                    minimumSize: const Size(0, 78),
-                                    shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
-                                      side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.actionBorder(context)) : BorderSide.none)
-                                  ), useDarkTone: true)
-                                : GameActionButton.actionStyle(context, minimumSize: const Size(0, 50),
-                                    side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context)
-                                      : (highContrast ? AppEventPalette.uiWhite : AppEventPalette.neutralInk(Colors.white24)),
-                                      width: AppEventPalette.isSeasonal ? 1.5 : 1)),
-                            child: rulesNext ? Column(
-                              mainAxisSize: MainAxisSize.min,
-                              children: [
-                                Image.asset('assets/icons/versus.webp', width: 30, height: 30, fit: BoxFit.contain, excludeFromSemantics: true),
-                                const SizedBox(height: 4),
-                                Text(buttonLabel, textAlign: TextAlign.center, style: TextStyle(
-                                  fontWeight: FontWeight.w700, fontSize: LayoutMetrics.font(context, 15)))
-                              ]
-                            ) : Text(buttonLabel, textAlign: TextAlign.center, style: TextStyle(
+                            style: GameActionButton.actionStyle(context, minimumSize: const Size(0, 50),
+                              side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context)
+                                : (highContrast ? AppEventPalette.uiWhite : AppEventPalette.neutralInk(Colors.white24)),
+                                width: AppEventPalette.isSeasonal ? 1.5 : 1)),
+                            child: Text(buttonLabel, textAlign: TextAlign.center, style: TextStyle(
                               fontWeight: FontWeight.w700, fontSize: LayoutMetrics.font(context, 15)))
                           )
                         )
@@ -341,6 +332,39 @@ class VersusGameFrame extends StatelessWidget {
                               ),
                               padding: const EdgeInsets.symmetric(horizontal: 52, vertical: 14)
                             ),
+                            if (rulesNext != null) ...[
+                              SizedBox(height: MediaQuery.sizeOf(context).height * 0.045),
+                              FractionallySizedBox(
+                                widthFactor: GenericLayoutMetrics.mainButtonWidthFraction,
+                                child: SizedBox(
+                                  height: (MediaQuery.sizeOf(context).height * 0.975 * 0.112).clamp(48.0, double.infinity).toDouble(),
+                                  child: ElevatedButton(
+                                    onPressed: () {
+                                      AppAudioController.instance.playTick();
+                                      rulesNext();
+                                    },
+                                    style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+                                      backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : AppEventPalette.versusCellColor,
+                                      foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
+                                      shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
+                                        side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.actionBorder(context)) : BorderSide.none)
+                                    )),
+                                    child: LayoutBuilder(builder: (context, bounds) {
+                                      final side = bounds.maxHeight * 0.385;
+                                      return Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                                        Flexible(child: Image.asset('assets/icons/versus.webp', width: side, height: side,
+                                          fit: BoxFit.contain, excludeFromSemantics: true)),
+                                        SizedBox(height: bounds.maxHeight * 0.055),
+                                        Flexible(child: FittedBox(fit: BoxFit.scaleDown,
+                                          child: Text(context.l10n.nextChallenge, textAlign: TextAlign.center,
+                                            style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700))))
+                                      ]);
+                                    })
+                                  )
+                                )
+                              ),
+                              const SizedBox(height: 12)
+                            ],
                             if ((instructions?.isNotEmpty ?? false) || instructionsContent != null) ...[
                               const SizedBox(height: 12),
                               panel(
