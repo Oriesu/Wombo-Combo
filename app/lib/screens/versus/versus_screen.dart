@@ -70,6 +70,11 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
   bool _drawingRound = false;
   int _round = 0;
   int _lastRecordedRound = 0;
+  int _gameRevision = 0;
+
+  void _returnToRules() {
+    if (mounted) setState(() => _gameRevision++);
+  }
 
   void _recordPlayed() {
     final challenge = _challenge;
@@ -208,12 +213,13 @@ class _VersusScreenState extends State<VersusScreen> with GamePlayClock<VersusSc
                 // Keep physical challenges mounted and update only their copy.
                 // Minigames have state (timers, cards, scores) and must reset.
                 key: challenge.onPhone
-                    ? ValueKey<int>(_round)
+                    ? ValueKey<(int, int)>((_round, _gameRevision))
                     : const ValueKey<String>('physical'),
                 child: VersusPresentationScope(
                   anonymous: widget.players.length < 2,
                   drinkingEnabled: widget.drinkingEnabled,
                   onPlayed: _recordPlayed,
+                  onRules: _returnToRules,
                   child: switch (challenge) {
         VersusChallenge.ticTacToe => VersusTicTacToeScreen(
           players: duelists, onNext: _nextRound, onBack: _exit),

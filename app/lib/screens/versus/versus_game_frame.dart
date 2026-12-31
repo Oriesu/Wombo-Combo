@@ -26,11 +26,15 @@ class VersusBannerHost extends InheritedWidget {
 
 /// Presentation of random Versus without named participants.
 class VersusPresentationScope extends InheritedWidget {
-  const VersusPresentationScope({super.key, required this.anonymous, this.onPlayed, this.drinkingEnabled, required super.child});
+  const VersusPresentationScope({super.key, required this.anonymous, this.onPlayed, this.onRules, this.drinkingEnabled, required super.child});
 
   final bool anonymous;
   final bool? drinkingEnabled;
   final VoidCallback? onPlayed;
+  final VoidCallback? onRules;
+
+  static VoidCallback? rulesAction(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<VersusPresentationScope>()?.onRules;
 
   static void recordPlayed(BuildContext context) =>
       context.getInheritedWidgetOfExactType<VersusPresentationScope>()?.onPlayed?.call();
@@ -43,7 +47,7 @@ class VersusPresentationScope extends InheritedWidget {
 
   @override
   bool updateShouldNotify(VersusPresentationScope oldWidget) =>
-      anonymous != oldWidget.anonymous || drinkingEnabled != oldWidget.drinkingEnabled;
+      anonymous != oldWidget.anonymous || drinkingEnabled != oldWidget.drinkingEnabled || onRules != oldWidget.onRules;
 }
 
 /// Full-screen game layout with GamePanel surfaces and bottom actions. Next is supplied only after a game ends.
@@ -88,12 +92,21 @@ class VersusGameFrame extends StatelessWidget {
   final String? status;
 
   @override
-  Widget build(BuildContext context) => ListenableBuilder(
-    listenable: AppDrinkingRulesController.instance,
-    builder: (context, _) => _build(context)
-  );
+  Widget build(BuildContext context) {
+    final rulesAction = showContent ? VersusPresentationScope.rulesAction(context) : null;
+    return PopScope<Object?>(
+      canPop: rulesAction == null,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) rulesAction?.call();
+      },
+      child: ListenableBuilder(
+        listenable: AppDrinkingRulesController.instance,
+        builder: (context, _) => _build(context, rulesAction: rulesAction)
+      )
+    );
+  }
 
-  Widget _build(BuildContext context) {
+  Widget _build(BuildContext context, {VoidCallback? rulesAction}) {
     final t = VersusText.of(context);
     final anonymous = VersusPresentationScope.isAnonymous(context);
     final displayPlayers = showPlayers && !anonymous;
@@ -154,7 +167,7 @@ class VersusGameFrame extends StatelessWidget {
                     children: [
                       GameBackButton(
                         label: context.l10n.back,
-                        onPressed: onBack,
+                        onPressed: rulesAction ?? onBack,
                         iconSize: LayoutMetrics.icon(context, 16),
                         radius: 10,
                         minimumSize: const Size(86, 48)
