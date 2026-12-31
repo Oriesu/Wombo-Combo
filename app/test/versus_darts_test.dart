@@ -55,6 +55,13 @@ void main() {
     final horizontal = find.byKey(const ValueKey('darts-horizontal-marker'));
     final vertical = find.byKey(const ValueKey('darts-vertical-marker'));
     final score = find.byKey(const ValueKey('darts-shot-score'));
+    final board = tester.getRect(find.byKey(const ValueKey('darts-board')));
+    final horizontalTrack = tester.getRect(find.byKey(const ValueKey('darts-horizontal-track')));
+    final verticalTrack = tester.getRect(find.byKey(const ValueKey('darts-vertical-track')));
+    expect(horizontalTrack.left, board.left);
+    expect(horizontalTrack.width, board.width);
+    expect(verticalTrack.top, board.top);
+    expect(verticalTrack.height, board.height);
     for (var shot = 0; shot < 6; shot++) {
       expect(horizontal, findsOneWidget);
       expect(vertical, findsNothing);

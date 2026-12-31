@@ -112,6 +112,7 @@ class _DartsScreenState extends State<VersusDartsScreen> {
     return Semantics(
       label: text.value(horizontal ? 'dartsHorizontal' : 'dartsVertical'),
       child: SizedBox(
+        key: ValueKey(horizontal ? 'darts-horizontal-track' : 'darts-vertical-track'),
         width: horizontal ? length : 24, height: horizontal ? 24 : length,
         child: DecoratedBox(
           decoration: BoxDecoration(color: Colors.black87, borderRadius: BorderRadius.circular(8), border: Border.all(color: Colors.white38)),
@@ -184,21 +185,32 @@ class _DartsScreenState extends State<VersusDartsScreen> {
             const SizedBox(height: 12),
             Row(
               mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                SizedBox.square(
-                  dimension: size,
-                  child: Semantics(
-                    image: true, label: text.value('darts'),
-                    child: CustomPaint(painter: _DartsBoardPainter(point: _lastPoint))
-                  )
+                Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    SizedBox.square(
+                      key: const ValueKey('darts-board'), dimension: size,
+                      child: Semantics(
+                        image: true, label: text.value('darts'),
+                        child: CustomPaint(painter: _DartsBoardPainter(point: _lastPoint))
+                      )
+                    ),
+                    if (!_showResult && !_game.finished) ...[
+                      const SizedBox(height: 8),
+                      _track(horizontal: true, reduced: reduced, length: size, text: text)
+                    ]
+                  ]
                 ),
-                const SizedBox(width: 8),
-                if (!_showResult && !_game.finished) _track(horizontal: false, reduced: reduced, length: size, text: text)
+                if (!_showResult && !_game.finished) ...[
+                  const SizedBox(width: 8),
+                  _track(horizontal: false, reduced: reduced, length: size, text: text)
+                ]
               ]
             ),
             const SizedBox(height: 10),
             if (!_showResult && !_game.finished) ...[
-              _track(horizontal: true, reduced: reduced, length: size, text: text),
               const SizedBox(height: 8),
               GameActionButton.turn(context, player: _game.player, label: text.value('precisionStop'), onPressed: _stopAxis,
                 minimumHeight: 52, fontSize: 17, fontWeight: FontWeight.w700)
