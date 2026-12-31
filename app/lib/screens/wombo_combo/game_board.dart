@@ -67,8 +67,9 @@ class GameBoard extends StatelessWidget {
       case BoardCellType.end:
         return const Color(0xFF483D8B);
       case BoardCellType.rule:
-      case BoardCellType.versus:
         return const Color(0xFFFF4500);
+      case BoardCellType.versus:
+        return const Color(0xFF856554);
       case BoardCellType.challenge:
         return const Color(0xFFFF00CC);
       case BoardCellType.yoNunca:
@@ -223,7 +224,7 @@ class GameBoard extends StatelessWidget {
                   height: cellHeight,
                   child: Container(
                     decoration: BoxDecoration(
-                      color: _getCellColor(cell.type).withValues(alpha: 0.9),
+                      color: cell.type == BoardCellType.versus ? _getCellColor(cell.type) : _getCellColor(cell.type).withValues(alpha: 0.9),
                       border: Border(top: topBorder, bottom: bottomBorder, left: leftBorder, right: edgeBorder)
                     ),
                     child: Stack(
