@@ -230,8 +230,8 @@ class _HigherLowerState extends State<VersusHigherLowerScreen> {
             // Same vertical alignment for both results, directly above the
             // visible card. Reveal the previous player's score only once
             // both players have completed all five predictions.
-            SizedBox(
-              height: LayoutMetrics.containerHeight(available.height, 0.105),
+            ConstrainedBox(
+              constraints: BoxConstraints(minHeight: LayoutMetrics.containerHeight(available.height, 0.12)),
               child: Row(
                 children: [
                   for (var player = 0; player < 2; player++)

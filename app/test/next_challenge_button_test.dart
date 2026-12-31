@@ -67,9 +67,10 @@ void main() {
     expect(advances, 1);
   });
 
+  final screenSizes = ValueVariant<Size>({const Size(390, 844), const Size(800, 600)});
   testWidgets('Higher or Lower switches from the second player color to Button 1 at the end', (tester) async {
     var advances = 0;
-    tester.view.physicalSize = const Size(390, 844);
+    tester.view.physicalSize = screenSizes.currentValue!;
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
@@ -94,5 +95,5 @@ void main() {
     expectNextChallenge(tester);
     await tap('Next Challenge');
     expect(advances, 1);
-  });
+  }, variant: screenSizes);
 }
