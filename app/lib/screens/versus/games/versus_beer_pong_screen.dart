@@ -34,7 +34,6 @@ class _VersusBeerPongScreenState extends State<VersusBeerPongScreen> with Single
   Offset? _dragStart;
   Offset _dragDelta = Offset.zero;
   Offset _flightStart = Offset.zero;
-  bool _controls = false;
   bool _dragging = false;
 
   bool get _canShoot => _game.canShoot && _flight == null;
@@ -134,7 +133,7 @@ class _VersusBeerPongScreenState extends State<VersusBeerPongScreen> with Single
         child: Stack(children: [
           Positioned.fill(child: CustomPaint(painter: _BeerPongPainter(
             cups: _game.remaining, aim: _aim, power: _power, flight: _flight,
-            showBall: _game.canShoot, showGuide: _controls || MediaQuery.accessibleNavigationOf(context),
+            showBall: _game.canShoot, showGuide: _dragging,
             drag: _dragging ? _dragDelta * .32 : Offset.zero, flightStart: _flightStart, motion: _motion, highContrast: AppAccessibility.highContrast(context)
           ))),
           if (_canShoot) Positioned(
@@ -168,22 +167,6 @@ class _VersusBeerPongScreenState extends State<VersusBeerPongScreen> with Single
     ]
   ));
 
-  Widget _slider({required String key, required String label, required String shownValue, required double value,
-    required double min, required double max, required int divisions, required ValueChanged<double> onChanged,
-    required String Function(double) semanticValue}) => Column(
-    crossAxisAlignment: CrossAxisAlignment.stretch,
-    children: [
-      Text('$label: $shownValue', textAlign: TextAlign.center,
-        style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white), fontWeight: FontWeight.w700)),
-      Directionality(textDirection: TextDirection.ltr, child: Semantics(
-        label: label, child: Slider(
-          key: ValueKey(key), value: value, min: min, max: max, divisions: divisions, label: shownValue,
-          semanticFormatterCallback: semanticValue, onChanged: _canShoot ? onChanged : null
-        )
-      ))
-    ]
-  );
-
   Widget _button(BuildContext context, String label, VoidCallback? callback, String key) => SizedBox(
     width: double.infinity, child: ElevatedButton(
       key: ValueKey(key), onPressed: callback, style: GameActionButton.actionStyle(context,
@@ -200,7 +183,6 @@ class _VersusBeerPongScreenState extends State<VersusBeerPongScreen> with Single
     final winner = _game.winner;
     final finished = winner != null;
     final waiting = _game.waitingForNext;
-    final showControls = _controls || MediaQuery.accessibleNavigationOf(context);
     return VersusGameFrame(
       title: text.value('beerPong'), players: widget.players, onBack: widget.onBack,
       showTitle: !_started, showPlayers: !_started, showBetPrompt: !_started,
@@ -225,25 +207,6 @@ class _VersusBeerPongScreenState extends State<VersusBeerPongScreen> with Single
             PlayerName(widget.players[1], prefix: '${text.value('clockPass')} ', textAlign: TextAlign.center,
               style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white))),
             _button(context, text.value('start'), _nextPlayer, 'beer-pong-next-player')
-          ] else if (!finished) ...[
-            if (!MediaQuery.accessibleNavigationOf(context))
-              IconButton(
-                key: const ValueKey('beer-pong-controls'),
-                tooltip: text.value('beerPongAim'),
-                onPressed: _canShoot ? () => setState(() => _controls = !_controls) : null,
-                isSelected: _controls,
-                icon: const Icon(Icons.tune),
-                color: AppEventPalette.lightTextColor(Colors.white)
-              ),
-            if (showControls) ...[
-              _slider(key: 'beer-pong-aim', label: text.value('beerPongAim'), shownValue: '${_aim.round()}°', value: _aim,
-                min: -BeerPong.maxAngle, max: BeerPong.maxAngle, divisions: BeerPong.maxAngle.toInt() * 2,
-                onChanged: (value) => setState(() => _aim = value), semanticValue: (value) => '${value.round()}°'),
-              _slider(key: 'beer-pong-power', label: text.value('beerPongPower'), shownValue: '${(_power * 100).round()}%', value: _power,
-                min: 0, max: 1, divisions: 100, onChanged: (value) => setState(() => _power = value),
-                semanticValue: (value) => '${(value * 100).round()}%'),
-              _button(context, text.value('beerPongShoot'), _canShoot ? _throw : null, 'beer-pong-throw')
-            ]
           ]
         ]
       )

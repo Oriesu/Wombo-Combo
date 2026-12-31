@@ -14,10 +14,10 @@ class BeerPong {
   static const cupRadiusY = .028;
   static const BeerPongPoint origin = (x: 0.0, y: .9);
   static const List<BeerPongPoint> cups = [
-    (x: 0.0, y: .41),
-    (x: -.115, y: .33), (x: .115, y: .33),
-    (x: -.23, y: .25), (x: 0.0, y: .25), (x: .23, y: .25),
-    (x: -.345, y: .17), (x: -.115, y: .17), (x: .115, y: .17), (x: .345, y: .17)
+    (x: 0.0, y: .34),
+    (x: -.19, y: .26), (x: .19, y: .26),
+    (x: -.38, y: .18), (x: 0.0, y: .18), (x: .38, y: .18),
+    (x: -.57, y: .10), (x: -.19, y: .10), (x: .19, y: .10), (x: .57, y: .10)
   ];
 
   static BeerPongFlick? flick({required double dx, required double dy, required double upwardSpeed, required double height}) {
