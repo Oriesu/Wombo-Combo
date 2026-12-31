@@ -36,6 +36,7 @@ class _DartsScreenState extends State<VersusDartsScreen> {
   DartsHit? _lastHit;
   int _lastPlayer = 0;
   int _shot = 0;
+  int _verticalStartMs = 0;
 
   @override
   void dispose() {
@@ -47,7 +48,8 @@ class _DartsScreenState extends State<VersusDartsScreen> {
 
   double _axis(bool horizontal, bool reduced) {
     final period = horizontal ? (reduced ? 3300 : 1850) : (reduced ? 3900 : 2230);
-    final phase = (_clock.elapsedMilliseconds / period + _shot * (horizontal ? .173 : .317)) % 1;
+    final elapsed = _clock.elapsedMilliseconds - (horizontal ? 0 : _verticalStartMs);
+    final phase = (elapsed / period + _shot * (horizontal ? .173 : .317)) % 1;
     return (phase < .5 ? phase * 4 - 1 : 3 - phase * 4) * 1.10;
   }
 
@@ -70,7 +72,10 @@ class _DartsScreenState extends State<VersusDartsScreen> {
     if (!_started || _showResult || _game.finished) return;
     final reduced = AppAccessibility.reduceMotion(context);
     if (_lockedX == null) {
-      setState(() => _lockedX = _axis(true, reduced));
+      setState(() {
+        _lockedX = _axis(true, reduced);
+        _verticalStartMs = _clock.elapsedMilliseconds;
+      });
       return;
     }
     final point = Offset(_lockedX!, _axis(false, reduced));
@@ -93,6 +98,7 @@ class _DartsScreenState extends State<VersusDartsScreen> {
     setState(() {
       _showResult = false;
       _lockedX = null;
+      _verticalStartMs = 0;
       _lastPoint = null;
       _lastHit = null;
       _shot++;
@@ -119,9 +125,10 @@ class _DartsScreenState extends State<VersusDartsScreen> {
                   Align(alignment: Alignment.center, child: SizedBox(
                     width: horizontal ? 2 : 18, height: horizontal ? 18 : 2, child: const ColoredBox(color: Colors.white54)
                   )),
-                  Align(
+                  if (horizontal || _lockedX != null) Align(
                     alignment: horizontal ? Alignment(fraction * 2 - 1, 0) : Alignment(0, fraction * 2 - 1),
-                    child: Container(width: horizontal ? 9 : 18, height: horizontal ? 18 : 9,
+                    child: Container(key: ValueKey(horizontal ? 'darts-horizontal-marker' : 'darts-vertical-marker'),
+                      width: horizontal ? 9 : 18, height: horizontal ? 18 : 9,
                       decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(4)))
                   )
                 ]
@@ -193,12 +200,11 @@ class _DartsScreenState extends State<VersusDartsScreen> {
             if (!_showResult && !_game.finished) ...[
               _track(horizontal: true, reduced: reduced, length: size, text: text),
               const SizedBox(height: 8),
-              Text(_lockedX == null ? '↔  1/2' : '↕  2/2', style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white))),
               GameActionButton.turn(context, player: _game.player, label: text.value('precisionStop'), onPressed: _stopAxis,
                 minimumHeight: 52, fontSize: 17, fontWeight: FontWeight.w700)
             ],
             if (_showResult && _lastHit != null) ...[
-              Text('${_lastHit!.label} = ${_lastHit!.points}', semanticsLabel: '${_lastHit!.points} ${text.value('precisionPoints')}',
+              Text('${_lastHit!.points}', key: const ValueKey('darts-shot-score'), semanticsLabel: '${_lastHit!.points} ${text.value('precisionPoints')}',
                 style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white), fontWeight: FontWeight.w800,
                   fontSize: LayoutMetrics.font(context, 20))),
               if (!_game.finished) GameActionButton.turn(context, player: _game.waitingForNext ? 1 - _game.player : _game.player,

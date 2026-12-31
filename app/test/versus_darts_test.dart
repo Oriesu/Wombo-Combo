@@ -52,19 +52,27 @@ void main() {
     await tester.pumpWidget(MaterialApp(home: VersusGameFrameTestHost()));
     await tester.tap(find.text('Start'));
     await tester.pump();
+    final horizontal = find.byKey(const ValueKey('darts-horizontal-marker'));
+    final vertical = find.byKey(const ValueKey('darts-vertical-marker'));
+    final score = find.byKey(const ValueKey('darts-shot-score'));
     for (var shot = 0; shot < 6; shot++) {
+      expect(horizontal, findsOneWidget);
+      expect(vertical, findsNothing);
       await tester.ensureVisible(find.text('STOP!'));
       await tester.tap(find.text('STOP!'));
       await tester.pump();
-      expect(find.text('↕  2/2'), findsOneWidget);
+      expect(vertical, findsOneWidget);
+      expect(score, findsNothing);
       await tester.tap(find.text('STOP!'));
       await tester.pump();
+      expect(score, findsOneWidget);
+      expect(int.tryParse(tester.widget<Text>(score).data!), isNotNull);
       if (shot < 5) {
         final next = find.text('Next Player');
         await tester.ensureVisible(next);
         await tester.tap(next);
         await tester.pump();
-        expect(find.text('↔  1/2'), findsOneWidget);
+        expect(vertical, findsNothing);
       }
     }
     await tester.pumpWidget(const SizedBox.shrink());
