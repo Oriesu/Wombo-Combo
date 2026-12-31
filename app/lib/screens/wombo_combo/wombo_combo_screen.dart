@@ -41,6 +41,8 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
 
   final TextEditingController _newPlayerNameController = TextEditingController();
   late final WomboComboLogic _logic;
+  Completer<void>? _dicePresented;
+  int? _presentedDiceValue;
   bool _launchingBoardVersus = false;
 
   Future<void> _launchBoardVersus(WomboComboLogic logic, VersusChallenge challenge) async {
@@ -64,8 +66,24 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
   @override
   void initState() {
     super.initState();
-    _logic = WomboComboLogic(players: widget.players, withAlcohol: widget.withAlcohol,
+    _logic = WomboComboLogic(players: widget.players, withAlcohol: widget.withAlcohol, presentFinalDice: _waitForFinalDice,
       l10n: lookupAppLocalizations(WidgetsBinding.instance.platformDispatcher.locale));
+  }
+
+  Future<void> _waitForFinalDice(int value) {
+    final previous = _dicePresented;
+    if (previous != null && !previous.isCompleted) previous.complete();
+    final presented = Completer<void>();
+    _dicePresented = presented;
+    _presentedDiceValue = value;
+    return presented.future;
+  }
+
+  void _markDiceFrame(int value, Completer<void>? presented) {
+    if (presented == null || presented.isCompleted || _presentedDiceValue != value) return;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted && identical(_dicePresented, presented) && !presented.isCompleted) presented.complete();
+    });
   }
 
   @override
@@ -183,6 +201,8 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                           Selector<WomboComboLogic,
                             ({
                               bool rolling,
+                              bool presenting,
+                              bool landing,
                               bool timerActive,
                               bool cooldown,
                               bool victory,
@@ -191,6 +211,8 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
                             })>(
                               selector: (_, logic) => (
                                 rolling: logic.isRolling,
+                                presenting: logic.isPresentingDice,
+                                landing: logic.isResolvingLanding,
                                 timerActive: logic.is123Active,
                                 cooldown: logic.isDiceButtonDisabled,
                                 victory: logic.showVictoryScreen,
@@ -445,7 +467,7 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
   }
 
   Widget _buildBottomButtons(BuildContext context, WomboComboLogic gameLogic) {
-    final isDiceDisabled = gameLogic.isRolling || gameLogic.is123Active ||
+    final isDiceDisabled = gameLogic.isRolling || gameLogic.is123Active || gameLogic.isResolvingLanding ||
         gameLogic.isDiceButtonDisabled || gameLogic.showVictoryScreen || gameLogic.players.isEmpty;
 
     return LayoutBuilder(
@@ -528,8 +550,25 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
   }
 
   Widget _buildDiceImage(WomboComboLogic gameLogic, double size) {
-    final image = Image.asset('assets/dados/dado${gameLogic.diceValue}.webp', width: size, height: size);
-    if (gameLogic.isRolling && !AppAccessibility.reduceMotion(context)) {
+    final value = gameLogic.diceValue;
+    final presented = _dicePresented;
+    Widget fallback() => Text('$value', style: TextStyle(fontSize: size * .5, fontWeight: FontWeight.w800));
+    if (gameLogic.isPresentingDice) {
+      return Image.asset(
+        'assets/dados/dado$value.webp', key: ValueKey('final-dice-$value'), width: size, height: size,
+        frameBuilder: (context, child, frame, synchronous) {
+          if (frame != null || synchronous) _markDiceFrame(value, presented);
+          return child;
+        },
+        errorBuilder: (context, error, stackTrace) {
+          _markDiceFrame(value, presented);
+          return fallback();
+        }
+      );
+    }
+    final image = Image.asset('assets/dados/dado$value.webp', width: size, height: size,
+      errorBuilder: (context, error, stackTrace) => fallback());
+    if (gameLogic.isRolling && gameLogic.movingPlayerIndex == null && !AppAccessibility.reduceMotion(context)) {
       return AnimatedSwitcher(
         duration: AppAccessibility.duration(context, const Duration(milliseconds: 150)),
         child: image
@@ -540,6 +579,9 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
 
   @override
   void dispose() {
+    final presented = _dicePresented;
+    if (presented != null && !presented.isCompleted) presented.complete();
+    _dicePresented = null;
     _releaseDiceImages();
     _playersProvider?.removeListener(_syncPlayers);
     _logic.dispose();

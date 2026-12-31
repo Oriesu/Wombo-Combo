@@ -111,6 +111,9 @@ class WomboComboLogic extends ChangeNotifier {
   int currentPlayerIndex = 0;
   int diceValue = 6;
   bool isRolling = false;
+  bool isPresentingDice = false;
+  int _rollGeneration = 0;
+  Completer<void>? _presentationCancelled;
   bool showPlayersMenu = false;
   bool is123Active = false;
   bool isDiceButtonDisabled = false;
@@ -143,12 +146,14 @@ class WomboComboLogic extends ChangeNotifier {
 
   // Normal uses its own initial layout, without rule and drinking-action cells.
   final bool withAlcohol;
+  final Future<void> Function(int)? presentFinalDice;
   bool _statisticsStarted = false;
 
   WomboComboLogic({
     required List<String> players,
     required AppLocalizations l10n,
-    bool withAlcohol = true
+    bool withAlcohol = true,
+    this.presentFinalDice
   }) : withAlcohol = includesDrinkingPrompts && withAlcohol, _l10n = l10n {
     _boardConfig = _createInitialBoardConfig();
     _players = List<String>.unmodifiable(players);
@@ -157,6 +162,7 @@ class WomboComboLogic extends ChangeNotifier {
   }
 
   bool get showDrinkingRules => withAlcohol;
+  bool get isResolvingLanding => _landingTimer != null || _activeCellType != null || showDiceOverlay;
 
   static bool hasOptionalDrinkingLabel(BoardCellType? type) => const <BoardCellType>{
     BoardCellType.yoNunca, BoardCellType.geek, BoardCellType.mostLikely,
@@ -181,6 +187,7 @@ class WomboComboLogic extends ChangeNotifier {
   @override
   void dispose() {
     _disposed = true;
+    _cancelDicePresentation();
     timer123Interval?.cancel();
     _diceRollTimer?.cancel();
     _diceButtonTimer?.cancel();
@@ -191,7 +198,11 @@ class WomboComboLogic extends ChangeNotifier {
 
   void updatePlayers(List<String> newPlayers) {
     if (_listsAreEqual(_players, newPlayers)) return;
-    if (movingPlayerIndex != null || _landingTimer != null) {
+    if (isRolling || movingPlayerIndex != null || _landingTimer != null) {
+      _cancelDicePresentation();
+      _diceRollTimer?.cancel();
+      _diceRollTimer = null;
+      isPresentingDice = false;
       _landingTimer?.cancel();
       _landingTimer = null;
       movingPlayerIndex = null;
@@ -398,7 +409,7 @@ class WomboComboLogic extends ChangeNotifier {
   }
 
   void rollDice({bool reduceMotion = false}) {
-    if (isRolling || is123Active || isDiceButtonDisabled || _players.isEmpty || showVictoryScreen) {
+    if (isRolling || is123Active || isDiceButtonDisabled || isResolvingLanding || _players.isEmpty || showVictoryScreen) {
       return;
     }
 
@@ -409,6 +420,7 @@ class WomboComboLogic extends ChangeNotifier {
     unawaited(AchievementService.instance.recordWomboComboStarted());
     showTimeoutMessageFlag = false;
     isRolling = true;
+    final generation = ++_rollGeneration;
     _startDiceCooldown();
     _diceSoundStarted = true;
     AppAudioController.instance.playDiceRoll();
@@ -423,9 +435,7 @@ class WomboComboLogic extends ChangeNotifier {
         } while (newValue == previousValue);
         previousValue = newValue;
       }
-      diceValue = previousValue;
-      isRolling = false;
-      movePlayer(diceValue, reduceMotion: true);
+      unawaited(_presentAndMove(previousValue, generation, reduceMotion: true));
       return;
     }
 
@@ -459,8 +469,7 @@ class WomboComboLogic extends ChangeNotifier {
 
         if (step >= rollIntervals.length) {
           _diceRollTimer = null;
-          isRolling = false;
-          movePlayer(diceValue);
+          unawaited(_presentAndMove(diceValue, generation));
           return;
         }
 
@@ -470,6 +479,38 @@ class WomboComboLogic extends ChangeNotifier {
     }
 
     scheduleNextChange();
+  }
+
+  void _cancelDicePresentation() {
+    _rollGeneration++;
+    final cancelled = _presentationCancelled;
+    _presentationCancelled = null;
+    if (cancelled != null && !cancelled.isCompleted) cancelled.complete();
+  }
+
+  Future<void> _presentAndMove(int value, int generation, {bool reduceMotion = false}) async {
+    if (_disposed || generation != _rollGeneration) return;
+    diceValue = value;
+    isPresentingDice = true;
+    notifyListeners();
+    final present = presentFinalDice;
+    final cancelled = Completer<void>();
+    _presentationCancelled = cancelled;
+    try {
+      if (present != null) await Future.any<void>([present(value), cancelled.future]);
+    } catch (_) {
+      if (_disposed || generation != _rollGeneration) return;
+      isPresentingDice = false;
+      isRolling = false;
+      notifyListeners();
+      return;
+    } finally {
+      if (identical(_presentationCancelled, cancelled)) _presentationCancelled = null;
+    }
+    if (_disposed || generation != _rollGeneration || _players.isEmpty) return;
+    isPresentingDice = false;
+    isRolling = false;
+    movePlayer(value, reduceMotion: reduceMotion);
   }
 
   void movePlayer(int steps, {bool reduceMotion = false}) {
@@ -511,9 +552,8 @@ class WomboComboLogic extends ChangeNotifier {
     movementStartPosition = null;
     movementSteps = 0;
     isRolling = false;
-    notifyListeners();
 
-    _landingTimer = Timer(const Duration(milliseconds: 500), () {
+    _landingTimer = Timer(const Duration(milliseconds: 500), () async {
       _landingTimer = null;
       if (_disposed) return;
       if (position == 80) {
@@ -521,9 +561,11 @@ class WomboComboLogic extends ChangeNotifier {
         notifyListeners();
         unawaited(AchievementService.instance.recordWomboComboFinished());
       } else {
-        activateCell(position);
+        await activateCell(position);
+        if (!_disposed) notifyListeners();
       }
     });
+    notifyListeners();
   }
 
   Future<void> activateCell(int position) async {
@@ -790,6 +832,8 @@ class WomboComboLogic extends ChangeNotifier {
   }
 
   void restartGame() {
+    _cancelDicePresentation();
+    isPresentingDice = false;
     _statisticsStarted = false;
     _landingTimer?.cancel();
     _landingTimer = null;
