@@ -147,4 +147,25 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets('the complete square board fits a narrow phone without horizontal scrolling', (tester) async {
+    tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(407, 841);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    addTearDown(tester.view.resetPhysicalSize);
+    await tester.pumpWidget(MaterialApp(home: VersusBannerHost(child: VersusBarrierRaceScreen(
+      players: const ['Ana', 'Bea'], onBack: () {}, onNext: () {}
+    ))));
+    await tester.tap(find.text('Start'));
+    await tester.pumpAndSettle();
+    final board = tester.getRect(find.byKey(const ValueKey('barrier-board')));
+    final lastCell = tester.getRect(find.byKey(const ValueKey('barrier-cell-80')));
+    expect(board.width, board.height);
+    expect(board.left, greaterThanOrEqualTo(0));
+    expect(board.right, lessThanOrEqualTo(407));
+    expect(lastCell.right, closeTo(board.right, 0.01));
+    expect(lastCell.bottom, closeTo(board.bottom, 0.01));
+    expect(lastCell.width, closeTo(board.width / BarrierRace.size, 0.01));
+    expect(tester.takeException(), isNull);
+  });
+
 }

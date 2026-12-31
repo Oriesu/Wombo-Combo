@@ -57,8 +57,7 @@ class _VersusBarrierRaceScreenState extends State<VersusBarrierRaceScreen> {
     final tileColor = VersusTileStyle.faceDownColor(context);
     final border = VersusTileStyle.borderColor(context);
     final colors = [for (var player = 0; player < 2; player++) VersusTileStyle.markColor(context, player, background: tileColor)];
-    final minimum = AppAccessibility.minimumTouchSize * BarrierRace.size;
-    final side = math.max(minimum, math.min(available.width, 486.0));
+    final side = math.min(available.width, 486.0);
     final tile = side / BarrierRace.size;
     final moves = _placement == null ? _game.legalMoves : <int>{};
     final active = _game.winner == null;
@@ -91,22 +90,19 @@ class _VersusBarrierRaceScreenState extends State<VersusBarrierRaceScreen> {
         const SizedBox(height: 8),
         Directionality(
           textDirection: TextDirection.ltr,
-          child: SingleChildScrollView(
-            scrollDirection: Axis.horizontal,
-            child: SizedBox(
-              width: side, height: side,
-              child: Stack(children: [
-                for (var index = 0; index < BarrierRace.size * BarrierRace.size; index++)
-                  _cell(context, text, index, tile, tileColor, border, colors, moves),
-                for (final barrier in _game.barriers)
-                  _wall(barrier, tile, colors[barrier.owner]),
-                if (active && _placement != null)
-                  for (var row = 0; row < BarrierRace.size - 1; row++)
-                    for (var column = 0; column < BarrierRace.size - 1; column++)
-                      if (_game.canPlaceBarrier(row, column, _placement!))
-                        _anchor(text, row, column, tile, targetColor)
-              ])
-            )
+          child: SizedBox(
+            key: const ValueKey('barrier-board'), width: side, height: side,
+            child: Stack(children: [
+              for (var index = 0; index < BarrierRace.size * BarrierRace.size; index++)
+                _cell(context, text, index, tile, tileColor, border, colors, moves),
+              for (final barrier in _game.barriers)
+                _wall(barrier, tile, colors[barrier.owner]),
+              if (active && _placement != null)
+                for (var row = 0; row < BarrierRace.size - 1; row++)
+                  for (var column = 0; column < BarrierRace.size - 1; column++)
+                    if (_game.canPlaceBarrier(row, column, _placement!))
+                      _anchor(text, row, column, tile, targetColor)
+            ])
           )
         ),
         if (active) ...[
