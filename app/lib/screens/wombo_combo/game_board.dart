@@ -69,7 +69,7 @@ class GameBoard extends StatelessWidget {
       case BoardCellType.rule:
         return const Color(0xFFFF4500);
       case BoardCellType.versus:
-        return const Color(0xFF856554);
+        return AppEventPalette.versusCellColor;
       case BoardCellType.challenge:
         return const Color(0xFFFF00CC);
       case BoardCellType.yoNunca:

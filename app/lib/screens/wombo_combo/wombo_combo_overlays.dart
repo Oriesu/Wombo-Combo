@@ -265,19 +265,11 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
                             AppAudioController.instance.playTick();
                             gameLogic.start123Timer();
                           },
-                          style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
-                            backgroundColor: AppEventPalette.christmasInvertedStyle ? AppEventPalette.christmasInsetFill
-                              : AppEventPalette.isSeasonal ? AppEventPalette.action(context)
-                                : LightButtonTone.first.fill(context, const Color(0xFF00CCFF)),
-                            foregroundColor: AppEventPalette.christmasInvertedStyle ? AppEventPalette.christmasInsetForeground
-                              : AppEventPalette.isSeasonal ? AppEventPalette.actionText(context)
-                                : LightButtonTone.first.foreground(context, AppEventPalette.onBlueText(Colors.white)),
+                          style: GameActionButton.actionStyle(context,
                             padding: EdgeInsets.symmetric(horizontal: metrics.padding(32), vertical: metrics.gap(16)),
-                            shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
-                              side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.christmasInvertedStyle
-                              ? AppEventPalette.christmasInsetBorder : AppEventPalette.border(context)) : BorderSide.none),
-                            minimumSize: Size(metrics.dialogWidth() * 0.5, metrics.buttonHeight)
-                          )),
+                            minimumSize: Size(metrics.dialogWidth() * 0.5, metrics.buttonHeight),
+                            side: BorderSide(color: AppEventPalette.isSeasonal
+                              ? AppEventPalette.actionBorder(context) : AppEventPalette.neutralInk(Colors.white24))),
                           child: Text(
                             context.l10n.startTimer,
                             textAlign: TextAlign.center,

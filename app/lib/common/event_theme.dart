@@ -326,6 +326,7 @@ class EventAssetBundle extends CachingAssetBundle {
 }
 
 class AppEventPalette {
+  static const versusCellColor = Color(0xFF856554);
   static AppEventTheme get selected => AppEventThemeController.instance.selected;
   static bool get isSeasonal => usesFestiveSurfaces || isHalloween;
   static bool get isChristmas => selected == AppEventTheme.christmas;

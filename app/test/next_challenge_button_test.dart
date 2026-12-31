@@ -37,20 +37,22 @@ void main() {
   }
 
   for (final game in [SimplePromptGame.equipos, SimplePromptGame.oneTwoThree]) {
-    testWidgets('${game.name} uses Button 1 for Next Challenge', (tester) async {
+    testWidgets('${game.name} uses its own Next Challenge style', (tester) async {
       await tester.runAsync(() => GameData.loadForLocale(const Locale('en')));
       await tester.pumpWidget(app(SimplePromptScreen(game: game, players: players)));
-      expectNextChallenge(tester);
-      if (game == SimplePromptGame.oneTwoThree) {
+      if (game == SimplePromptGame.equipos) {
+        expectNextChallenge(tester);
+      } else {
+        expect(style(tester, 'Next Challenge').backgroundColor!.resolve({}), const Color(0xFFE68F2C));
         tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(const MethodChannel('home_widget'),
           (call) async => call.method == 'saveWidgetData' ? true : null);
         await tester.tap(find.text('Next Challenge'));
         await tester.pumpAndSettle();
         final timerColor = style(tester, 'Start Timer').backgroundColor!.resolve({});
-        expect(timerColor, isNot(first));
+        expect(timerColor, first);
         await tester.tap(find.text('Start Timer'));
         await tester.pump(Duration.zero);
-        expect(style(tester, 'Next Player').backgroundColor!.resolve({}), timerColor);
+        expect(style(tester, 'Next Player').backgroundColor!.resolve({}), const Color(0xFFE68F2C));
         await tester.pumpWidget(const SizedBox.shrink());
       }
     });

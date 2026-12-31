@@ -111,6 +111,7 @@ class VersusGameFrame extends StatelessWidget {
         : AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.lightPrimaryText
         : (AppEventPalette.isSeasonal ? AppEventPalette.secondary(context)
             : AppAccessibility.readableAccentText(context, const Color(0xFFFFA9DA)));
+    final rulesNext = !showContent && instructions != null && next != null;
     final buttonLabel = next != null
         ? context.l10n.nextChallenge
         : start != null ? t.value('start') : null;
@@ -169,14 +170,28 @@ class VersusGameFrame extends StatelessWidget {
                               }
                               (next ?? start)?.call();
                             },
-                            style: GameActionButton.actionStyle(context, minimumSize: const Size(0, 50),
-                              side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context)
-                                : (highContrast ? AppEventPalette.uiWhite
-                                  : AppEventPalette.neutralInk(Colors.white24)), width: AppEventPalette.isSeasonal ? 1.5 : 1)),
-                            child: Text(buttonLabel, textAlign: TextAlign.center, style: TextStyle(
-                                fontWeight: FontWeight.w700,
-                                fontSize: LayoutMetrics.font(context, 15))
-                            )
+                            style: rulesNext
+                                ? LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+                                    backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : AppEventPalette.versusCellColor,
+                                    foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
+                                    minimumSize: const Size(0, 78),
+                                    shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
+                                      side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.actionBorder(context)) : BorderSide.none)
+                                  ), useDarkTone: true)
+                                : GameActionButton.actionStyle(context, minimumSize: const Size(0, 50),
+                                    side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context)
+                                      : (highContrast ? AppEventPalette.uiWhite : AppEventPalette.neutralInk(Colors.white24)),
+                                      width: AppEventPalette.isSeasonal ? 1.5 : 1)),
+                            child: rulesNext ? Column(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Image.asset('assets/icons/versus.webp', width: 30, height: 30, fit: BoxFit.contain, excludeFromSemantics: true),
+                                const SizedBox(height: 4),
+                                Text(buttonLabel, textAlign: TextAlign.center, style: TextStyle(
+                                  fontWeight: FontWeight.w700, fontSize: LayoutMetrics.font(context, 15)))
+                              ]
+                            ) : Text(buttonLabel, textAlign: TextAlign.center, style: TextStyle(
+                              fontWeight: FontWeight.w700, fontSize: LayoutMetrics.font(context, 15)))
                           )
                         )
                       ]
@@ -324,12 +339,16 @@ class VersusGameFrame extends StatelessWidget {
                                           color: AppEventPalette.lightTextColor(Colors.white),
                                           fontSize: LayoutMetrics.font(context, 15),
                                           height: 1.4)),
-                                    if (instructionsContent != null) instructionsContent!
+                                    if (instructionsContent != null) instructionsContent!,
+                                    if (displayDrinkingPrompt) ...[
+                                      const SizedBox(height: 12),
+                                      const VersusDrinkingPrompt()
+                                    ]
                                   ]
                                 )
                               )
                             ],
-                            if (displayDrinkingPrompt) ...[
+                            if (displayDrinkingPrompt && (instructions?.isNotEmpty ?? false) == false && instructionsContent == null) ...[
                               const SizedBox(height: 12),
                               const VersusDrinkingPrompt()
                             ],

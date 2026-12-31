@@ -291,7 +291,8 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     SimplePromptGame.terriblesDecisiones => (context.l10n.whatDoYouPreferUpper, null),
     SimplePromptGame.oneTwoThree when _waitingToStartTimer => (context.l10n.startTimer, null),
     SimplePromptGame.oneTwoThree when logic.showContent && _hasPlayers => (context.l10n.nextPlayer, null),
-    SimplePromptGame.oneTwoThree || SimplePromptGame.equipos => (context.l10n.nextChallenge, LightButtonTone.first),
+    SimplePromptGame.oneTwoThree => (context.l10n.nextChallenge, null),
+    SimplePromptGame.equipos => (context.l10n.nextChallenge, LightButtonTone.first),
     SimplePromptGame.verdadReto => ('', null)
   };
 
@@ -434,7 +435,10 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     if (_isTruthDare) return _buildTruthDareChoices(metrics);
 
     final (label, tone) = _mainAction();
-    final style = tone != null && !AppEventPalette.isSeasonal
+    final style = _isOneTwoThree && _waitingToStartTimer
+        ? GameActionButton.actionStyle(context, minimumSize: const Size(0, 50),
+            side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context) : AppEventPalette.neutralInk(Colors.white24)))
+        : tone != null && !AppEventPalette.isSeasonal
         ? GameActionButton.actionStyle(context, tone: tone)
         : ElevatedButton.styleFrom(
             backgroundColor: _accentColor(),
@@ -466,7 +470,10 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
           elevation: 6,
           shadowColor: Colors.black.withValues(alpha: 0.4)
         )),
-        child: LayoutBuilder(
+        child: _isOneTwoThree && _waitingToStartTimer
+            ? Text(label, textAlign: TextAlign.center, style: TextStyle(
+                fontWeight: FontWeight.w700, fontSize: metrics.mainLabelFontSize))
+            : LayoutBuilder(
           builder: (context, button) {
             final side = metrics.mainIconSide;
             final icon = Image.asset(_iconPath(), width: side, height: side, fit: BoxFit.contain, excludeFromSemantics: true);
@@ -628,18 +635,10 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     );
     final promptPanel = Semantics(
       liveRegion: true,
-      child: Container(
-        padding: EdgeInsets.all(contentWidth * 0.069),
-        decoration: BoxDecoration(
-          color: AppEventPalette.isSeasonal ? AppEventPalette.panelColor : Colors.white.withValues(alpha: 0.1),
-          borderRadius: BorderRadius.circular(18),
-          border: Border.all(color: AppEventPalette.isSeasonal
-            ? AppEventPalette.border(context)
-            : (_isTruthDare ? _promptColor().withValues(alpha: 0.3) : AppEventPalette.uiWhite.withValues(alpha: 0.2))),
-          boxShadow: [
-            BoxShadow(color: Colors.black.withValues(alpha: 0.4), blurRadius: 8, offset: const Offset(0, 8))
-          ]
-        ),
+      child: GamePanel(
+        width: double.infinity,
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+        borderColor: AppAccessibility.highContrast(context) ? AppEventPalette.uiWhite : AppEventPalette.neutralInk(Colors.white24),
         constraints: BoxConstraints(maxHeight: maxPromptHeight),
         child: SingleChildScrollView(
           primary: false,
@@ -706,25 +705,21 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     return AnimatedOpacity(
       opacity: logic.showContent ? 1.0 : 0.0,
       duration: AppAccessibility.duration(context, const Duration(milliseconds: 500)),
-      child: GamePanel(
-        width: double.infinity,
-        padding: EdgeInsets.all(contentWidth * 0.038),
-        child: _isOneTwoThree ? Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            promptPanel,
-            SizedBox(height: maxPromptHeight * 0.045),
-            GameTimerDisplay(
-              seconds: logic.timeLeft,
-              durationSeconds: logic.timerSeconds,
-              fontSize: metrics.timerFontSize,
-              captionFontSize: metrics.timerCaptionFontSize,
-              captionGap: maxPromptHeight * 0.025,
-              easterEgg: true
-            )
-          ]
-        ) : promptPanel
-      )
+      child: _isOneTwoThree ? Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          promptPanel,
+          SizedBox(height: maxPromptHeight * 0.045),
+          GameTimerDisplay(
+            seconds: logic.timeLeft,
+            durationSeconds: logic.timerSeconds,
+            fontSize: metrics.timerFontSize,
+            captionFontSize: metrics.timerCaptionFontSize,
+            captionGap: maxPromptHeight * 0.025,
+            easterEgg: true
+          )
+        ]
+      ) : promptPanel
     );
   }
 
