@@ -1,4 +1,5 @@
 {
   "@@locale": "ko_KP",
-  "selectedPlayerDrinks": "선택된 참가자가 마셔"
+  "selectedPlayerDrinks": "선택된 참가자가 마셔",
+  "versusTextDrinkingPrompt": "승자에게 내기를 거세요. 승자가 마시거나 경기나 내기에서 진 사람들이 마십니다."
 }

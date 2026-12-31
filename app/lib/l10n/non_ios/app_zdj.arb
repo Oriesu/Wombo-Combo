@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "Shots"
+  "rouletteModeShots": "Shots",
+  "versusTextDrinkingPrompt": "Wekani pari zenu kwa atshinda. Atshinda anwa, au watru washindwa mtrizi au pari wanwa."
 }

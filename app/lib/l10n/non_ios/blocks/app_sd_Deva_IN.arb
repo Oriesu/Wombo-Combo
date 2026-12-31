@@ -27,5 +27,6 @@
   "thoseWhoDidDrink": "जिनि इहो कयो आहे या उन्हनि सां इहो कयो आहे , हू पींदा आहिनि ।",
   "winsHidalgosToDistribute": "{count, plural, =1{ ⁇  लाइ 1 जीसा} other{{count} Glasses जितियो}}",
   "winsSipsToDistribute": "{count, plural, =1{ख़ातिरी करणु लाइ 1 चुप्पी जिते थो} other{जीतूं {count} SIPs गिव आउट करणु लाइ}}",
-  "rouletteModeShots": "शॉट्स"
+  "rouletteModeShots": "शॉट्स",
+  "versusTextDrinkingPrompt": "जीतण वारे ते शर्त रखो। जीतण वारो पींदो, या खेल या शर्त हाराइण वारा खिलाड़ी पींदा।"
 }

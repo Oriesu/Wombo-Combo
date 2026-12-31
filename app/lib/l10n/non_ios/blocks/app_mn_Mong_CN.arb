@@ -27,5 +27,6 @@
   "thoseWhoDidDrink": "ᠡᠭᠦᠨ᠎ᠢ ᠬᠢᠭᠰᠡᠨ ᠡᠰᠪᠡᠯ ᠥᠭᠡᠷ᠎ᠡ᠎ᠲᠦ ᠨᠢ ᠡᠢᠮᠦ ᠵᠦᠢᠯ ᠲᠣᠬᠢᠶᠠᠯᠳᠤᠭᠰᠠᠨ ᠬᠦᠮᠦᠰ ᠤᠭᠤᠨ᠎ᠠ! 🍻",
   "winsHidalgosToDistribute": "{count, plural, =1{ᠲᠠᠷᠠᠭᠠᠬᠤ 1 ᠬᠤᠨᠳᠠᠭ᠎ᠠ ᠬᠣᠵᠢᠯ᠎ᠢᠶᠠᠨ} other{ᠲᠠᠷᠠᠭᠠᠬᠤ {count} ᠬᠤᠨᠳᠠᠭ᠎ᠠ ᠬᠣᠵᠢᠯ᠎ᠢᠶᠠᠨ}}",
   "winsSipsToDistribute": "{count, plural, =1{ᠲᠠᠷᠠᠭᠠᠬᠤ 1 ᠪᠠᠯᠭᠤ ᠬᠣᠵᠢᠯ᠎ᠢᠶᠠᠨ} other{ᠲᠠᠷᠠᠭᠠᠬᠤ {count} ᠪᠠᠯᠭᠤ ᠬᠣᠵᠢᠯ᠎ᠢᠶᠠᠨ}}",
-  "rouletteModeShots": "ᠬᠤᠨᠳᠠᠭ᠎ᠠ"
+  "rouletteModeShots": "ᠬᠤᠨᠳᠠᠭ᠎ᠠ",
+  "versusTextDrinkingPrompt": "ᠢᠯᠠᠭᠴᠢ ᠳᠡᠭᠡᠷ᠎ᠡ ᠥᠷᠢᠰᠦᠭᠡᠷᠡᠢ᠃ ᠢᠯᠠᠭᠴᠢ ᠡᠰᠡᠪᠡᠯ ᠲᠣᠭᠯᠠᠭᠠᠮ ᠪᠤᠶᠤ ᠥᠷᠢᠰᠦᠯᠳᠦᠭᠡᠨ ᠳᠦ ᠢᠯᠠᠭᠳᠠᠭᠰᠠᠳ ᠤᠤᠭᠤᠨ᠎ᠠ᠃"
 }

@@ -164,5 +164,12 @@ void main() {
   } finally {
     root.deleteSync(recursive: true);
   }
+  final projectRoot = Directory.fromUri(Platform.script.resolve('../../'));
+  final catalogs = gen.loadArbs(projectRoot, 'app');
+  for (final entry in catalogs.entries.where((entry) => !entry.key.startsWith('block:'))) {
+    final prompt = entry.value['versusTextDrinkingPrompt'];
+    require(prompt is String && prompt.trim().isNotEmpty, 'Missing Versus drinking prompt: ${entry.key}');
+  }
+  require(gen.isDrinkingArbKey('versusTextDrinkingPrompt'), 'Versus drinking prompt must be non-iOS only');
   print('UI catalog generation tests passed');
 }

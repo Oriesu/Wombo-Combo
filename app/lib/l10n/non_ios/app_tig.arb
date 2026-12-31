@@ -69,5 +69,6 @@
       }
     }
   },
-  "rouletteModeShots": "ሻትስ"
+  "rouletteModeShots": "ሻትስ",
+  "versusTextDrinkingPrompt": "ለተዐወተ ዋርዶ ተክላ። ለተዐወተ ይሰቴ፣ ወእለ ለጨዋታ ከስሩ ወይ ለዋርዶ ከስሩ ይሰተው።"
 }

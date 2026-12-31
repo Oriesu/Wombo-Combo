@@ -27,5 +27,6 @@
   "thoseWhoDidDrink": "مۇنى ېدېنلېر یا-دا ۆزلېرینې شېیلې ېدیلېنلېر یچیەر! 🍻",
   "winsHidalgosToDistribute": "{count, plural, =1{پایلاماک ۈچین 1 ستاکان ۇتیار} other{پایلاماک ۈچین {count} ستاکان ۇتیار}}",
   "winsSipsToDistribute": "{count, plural, =1{پایلاماک ۈچین 1 ووۇرت ۇتیار} other{پایلاماک ۈچین {count} ووۇرت ۇتیار}}",
-  "rouletteModeShots": "بۇلگارچالار"
+  "rouletteModeShots": "بۇلگارچالار",
+  "versusTextDrinkingPrompt": "يېڭيجيه جدل اديڭ. يېڭيجي يا اويوندا يا جدلده اوتولانلار ايچيار."
 }
