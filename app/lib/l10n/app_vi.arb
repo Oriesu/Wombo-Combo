@@ -581,7 +581,7 @@
   "gameStats_spins": "Lượt quay",
   "rouletteModeForFun": "Chơi cho vui",
   "versusTextBeerPong": "Beer pong",
-  "versusTextBeerPongInfo": "Mỗi người chơi có ba lượt ném vào cùng một cách xếp gồm mười cốc ảo rỗng. Vuốt bóng lên trên: hướng, độ dài và tốc độ vuốt quyết định quỹ đạo. Có thể dùng thêm bộ điều khiển ngắm và lực. Mỗi cốc trúng được một điểm và bị bỏ đi. Các cốc được xếp lại cho người chơi tiếp theo. Ai có nhiều điểm hơn sẽ thắng; điểm bằng nhau thì hòa.",
+  "versusTextBeerPongInfo": "Mỗi người chơi có ba lượt ném vào cùng một cách xếp gồm mười cốc ảo rỗng. Vuốt bóng lên trên: hướng, độ dài và tốc độ vuốt quyết định quỹ đạo. Mỗi cốc trúng được một điểm và bị bỏ đi. Các cốc được xếp lại cho người chơi tiếp theo. Ai có nhiều điểm hơn sẽ thắng; điểm bằng nhau thì hòa.",
   "versusTextBeerPongAim": "Ngắm",
   "versusTextBeerPongPower": "Lực ném",
   "versusTextBeerPongShoot": "Ném",

@@ -581,7 +581,7 @@
   "gameStats_spins": "Drehungen",
   "rouletteModeForFun": "Zum Spaß",
   "versusTextBeerPong": "Beer Pong",
-  "versusTextBeerPongInfo": "Jeder Spieler hat drei Würfe auf dieselbe Anordnung aus zehn leeren virtuellen Bechern. Wische den Ball nach oben: Richtung, Länge und Geschwindigkeit der Wischbewegung bestimmen seine Flugbahn. Optionale Ziel- und Kraftregler sind verfügbar. Jeder getroffene Becher zählt einen Punkt und wird entfernt. Für den nächsten Spieler werden die Becher zurückgestellt. Wer mehr Punkte hat, gewinnt; bei Gleichstand endet das Spiel unentschieden.",
+  "versusTextBeerPongInfo": "Jeder Spieler hat drei Würfe auf dieselbe Anordnung aus zehn leeren virtuellen Bechern. Wische den Ball nach oben: Richtung, Länge und Geschwindigkeit der Wischbewegung bestimmen seine Flugbahn. Jeder getroffene Becher zählt einen Punkt und wird entfernt. Für den nächsten Spieler werden die Becher zurückgestellt. Wer mehr Punkte hat, gewinnt; bei Gleichstand endet das Spiel unentschieden.",
   "versusTextBeerPongAim": "Zielen",
   "versusTextBeerPongPower": "Wurfkraft",
   "versusTextBeerPongShoot": "Werfen",

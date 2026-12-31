@@ -581,7 +581,7 @@
   "gameStats_spins": "Zakręcenia",
   "rouletteModeForFun": "Dla zabawy",
   "versusTextBeerPong": "Beer pong",
-  "versusTextBeerPongInfo": "Każdy gracz ma trzy rzuty do takiego samego ustawienia dziesięciu pustych wirtualnych kubków. Przesuń piłeczkę w górę: kierunek, długość i szybkość gestu wyznaczają jej tor lotu. Dostępne są opcjonalne ustawienia celowania i siły. Każdy trafiony kubek daje jeden punkt i zostaje usunięty. Kubki wracają na miejsce przed turą następnego gracza. Wygrywa gracz z większą liczbą punktów; równa liczba oznacza remis.",
+  "versusTextBeerPongInfo": "Każdy gracz ma trzy rzuty do takiego samego ustawienia dziesięciu pustych wirtualnych kubków. Przesuń piłeczkę w górę: kierunek, długość i szybkość gestu wyznaczają jej tor lotu. Każdy trafiony kubek daje jeden punkt i zostaje usunięty. Kubki wracają na miejsce przed turą następnego gracza. Wygrywa gracz z większą liczbą punktów; równa liczba oznacza remis.",
   "versusTextBeerPongAim": "Celowanie",
   "versusTextBeerPongPower": "Siła",
   "versusTextBeerPongShoot": "Rzuć",

@@ -581,7 +581,7 @@
   "gameStats_spins": "Zatočení",
   "rouletteModeForFun": "Pro zábavu",
   "versusTextBeerPong": "Beer pong",
-  "versusTextBeerPongInfo": "Každý hráč má tři hody na stejné rozestavení deseti prázdných virtuálních kelímků. Hoď míček tahem vzhůru: směr, délka a rychlost gesta určují jeho dráhu. K dispozici je volitelné ovládání míření a síly. Každý zasažený kelímek přidá jeden bod a je odstraněn. Pro dalšího hráče se kelímky vrátí na místo. Vyhrává vyšší skóre; při rovnosti bodů nastává remíza.",
+  "versusTextBeerPongInfo": "Každý hráč má tři hody na stejné rozestavení deseti prázdných virtuálních kelímků. Hoď míček tahem vzhůru: směr, délka a rychlost gesta určují jeho dráhu. Každý zasažený kelímek přidá jeden bod a je odstraněn. Pro dalšího hráče se kelímky vrátí na místo. Vyhrává vyšší skóre; při rovnosti bodů nastává remíza.",
   "versusTextBeerPongAim": "Míření",
   "versusTextBeerPongPower": "Síla",
   "versusTextBeerPongShoot": "Hodit",

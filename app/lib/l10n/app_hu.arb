@@ -581,7 +581,7 @@
   "gameStats_spins": "Pörgetések",
   "rouletteModeForFun": "Szórakozásból",
   "versusTextBeerPong": "Beer pong",
-  "versusTextBeerPongInfo": "Minden játékos háromszor dobhat ugyanarra a tíz üres virtuális pohárból álló elrendezésre. Húzd felfelé a labdát: a mozdulat iránya, hossza és sebessége határozza meg a röppályát. Opcionális célzás- és erőszabályozók is elérhetők. Minden eltalált pohár egy pontot ér és eltűnik. A következő játékosnak visszaállnak a poharak. A több pontot szerző nyer; azonos pontszámnál döntetlen.",
+  "versusTextBeerPongInfo": "Minden játékos háromszor dobhat ugyanarra a tíz üres virtuális pohárból álló elrendezésre. Húzd felfelé a labdát: a mozdulat iránya, hossza és sebessége határozza meg a röppályát. Minden eltalált pohár egy pontot ér és eltűnik. A következő játékosnak visszaállnak a poharak. A több pontot szerző nyer; azonos pontszámnál döntetlen.",
   "versusTextBeerPongAim": "Célzás",
   "versusTextBeerPongPower": "Erő",
   "versusTextBeerPongShoot": "Dobás",

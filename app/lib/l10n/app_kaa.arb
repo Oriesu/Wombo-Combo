@@ -597,9 +597,13 @@
   "gameStats_spins": "Aylandırıwlar",
   "rouletteModeForFun": "Kewil ashıw ushın",
   "versusTextBeerPong": "Bir pong",
-  "versusTextBeerPongInfo": "Hár bir oyınshı birdey dizilgen on bos virtual stakanǵa úsh márte top ılaqtıradı. Toptı joqarıǵa sıypır: hárekettiń baǵıtı, aralıǵı hám tezligi onıń ushıw jolın belgileydi. Qáleseń, nıshanǵa alıw hám kúsh basqarıwların paydalan. Top túsken hár stakan bir ball beredi hám alıp taslanadı. Keyingi oyınshı ushın stakanlar qaytadan diziledi. Kóp ball toplaǵan jeńedi; ballar teń bolsa, teńlesiw.",
+  "versusTextBeerPongInfo": "Hár bir oyınshı birdey dizilgen on bos virtual stakanǵa úsh márte top ılaqtıradı. Toptı joqarıǵa sıypır: hárekettiń baǵıtı, aralıǵı hám tezligi onıń ushıw jolın belgileydi. Top túsken hár stakan bir ball beredi hám alıp taslanadı. Keyingi oyınshı ushın stakanlar qaytadan diziledi. Kóp ball toplaǵan jeńedi; ballar teń bolsa, teńlesiw.",
   "versusTextBeerPongAim": "Nıshanǵa alıw",
   "versusTextBeerPongPower": "Kúsh",
   "versusTextBeerPongShoot": "Ílaqtır",
-  "versusTextBeerPongCups": "Qalǵan stakanlar"
+  "versusTextBeerPongCups": "Qalǵan stakanlar",
+  "versusTextDarts": "Darts",
+  "versusTextDartsHorizontal": "Gorizontal",
+  "versusTextDartsVertical": "Vertikal",
+  "versusTextDartsInfo": "Hár bir oyınshı úsh márte darts ılaqtıradı. Dáslep gorizontal belgini, keyin vertikal belgini toqtat. Úsh ılaqtırıwdıń upayların qos. Qos upay eki ese, úshlik úsh ese; sırtqı oray 25, ishki oray 50 upay. Eń kóp ulıwma upay alǵan jeńedi; upaylar teń bolsa, teńlesiw."
 }

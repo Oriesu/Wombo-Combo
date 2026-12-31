@@ -1,7 +1,6 @@
 import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/screens/caballos/caballos_logic.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/brisca_match.dart';
 
@@ -15,12 +14,11 @@ void main() {
     expect(BriscaMatch.secondWins(card('oros', 1), card('oros', 3), 'oros'), isFalse);
   });
 
-  test('the first joker wins against another joker', () {
-    final firstJoker = card('comodin', 1);
-    final secondJoker = card('comodin', 2);
-    expect(BriscaMatch.secondWins(firstJoker, secondJoker, 'oros'), isFalse);
-    expect(BriscaMatch.secondWins(card('oros', 1), secondJoker, 'oros'), isTrue);
-    expect(BriscaMatch.secondWins(firstJoker, card('oros', 1), 'oros'), isFalse);
+  test('jokers are rejected in hands, trump and trick comparison', () {
+    final joker = card('comodin', 1);
+    expect(() => BriscaMatch(joker, [[], []]), throwsArgumentError);
+    expect(() => BriscaMatch(card('oros', 4), [[joker], []]), throwsArgumentError);
+    expect(() => BriscaMatch.secondWins(card('oros', 1), joker, 'oros'), throwsArgumentError);
   });
 
   test('the trick winner leads and the match records all three tricks', () {
@@ -64,22 +62,14 @@ void main() {
     expect(game.winner, 1);
   });
 
-  test('regular and event deals have three distinct cards per player and a non-joker trump', () {
-    var seasonalJokers = 0;
-    for (final theme in [AppEventTheme.normal, AppEventTheme.christmas, AppEventTheme.halloween]) {
-      for (var seed = 0; seed < 100; seed++) {
-        final game = BriscaMatch.shuffled(theme, random: Random(seed));
-        expect(game.trump.isJoker, isFalse);
-        expect(game.hand(0), hasLength(3));
-        expect(game.hand(1), hasLength(3));
-        final cards = [game.trump, ...game.hand(0), ...game.hand(1)];
-        expect(cards.map((card) => card.imagePath).toSet(), hasLength(7));
-        expect(cards.any((card) => card.value == '8' || card.value == '9'), isFalse);
-        final jokers = cards.where((card) => card.isJoker).length;
-        if (theme == AppEventTheme.normal) expect(jokers, 0);
-        seasonalJokers += jokers;
-      }
+  test('every deal contains only distinct standard Brisca cards', () {
+    for (var seed = 0; seed < 1000; seed++) {
+      final game = BriscaMatch.shuffled(random: Random(seed));
+      expect(game.hand(0), hasLength(3));
+      expect(game.hand(1), hasLength(3));
+      final cards = [game.trump, ...game.hand(0), ...game.hand(1)];
+      expect(cards.map((card) => card.imagePath).toSet(), hasLength(7));
+      expect(cards.any((card) => card.isJoker || card.value == '8' || card.value == '9'), isFalse);
     }
-    expect(seasonalJokers, greaterThan(0));
   });
 }

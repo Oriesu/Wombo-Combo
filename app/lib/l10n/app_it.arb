@@ -581,7 +581,7 @@
   "gameStats_spins": "Giri",
   "rouletteModeForFun": "Per divertimento",
   "versusTextBeerPong": "Beer pong",
-  "versusTextBeerPongInfo": "Ogni giocatore ha tre tiri contro la stessa formazione di dieci bicchieri virtuali vuoti. Lancia la pallina con uno scorrimento verso l’alto: direzione, distanza e velocità del gesto ne determinano la traiettoria. Sono disponibili controlli opzionali di mira e potenza. Ogni bicchiere centrato vale un punto e viene rimosso. I bicchieri vengono ripristinati per il giocatore successivo. Vince chi ha più punti; a pari punti è pareggio.",
+  "versusTextBeerPongInfo": "Ogni giocatore ha tre tiri contro la stessa formazione di dieci bicchieri virtuali vuoti. Lancia la pallina con uno scorrimento verso l’alto: direzione, distanza e velocità del gesto ne determinano la traiettoria. Ogni bicchiere centrato vale un punto e viene rimosso. I bicchieri vengono ripristinati per il giocatore successivo. Vince chi ha più punti; a pari punti è pareggio.",
   "versusTextBeerPongAim": "Mira",
   "versusTextBeerPongPower": "Potenza",
   "versusTextBeerPongShoot": "Lancia",

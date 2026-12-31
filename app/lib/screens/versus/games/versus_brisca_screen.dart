@@ -1,8 +1,5 @@
-import 'dart:async' show unawaited;
-
 import 'package:flutter/material.dart';
 
-import '../../../achievements/achievement_service.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
@@ -27,7 +24,7 @@ class VersusBriscaScreen extends StatefulWidget {
 }
 
 class _VersusBriscaScreenState extends State<VersusBriscaScreen> {
-  late final _match = BriscaMatch.shuffled(AppEventPalette.selected);
+  late final _match = BriscaMatch.shuffled();
   bool _started = false;
   bool _handVisible = false;
 
@@ -37,12 +34,8 @@ class _VersusBriscaScreenState extends State<VersusBriscaScreen> {
     if (!_handVisible) return;
     final player = _match.turn;
     if (!_match.play(player, index)) return;
-    final card = _match.plays.last.$2;
     AppAudioController.instance.playTick();
     setState(() => _handVisible = false);
-    if (card.isJoker && AppEventPalette.isHalloween) {
-      unawaited(AchievementService.instance.recordHalloweenJoker('spanish', int.parse(card.value)));
-    }
   }
 
   void _nextTrick() {
@@ -58,7 +51,7 @@ class _VersusBriscaScreenState extends State<VersusBriscaScreen> {
   };
 
   Widget _card(BuildContext context, Carta card, double height, {VoidCallback? onTap}) {
-    final label = card.isJoker ? '${VersusText.of(context).value('card')} ★${card.value}' : '${card.value}, ${_suit(context, card.suit)}';
+    final label = '${card.value}, ${_suit(context, card.suit)}';
     final face = SizedBox(
       height: height,
       child: AspectRatio(

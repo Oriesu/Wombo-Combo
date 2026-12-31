@@ -581,7 +581,7 @@
   "gameStats_spins": "Fırlatmalar",
   "rouletteModeForFun": "Əyləncə üçün",
   "versusTextBeerPong": "Bir ponq",
-  "versusTextBeerPongInfo": "Hər oyunçunun eyni düzülüşdəki on boş virtual stəkana üç atış haqqı var. Topu yuxarı sürüşdür: hərəkətin istiqaməti, məsafəsi və sürəti uçuşu müəyyən edir. İstəyə bağlı nişan və güc idarələri mövcuddur. Hər vurulan stəkan bir xal qazandırır və götürülür. Stəkanlar növbəti oyunçu üçün yenidən düzülür. Daha çox xal toplayan qalib gəlir; xallar bərabərdirsə, heç-heçədir.",
+  "versusTextBeerPongInfo": "Hər oyunçunun eyni düzülüşdəki on boş virtual stəkana üç atış haqqı var. Topu yuxarı sürüşdür: hərəkətin istiqaməti, məsafəsi və sürəti uçuşu müəyyən edir. Hər vurulan stəkan bir xal qazandırır və götürülür. Stəkanlar növbəti oyunçu üçün yenidən düzülür. Daha çox xal toplayan qalib gəlir; xallar bərabərdirsə, heç-heçədir.",
   "versusTextBeerPongAim": "Nişan",
   "versusTextBeerPongPower": "Güc",
   "versusTextBeerPongShoot": "At",

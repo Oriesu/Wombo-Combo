@@ -581,7 +581,7 @@
   "gameStats_spins": "Vrtnje",
   "rouletteModeForFun": "Za zabavu",
   "versusTextBeerPong": "Beer pong",
-  "versusTextBeerPongInfo": "Svaki igrač ima tri bacanja na isti raspored deset praznih virtualnih čaša. Povuci lopticu prema gore: smjer, duljina i brzina pokreta određuju njezin let. Dostupne su opcionalne kontrole ciljanja i snage. Svaka pogođena čaša donosi jedan bod i uklanja se. Čaše se vraćaju za sljedećeg igrača. Pobjeđuje veći broj bodova; isti broj znači neriješeno.",
+  "versusTextBeerPongInfo": "Svaki igrač ima tri bacanja na isti raspored deset praznih virtualnih čaša. Povuci lopticu prema gore: smjer, duljina i brzina pokreta određuju njezin let. Svaka pogođena čaša donosi jedan bod i uklanja se. Čaše se vraćaju za sljedećeg igrača. Pobjeđuje veći broj bodova; isti broj znači neriješeno.",
   "versusTextBeerPongAim": "Ciljanje",
   "versusTextBeerPongPower": "Snaga",
   "versusTextBeerPongShoot": "Baci",

@@ -566,7 +566,7 @@
     "description": "Color verde de la ruleta"
   },
   "versusTextBeerPong": "biyara ponga",
-  "versusTextBeerPongInfo": "hara khilari ke dasa go khali abhasi kapa ke eke jaisana sajavata men tina bera genda phenke ke mauka mili| genda ke upara ora sarakain: eha cala ke disa, duri a gati okara urana taya kari| cahin ta nishana a takata ke niyantrana ke istemala karin| javana kapa men genda giri okara eka anka mili a u kapa hata jai| agila khilari khatira kapa phera sajavala jai| jekara anka adhika hoi u jiti; barabara anka para mukabala barabara rahi|",
+  "versusTextBeerPongInfo": "hara khilari ke dasa go khali abhasi kapa ke eke jaisana sajavata men tina bera genda phenke ke mauka mili| genda ke upara ora sarakain: eha cala ke disa, duri a gati okara urana taya kari| | javana kapa men genda giri okara eka anka mili a u kapa hata jai| agila khilari khatira kapa phera sajavala jai| jekara anka adhika hoi u jiti; barabara anka para mukabala barabara rahi|",
   "versusTextBeerPongAim": "nishana",
   "versusTextBeerPongPower": "takata",
   "versusTextBeerPongShoot": "phenkin",

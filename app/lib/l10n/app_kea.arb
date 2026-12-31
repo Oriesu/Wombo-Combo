@@ -597,9 +597,13 @@
   "gameStats_spins": "Jirada",
   "rouletteModeForFun": "Só pa diverti",
   "versusTextBeerPong": "Beer pong",
-  "versusTextBeerPongInfo": "Kada jogador ten três lançamentu pa mesmu arranjo di dez kopu virtual bazi. Dzliza bola pa riba: direson, distánsia y velosidadi di movimentu ta determina se trajétoria. Ten kontrolu opsional di pontaria y força. Kada kopu ki bola entra ta da un pontu y ta tiradu. Kopus ta ser reposto pa próximu jugador. Kel ki ten más pontu ta ganha; si pontus igual, é empati.",
+  "versusTextBeerPongInfo": "Kada jogador ten três lançamentu pa mesmu arranjo di dez kopu virtual bazi. Dzliza bola pa riba: direson, distánsia y velosidadi di movimentu ta determina se trajétoria. Kada kopu ki bola entra ta da un pontu y ta tiradu. Kopus ta ser reposto pa próximu jugador. Kel ki ten más pontu ta ganha; si pontus igual, é empati.",
   "versusTextBeerPongAim": "Pontaria",
   "versusTextBeerPongPower": "Força",
   "versusTextBeerPongShoot": "Lança",
-  "versusTextBeerPongCups": "Kopus ki resta"
+  "versusTextBeerPongCups": "Kopus ki resta",
+  "versusTextDarts": "Dardus",
+  "versusTextDartsHorizontal": "Orizontal",
+  "versusTextDartsVertical": "Vertikal",
+  "versusTextDartsInfo": "Káda jogador ta lança três dárdu. Para markadôr orizontál, dipôs markadôr vertikál. Djunta pontuâs di três lansamentus. Dúplis ta konta dôs bês, tríplis três bês, sentru di fóra 25 i sentru di déntu 50. Kén ki ten más pontus ganha. Suma igual é un impáti."
 }

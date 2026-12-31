@@ -581,7 +581,7 @@
   "gameStats_spins": "Draaien",
   "rouletteModeForFun": "Voor de lol",
   "versusTextBeerPong": "Beer pong",
-  "versusTextBeerPongInfo": "Elke speler mag drie keer gooien op dezelfde opstelling van tien lege virtuele bekers. Veeg de bal omhoog: de richting, lengte en snelheid van de beweging bepalen de vlucht. Optionele bediening voor richting en kracht is beschikbaar. Elke geraakte beker levert één punt op en verdwijnt. Voor de volgende speler worden de bekers teruggezet. De hoogste score wint; bij gelijke scores is het gelijkspel.",
+  "versusTextBeerPongInfo": "Elke speler mag drie keer gooien op dezelfde opstelling van tien lege virtuele bekers. Veeg de bal omhoog: de richting, lengte en snelheid van de beweging bepalen de vlucht. Elke geraakte beker levert één punt op en verdwijnt. Voor de volgende speler worden de bekers teruggezet. De hoogste score wint; bij gelijke scores is het gelijkspel.",
   "versusTextBeerPongAim": "Richten",
   "versusTextBeerPongPower": "Kracht",
   "versusTextBeerPongShoot": "Gooien",

@@ -581,7 +581,7 @@
   "gameStats_spins": "Zatočenia",
   "rouletteModeForFun": "Pre zábavu",
   "versusTextBeerPong": "Beer pong",
-  "versusTextBeerPongInfo": "Každý hráč má tri hody na rovnaké rozostavenie desiatich prázdnych virtuálnych pohárikov. Hoď loptičku potiahnutím nahor: smer, dĺžka a rýchlosť gesta určujú jej dráhu. Dostupné sú voliteľné ovládače mierenia a sily. Každý zasiahnutý pohárik pridá jeden bod a odstráni sa. Poháriky sa obnovia pre ďalšieho hráča. Vyhráva vyššie skóre; pri rovnosti bodov je remíza.",
+  "versusTextBeerPongInfo": "Každý hráč má tri hody na rovnaké rozostavenie desiatich prázdnych virtuálnych pohárikov. Hoď loptičku potiahnutím nahor: smer, dĺžka a rýchlosť gesta určujú jej dráhu. Každý zasiahnutý pohárik pridá jeden bod a odstráni sa. Poháriky sa obnovia pre ďalšieho hráča. Vyhráva vyššie skóre; pri rovnosti bodov je remíza.",
   "versusTextBeerPongAim": "Mierenie",
   "versusTextBeerPongPower": "Sila",
   "versusTextBeerPongShoot": "Hodiť",

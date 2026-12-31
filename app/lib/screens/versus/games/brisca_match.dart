@@ -1,21 +1,22 @@
 import 'dart:math';
 
-import '../../../common/event_theme.dart';
 import '../../caballos/caballos_logic.dart';
 
 class BriscaMatch {
   BriscaMatch(this.trump, List<List<Carta>> hands, {int leader = 0})
-    : _hands = hands.map(List<Carta>.of).toList(), _turn = leader;
+    : _hands = hands.map(List<Carta>.of).toList(), _turn = leader {
+    if (trump.isJoker || hands.any((hand) => hand.any((card) => card.isJoker))) {
+      throw ArgumentError('Brisca does not use jokers');
+    }
+  }
 
-  factory BriscaMatch.shuffled(AppEventTheme theme, {Random? random}) {
+  factory BriscaMatch.shuffled({Random? random}) {
     final deck = <Carta>[
       for (final suit in CaballosLogic.suits)
         for (final rank in _ranks) Carta(suit: suit, value: rank),
-      if (theme == AppEventTheme.halloween || theme == AppEventTheme.christmas)
-        for (final rank in ['1', '2']) Carta(suit: 'comodin', value: rank)
     ];
     deck.shuffle(random);
-    final trump = deck.removeAt(deck.lastIndexWhere((card) => !card.isJoker));
+    final trump = deck.removeLast();
     return BriscaMatch(trump, [
       [for (var index = 0; index < 3; index++) deck[index * 2]],
       [for (var index = 0; index < 3; index++) deck[index * 2 + 1]]
@@ -25,7 +26,7 @@ class BriscaMatch {
   static const _ranks = ['2', '4', '5', '6', '7', '10', '11', '12', '3', '1'];
 
   static bool secondWins(Carta first, Carta second, String trumpSuit) {
-    if (first.isJoker || second.isJoker) return second.isJoker && !first.isJoker;
+    if (first.isJoker || second.isJoker) throw ArgumentError('Brisca does not use jokers');
     if (first.suit == second.suit) return _ranks.indexOf(second.value) > _ranks.indexOf(first.value);
     return second.suit == trumpSuit;
   }

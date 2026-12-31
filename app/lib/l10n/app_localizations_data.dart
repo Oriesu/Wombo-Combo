@@ -678,9 +678,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongInfo":
       "Kulli digir abeynit koqso sidiica adda qiddam duddah. tama celsis digirih addat tabna foyyah tan kolbitte tan. kubbayya massowteh inki gital "
       "namma digirih. isi feera koqsot dagah somboloolocis. afkanaay, deddar kee ku feeraarih angoyyih sissika koqso silaytut elle gexxa gita madqa."
-      " Atu faxxek, ossotinah lowsiisit xoqoysim afkan doortam kee qidimih cayla. koqso kolba addat culta wak, atu inki ximmo geyta. Woo kolba digii"
-      "rik duugumteh. Ciggiila digirih tabna kolbitte inkih aslih aracal daffeesa. mango ximmooma le digir abeynit aysele. namma digir abeeni inki g"
-      "id takke ximmooma yeellek, numuy mayaysa.",
+      " koqso kolba addat culta wak, atu inki ximmo geyta. Woo kolba digiirik duugumteh. Ciggiila digirih tabna kolbitte inkih aslih aracal daffeesa"
+      ". mango ximmooma le digir abeynit aysele. namma digir abeeni inki gid takke ximmooma yeellek, numuy mayaysa.",
     "versusTextBeerPongAim": "Gita",
     "versusTextBeerPongPower": "Cayla",
     "versusTextBeerPongShoot": "Tabay",
@@ -1251,9 +1250,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongInfo":
       "Tiëp-tiëp ureuëng meu'èn jeuët jibôh bola lhèë go. Na siploh boh cangkie kosong lam permainan maya nyoe. Cangkie-cangkie nyan geususôn deungo"
       "n cara nyang saban keu bandua ureuëng meu'èn. Geulumbang jaroe u ateuh ateuh bola. Arah, panyang dan kecepatan gerak jaroe gata nyang peutent"
-      "e jalan bola lam udara. Meunyo gata keuneuk, pakek kontrol tambahan keu pileh arah ngon teunaga nyang teubiet. Meunyo bola ji tamong lam cang"
-      "kie, ka meuteumeung saboh poin. Cangkie nyan jiteubiet dari permainan. Peuduek mandum siploh boh cangkie nyan bak posisi asli jih keu peumaen"
-      " selanjut jih. Peumaen nyang leubeh le poin meunang. Meunyo dua droe peumaen nyan na jumlah poin nyang saban, hana nyang meunang.",
+      "e jalan bola lam udara. Meunyo bola ji tamong lam cangkie, ka meuteumeung saboh poin. Cangkie nyan jiteubiet dari permainan. Peuduek mandum s"
+      "iploh boh cangkie nyan bak posisi asli jih keu peumaen selanjut jih. Peumaen nyang leubeh le poin meunang. Meunyo dua droe peumaen nyan na ju"
+      "mlah poin nyang saban, hana nyang meunang.",
     "versusTextBeerPongAim": "Arah",
     "versusTextBeerPongPower": "Teunaga",
     "versusTextBeerPongShoot": "Seumeubiet",
@@ -1799,8 +1798,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Elke speler het drie gooie na dieselfde opstelling van tien leë virtuele bekers. Swiep die bal opwaarts: die rigting, afstand en spoed van di"
-      "e beweging bepaal sy vlug. Opsionele mik- en kragkontroles is beskikbaar. Elke beker wat getref word, tel een punt en word verwyder. Die beke"
-      "rs word vir die volgende speler teruggesit. Die hoogste telling wen; gelyke tellings is ’n gelykopuitslag.",
+      "e beweging bepaal sy vlug. Elke beker wat getref word, tel een punt en word verwyder. Die bekers word vir die volgende speler teruggesit. Die"
+      " hoogste telling wen; gelyke tellings is ’n gelykopuitslag.",
     "versusTextBeerPongAim": "Mik",
     "versusTextBeerPongPower": "Krag",
     "versusTextBeerPongShoot": "Gooi",
@@ -2352,9 +2351,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Agodifo biara wɔ hokwan mmiɛnsa a ɔde bɛtow bɔɔl no akɔ nkuruwa du a hwee nni mu a wɔahyehyɛ no pɛpɛɛpɛ wɔ agodie no mu. Fa wo nsateaa pia bɔ"
-      "ɔl no kɔ soro: ɔkwan a wopia, kwan tenten ne ahoɔhare na ɛkyerɛ sɛnea ɛbɛtu. Sɛ wopɛ a wubetumi ahyɛ baabi a wode bɛtow ne ahoɔden no so. Kur"
-      "uwa biara a bɔɔl no kɔ mu ma wo nkontaa baako na woyi fi hɔ. Wɔsan hyehyɛ nkuruwa no ma odifo a odi hɔ no. Nea onya nkontaa pii no na odi nko"
-      "nim; sɛ nkontaa no yɛ pɛ a, obiara nni nkonim.",
+      "ɔl no kɔ soro: ɔkwan a wopia, kwan tenten ne ahoɔhare na ɛkyerɛ sɛnea ɛbɛtu. Kuruwa biara a bɔɔl no kɔ mu ma wo nkontaa baako na woyi fi hɔ. "
+      "Wɔsan hyehyɛ nkuruwa no ma odifo a odi hɔ no. Nea onya nkontaa pii no na odi nkonim; sɛ nkontaa no yɛ pɛ a, obiara nni nkonim.",
     "versusTextBeerPongAim": "Baabi a wobɛtow",
     "versusTextBeerPongPower": "Ahoɔden",
     "versusTextBeerPongShoot": "Tow",
@@ -2874,8 +2872,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteModeForFun": "ለመዝናናት",
     "versusTextBeerPong": "ቢር ፖንግ",
     "versusTextBeerPongInfo":
-      "እያንዳንዱ ተጫዋች አሥር ባዶ ምናባዊ ኩባያዎች በተመሳሳይ አቀማመጥ ላይ ሦስት ጊዜ ኳስ ይወረውራል። ኳሱን ወደ ላይ አንሸራትት፤ የእንቅስቃሴው አቅጣጫ፣ ርቀትና ፍጥነት የኳሱን በረራ ይወስናሉ። አማራጭ የማነጣጠሪያና የኃይል"
-      " መቆጣጠሪያዎች አሉ። ኳስ የገባበት እያንዳንዱ ኩባያ አንድ ነጥብ ይሰጣል እና ይወገዳል። ለሚቀጥለው ተጫዋች ኩባያዎቹ እንደገና ይደረደራሉ። ብዙ ነጥብ ያገኘ ያሸንፋል፤ እኩል ነጥብ ከሆነ አቻ ነው።",
+      "እያንዳንዱ ተጫዋች አሥር ባዶ ምናባዊ ኩባያዎች በተመሳሳይ አቀማመጥ ላይ ሦስት ጊዜ ኳስ ይወረውራል። ኳሱን ወደ ላይ አንሸራትት፤ የእንቅስቃሴው አቅጣጫ፣ ርቀትና ፍጥነት የኳሱን በረራ ይወስናሉ። ኳስ የገባበት እያንዳንዱ ኩባ"
+      "ያ አንድ ነጥብ ይሰጣል እና ይወገዳል። ለሚቀጥለው ተጫዋች ኩባያዎቹ እንደገና ይደረደራሉ። ብዙ ነጥብ ያገኘ ያሸንፋል፤ እኩል ነጥብ ከሆነ አቻ ነው።",
     "versusTextBeerPongAim": "ማነጣጠር",
     "versusTextBeerPongPower": "ኃይል",
     "versusTextBeerPongShoot": "ወርውር",
@@ -3420,9 +3418,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteModeForFun": "للمتعة",
     "versusTextBeerPong": "بير بونغ",
     "versusTextBeerPongInfo":
-      "لكل لاعب ثلاث رميات نحو الترتيب نفسه من عشرة أكواب افتراضية فارغة. اسحب الكرة إلى أعلى: اتجاه الحركة ومسافتها وسرعتها تحدد مسارها. تتوفر أدوا"
-      "ت اختيارية للتحكم في التصويب والقوة. كل كوب تصيبه يحسب نقطة واحدة ويُزال. تُعاد الأكواب إلى ترتيبها للاعب التالي. يفوز صاحب النقاط الأكثر؛ وع"
-      "ند تساوي النقاط تكون النتيجة تعادلاً.",
+      "لكل لاعب ثلاث رميات نحو الترتيب نفسه من عشرة أكواب افتراضية فارغة. اسحب الكرة إلى أعلى: اتجاه الحركة ومسافتها وسرعتها تحدد مسارها. كل كوب تصي"
+      "به يحسب نقطة واحدة ويُزال. تُعاد الأكواب إلى ترتيبها للاعب التالي. يفوز صاحب النقاط الأكثر؛ وعند تساوي النقاط تكون النتيجة تعادلاً.",
     "versusTextBeerPongAim": "التصويب",
     "versusTextBeerPongPower": "القوة",
     "versusTextBeerPongShoot": "ارمِ",
@@ -3990,8 +3987,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "বিয়েৰ পং",
     "versusTextBeerPongInfo":
       "প্ৰতিজন খেলুৱৈয়ে একে ধৰণে সজোৱা দহটা খালী ভাৰ্চুৱেল কাপলৈ তিনিবাৰ বল দলিয়াব পাৰে। বলটো ওপৰলৈ আঙুলিৰে ঠেলক: আঙুলিৰ গতিৰ দিশ, দূৰত্ব আৰু বেগে"
-      " বলটোৰ উৰণ নিৰ্ধাৰণ কৰে। ইচ্ছা কৰিলে লক্ষ্য আৰু শক্তি নিয়ন্ত্ৰণ কৰিব পাৰি। বল সোমোৱা প্ৰতিটো কাপে এটা পইণ্ট দিয়ে আৰু কাপটো আঁতৰোৱা হয়। পৰৱ"
-      "ৰ্তী খেলুৱৈৰ বাবে কাপবোৰ পুনৰ সজোৱা হয়। বেছি পইণ্ট পোৱাজন জয়ী; সমান পইণ্ট হ'লে ড্ৰ।",
+      " বলটোৰ উৰণ নিৰ্ধাৰণ কৰে। বল সোমোৱা প্ৰতিটো কাপে এটা পইণ্ট দিয়ে আৰু কাপটো আঁতৰোৱা হয়। পৰৱৰ্তী খেলুৱৈৰ বাবে কাপবোৰ পুনৰ সজোৱা হয়। বেছি পইণ্ট"
+      " পোৱাজন জয়ী; সমান পইণ্ট হ'লে ড্ৰ।",
     "versusTextBeerPongAim": "লক্ষ্য",
     "versusTextBeerPongPower": "শক্তি",
     "versusTextBeerPongShoot": "দলিয়াওক",
@@ -4545,8 +4542,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "बीयर पोंग",
     "versusTextBeerPongInfo":
       "हर खिलाड़ी का दस खाली आभासी कपन की एक जइस गोटाई मा तीन बेर गेंद फेंके का मौका मिलत है। गेंद का ऊपर की ओर सरकावा: चाल की दिसा, दूरी अउर रफ्तार"
-      " ओकर उड़ान तय करत हैं। चाहा तौ निशाना अउर ताकत का अलग से साध सकत हौ। गेंद जउन कप मा गिरै, ओकर एक अंक मिलै अउर उ कप हटाइ दीन जाय। अगिला खिलाड़"
-      "ी खातिर कप फेर लगाइ दीन जायँ। जेकरे ज्यादा अंक होइं उ जीतै; बराबर अंक मा बराबरी।",
+      " ओकर उड़ान तय करत हैं। गेंद जउन कप मा गिरै, ओकर एक अंक मिलै अउर उ कप हटाइ दीन जाय। अगिला खिलाड़ी खातिर कप फेर लगाइ दीन जायँ। जेकरे ज्यादा अंक"
+      " होइं उ जीतै; बराबर अंक मा बराबरी।",
     "versusTextBeerPongAim": "निशाना",
     "versusTextBeerPongPower": "ताकत",
     "versusTextBeerPongShoot": "फेंका",
@@ -5088,8 +5085,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Bir ponq",
     "versusTextBeerPongInfo":
       "Hər oyunçunun eyni düzülüşdəki on boş virtual stəkana üç atış haqqı var. Topu yuxarı sürüşdür: hərəkətin istiqaməti, məsafəsi və sürəti uçuşu"
-      " müəyyən edir. İstəyə bağlı nişan və güc idarələri mövcuddur. Hər vurulan stəkan bir xal qazandırır və götürülür. Stəkanlar növbəti oyunçu üç"
-      "ün yenidən düzülür. Daha çox xal toplayan qalib gəlir; xallar bərabərdirsə, heç-heçədir.",
+      " müəyyən edir. Hər vurulan stəkan bir xal qazandırır və götürülür. Stəkanlar növbəti oyunçu üçün yenidən düzülür. Daha çox xal toplayan qalib"
+      " gəlir; xallar bərabərdirsə, heç-heçədir.",
     "versusTextBeerPongAim": "Nişan",
     "versusTextBeerPongPower": "Güc",
     "versusTextBeerPongShoot": "At",
@@ -5652,8 +5649,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "بیر پونگ",
     "versusTextBeerPongInfo":
       "هر بازیکن ءَ ده خالی مجازی کپ ءِ همے بندوک ءَ سئے رند بال جَنَگ ءِ موقع رسیت۔ بال ءَ بورز ءَ بکش: کشگ ءِ روگ، دوری و تُندی ءَ بال ءِ پرواز مق"
-      "رر بیت۔ اگاں لوٹئے، نشانہ و زور ءِ کنٹرول ءَ کارمرز کن۔ هر کپ ءَ کہ بال تہ ءَ رود، یک پوائنٹ رسیت و کپ ہٹائنیت۔ دیم ءِ بازیکن ءِ واستہ کپ دگہ"
-      " رند بندوک بیت۔ کسے کہ بازیں پوائنٹ داریت بردیت؛ پوائنٹ برابر کپاں، برابر انت۔",
+      "رر بیت۔ هر کپ ءَ کہ بال تہ ءَ رود، یک پوائنٹ رسیت و کپ ہٹائنیت۔ دیم ءِ بازیکن ءِ واستہ کپ دگہ رند بندوک بیت۔ کسے کہ بازیں پوائنٹ داریت بردیت؛"
+      " پوائنٹ برابر کپاں، برابر انت۔",
     "versusTextBeerPongAim": "نشانہ",
     "versusTextBeerPongPower": "زور",
     "versusTextBeerPongShoot": "بجن",
@@ -6209,9 +6206,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Cila mubembi wa kusefya ali na mipata itatu iya kuposa bola mu fikopo ikumi ifyabula icili mukati ifyabikwa cimo cine mu kusefya. Tinta bola "
-      "ukuya pa mulu: uko uletinta, umusango wa kutali ne lubilo fyalanga uko bola ileya. Nga walefwaya, wasala ukulanga uko bola ileya no maka. Ici"
-      "kopo conse ico bola yaingilamo cileta ipoindi limo kabili cilefumyapo. Ifikopo filebikwa nakabili pa muntu ukonkapo. Uukwata amapointi ayengi"
-      " eucimfya; nga yalingana, mwalilingana.",
+      "ukuya pa mulu: uko uletinta, umusango wa kutali ne lubilo fyalanga uko bola ileya. Icikopo conse ico bola yaingilamo cileta ipoindi limo kabi"
+      "li cilefumyapo. Ifikopo filebikwa nakabili pa muntu ukonkapo. Uukwata amapointi ayengi eucimfya; nga yalingana, mwalilingana.",
     "versusTextBeerPongAim": "Ukulanga uko ileya",
     "versusTextBeerPongPower": "Amaka",
     "versusTextBeerPongShoot": "Posa",
@@ -6764,8 +6760,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Биър понг",
     "versusTextBeerPongInfo":
       "Всеки играч има три хвърляния към еднаква подредба от десет празни виртуални чаши. Плъзни топчето нагоре: посоката, дължината и скоростта на "
-      "жеста определят полета му. Има допълнителни контроли за прицелване и сила. Всяка уцелена чаша носи една точка и се премахва. Чашите се възста"
-      "новяват за следващия играч. Печели по-високият резултат; при равенство играта е наравно.",
+      "жеста определят полета му. Всяка уцелена чаша носи една точка и се премахва. Чашите се възстановяват за следващия играч. Печели по-високият р"
+      "езултат; при равенство играта е наравно.",
     "versusTextBeerPongAim": "Прицелване",
     "versusTextBeerPongPower": "Сила",
     "versusTextBeerPongShoot": "Хвърли",
@@ -7322,8 +7318,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "बियर पोंग",
     "versusTextBeerPongInfo":
       "हर खिलाड़ी के दस गो खाली आभासी कप के एके जइसन सजावट में तीन बेर गेंद फेंके के मौका मिली। गेंद के ऊपर ओर सरकाईं: एह चाल के दिसा, दूरी आ गति ओक"
-      "र उड़ान तय करी। चाहीं त निशाना आ ताकत के नियंत्रण के इस्तेमाल करीं। जवना कप में गेंद गिरी ओकर एक अंक मिली आ ऊ कप हट जाई। अगिला खिलाड़ी खातिर "
-      "कप फेर सजावल जाई। जेकर अंक अधिक होई ऊ जीती; बराबर अंक पर मुकाबला बराबर रही।",
+      "र उड़ान तय करी। जवना कप में गेंद गिरी ओकर एक अंक मिली आ ऊ कप हट जाई। अगिला खिलाड़ी खातिर कप फेर सजावल जाई। जेकर अंक अधिक होई ऊ जीती; बराबर अं"
+      "क पर मुकाबला बराबर रही।",
     "versusTextBeerPongAim": "निशाना",
     "versusTextBeerPongPower": "ताकत",
     "versusTextBeerPongShoot": "फेंकीं",
@@ -7898,9 +7894,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Tulonkɛla kelen-kelen bɛ se ka balon fili siɲɛ saba ka ɲɛsin vɛri tan ma, fɛn tɛ minnu kɔnɔ, minnu labɛnnen bɛ cogo kelen na tulon kɔnɔ. I bo"
-      "lo nɔgɔnin sama balon kan ka taa sanfɛ: a sama sirali, a ka jan ni a ka teli de bɛ balon ka pan sira latigɛ. Ni i b'a fɛ i bɛ se ka balon ka "
-      "sira ni fanga ɲɛnabɔ. Balon bɛ don vɛri min kɔnɔ, o vɛri bɛ point kelen di ani a bɛ bɔ yen. Vɛriw bɛ labɛn kokura tulonkɛla nata ye. Min ka p"
-      "oint caya ni tɔ ta ye o de bɛ se; ni u ka pointw kelen ye, u bɛ bɛn.",
+      "lo nɔgɔnin sama balon kan ka taa sanfɛ: a sama sirali, a ka jan ni a ka teli de bɛ balon ka pan sira latigɛ. Balon bɛ don vɛri min kɔnɔ, o vɛ"
+      "ri bɛ point kelen di ani a bɛ bɔ yen. Vɛriw bɛ labɛn kokura tulonkɛla nata ye. Min ka point caya ni tɔ ta ye o de bɛ se; ni u ka pointw kelen"
+      " ye, u bɛ bɛn.",
     "versusTextBeerPongAim": "Sira",
     "versusTextBeerPongPower": "Fanga",
     "versusTextBeerPongShoot": "Fili",
@@ -8449,8 +8445,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "বিয়ার পং",
     "versusTextBeerPongInfo":
       "প্রত্যেক খেলোয়াড় দশটি খালি ভার্চুয়াল কাপের একই বিন্যাসে তিনবার বল ছুড়তে পারবে। বলটি ওপরের দিকে সোয়াইপ করুন: অঙ্গভঙ্গির দিক, দূরত্ব ও গতি"
-      " বলের গতিপথ নির্ধারণ করে। লক্ষ্য ও শক্তির ঐচ্ছিক নিয়ন্ত্রণও রয়েছে। প্রতিটি কাপে বল পড়লে এক পয়েন্ট পাওয়া যায় এবং কাপটি সরানো হয়। পরের খ"
-      "েলোয়াড়ের জন্য কাপগুলো আবার সাজানো হয়। বেশি পয়েন্ট পাওয়া খেলোয়াড় জয়ী; সমান পয়েন্ট হলে ড্র।",
+      " বলের গতিপথ নির্ধারণ করে। প্রতিটি কাপে বল পড়লে এক পয়েন্ট পাওয়া যায় এবং কাপটি সরানো হয়। পরের খেলোয়াড়ের জন্য কাপগুলো আবার সাজানো হয়। বে"
+      "শি পয়েন্ট পাওয়া খেলোয়াড় জয়ী; সমান পয়েন্ট হলে ড্র।",
     "versusTextBeerPongAim": "লক্ষ্য",
     "versusTextBeerPongPower": "শক্তি",
     "versusTextBeerPongShoot": "ছুড়ুন",
@@ -9008,8 +9004,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "བི་ཡར་པོང་།",
     "versusTextBeerPongInfo":
       "རྩེད་མོ་བ་རེ་རེས་རྩེད་མོའི་ནང་གི་ཕོར་པ་སྟོང་པ་བཅུ་གོ་རིམ་གཅིག་པར་བསྒྲིགས་པའི་ནང་ལ་སྤོ་ལོ་ཐེངས་གསུམ་འཕེན་ཆོག མཛུབ་མོས་སྤོ་ལོ་གྱེན་དུ་འདྲུད། འད"
-      "ྲུད་པའི་ཁ་ཕྱོགས་དང་རྒྱང་ཚད། མྱུར་ཚད་བཅས་ཀྱིས་སྤོ་ལོའི་འཕུར་ལམ་ཐག་གཅོད། དགོས་ན་དམིགས་ས་དང་ཤུགས་ཚད་ཀྱི་ཚོད་འཛིན་སྤྱོད་ཆོག སྤོ་ལོ་འཛུལ་སའི་ཕོར་པ"
-      "་རེ་ལ་སྐར་མ་གཅིག་ཐོབ་ཅིང་ཕོར་པ་དེ་ཕྱིར་འདོན། རྩེད་མོ་བ་རྗེས་མའི་ཆེད་ཕོར་པ་བསྐྱར་དུ་སྒྲིག སྐར་མ་མང་བ་རྒྱལ། སྐར་མ་མཉམ་ན་མཉམ་འབྲས་ཡིན།",
+      "ྲུད་པའི་ཁ་ཕྱོགས་དང་རྒྱང་ཚད། མྱུར་ཚད་བཅས་ཀྱིས་སྤོ་ལོའི་འཕུར་ལམ་ཐག་གཅོད། སྤོ་ལོ་འཛུལ་སའི་ཕོར་པ་རེ་ལ་སྐར་མ་གཅིག་ཐོབ་ཅིང་ཕོར་པ་དེ་ཕྱིར་འདོན། རྩེད"
+      "་མོ་བ་རྗེས་མའི་ཆེད་ཕོར་པ་བསྐྱར་དུ་སྒྲིག སྐར་མ་མང་བ་རྒྱལ། སྐར་མ་མཉམ་ན་མཉམ་འབྲས་ཡིན།",
     "versusTextBeerPongAim": "དམིགས་ས།",
     "versusTextBeerPongPower": "ཤུགས་ཚད།",
     "versusTextBeerPongShoot": "འཕེན།",
@@ -9584,12 +9580,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "बियार पं",
     "versusTextBeerPongInfo":
       "मोनफ्रोम गेलेग्राया गेलेनायनि दहा लांदां भार्चुयेल कपफोरखौ एखे रोखोमै साजायनायाव खेबथाम बल गारनो हायो। बलखौ गोजौथिं सुआयप खालाम: सुआयपनि दिथा"
-      ", गोजानथि आरो गोख्रैथिया बेनि बिरनायनि राहाखौ थि खालामो। लुबैयोब्ला थांखि आरो गोहो कनट्रल बाहायनो हायो। जेराय कपआव बल हाबो, बै कपआ मोनसे पइन्"
-      "ट होयो आरो बोखारनाय जायो। उननि गेलेग्रानि थाखाय कपफोरखौ फिन साजायो। बांसिन पइन्ट मोनग्राया देरहायो; समान पइन्टआ समान जाफुंसार।",
+      ", गोजानथि आरो गोख्रैथिया बेनि बिरनायनि राहाखौ थि खालामो। जेराय कपआव बल हाबो, बै कपआ मोनसे पइन्ट होयो आरो बोखारनाय जायो। उननि गेलेग्रानि थाखाय"
+      " कपफोरखौ फिन साजायो। बांसिन पइन्ट मोनग्राया देरहायो; समान पइन्टआ समान जाफुंसार।",
     "versusTextBeerPongAim": "थांखि",
     "versusTextBeerPongPower": "गोहो",
     "versusTextBeerPongShoot": "गार",
     "versusTextBeerPongCups": "बाकि कपफोर",
+    "versusTextDarts": "डार्ट",
+    "versusTextDartsHorizontal": "आखायथिं",
+    "versusTextDartsVertical": "गोजौ गाहाय",
+    "versusTextDartsInfo":
+      "मोनफ्रोम गेलेग्राया खेबथाम डार्ट गारो। सिगां आखायथिं सिनखौ बन्द खालाम, उनाव गोजौ गाहाय सिनखौ बन्द खालाम। खेबथामनि पइन्टफोरखौ दाजाब। डाबुलआ खे"
+      "बनै आरो ट्रिपलआ खेबथाम पइन्ट; बायजोनि मिरुआ 25 आरो सिङावनि मिरुआ 50। बांसिन जथाय पइन्ट मोनग्राया देरहायो; समान पइन्टआ समान जाफुंसार।",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "लोंनायनि गासै सोंथि आरो जेंनाफोर दिहुन।",
     if (includesDrinkingPrompts)
@@ -10115,8 +10117,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Cada jugador té tres llançaments contra una mateixa formació de deu gots virtuals buits. Llença la pilota lliscant el dit cap amunt: la direc"
-      "ció, la distància i la velocitat del gest determinen el vol. Hi ha controls opcionals de punteria i força. Cada got encertat suma un punt i e"
-      "s retira. La formació es restableix per al jugador següent. Guanya qui aconsegueixi més punts; si tenen els mateixos punts, empaten.",
+      "ció, la distància i la velocitat del gest determinen el vol. Cada got encertat suma un punt i es retira. La formació es restableix per al jug"
+      "ador següent. Guanya qui aconsegueixi més punts; si tenen els mateixos punts, empaten.",
     "versusTextBeerPongAim": "Punteria",
     "versusTextBeerPongPower": "Força",
     "versusTextBeerPongShoot": "Llançar",
@@ -10671,9 +10673,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Ang matag magdudula adunay tulo ka higayon sa paglabay sa bola ngadto sa parehas nga han-ay sa napulo ka walay sulod nga virtual nga baso. I-"
-      "swipe ang bola pataas: ang direksiyon, gilay-on, ug kapaspas sa lihok maoy magbuot sa paglupad niini. Mahimong gamiton ang mga kontrol sa pag"
-      "tumong ug kusog kon gusto. Matag baso nga masudlan sa bola naghatag og usa ka puntos ug kuhaon. Ipahimutang pag-usab ang mga baso alang sa su"
-      "nod nga magdudula. Ang adunay daghang puntos maoy modaog; tabla kon parehas ang puntos.",
+      "swipe ang bola pataas: ang direksiyon, gilay-on, ug kapaspas sa lihok maoy magbuot sa paglupad niini. Matag baso nga masudlan sa bola naghata"
+      "g og usa ka puntos ug kuhaon. Ipahimutang pag-usab ang mga baso alang sa sunod nga magdudula. Ang adunay daghang puntos maoy modaog; tabla ko"
+      "n parehas ang puntos.",
     "versusTextBeerPongAim": "Pagtumong",
     "versusTextBeerPongPower": "Kusog",
     "versusTextBeerPongShoot": "Ilabay",
@@ -11235,8 +11237,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "بیر پۆنگ",
     "versusTextBeerPongInfo":
       "هەر یاریزانێک سێ فڕێدانی تۆپی هەیە بەرەو هەمان ڕیزبەندی دە پەرداخی مەجازی بەتاڵ. تۆپەکە بەرەو سەرەوە ڕاکێشە: ئاراستە، دووری و خێرایی جووڵەکە "
-      "ڕێڕەوی فڕینی دیاری دەکەن. کۆنترۆڵی ئارەزوومەندانەی نیشانەگرتن و هێز بەردەستن. هەر پەرداخێک تۆپەکەی تێبکەوێت یەک خاڵ دەدات و لادەبرێت. پەرداخە"
-      "کان بۆ یاریزانی دواتر دووبارە ڕیزدەکرێنەوە. ئەوەی خاڵی زیاتر بێت دەباتەوە؛ خاڵی یەکسان واتە یەکسانبوون.",
+      "ڕێڕەوی فڕینی دیاری دەکەن. هەر پەرداخێک تۆپەکەی تێبکەوێت یەک خاڵ دەدات و لادەبرێت. پەرداخەکان بۆ یاریزانی دواتر دووبارە ڕیزدەکرێنەوە. ئەوەی خا"
+      "ڵی زیاتر بێت دەباتەوە؛ خاڵی یەکسان واتە یەکسانبوون.",
     "versusTextBeerPongAim": "نیشانەگرتن",
     "versusTextBeerPongPower": "هێز",
     "versusTextBeerPongShoot": "فڕێبدە",
@@ -11799,8 +11801,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Sak zwe i annan trwa lanse ver menm laranzman dis ver vid dan zwe. Glis laboul ver anler: direksyon, distans ek vites mouvman i determinen ki"
-      " mannyer i vole. Ou kapab servi kontrol pour vize ek lafors si ou anvi. Sak ver ki laboul i antre ladan i donn en pwen e i ganny retire. Bann"
-      " ver i ganny remet an plas pour lot zwe. Sa ki annan plis pwen i gannyen; si pwen i egal, i match nil.",
+      " mannyer i vole. Sak ver ki laboul i antre ladan i donn en pwen e i ganny retire. Bann ver i ganny remet an plas pour lot zwe. Sa ki annan pl"
+      "is pwen i gannyen; si pwen i egal, i match nil.",
     "versusTextBeerPongAim": "Vize",
     "versusTextBeerPongPower": "Lafors",
     "versusTextBeerPongShoot": "Lanse",
@@ -12346,8 +12348,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Každý hráč má tři hody na stejné rozestavení deseti prázdných virtuálních kelímků. Hoď míček tahem vzhůru: směr, délka a rychlost gesta určuj"
-      "í jeho dráhu. K dispozici je volitelné ovládání míření a síly. Každý zasažený kelímek přidá jeden bod a je odstraněn. Pro dalšího hráče se ke"
-      "límky vrátí na místo. Vyhrává vyšší skóre; při rovnosti bodů nastává remíza.",
+      "í jeho dráhu. Každý zasažený kelímek přidá jeden bod a je odstraněn. Pro dalšího hráče se kelímky vrátí na místo. Vyhrává vyšší skóre; při ro"
+      "vnosti bodů nastává remíza.",
     "versusTextBeerPongAim": "Míření",
     "versusTextBeerPongPower": "Síla",
     "versusTextBeerPongShoot": "Hodit",
@@ -12898,8 +12900,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Hver spiller har tre kast mod den samme opstilling med ti tomme virtuelle krus. Stryg bolden opad: bevægelsens retning, længde og hastighed b"
-      "estemmer boldens bane. Valgfri sigte- og kraftkontroller er tilgængelige. Hvert krus, der rammes, giver ét point og fjernes. Krusene sættes t"
-      "ilbage til næste spiller. Flest point vinder; lige mange point giver uafgjort.",
+      "estemmer boldens bane. Hvert krus, der rammes, giver ét point og fjernes. Krusene sættes tilbage til næste spiller. Flest point vinder; lige "
+      "mange point giver uafgjort.",
     "versusTextBeerPongAim": "Sigte",
     "versusTextBeerPongPower": "Kraft",
     "versusTextBeerPongShoot": "Kast",
@@ -13441,9 +13443,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer Pong",
     "versusTextBeerPongInfo":
       "Jeder Spieler hat drei Würfe auf dieselbe Anordnung aus zehn leeren virtuellen Bechern. Wische den Ball nach oben: Richtung, Länge und Geschw"
-      "indigkeit der Wischbewegung bestimmen seine Flugbahn. Optionale Ziel- und Kraftregler sind verfügbar. Jeder getroffene Becher zählt einen Pun"
-      "kt und wird entfernt. Für den nächsten Spieler werden die Becher zurückgestellt. Wer mehr Punkte hat, gewinnt; bei Gleichstand endet das Spie"
-      "l unentschieden.",
+      "indigkeit der Wischbewegung bestimmen seine Flugbahn. Jeder getroffene Becher zählt einen Punkt und wird entfernt. Für den nächsten Spieler w"
+      "erden die Becher zurückgestellt. Wer mehr Punkte hat, gewinnt; bei Gleichstand endet das Spiel unentschieden.",
     "versusTextBeerPongAim": "Zielen",
     "versusTextBeerPongPower": "Wurfkraft",
     "versusTextBeerPongShoot": "Werfen",
@@ -14019,8 +14020,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Ciyako foo kul ga kware furu cee hinza ka koy kɔpu way kaŋ yaŋ ra hay kulu si, nga henna cere, ciya ra. Kware candi beene: candi fondo, moora"
-      "y nda cahã ga kware dira fondow tabbatandi. Ni ga hin ka goy nda fondow nda gaabo juwaley nda ni ga ba. Kɔpu foo kul kaŋ kware furo a ra ga n"
-      "o point foo, i ga kaa a. Kɔpuyey ga hanse koyne ciyako kaŋ ga kaa se. Bora kaŋ gonda point boobo ga hin; nda i saba, sabama.",
+      "y nda cahã ga kware dira fondow tabbatandi. Kɔpu foo kul kaŋ kware furo a ra ga no point foo, i ga kaa a. Kɔpuyey ga hanse koyne ciyako kaŋ g"
+      "a kaa se. Bora kaŋ gonda point boobo ga hin; nda i saba, sabama.",
     "versusTextBeerPongAim": "Fondo",
     "versusTextBeerPongPower": "Gaabo",
     "versusTextBeerPongShoot": "Furu",
@@ -14573,8 +14574,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "बीयर पोंग",
     "versusTextBeerPongInfo":
       "हर खिलाड़ी गी दस खाली आभासी कपें दी इक्को जनेई सजावट पर त्रै बारी गेंद सुट्टने दा मौका मिलदा ऐ। गेंद गी उप्पर बक्खी स्वाइप करो: चाल दी दिशा, "
-      "दूरी ते रफ्तार ओह्दी उड़ान तय करदी ऐ। जेकर चाहो तां निशाने ते ताकत दे नियंत्रण इस्तेमाल करो। जिस कप च गेंद पौंदी ऐ ओह्दा इक अंक मिलदा ऐ ते कप"
-      " हटाई दित्ता जंदा ऐ। अगले खिलाड़ी आस्तै कप परतियै सजाए जंदे न। मते अंक आला जित्तदा ऐ; बरोबर अंक होन पर बराबरी।",
+      "दूरी ते रफ्तार ओह्दी उड़ान तय करदी ऐ। जिस कप च गेंद पौंदी ऐ ओह्दा इक अंक मिलदा ऐ ते कप हटाई दित्ता जंदा ऐ। अगले खिलाड़ी आस्तै कप परतियै सजाए "
+      "जंदे न। मते अंक आला जित्तदा ऐ; बरोबर अंक होन पर बराबरी।",
     "versusTextBeerPongAim": "निशाना",
     "versusTextBeerPongPower": "ताकत",
     "versusTextBeerPongShoot": "सुट्टो",
@@ -15149,9 +15150,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ބީއާ ޕޮންގް",
     "versusTextBeerPongInfo":
       "ކޮންމެ ކުޅުންތެރިއަކަށް އެއްގޮތަށް ތަރުތީބުކޮށްފައިވާ ހުސް ވާރޗުއަލް ތަށި ދިހައަކަށް ބޯޅަ ތިންފަހަރު އުކާލެވޭނެ. ބޯޅަ މަތިއަށް ސްވައިޕް ކުރޭ:"
-      " ދިމާ، ދުރުމިނާއި ސްޕީޑުން ބޯޅައިގެ ދިމާ ކަނޑައެޅޭނެ. ބޭނުންނަމަ އަމާޒާއި ބާރު ކޮންޓްރޯލް ކުރެވޭނެ. ބޯޅަ ވަން ކޮންމެ ތަށްޓަކަށް އެއް ޕޮއިންޓް"
-      " ލިބި ތަށި ނައްތާލެވޭނެ. ދެން އަންނަ ކުޅުންތެރިއަށް ތަށިތައް އަލުން ތަރުތީބުކުރެވޭނެ. ގިނަ ޕޮއިންޓް ހޯދި މީހާ މޮޅުވާނެ؛ ޕޮއިންޓް ހަމަހަމަނަމަ"
-      " ހަމަހަމަ.",
+      " ދިމާ، ދުރުމިނާއި ސްޕީޑުން ބޯޅައިގެ ދިމާ ކަނޑައެޅޭނެ. ބޯޅަ ވަން ކޮންމެ ތަށްޓަކަށް އެއް ޕޮއިންޓް ލިބި ތަށި ނައްތާލެވޭނެ. ދެން އަންނަ ކުޅުންތެރ"
+      "ިއަށް ތަށިތައް އަލުން ތަރުތީބުކުރެވޭނެ. ގިނަ ޕޮއިންޓް ހޯދި މީހާ މޮޅުވާނެ؛ ޕޮއިންޓް ހަމަހަމަނަމަ ހަމަހަމަ.",
     "versusTextBeerPongAim": "އަމާޒު",
     "versusTextBeerPongPower": "ބާރު",
     "versusTextBeerPongShoot": "އުކާލާ",
@@ -15713,10 +15713,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongInfo":
       "རྩེད་འགྲན་པ་རེ་རེ་གིས་ བཱོལ་ཚར་གསུམ་བཏང་ཚུགས། བརྡ་དོན་རྩེད་མོ་འདི་ནང་ ཕོརཔ་སྟོངམ་བཅུ་ཡོདཔ་ཨིན། ཕོརཔ་ཚུ་ རྩེད་འགྲན་པ་གཉིས་ཆ་ར་ལུ་ གཅིག་མཚུངས་ས"
       "ྦེ་ བཀོད་སྒྲིག་འབད་དེ་ཡོདཔ་ཨིན། ཁྱོད་ཀྱི་མཛུབ་མོ་འདི་ བཱོལ་གུ་ཡར་བཤུད། ཁྱོད་ཀྱི་མཛུབ་མོ་གི་འགུལ་སྐྱོད་ཀྱི་ཕྱོགས་དང་རིང་ཚད་ དེ་ལས་མགྱོགས་ཚད་ཚུ"
-      "་གིས་ རླུང་ནང་ལུ་ བཱོལ་གྱི་ལམ་འདི་ གཏན་འབེབས་བཟོཝ་ཨིན། ཁྱོད་ལུ་དགོ་པ་ཅིན་ ཁ་ཕྱོགས་དང་ བཀོག་ནིའི་ཤུགས་འདི་གདམ་ཁ་རྐྱབ་ནི་ལུ་ ཁ་སྐོང་ཚད་འཛིན་ཚུ་"
-      "ལག་ལེན་འཐབ། བཱོལ་འདི་ཕོརཔ་ནང་ལུ་འགྱོཝ་ད་ སྐུགས་གཅིག་ཐོབ་ཨིན། ཕོརཔ་དེ་རྩེདམོ་ནང་ལས་བཏོན་བཏང་ཡོདཔ་ཨིན། ཤུལ་མམ་གྱི་རྩེད་འགྲན་པ་ཚུ་གི་དོན་ལུ་ ཕོར"
-      "པ་བཅུ་ཆ་ར་ ཁོང་རའི་གནས་རིམ་ངོ་མ་ནང་ ལོག་བཙུགས། སྐུགས་མངམ་ཐོབ་མི་རྩེད་འགྲན་པ་གིས་རྒྱལ་ཁ་ཐོབ་ཨིན། གལ་སྲིད་ རྩེད་འགྲན་པ་གཉིས་ཀྱི་ སྐུགས་གྱངས་ཁ་ག"
-      "ཅིག་མཚུངས་ཡོད་པ་ཅིན་ གཉིས་ཆ་ར་གིས་ རྒྱལ་ཁ་ཐོབ་མི་ཚུགས།",
+      "་གིས་ རླུང་ནང་ལུ་ བཱོལ་གྱི་ལམ་འདི་ གཏན་འབེབས་བཟོཝ་ཨིན།། བཱོལ་འདི་ཕོརཔ་ནང་ལུ་འགྱོཝ་ད་ སྐུགས་གཅིག་ཐོབ་ཨིན། ཕོརཔ་དེ་རྩེདམོ་ནང་ལས་བཏོན་བཏང་ཡོདཔ་ཨ"
+      "ིན། ཤུལ་མམ་གྱི་རྩེད་འགྲན་པ་ཚུ་གི་དོན་ལུ་ ཕོརཔ་བཅུ་ཆ་ར་ ཁོང་རའི་གནས་རིམ་ངོ་མ་ནང་ ལོག་བཙུགས། སྐུགས་མངམ་ཐོབ་མི་རྩེད་འགྲན་པ་གིས་རྒྱལ་ཁ་ཐོབ་ཨིན། ག"
+      "ལ་སྲིད་ རྩེད་འགྲན་པ་གཉིས་ཀྱི་ སྐུགས་གྱངས་ཁ་གཅིག་མཚུངས་ཡོད་པ་ཅིན་ གཉིས་ཆ་ར་གིས་ རྒྱལ་ཁ་ཐོབ་མི་ཚུགས།",
     "versusTextBeerPongAim": "དམིགས་གཏད།",
     "versusTextBeerPongPower": "ནུས་ཤུགས།",
     "versusTextBeerPongShoot": "བཀོག།",
@@ -16283,9 +16282,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Fefewɔla ɖe sia ɖe ate ŋu aƒu bɔlu la zi etɔ̃ ɖe kɔpu wui siwo me naneke mele o, siwo woɖo ɖi nenema le fefea me, la me. He bɔlu la yi dzi kp"
-      "le asi: afi si nèhe asitsɔ la yi, didime kple kaba si nèhe wònɔna lae naɖo mɔ si bɔlu la ato. Àte ŋu azã mɔwo atsɔ aɖo afi si wòayi kple ŋusẽ"
-      " ne èdi. Kɔpu ɖe sia ɖe si me bɔlu la ge ɖo la na dzesi ɖeka eye woaɖe kɔpu la ɖa. Woagbugbɔ aɖo kɔpuawo ɖi na fefewɔla si kplɔe ɖo. Ame si x"
-      "ɔ dzesi geɖe wu la aɖu dzi; ne dzesiawo sɔ la, woasɔ.",
+      "le asi: afi si nèhe asitsɔ la yi, didime kple kaba si nèhe wònɔna lae naɖo mɔ si bɔlu la ato. Kɔpu ɖe sia ɖe si me bɔlu la ge ɖo la na dzesi "
+      "ɖeka eye woaɖe kɔpu la ɖa. Woagbugbɔ aɖo kɔpuawo ɖi na fefewɔla si kplɔe ɖo. Ame si xɔ dzesi geɖe wu la aɖu dzi; ne dzesiawo sɔ la, woasɔ.",
     "versusTextBeerPongAim": "Mɔ Si Wòayi",
     "versusTextBeerPongPower": "Ŋusẽ",
     "versusTextBeerPongShoot": "Ƒu",
@@ -16841,9 +16839,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Μπιρ πονγκ",
     "versusTextBeerPongInfo":
       "Κάθε παίκτης έχει τρεις βολές προς την ίδια διάταξη δέκα άδειων εικονικών ποτηριών. Σύρε την μπάλα προς τα πάνω: η κατεύθυνση, η απόσταση και"
-      " η ταχύτητα της κίνησης καθορίζουν την τροχιά της. Υπάρχουν προαιρετικά χειριστήρια στόχευσης και δύναμης. Κάθε ποτήρι που πετυχαίνεις δίνει "
-      "έναν πόντο και αφαιρείται. Τα ποτήρια επαναφέρονται για τον επόμενο παίκτη. Κερδίζει όποιος έχει περισσότερους πόντους· οι ίσοι πόντοι σημαίν"
-      "ουν ισοπαλία.",
+      " η ταχύτητα της κίνησης καθορίζουν την τροχιά της. Κάθε ποτήρι που πετυχαίνεις δίνει έναν πόντο και αφαιρείται. Τα ποτήρια επαναφέρονται για "
+      "τον επόμενο παίκτη. Κερδίζει όποιος έχει περισσότερους πόντους· οι ίσοι πόντοι σημαίνουν ισοπαλία.",
     "versusTextBeerPongAim": "Στόχευση",
     "versusTextBeerPongPower": "Δύναμη",
     "versusTextBeerPongShoot": "Ρίψη",
@@ -17387,8 +17384,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Each player has three throws at the same rack of ten empty virtual cups. Flick the ball upward to throw it: the direction, distance and speed"
-      " of your swipe determine its flight. Optional aim and power controls are available. Each cup hit scores one point and is removed. The rack re"
-      "sets for the next player. The higher score wins; equal scores draw.",
+      " of your swipe determine its flight. Each cup hit scores one point and is removed. The rack resets for the next player. The higher score wins"
+      "; equal scores draw.",
     "versusTextBeerPongAim": "Aim",
     "versusTextBeerPongPower": "Power",
     "versusTextBeerPongShoot": "Throw",
@@ -17930,8 +17927,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Cada jugador tiene tres lanzamientos contra la misma formación de diez vasos virtuales vacíos. Lanza la pelota deslizando el dedo hacia arrib"
-      "a: la dirección, la distancia y la velocidad del gesto determinan su vuelo. Hay controles opcionales de puntería y potencia. Cada vaso acerta"
-      "do suma un punto y se retira. La formación se restablece para el siguiente jugador. Gana quien consiga más puntos; si empatan, hay empate.",
+      "a: la dirección, la distancia y la velocidad del gesto determinan su vuelo. Cada vaso acertado suma un punto y se retira. La formación se res"
+      "tablece para el siguiente jugador. Gana quien consiga más puntos; si empatan, hay empate.",
     "versusTextBeerPongAim": "Puntería",
     "versusTextBeerPongPower": "Potencia",
     "versusTextBeerPongShoot": "Lanzar",
@@ -18475,8 +18472,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Igal mängijal on kolm viset sama kümnest tühjast virtuaalsest topsist koosneva asetuse pihta. Libista palli ülespoole: viipe suund, pikkus ja"
-      " kiirus määravad lennutrajektoori. Soovi korral saab kasutada sihtimise ja viskejõu juhtnuppe. Iga tabatud tops annab ühe punkti ja eemaldata"
-      "kse. Järgmise mängija jaoks pannakse topsid tagasi. Suurim punktisumma võidab; võrdsed punktid annavad viigi.",
+      " kiirus määravad lennutrajektoori. Iga tabatud tops annab ühe punkti ja eemaldatakse. Järgmise mängija jaoks pannakse topsid tagasi. Suurim p"
+      "unktisumma võidab; võrdsed punktid annavad viigi.",
     "versusTextBeerPongAim": "Sihtimine",
     "versusTextBeerPongPower": "Viskejõud",
     "versusTextBeerPongShoot": "Viska",
@@ -19019,9 +19016,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteModeForFun": "برای سرگرمی",
     "versusTextBeerPong": "بیر پونگ",
     "versusTextBeerPongInfo":
-      "هر بازیکن سه پرتاب به چیدمان یکسانی از ده لیوان مجازی خالی دارد. توپ را به بالا بکشید: جهت، طول و سرعت حرکت مسیر پرواز آن را تعیین می‌کند. کن"
-      "ترل‌های اختیاری نشانه‌گیری و قدرت هم وجود دارند. هر لیوانی که توپ به آن برسد یک امتیاز دارد و حذف می‌شود. لیوان‌ها برای نفر بعد دوباره چیده م"
-      "ی‌شوند. امتیاز بیشتر برنده است و امتیاز برابر به معنی مساوی است.",
+      "هر بازیکن سه پرتاب به چیدمان یکسانی از ده لیوان مجازی خالی دارد. توپ را به بالا بکشید: جهت، طول و سرعت حرکت مسیر پرواز آن را تعیین می‌کند. هر"
+      " لیوانی که توپ به آن برسد یک امتیاز دارد و حذف می‌شود. لیوان‌ها برای نفر بعد دوباره چیده می‌شوند. امتیاز بیشتر برنده است و امتیاز برابر به مع"
+      "نی مساوی است.",
     "versusTextBeerPongAim": "نشانه‌گیری",
     "versusTextBeerPongPower": "قدرت",
     "versusTextBeerPongShoot": "پرتاب",
@@ -19584,9 +19581,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongInfo":
       "Kala jolfo ina waawi werlaade bal laabi tati. Koppiiji sappo ɗi ngalaa hay huunde ina ngoodi e ndeeɗoo fijo virtuel. Koppe ɗee ina njuɓɓinee "
       "hono wootere wonande fiyooɓe ɗiɗo ɓee fof. Siftor junngo maa dow e dow bal. Tiimngal, njuuteendi e njaaweeki dille junngo maa ina kollita laa"
-      "wol bal e nder weeyo. So aɗa yiɗi, huutoro kuutorɗe ɓeydooje ngam suɓaade feere e doole werlaaji ɗii. So bal naatii e nder koppi, aɗa heɓa to"
-      "ɓɓere wootere. Nden koppuru ina ittaa e pijirlooji ɗii. Waɗde koppiiji sappo ɗii fof ngartiraa e nokkuuji mum en gadani ngam joloowo garoowo "
-      "oo. Ko jogiiɗo toɓɓe ɓurɗe heewde oo heɓata. So tawii fulɓe ɗiɗo ɓee ina njogii toɓɓe goote, hay gooto e maɓɓe heɓataa.",
+      "wol bal e nder weeyo. So bal naatii e nder koppi, aɗa heɓa toɓɓere wootere. Nden koppuru ina ittaa e pijirlooji ɗii. Waɗde koppiiji sappo ɗii"
+      " fof ngartiraa e nokkuuji mum en gadani ngam joloowo garoowo oo. Ko jogiiɗo toɓɓe ɓurɗe heewde oo heɓata. So tawii fulɓe ɗiɗo ɓee ina njogii "
+      "toɓɓe goote, hay gooto e maɓɓe heɓataa.",
     "versusTextBeerPongAim": "Laawol",
     "versusTextBeerPongPower": "Semmbe",
     "versusTextBeerPongShoot": "Weddu",
@@ -20133,8 +20130,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Jokaisella pelaajalla on kolme heittoa samaan kymmenen tyhjän virtuaalimukin asetelmaan. Pyyhkäise palloa ylöspäin: eleen suunta, pituus ja n"
-      "opeus määräävät lentoradan. Tähtäystä ja voimaa voi säätää myös erillisillä säätimillä. Jokainen osuttu muki antaa pisteen ja poistetaan. Muk"
-      "it palautetaan seuraavaa pelaajaa varten. Eniten pisteitä saanut voittaa; tasapisteillä peli päättyy tasan.",
+      "opeus määräävät lentoradan. Jokainen osuttu muki antaa pisteen ja poistetaan. Mukit palautetaan seuraavaa pelaajaa varten. Eniten pisteitä sa"
+      "anut voittaa; tasapisteillä peli päättyy tasan.",
     "versusTextBeerPongAim": "Tähtäys",
     "versusTextBeerPongPower": "Voima",
     "versusTextBeerPongShoot": "Heitä",
@@ -20696,9 +20693,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Bawat manlalaro ay may tatlong tira sa magkakaparehong ayos ng sampung walang lamang virtual na baso. I-swipe ang bola paitaas: ang direksiyo"
-      "n, layo at bilis ng galaw ang magtatakda ng lipad nito. May opsiyonal na kontrol sa pagtutok at lakas. Ang bawat basong natamaan ay katumbas "
-      "ng isang puntos at inaalis. Ibinabalik ang mga baso sa ayos para sa susunod na manlalaro. Panalo ang may pinakamaraming puntos; tabla kung pa"
-      "reho.",
+      "n, layo at bilis ng galaw ang magtatakda ng lipad nito. Ang bawat basong natamaan ay katumbas ng isang puntos at inaalis. Ibinabalik ang mga "
+      "baso sa ayos para sa susunod na manlalaro. Panalo ang may pinakamaraming puntos; tabla kung pareho.",
     "versusTextBeerPongAim": "Tutok",
     "versusTextBeerPongPower": "Lakas",
     "versusTextBeerPongShoot": "Ihagis",
@@ -21246,8 +21242,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Hvør spælari hevur trý køst móti somu uppstilling av tíggju tómum sýndarkoppum. Strúka bóltin uppeftir: kósin, longdin og ferðin á rørsluni a"
-      "vgera flogið. Tú kanst eisini nýta stillingar fyri mið og megi. Hvør koppur, sum verður raktur, gevur eitt stig og verður tikin burtur. Koppa"
-      "rnir verða settir upp aftur til næsta spælara. Flest stig vinna; líka nógv stig geva javnleik.",
+      "vgera flogið. Hvør koppur, sum verður raktur, gevur eitt stig og verður tikin burtur. Kopparnir verða settir upp aftur til næsta spælara. Fle"
+      "st stig vinna; líka nógv stig geva javnleik.",
     "versusTextBeerPongAim": "Miða",
     "versusTextBeerPongPower": "Megi",
     "versusTextBeerPongShoot": "Kasta",
@@ -21820,10 +21816,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongInfo":
       "Ayihunmlimlixotɔ ɖokpo ɖokpo sixu nyi bɔlu ɔ azɔn atɔn. Acíví vɔ̌tɔ́ wǒ wɛ ɖò ayihun virtuel elɔ mɛ. È nɔ tò kɔfu lɛ ɖò ali ɖokpo ɔ nu nú ayi"
       "hunmlimlixotɔ́ wè lɛ bǐ. Sɔ́ alɔví towe dó jǐ ɖò bɔlu ɔ jí. Ali e nu alɔví towe nɔ yì é, ga tɔn kpo wezun e é nɔ kán é kpo wɛ nɔ xlɛ́ ali e b"
-      "ɔlu ɔ na gbɔn ɖò jɔhɔn mɛ é. Enyi a jló hǔn, zán nǔ e è gɔ́ na lɛ é dó cyan ali e è na nyì bɔlu ɔ gbɔn é kpo hlɔnhlɔn e è na sɔ́ dó nyì é kpo"
-      ". Nú bɔlu ɔ byɔ kɔfu ɖé mɛ ɔ, a nɔ mɔ point ɖokpo. È nɔ ɖè kɔfu enɛ sín ayihun ɔ mɛ. Sɔ́ kɔfu wǒ lɛ bǐ ɖó tɛn yetɔn nukɔntɔn lɛ mɛ nú ayihunm"
-      "limlixotɔ́ e bɔ d’ewu é. Mɛ e ɖó point gègě é wɛ nɔ ɖu ɖò ayihun ɔ jí. Enyi ayihunmlimlixotɔ́ wè lɛ ɖó point susɔ ɖokpo ɔ ɔ, ye mɛ ɖě nɔ ɖu ɖ"
-      "ò yeɖée jí ǎ.",
+      "ɔlu ɔ na gbɔn ɖò jɔhɔn mɛ é. Nú bɔlu ɔ byɔ kɔfu ɖé mɛ ɔ, a nɔ mɔ point ɖokpo. È nɔ ɖè kɔfu enɛ sín ayihun ɔ mɛ. Sɔ́ kɔfu wǒ lɛ bǐ ɖó tɛn yetɔ"
+      "n nukɔntɔn lɛ mɛ nú ayihunmlimlixotɔ́ e bɔ d’ewu é. Mɛ e ɖó point gègě é wɛ nɔ ɖu ɖò ayihun ɔ jí. Enyi ayihunmlimlixotɔ́ wè lɛ ɖó point susɔ "
+      "ɖokpo ɔ ɔ, ye mɛ ɖě nɔ ɖu ɖò yeɖée jí ǎ.",
     "versusTextBeerPongAim": "Ali",
     "versusTextBeerPongPower": "Hlɔnhlɔn",
     "versusTextBeerPongShoot": "Nyì",
@@ -22365,9 +22360,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Chaque joueur dispose de trois lancers sur la même disposition de dix gobelets virtuels vides. Faites glisser la balle vers le haut : la dire"
-      "ction, la distance et la vitesse du geste déterminent sa trajectoire. Des commandes de visée et de puissance sont disponibles en option. Chaq"
-      "ue gobelet atteint rapporte un point et est retiré. Les gobelets sont remis en place pour le joueur suivant. Le plus grand score gagne ; à ég"
-      "alité, match nul.",
+      "ction, la distance et la vitesse du geste déterminent sa trajectoire. Chaque gobelet atteint rapporte un point et est retiré. Les gobelets so"
+      "nt remis en place pour le joueur suivant. Le plus grand score gagne ; à égalité, match nul.",
     "versusTextBeerPongAim": "Visée",
     "versusTextBeerPongPower": "Puissance",
     "versusTextBeerPongShoot": "Lancer",
@@ -22912,9 +22906,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Peteĩteĩ oñembosaráiva ikatu omombo pe pelota mbohapy jey umi pa váso nandi oñemohendáva peteĩcha ñembosaráipe. Embosyry pe pelota yvate goty"
-      "o: moõ gotyopa, mombyrykue ha pya’ekue ombohape ijevy. Ikatu reiporu avei moõpa rembota ha mbarete ñangareko. Peteĩteĩ váso pe pelota oikéva "
-      "ome’ẽ peteĩ kyta ha ojepe’a. Umi váso oñemohenda jey pe oñembosaráiva upeiguápe g̃uarã. Heta kytave oguerekóva ogana; ojoja ramo, ndaipóri og"
-      "anáva.",
+      "o: moõ gotyopa, mombyrykue ha pya’ekue ombohape ijevy. Peteĩteĩ váso pe pelota oikéva ome’ẽ peteĩ kyta ha ojepe’a. Umi váso oñemohenda jey pe"
+      " oñembosaráiva upeiguápe g̃uarã. Heta kytave oguerekóva ogana; ojoja ramo, ndaipóri oganáva.",
     "versusTextBeerPongAim": "Jehupyty",
     "versusTextBeerPongPower": "Mbarete",
     "versusTextBeerPongShoot": "Emombo",
@@ -23455,8 +23448,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "બિયર પોંગ",
     "versusTextBeerPongInfo":
       "દરેક ખેલાડીને દસ ખાલી વર્ચ્યુઅલ કપની એકસરખી ગોઠવણી પર ત્રણ વાર બોલ ફેંકવાની તક મળે છે. બોલને ઉપર તરફ સ્વાઇપ કરો: હલનચલનની દિશા, અંતર અને ઝડપ "
-      "તેનો માર્ગ નક્કી કરે છે. નિશાન અને બળ માટે વૈકલ્પિક નિયંત્રણો પણ છે. દરેક કપમાં બોલ પડતાં એક અંક મળે છે અને તે કપ દૂર થાય છે. આગામી ખેલાડી મા"
-      "ટે કપ ફરી ગોઠવાય છે. વધુ અંક મેળવનાર જીતે છે; સમાન અંક હોય તો ડ્રો.",
+      "તેનો માર્ગ નક્કી કરે છે. દરેક કપમાં બોલ પડતાં એક અંક મળે છે અને તે કપ દૂર થાય છે. આગામી ખેલાડી માટે કપ ફરી ગોઠવાય છે. વધુ અંક મેળવનાર જીતે છે"
+      "; સમાન અંક હોય તો ડ્રો.",
     "versusTextBeerPongAim": "નિશાન",
     "versusTextBeerPongPower": "બળ",
     "versusTextBeerPongShoot": "ફેંકો",
@@ -24005,8 +23998,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Kowane ɗan wasa yana da damar jefa ƙwallo sau uku zuwa ga kofi goma marasa komai da aka jera iri ɗaya a wasan. Ja ƙwallon sama da yatsa: alki"
-      "bla, nisa da saurin motsin suna ƙayyade tafiyarta. Akwai zaɓin sarrafa nufi da ƙarfi. Duk kofin da ƙwallon ta shiga yana ba da maki ɗaya kuma"
-      " a cire shi. Ana sake jera kofuna ga ɗan wasa na gaba. Mai maki mafi yawa ya yi nasara; idan maki sun yi daidai an tashi kunnen doki.",
+      "bla, nisa da saurin motsin suna ƙayyade tafiyarta. Duk kofin da ƙwallon ta shiga yana ba da maki ɗaya kuma a cire shi. Ana sake jera kofuna g"
+      "a ɗan wasa na gaba. Mai maki mafi yawa ya yi nasara; idan maki sun yi daidai an tashi kunnen doki.",
     "versusTextBeerPongAim": "Nufi",
     "versusTextBeerPongPower": "Ƙarfi",
     "versusTextBeerPongShoot": "Jefa",
@@ -24530,8 +24523,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ביר פונג",
     "versusTextBeerPongInfo":
       "לכל שחקן יש שלוש זריקות לאותו סידור של עשר כוסות וירטואליות ריקות. החליקו את הכדור כלפי מעלה: הכיוון, המרחק ומהירות התנועה קובעים את מסלולו. "
-      "אפשר להשתמש גם בכלי כיוון ועוצמה. כל פגיעה בכוס שווה נקודה אחת והכוס מוסרת. הכוסות מוחזרות למקומן עבור השחקן הבא. מי שצובר יותר נקודות מנצח; "
-      "שוויון בנקודות הוא תיקו.",
+      "כל פגיעה בכוס שווה נקודה אחת והכוס מוסרת. הכוסות מוחזרות למקומן עבור השחקן הבא. מי שצובר יותר נקודות מנצח; שוויון בנקודות הוא תיקו.",
     "versusTextBeerPongAim": "כיוון",
     "versusTextBeerPongPower": "עוצמה",
     "versusTextBeerPongShoot": "זריקה",
@@ -25086,8 +25078,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "बियर पोंग",
     "versusTextBeerPongInfo":
       "हर खिलाड़ी को दस खाली वर्चुअल कपों की एक जैसी सजावट पर तीन बार गेंद फेंकने का मौका मिलता है। गेंद को ऊपर की ओर स्वाइप करें: इशारे की दिशा, दू"
-      "री और गति उसकी उड़ान तय करती हैं। निशाने और ताकत के वैकल्पिक नियंत्रण उपलब्ध हैं। हर कप पर निशाना लगने से एक अंक मिलता है और कप हट जाता है। अ"
-      "गले खिलाड़ी के लिए कप फिर से सजाए जाते हैं। अधिक अंक वाला जीतता है; बराबर अंक पर मुकाबला बराबर रहता है।",
+      "री और गति उसकी उड़ान तय करती हैं। हर कप पर निशाना लगने से एक अंक मिलता है और कप हट जाता है। अगले खिलाड़ी के लिए कप फिर से सजाए जाते हैं। अधिक"
+      " अंक वाला जीतता है; बराबर अंक पर मुकाबला बराबर रहता है।",
     "versusTextBeerPongAim": "निशाना",
     "versusTextBeerPongPower": "ताकत",
     "versusTextBeerPongShoot": "फेंकें",
@@ -25629,8 +25621,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Svaki igrač ima tri bacanja na isti raspored deset praznih virtualnih čaša. Povuci lopticu prema gore: smjer, duljina i brzina pokreta određu"
-      "ju njezin let. Dostupne su opcionalne kontrole ciljanja i snage. Svaka pogođena čaša donosi jedan bod i uklanja se. Čaše se vraćaju za sljede"
-      "ćeg igrača. Pobjeđuje veći broj bodova; isti broj znači neriješeno.",
+      "ju njezin let. Svaka pogođena čaša donosi jedan bod i uklanja se. Čaše se vraćaju za sljedećeg igrača. Pobjeđuje veći broj bodova; isti broj "
+      "znači neriješeno.",
     "versusTextBeerPongAim": "Ciljanje",
     "versusTextBeerPongPower": "Snaga",
     "versusTextBeerPongShoot": "Baci",
@@ -26172,8 +26164,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Chak jwè gen twa kout boul sou menm aranjman dis gode vityèl vid. Glise boul la anlè: direksyon, distans ak vitès mouvman an detèmine trajè l"
-      "i. Gen kontwòl opsyonèl pou vize ak fòs. Chak gode boul la antre ladan l bay yon pwen epi yo retire l. Yo remete gode yo pou pwochen jwè a. M"
-      "oun ki genyen plis pwen an genyen; si pwen yo egal, se match nil.",
+      "i. Chak gode boul la antre ladan l bay yon pwen epi yo retire l. Yo remete gode yo pou pwochen jwè a. Moun ki genyen plis pwen an genyen; si "
+      "pwen yo egal, se match nil.",
     "versusTextBeerPongAim": "Vize",
     "versusTextBeerPongPower": "Fòs",
     "versusTextBeerPongShoot": "Voye",
@@ -26725,8 +26717,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Minden játékos háromszor dobhat ugyanarra a tíz üres virtuális pohárból álló elrendezésre. Húzd felfelé a labdát: a mozdulat iránya, hossza é"
-      "s sebessége határozza meg a röppályát. Opcionális célzás- és erőszabályozók is elérhetők. Minden eltalált pohár egy pontot ér és eltűnik. A k"
-      "övetkező játékosnak visszaállnak a poharak. A több pontot szerző nyer; azonos pontszámnál döntetlen.",
+      "s sebessége határozza meg a röppályát. Minden eltalált pohár egy pontot ér és eltűnik. A következő játékosnak visszaállnak a poharak. A több "
+      "pontot szerző nyer; azonos pontszámnál döntetlen.",
     "versusTextBeerPongAim": "Célzás",
     "versusTextBeerPongPower": "Erő",
     "versusTextBeerPongShoot": "Dobás",
@@ -27276,9 +27268,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Բիր պոնգ",
     "versusTextBeerPongInfo":
       "Յուրաքանչյուր խաղացող երեք նետում ունի նույն ձևով դասավորված տասը դատարկ վիրտուալ բաժակների ուղղությամբ։ Սահեցրու գնդակը դեպի վեր. շարժման ու"
-      "ղղությունը, հեռավորությունն ու արագությունը որոշում են նրա թռիչքը։ Կան նաև նշանառության և ուժի ընտրովի կարգավորիչներ։ Յուրաքանչյուր բաժակ, որ"
-      "ի մեջ գնդակն ընկնում է, տալիս է մեկ միավոր և հեռացվում է։ Բաժակները վերադասավորվում են հաջորդ խաղացողի համար։ Հաղթում է ավելի շատ միավոր հավա"
-      "քողը, հավասար միավորների դեպքում՝ ոչ-ոքի։",
+      "ղղությունը, հեռավորությունն ու արագությունը որոշում են նրա թռիչքը։ Յուրաքանչյուր բաժակ, որի մեջ գնդակն ընկնում է, տալիս է մեկ միավոր և հեռացվ"
+      "ում է։ Բաժակները վերադասավորվում են հաջորդ խաղացողի համար։ Հաղթում է ավելի շատ միավոր հավաքողը, հավասար միավորների դեպքում՝ ոչ-ոքի։",
     "versusTextBeerPongAim": "Նշանառություն",
     "versusTextBeerPongPower": "Ուժ",
     "versusTextBeerPongShoot": "Նետել",
@@ -27831,8 +27822,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Setiap pemain mendapat tiga lemparan ke susunan yang sama berisi sepuluh gelas virtual kosong. Usap bola ke atas: arah, jarak, dan kecepatan "
-      "usapan menentukan lintasannya. Kontrol bidikan dan tenaga tersedia sebagai pilihan. Setiap gelas yang terkena bola memberi satu poin dan disi"
-      "ngkirkan. Gelas ditata ulang untuk pemain berikutnya. Poin terbanyak menang; jika poin sama, hasilnya seri.",
+      "usapan menentukan lintasannya. Setiap gelas yang terkena bola memberi satu poin dan disingkirkan. Gelas ditata ulang untuk pemain berikutnya."
+      " Poin terbanyak menang; jika poin sama, hasilnya seri.",
     "versusTextBeerPongAim": "Bidikan",
     "versusTextBeerPongPower": "Tenaga",
     "versusTextBeerPongShoot": "Lempar",
@@ -28381,9 +28372,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Onye egwuregwu ọ bụla nwere ohere ịtụ bọọlụ ugboro atọ n'otu nhazi iko efu iri dị n'egwuregwu. Sịgharịa bọọlụ ahụ elu: ntụziaka, ogologo na ọ"
-      "sọ mmegharị ahụ na-ekpebi ụzọ ọ ga-esi fee. Enwere njikwa ebumnuche na ike ma ọ bụrụ na ịchọrọ. Iko ọ bụla bọọlụ batara na-enye otu akara, a "
-      "na-ewepụkwa ya. A na-ahazi iko ndị ahụ ọzọ maka onye egwuregwu na-esote. Onye nwere akara karịa na-emeri; ọ bụrụ na akara ha hà nhata, ọ bụ e"
-      "gwuregwu nhata.",
+      "sọ mmegharị ahụ na-ekpebi ụzọ ọ ga-esi fee. Iko ọ bụla bọọlụ batara na-enye otu akara, a na-ewepụkwa ya. A na-ahazi iko ndị ahụ ọzọ maka onye"
+      " egwuregwu na-esote. Onye nwere akara karịa na-emeri; ọ bụrụ na akara ha hà nhata, ọ bụ egwuregwu nhata.",
     "versusTextBeerPongAim": "Ịgbado anya",
     "versusTextBeerPongPower": "Ike",
     "versusTextBeerPongShoot": "Tụa",
@@ -28913,8 +28903,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_spins": "ꏮꈴꃷꁨ",
     "rouletteModeForFun": "ꈩꌒꄟꉻ",
     "versusTextBeerPong": "ꀞꍗꑭꈩꀜ",
-    "versusTextBeerPongInfo":
-      "ꈩꀜꊿꂱꑱ ꈩꀜꇬꀞꍗꇤꀠꀠꌠꊰꂷꋍꃢꃅꄻꄉ ꄐꌕꄐꑭꇵꎭꄎ。ꇇꏸꌌꑭꀊꎒꏭꋌꐛ：ꇇꏸꋌꐛꌠꈜ、ꈜꑌꇀꌠꌋꆀꇽꃅꌠꑭꐚꌠꈜꄻꑟ。ꆏꏾꄉꑭꇵꌠꈜꌋꆀꊈꌠꊨꏦꃅꄎ。ꑭꀞꍗꋍꂷꇬꇵꎭꆏꁧꋍꁧꊌꄉꀞꍗꋋꂷꄻꀐ。ꉻꈩꀜꊿꈩꀜꄮꀞꍗꊰꂷꀱꃅꄻ。ꁧꊌꌠꀊꂥꌠꊋ，ꁧꊌꌠꐋꃅꆏꋒꃅ。",
+    "versusTextBeerPongInfo": "ꈩꀜꊿꂱꑱ ꈩꀜꇬꀞꍗꇤꀠꀠꌠꊰꂷꋍꃢꃅꄻꄉ ꄐꌕꄐꑭꇵꎭꄎ。ꇇꏸꌌꑭꀊꎒꏭꋌꐛ：ꇇꏸꋌꐛꌠꈜ、ꈜꑌꇀꌠꌋꆀꇽꃅꌠꑭꐚꌠꈜꄻꑟ。ꑭꀞꍗꋍꂷꇬꇵꎭꆏꁧꋍꁧꊌꄉꀞꍗꋋꂷꄻꀐ。ꉻꈩꀜꊿꈩꀜꄮꀞꍗꊰꂷꀱꃅꄻ。ꁧꊌꌠꀊꂥꌠꊋ，ꁧꊌꌠꐋꃅꆏꋒꃅ。",
     "versusTextBeerPongAim": "ꈜ",
     "versusTextBeerPongPower": "ꊈꌠ",
     "versusTextBeerPongShoot": "ꇵ",
@@ -29452,8 +29441,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Bjórpong",
     "versusTextBeerPongInfo":
       "Hver leikmaður fær þrjú köst á sömu uppstillingu tíu tómra sýndarglasa. Strjúktu boltanum upp: stefna, lengd og hraði hreyfingarinnar ráða fl"
-      "ugferlinum. Einnig er hægt að nota stillingar fyrir miðun og kraft. Hvert glas sem hitt er gefur eitt stig og er fjarlægt. Glösin eru sett af"
-      "tur upp fyrir næsta leikmann. Flest stig vinna; jöfn stig þýða jafntefli.",
+      "ugferlinum. Hvert glas sem hitt er gefur eitt stig og er fjarlægt. Glösin eru sett aftur upp fyrir næsta leikmann. Flest stig vinna; jöfn sti"
+      "g þýða jafntefli.",
     "versusTextBeerPongAim": "Miðun",
     "versusTextBeerPongPower": "Kraftur",
     "versusTextBeerPongShoot": "Kasta",
@@ -29993,9 +29982,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Ogni giocatore ha tre tiri contro la stessa formazione di dieci bicchieri virtuali vuoti. Lancia la pallina con uno scorrimento verso l’alto:"
-      " direzione, distanza e velocità del gesto ne determinano la traiettoria. Sono disponibili controlli opzionali di mira e potenza. Ogni bicchie"
-      "re centrato vale un punto e viene rimosso. I bicchieri vengono ripristinati per il giocatore successivo. Vince chi ha più punti; a pari punti"
-      " è pareggio.",
+      " direzione, distanza e velocità del gesto ne determinano la traiettoria. Ogni bicchiere centrato vale un punto e viene rimosso. I bicchieri v"
+      "engono ripristinati per il giocatore successivo. Vince chi ha più punti; a pari punti è pareggio.",
     "versusTextBeerPongAim": "Mira",
     "versusTextBeerPongPower": "Potenza",
     "versusTextBeerPongShoot": "Lancia",
@@ -30503,8 +30491,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteModeForFun": "お楽しみ",
     "versusTextBeerPong": "ビアポン",
     "versusTextBeerPongInfo":
-      "各プレイヤーは同じ配置の空の仮想カップ10個に向けて3回投げます。ボールを上にスワイプして投げてください。スワイプの方向、距離、速さでボールの軌道が決まります。照準と投げる強さは任意の操作でも調整できます。入ったカップ1個につき1点を獲得し、そのカップは取り除かれます。次のプレイヤ"
-      "ーのためにカップを元の配置に戻します。得点が多い方が勝ち、同点なら引き分けです。",
+      "各プレイヤーは同じ配置の空の仮想カップ10個に向けて3回投げます。ボールを上にスワイプして投げてください。照準と投げる強さは任意の操作でも調整できます。入ったカップ1個につき1点を獲得し、そのカップは取り除かれます。次のプレイヤーのためにカップを元の配置に戻します。得点が多い方が勝"
+      "ち、同点なら引き分けです。",
     "versusTextBeerPongAim": "照準",
     "versusTextBeerPongPower": "強さ",
     "versusTextBeerPongShoot": "投げる",
@@ -31046,8 +31034,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Saben pemain nduwèni telung kesempatan nguncalaké bal menyang susunan sepuluh gelas virtual kosong sing padha. Geser bal munggah: arah, jarak"
-      ", lan bantere usapan nemtokaké lintasané. Ana pilihan kontrol arah sasaran lan daya. Saben gelas sing kemasukan bal ngasilaké siji poin lan d"
-      "isingkiraké. Gelas ditata manèh kanggo pemain sabanjuré. Sing éntuk poin luwih akèh menang; yèn poiné padha, seri.",
+      ", lan bantere usapan nemtokaké lintasané. Saben gelas sing kemasukan bal ngasilaké siji poin lan disingkiraké. Gelas ditata manèh kanggo pema"
+      "in sabanjuré. Sing éntuk poin luwih akèh menang; yèn poiné padha, seri.",
     "versusTextBeerPongAim": "Sasaran",
     "versusTextBeerPongPower": "Daya",
     "versusTextBeerPongShoot": "Uncalaké",
@@ -31596,10 +31584,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ბირ პონგი",
     "versusTextBeerPongInfo":
       "თითოეულ მოთამაშეს შეუძლია ბურთი სამჯერ გადააგდოს. ამ ვირტუალურ თამაშში ათი ცარიელი ჭიქაა. თასები ორივე მოთამაშისთვის ერთნაირადაა მოწყობილი. გ"
-      "აასრიალეთ თითი ზემოთ ბურთზე. თქვენი თითის მოძრაობის მიმართულება, სიგრძე და სიჩქარე განსაზღვრავს ბურთის გზას ჰაერში. თუ გსურთ, გამოიყენეთ დამა"
-      "ტებითი კონტროლი სროლის მიმართულებისა და ძალის ასარჩევად. როდესაც ბურთი თასში შედის, თქვენ იღებთ ერთ ქულას. ეს თასი ამოღებულია თამაშიდან. დააბ"
-      "რუნეთ ათივე ჭიქა თავდაპირველ პოზიციებზე შემდეგი მოთამაშისთვის. მეტი ქულის მქონე მოთამაშე იმარჯვებს. თუ ორ მოთამაშეს აქვს ქულების ერთნაირი რაო"
-      "დენობა, არცერთი არ იგებს.",
+      "აასრიალეთ თითი ზემოთ ბურთზე. თქვენი თითის მოძრაობის მიმართულება, სიგრძე და სიჩქარე განსაზღვრავს ბურთის გზას ჰაერში. როდესაც ბურთი თასში შედის"
+      ", თქვენ იღებთ ერთ ქულას. ეს თასი ამოღებულია თამაშიდან. დააბრუნეთ ათივე ჭიქა თავდაპირველ პოზიციებზე შემდეგი მოთამაშისთვის. მეტი ქულის მქონე მო"
+      "თამაშე იმარჯვებს. თუ ორ მოთამაშეს აქვს ქულების ერთნაირი რაოდენობა, არცერთი არ იგებს.",
     "versusTextBeerPongAim": "დამიზნება",
     "versusTextBeerPongPower": "ძალა",
     "versusTextBeerPongShoot": "ისროლე",
@@ -32170,12 +32157,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Bir pong",
     "versusTextBeerPongInfo":
       "Hár bir oyınshı birdey dizilgen on bos virtual stakanǵa úsh márte top ılaqtıradı. Toptı joqarıǵa sıypır: hárekettiń baǵıtı, aralıǵı hám tezli"
-      "gi onıń ushıw jolın belgileydi. Qáleseń, nıshanǵa alıw hám kúsh basqarıwların paydalan. Top túsken hár stakan bir ball beredi hám alıp taslan"
-      "adı. Keyingi oyınshı ushın stakanlar qaytadan diziledi. Kóp ball toplaǵan jeńedi; ballar teń bolsa, teńlesiw.",
+      "gi onıń ushıw jolın belgileydi. Top túsken hár stakan bir ball beredi hám alıp taslanadı. Keyingi oyınshı ushın stakanlar qaytadan diziledi. "
+      "Kóp ball toplaǵan jeńedi; ballar teń bolsa, teńlesiw.",
     "versusTextBeerPongAim": "Nıshanǵa alıw",
     "versusTextBeerPongPower": "Kúsh",
     "versusTextBeerPongShoot": "Ílaqtır",
     "versusTextBeerPongCups": "Qalǵan stakanlar",
+    "versusTextDarts": "Darts",
+    "versusTextDartsHorizontal": "Gorizontal",
+    "versusTextDartsVertical": "Vertikal",
+    "versusTextDartsInfo":
+      "Hár bir oyınshı úsh márte darts ılaqtıradı. Dáslep gorizontal belgini, keyin vertikal belgini toqtat. Úsh ılaqtırıwdıń upayların qos. Qos upa"
+      "y eki ese, úshlik úsh ese; sırtqı oray 25, ishki oray 50 upay. Eń kóp ulıwma upay alǵan jeńedi; upaylar teń bolsa, teńlesiw.",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Ishiw haqqında barlıq tapsırmalardı tap.",
     if (includesDrinkingPrompts)
@@ -32737,9 +32730,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Bir pung",
     "versusTextBeerPongInfo":
       "Yal amurar yesɛa kraḍ n tikal iḍegger-d takurt ɣer mraw n yikisan ilemmen deg wurar, ttusbadun s yiwen n ṣṣenf. Sluḍ takurt ɣer ufella: tanil"
-      "a, tafrant n umussu d tɣawla n umussu ara d-yesbadun amek ara tufeg. Tzemreḍ ad tesqedceḍ isenqaden n yiswi d tezmert ma tebɣiḍ. Yal akis iɣe"
-      "r ara tekcem tkurt ad d-yefk yiwen n wagaz yerna ad yettwakkes. Ad ttwasbedden yikisan i umurar i d-iteddun. Win yesɛan ugar n wagazen ad yer"
-      "beḥ; ma ɛedlen, d tagdazalt.",
+      "a, tafrant n umussu d tɣawla n umussu ara d-yesbadun amek ara tufeg. Yal akis iɣer ara tekcem tkurt ad d-yefk yiwen n wagaz yerna ad yettwakk"
+      "es. Ad ttwasbedden yikisan i umurar i d-iteddun. Win yesɛan ugar n wagazen ad yerbeḥ; ma ɛedlen, d tagdazalt.",
     "versusTextBeerPongAim": "Iswi",
     "versusTextBeerPongPower": "Tazmert",
     "versusTextBeerPongShoot": "Ḍegger",
@@ -33317,9 +33309,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Biya pong",
     "versusTextBeerPongInfo":
       "Ginsup ai wa shagu nga ai nsen hte sha jahkrat da ai digital mija shi hpe lang masum bawng kabai lu na. Bawng hpe ntsa de lakung hte namai u:"
-      " namai ai lam, shadawn ai htuk hte kaji ai hku gaw bawng pyen ai lam hpe shagrin nga ai. Myit ra yang shangai masat ai lam hte gumhpraw htuk "
-      "hpe matut lu ai. Bawng shang ai mija shagu point langai jaw nna mija hpe yeng kau na. Hpang ginsup ai wa a matu mija ni bai jahkrat na. Point"
-      " grau law ai wa awng na; point bung ai rai yang bung sai.",
+      " namai ai lam, shadawn ai htuk hte kaji ai hku gaw bawng pyen ai lam hpe shagrin nga ai. Bawng shang ai mija shagu point langai jaw nna mija "
+      "hpe yeng kau na. Hpang ginsup ai wa a matu mija ni bai jahkrat na. Point grau law ai wa awng na; point bung ai rai yang bung sai.",
     "versusTextBeerPongAim": "Masat",
     "versusTextBeerPongPower": "Gumhpraw",
     "versusTextBeerPongShoot": "Kabai",
@@ -33881,12 +33872,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Kada jogador ten três lançamentu pa mesmu arranjo di dez kopu virtual bazi. Dzliza bola pa riba: direson, distánsia y velosidadi di movimentu"
-      " ta determina se trajétoria. Ten kontrolu opsional di pontaria y força. Kada kopu ki bola entra ta da un pontu y ta tiradu. Kopus ta ser repo"
-      "sto pa próximu jugador. Kel ki ten más pontu ta ganha; si pontus igual, é empati.",
+      " ta determina se trajétoria. Kada kopu ki bola entra ta da un pontu y ta tiradu. Kopus ta ser reposto pa próximu jugador. Kel ki ten más pont"
+      "u ta ganha; si pontus igual, é empati.",
     "versusTextBeerPongAim": "Pontaria",
     "versusTextBeerPongPower": "Força",
     "versusTextBeerPongShoot": "Lança",
     "versusTextBeerPongCups": "Kopus ki resta",
+    "versusTextDarts": "Dardus",
+    "versusTextDartsHorizontal": "Orizontal",
+    "versusTextDartsVertical": "Vertikal",
+    "versusTextDartsInfo":
+      "Káda jogador ta lança três dárdu. Para markadôr orizontál, dipôs markadôr vertikál. Djunta pontuâs di três lansamentus. Dúplis ta konta dôs b"
+      "ês, tríplis três bês, sentru di fóra 25 i sentru di déntu 50. Kén ki ten más pontus ganha. Suma igual é un impáti.",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "Diskubri tudu frazi di bebi.",
     if (includesDrinkingPrompts)
@@ -34461,9 +34458,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Konso muntu ya nsaka kele ti mabaku tatu ya kulosa bale na bakopo kumi ya mpamba ya kuyidika mutindu mosi na nsaka. Benda bale na zulu: nzila"
-      ", ntama mpi nswalu ya kubenda ta zenga nzila na yo. Nge lenda sadila bisalulu ya kutala kisika mpi ngolo kana nge zola. Konso kopo yina bale "
-      "me kota ta pesa point mosi mpi bo ta katula yo. Bakopo ta yidikama diaka sambu na muntu ya nsaka ya kulanda. Muntu yina kele ti bapoint mingi"
-      " ta nunga; kana bapoint kele mutindu mosi, bo me dedakana.",
+      ", ntama mpi nswalu ya kubenda ta zenga nzila na yo. Konso kopo yina bale me kota ta pesa point mosi mpi bo ta katula yo. Bakopo ta yidikama d"
+      "iaka sambu na muntu ya nsaka ya kulanda. Muntu yina kele ti bapoint mingi ta nunga; kana bapoint kele mutindu mosi, bo me dedakana.",
     "versusTextBeerPongAim": "Nzila",
     "versusTextBeerPongPower": "Ngolo",
     "versusTextBeerPongShoot": "Losa",
@@ -35010,8 +35006,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Бир понг",
     "versusTextBeerPongInfo":
       "Әр ойыншы бірдей орналасқан он бос виртуалды стақанға допты үш рет лақтырады. Допты жоғары қарай сырғыт: қимылдың бағыты, ұзындығы мен жылдам"
-      "дығы оның ұшу жолын анықтайды. Қосымша көздеу және күш басқару тетіктері бар. Доп түскен әр стақан бір ұпай береді де, алынып тасталады. Келе"
-      "сі ойыншы үшін стақандар қайта қойылады. Көп ұпай жинаған жеңеді; ұпайлар тең болса, тең ойын.",
+      "дығы оның ұшу жолын анықтайды. Доп түскен әр стақан бір ұпай береді де, алынып тасталады. Келесі ойыншы үшін стақандар қайта қойылады. Көп ұп"
+      "ай жинаған жеңеді; ұпайлар тең болса, тең ойын.",
     "versusTextBeerPongAim": "Көздеу",
     "versusTextBeerPongPower": "Күш",
     "versusTextBeerPongShoot": "Лақтыр",
@@ -35580,10 +35576,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongInfo":
       "Arsaattartut ataasiakkaat pingasoriarlutik arsamik eqqaasinnaapput. Virtuelle spillernermi tassani kuppit qulit imaqanngitsutipput. Kuppit ar"
       "saattartunut marlunnut taamatut aaqqissuunneqarput. Kuultip tungaanut inussat qummut ikkukkit. Inussat ingerlaarnerisa suussusaa, sivisussusa"
-      "a aamma sukkassusaa aalajangissavaat kuultip silaannarmi ingerlaarnissaa. Piumagukku, aqutsisut allat atorlugit kassinerup suunera aamma nuki"
-      "nganut toqqaasinnaavutit. Kuulti kuppip iluani ingerlaqqippat pointimik ataatsimik pissarsisarputit. Kuppi taanna spillernermit peerneqarpoq."
-      " Kuppit qulit tamarmik arsaattartumut tullermut inissisimaffimminnut utertikkit. Arsartoq pointinik amerlanerusunik pissarsisoq ajugaasarpoq."
-      " Arsaattartut marluk assigiimmik pointeqarpata, naligiipput.",
+      "a aamma sukkassusaa aalajangissavaat kuultip silaannarmi ingerlaarnissaa. Kuulti kuppip iluani ingerlaqqippat pointimik ataatsimik pissarsisa"
+      "rputit. Kuppi taanna spillernermit peerneqarpoq. Kuppit qulit tamarmik arsaattartumut tullermut inissisimaffimminnut utertikkit. Arsartoq poi"
+      "ntinik amerlanerusunik pissarsisoq ajugaasarpoq. Arsaattartut marluk assigiimmik pointeqarpata, naligiipput.",
     "versusTextBeerPongAim": "Sammivik",
     "versusTextBeerPongPower": "Nukik",
     "versusTextBeerPongShoot": "Igiguk",
@@ -36126,9 +36121,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteModeForFun": "ដើម្បីកម្សាន្ត",
     "versusTextBeerPong": "បៀរផុង",
     "versusTextBeerPongInfo":
-      "អ្នកលេងម្នាក់ៗមានឱកាសបោះបាល់បីដងទៅកាន់ពែងនិម្មិតទទេចំនួនដប់ដែលរៀបដូចគ្នា។ អូសបាល់ឡើងលើ៖ ទិស ចម្ងាយ និងល្បឿននៃចលនាកំណត់គន្លងបាល់។ អាចជ្រើសប្រើ"
-      "ឧបករណ៍បញ្ជាគោលដៅ និងកម្លាំងបាន។ ពែងនីមួយៗដែលបាល់ចូលផ្តល់មួយពិន្ទុ ហើយពែងនោះត្រូវដកចេញ។ ពែងត្រូវរៀបឡើងវិញសម្រាប់អ្នកលេងបន្ទាប់។ អ្នកបានពិន្ទុច"
-      "្រើនជាងឈ្នះ ហើយពិន្ទុស្មើគ្នាមានន័យថាស្មើ។",
+      "អ្នកលេងម្នាក់ៗមានឱកាសបោះបាល់បីដងទៅកាន់ពែងនិម្មិតទទេចំនួនដប់ដែលរៀបដូចគ្នា។ អូសបាល់ឡើងលើ៖ ទិស ចម្ងាយ និងល្បឿននៃចលនាកំណត់គន្លងបាល់។ ពែងនីមួយៗដែល"
+      "បាល់ចូលផ្តល់មួយពិន្ទុ ហើយពែងនោះត្រូវដកចេញ។ ពែងត្រូវរៀបឡើងវិញសម្រាប់អ្នកលេងបន្ទាប់។ អ្នកបានពិន្ទុច្រើនជាងឈ្នះ ហើយពិន្ទុស្មើគ្នាមានន័យថាស្មើ។",
     "versusTextBeerPongAim": "តម្រង់គោលដៅ",
     "versusTextBeerPongPower": "កម្លាំង",
     "versusTextBeerPongShoot": "បោះ",
@@ -36680,8 +36674,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ಬಿಯರ್ ಪಾಂಗ್",
     "versusTextBeerPongInfo":
       "ಪ್ರತಿ ಆಟಗಾರನಿಗೆ ಹತ್ತು ಖಾಲಿ ವರ್ಚುವಲ್ ಕಪ್‌ಗಳ ಒಂದೇ ಜೋಡಣೆಯ ಮೇಲೆ ಚೆಂಡನ್ನು ಮೂರು ಬಾರಿ ಎಸೆಯುವ ಅವಕಾಶವಿದೆ. ಚೆಂಡನ್ನು ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ: ಚಲನೆಯ ದಿಕ್ಕು, "
-      "ದೂರ ಮತ್ತು ವೇಗ ಅದರ ಹಾರಾಟವನ್ನು ನಿರ್ಧರಿಸುತ್ತವೆ. ಐಚ್ಛಿಕ ಗುರಿ ಮತ್ತು ಬಲ ನಿಯಂತ್ರಣಗಳಿವೆ. ಚೆಂಡು ಬಿದ್ದ ಪ್ರತಿ ಕಪ್‌ಗೆ ಒಂದು ಅಂಕ ಸಿಗುತ್ತದೆ ಮತ್ತು ಆ ಕಪ್ ತೆಗೆ"
-      "ದುಹಾಕಲಾಗುತ್ತದೆ. ಮುಂದಿನ ಆಟಗಾರನಿಗಾಗಿ ಕಪ್‌ಗಳನ್ನು ಮರುಜೋಡಿಸಲಾಗುತ್ತದೆ. ಹೆಚ್ಚು ಅಂಕ ಪಡೆದವರು ಗೆಲ್ಲುತ್ತಾರೆ; ಸಮಾನ ಅಂಕಗಳು ಬಂದರೆ ಸಮಬಲ.",
+      "ದೂರ ಮತ್ತು ವೇಗ ಅದರ ಹಾರಾಟವನ್ನು ನಿರ್ಧರಿಸುತ್ತವೆ. ಚೆಂಡು ಬಿದ್ದ ಪ್ರತಿ ಕಪ್‌ಗೆ ಒಂದು ಅಂಕ ಸಿಗುತ್ತದೆ ಮತ್ತು ಆ ಕಪ್ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ. ಮುಂದಿನ ಆಟಗಾರನಿಗಾಗಿ ಕ"
+      "ಪ್‌ಗಳನ್ನು ಮರುಜೋಡಿಸಲಾಗುತ್ತದೆ. ಹೆಚ್ಚು ಅಂಕ ಪಡೆದವರು ಗೆಲ್ಲುತ್ತಾರೆ; ಸಮಾನ ಅಂಕಗಳು ಬಂದರೆ ಸಮಬಲ.",
     "versusTextBeerPongAim": "ಗುರಿ",
     "versusTextBeerPongPower": "ಬಲ",
     "versusTextBeerPongShoot": "ಎಸೆಯಿರಿ",
@@ -37191,8 +37185,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteModeForFun": "재미로 하기",
     "versusTextBeerPong": "비어퐁",
     "versusTextBeerPongInfo":
-      "각 플레이어는 똑같이 배치된 빈 가상 컵 열 개를 향해 세 번 공을 던집니다. 공을 위쪽으로 스와이프하세요. 제스처의 방향, 거리, 속도가 공의 궤적을 결정합니다. 선택적으로 조준과 힘을 조절할 수도 있습니다. 공이 들어간 컵마다 1점을 얻고 그 컵은 "
-      "제거됩니다. 다음 플레이어를 위해 컵을 다시 배치합니다. 더 높은 점수를 얻으면 승리하며, 점수가 같으면 무승부입니다.",
+      "각 플레이어는 똑같이 배치된 빈 가상 컵 열 개를 향해 세 번 공을 던집니다. 공을 위쪽으로 스와이프하세요. 제스처의 방향, 거리, 속도가 공의 궤적을 결정합니다. 공이 들어간 컵마다 1점을 얻고 그 컵은 제거됩니다. 다음 플레이어를 위해 컵을 다시 배"
+      "치합니다. 더 높은 점수를 얻으면 승리하며, 점수가 같으면 무승부입니다.",
     "versusTextBeerPongAim": "조준",
     "versusTextBeerPongPower": "힘",
     "versusTextBeerPongShoot": "던지기",
@@ -37733,8 +37727,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "बियर पोंग",
     "versusTextBeerPongInfo":
       "दरेक खेळगड्याक धा रिकाम्या आभासी कपांच्या सारक्या मांडणेचेर तीन फावटी बॉल उडोवपाक मेळटा. बॉल वयर व्हरपाक बोट सरकयात: हालचालीची दिशा, अंतर आनी"
-      " वेग बॉलाचो मार्ग थारायता. जाय जाल्यार नेम आनी ताकदीची नियंत्रणां वापरात. बॉल पडपी दरेक कपाक एक गुण मेळटा आनी तो कप काडून उडयतात. फुडल्या खेळ"
-      "गड्या खातीर कप परत मांडटात. चड गुण मेळोवपी जैतिवंत जाता; सारके गुण आसल्यार पितारप.",
+      " वेग बॉलाचो मार्ग थारायता. बॉल पडपी दरेक कपाक एक गुण मेळटा आनी तो कप काडून उडयतात. फुडल्या खेळगड्या खातीर कप परत मांडटात. चड गुण मेळोवपी जैति"
+      "वंत जाता; सारके गुण आसल्यार पितारप.",
     "versusTextBeerPongAim": "नेम",
     "versusTextBeerPongPower": "ताकद",
     "versusTextBeerPongShoot": "उडयात",
@@ -38289,8 +38283,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Biya pong",
     "versusTextBeerPongInfo":
       "Pɛlɛ-nuu kele-kele a pɛ́li baloŋ pǐli hǎaɓa kpèlekɔɠɔ hwóɠolo pǒu-ŋai su, dî laa ŋwɔnɔ fe kelen pɛlɛ su. E yéekpuô ma baloŋ a tɛ́ zù pǐli: ba"
-      "loŋ pèle, pɔɔn ma mǎahwúlo e tɛlaaŋ a kɛ́ ɓe a laa maa. E pɛ́li baloŋ pèle ma hwǎŋa maa kɛ́, nɔ e wɛ́li. Kpèlekɔɠɔ kele ɓe baloŋ a hû, point "
-      "tɔnɔ lu a, da kǔlo. Pɛlɛ-nuu laa ma ɓe kpèlekɔɠɔ-ŋai ŋwɔnɔ laa. Nuu ɓe a point ɓuri a pata; nɔ point-ŋai kɛta tɔnɔ, kɛta tɔnɔ.",
+      "loŋ pèle, pɔɔn ma mǎahwúlo e tɛlaaŋ a kɛ́ ɓe a laa maa. Kpèlekɔɠɔ kele ɓe baloŋ a hû, point tɔnɔ lu a, da kǔlo. Pɛlɛ-nuu laa ma ɓe kpèlekɔɠɔ-"
+      "ŋai ŋwɔnɔ laa. Nuu ɓe a point ɓuri a pata; nɔ point-ŋai kɛta tɔnɔ, kɛta tɔnɔ.",
     "versusTextBeerPongAim": "Pèle",
     "versusTextBeerPongPower": "Hwǎŋa",
     "versusTextBeerPongShoot": "Pǐli",
@@ -38826,8 +38820,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Ɛvri pleya gɛt tri chans fɔ trow di bɔl go na di sem we aw dɛn arenj tɛn ɛmti kɔp na di gem. Swipe di bɔl go ɔp: di dairekshɔn, distans ɛn sp"
-      "id ɔf di muv na in go disayd aw di bɔl go flay. Yu kin yuz kontrol fɔ em ɛn pawa if yu want. Ɛni kɔp we di bɔl go insay gi yu wan pɔynt ɛn dɛ"
-      "n go pul am. Dɛn go put di kɔp dɛn bak fɔ di neks pleya. Di pɔsin we gɛt mɔ pɔynt dɛn win; if dɛn ikwal, na drɔ.",
+      "id ɔf di muv na in go disayd aw di bɔl go flay. Ɛni kɔp we di bɔl go insay gi yu wan pɔynt ɛn dɛn go pul am. Dɛn go put di kɔp dɛn bak fɔ di "
+      "neks pleya. Di pɔsin we gɛt mɔ pɔynt dɛn win; if dɛn ikwal, na drɔ.",
     "versusTextBeerPongAim": "Em",
     "versusTextBeerPongPower": "Pawa",
     "versusTextBeerPongShoot": "Trow",
@@ -39382,12 +39376,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "بیر پونگ",
     "versusTextBeerPongInfo":
       "ہر کھلاڑِس چھِ یکساں ترتیبس منز دَہ خٲلی ورچوئل کپَن ہُنٛد طرفہٕ ترٛےٚ پھیٚرِ گیند تھرٛاونُک موقع۔ گیندَس پؠٹھ کنہٕ سوایِپ کٔرِو: سمت، فٲصلہٕ"
-      " تہٕ رفتار چھِ امِچ اُڈان مقرر کران۔ اگر یژھو، نشانہٕ تہٕ طاقت کنٹرول کٔرِو۔ یتھ کپَس منز گیند پۍیِ، تَتھ چھِ اَکھ پوٚینٛٹ میلان تہٕ کپ ہٹاون"
-      "ہٕ یِوان۔ اگلس کھلاڑِس خٲطرٕ کپ دوبارٕ سجاونہٕ یِوان۔ زیادٕ پوٚینٛٹ وول جیتِ؛ برابر پوٚینٛٹ آسَن تہٕ برابر۔",
+      " تہٕ رفتار چھِ امِچ اُڈان مقرر کران۔ یتھ کپَس منز گیند پۍیِ، تَتھ چھِ اَکھ پوٚینٛٹ میلان تہٕ کپ ہٹاونہٕ یِوان۔ اگلس کھلاڑِس خٲطرٕ کپ دوبارٕ س"
+      "جاونہٕ یِوان۔ زیادٕ پوٚینٛٹ وول جیتِ؛ برابر پوٚینٛٹ آسَن تہٕ برابر۔",
     "versusTextBeerPongAim": "نشانہٕ",
     "versusTextBeerPongPower": "طاقت",
     "versusTextBeerPongShoot": "تھرٛٲوِو",
     "versusTextBeerPongCups": "باقی کپ",
+    "versusTextDarts": "ڈارٹس",
+    "versusTextDartsHorizontal": "افقی",
+    "versusTextDartsVertical": "عمودی",
+    "versusTextDartsInfo":
+      "ہر کھلاڑی ترس گۆر کران چھُ۔ گوڈہٕ افقی نشان بند کٔرِو، پتہٕ عمودی۔ ترن ہند کُل پوائنٹ جوڑِو۔ ڈبل ۲ گُنا، ٹرپل ۳ گُنا؛ بَیرٕمی مرکز ۲۵ تہٕ اَن"
+      "درٕمی ۵۰۔ زیادٕ پوائنٹ والہٕ جیتِ، برابر آسہِ تہٕ ڈرا۔",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "پیٚنٕکۍ سارِے چیلنج دریافت کَر۔",
     if (includesDrinkingPrompts)
@@ -39945,8 +39945,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Her lîstikvan sê caran topê ber bi heman rêza deh qedehên vala yên mecazî davêje. Topê ber bi jor ve bikişîne: alî, dirêjahî û leza tevgerê f"
-      "irîna wê diyar dikin. Kontrolên bijarte yên armancgirtin û hêzê hene. Her qedeha ku top dikeve navê yek xal dide û tê rakirin. Qedeh ji bo lî"
-      "stikvanê din ji nû ve tên danîn. Yê ku xalên zêdetir bi dest dixe bi ser dikeve; xalên wekhev tê wateya wekhevî.",
+      "irîna wê diyar dikin. Her qedeha ku top dikeve navê yek xal dide û tê rakirin. Qedeh ji bo lîstikvanê din ji nû ve tên danîn. Yê ku xalên zêd"
+      "etir bi dest dixe bi ser dikeve; xalên wekhev tê wateya wekhevî.",
     "versusTextBeerPongAim": "Armancgirtin",
     "versusTextBeerPongPower": "Hêz",
     "versusTextBeerPongShoot": "Bavêje",
@@ -40493,8 +40493,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Бир понг",
     "versusTextBeerPongInfo":
       "Ар бир оюнчу бирдей тизилген он бош виртуалдык стаканга үч жолу топ ыргытат. Топту өйдө сүр: кыймылдын багыты, аралыгы жана ылдамдыгы анын уч"
-      "ушун аныктайт. Кааласаң, мээлөө жана күч жөндөөлөрүн колдон. Топ түшкөн ар бир стакан бир упай берет жана алынып салынат. Кийинки оюнчу үчүн "
-      "стакандар кайра тизилет. Көп упай топтогон жеңет; упайлары тең болсо, тең чыгат.",
+      "ушун аныктайт. Топ түшкөн ар бир стакан бир упай берет жана алынып салынат. Кийинки оюнчу үчүн стакандар кайра тизилет. Көп упай топтогон жең"
+      "ет; упайлары тең болсо, тең чыгат.",
     "versusTextBeerPongAim": "Мээлөө",
     "versusTextBeerPongPower": "Күч",
     "versusTextBeerPongShoot": "Ыргыт",
@@ -41065,8 +41065,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "All Spiller huet dräi Wërf op déi selwecht Opstellung vun zéng eidelen virtuelle Becheren. Wësch de Ball no uewen: Richtung, Längt a Vitesse "
-      "vun der Beweegung bestëmme säi Fluch. Optional Steiere fir Zil a Kraaft sinn disponibel. All getraffene Becher gëtt ee Punkt a gëtt ewechgeho"
-      "ll. D'Bechere ginn fir den nächste Spiller zeréckgesat. Déi meeschte Punkte gewannen; bei gläiche Punkten ass et onentschieden.",
+      "vun der Beweegung bestëmme säi Fluch. All getraffene Becher gëtt ee Punkt a gëtt ewechgeholl. D'Bechere ginn fir den nächste Spiller zeréckge"
+      "sat. Déi meeschte Punkte gewannen; bei gläiche Punkten ass et onentschieden.",
     "versusTextBeerPongAim": "Zilen",
     "versusTextBeerPongPower": "Kraaft",
     "versusTextBeerPongShoot": "Geheien",
@@ -41618,9 +41618,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Buli muzannyi aweebwa emikisa esatu egy'okusuula omupiira mu bikopo kkumi ebitaliimu kintu, ebitegekeddwa mu ngeri y'emu mu muzannyo. Sika om"
-      "upiira waggulu n'olugalo: oludda, obuwanvu n'embiro by'okusika bye bisalawo engeri gye gubuuka. Osobola okukozesa ebifuga wolengera n'amaanyi"
-      " bw'oba oyagala. Buli kikopo omupiira mwe guyingira kiwa obubonero bumu ne kiggyibwawo. Ebikopo bitegekebwa nate ku lw'omuzannyi addako. Alin"
-      "a obubonero obusinga awangula; bwe bwenkana, benkanankana.",
+      "upiira waggulu n'olugalo: oludda, obuwanvu n'embiro by'okusika bye bisalawo engeri gye gubuuka. Buli kikopo omupiira mwe guyingira kiwa obubo"
+      "nero bumu ne kiggyibwawo. Ebikopo bitegekebwa nate ku lw'omuzannyi addako. Alina obubonero obusinga awangula; bwe bwenkana, benkanankana.",
     "versusTextBeerPongAim": "Okulengera",
     "versusTextBeerPongPower": "Amaanyi",
     "versusTextBeerPongShoot": "Suula",
@@ -42191,9 +42190,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Mosani nyonso azali na mabaku misato ya kobwaka ndembo na bakɔpɔ zomi ya mpamba oyo ebongisami ndenge moko na lisano. Bendá ndembo likoló na "
-      "mosapi: nzela, ntaka mpe lombangu ya kobenda nde ekatá ndenge ekopumbwa. Okoki kosalela bilekeli mpo na kotala esika ya kobwaka mpe nguya sok"
-      "i olingi. Kɔpɔ nyonso oyo ndembo ekɔti epesi pɔɛ moko mpe elongolami. Bakɔpɔ ebongisami lisusu mpo na mosani oyo alandi. Oyo azwi bapɔɛ mingi"
-      " aleki; soki bapɔɛ ekokani, bazali ndenge moko.",
+      "mosapi: nzela, ntaka mpe lombangu ya kobenda nde ekatá ndenge ekopumbwa. Kɔpɔ nyonso oyo ndembo ekɔti epesi pɔɛ moko mpe elongolami. Bakɔpɔ e"
+      "bongisami lisusu mpo na mosani oyo alandi. Oyo azwi bapɔɛ mingi aleki; soki bapɔɛ ekokani, bazali ndenge moko.",
     "versusTextBeerPongAim": "Kotála esika",
     "versusTextBeerPongPower": "Nguya",
     "versusTextBeerPongShoot": "Bwaká",
@@ -42726,9 +42724,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteModeForFun": "ເພື່ອຄວາມມ່ວນ",
     "versusTextBeerPong": "ເບຍປອງ",
     "versusTextBeerPongInfo":
-      "ຜູ້ຫຼິ້ນແຕ່ລະຄົນມີສາມໂອກາດໂຍນບານໃສ່ຈອກຈຳລອງເປົ່າສິບໃບທີ່ຈັດຄືກັນ. ປັດບານຂຶ້ນເທິງ: ທິດທາງ, ໄລຍະທາງ ແລະຄວາມໄວຂອງການປັດກຳນົດເສັ້ນທາງບານ. ມີຕົວຄວ"
-      "ບຄຸມການເລັງ ແລະແຮງໂຍນໃຫ້ເລືອກໃຊ້. ຈອກທີ່ບານລົງແຕ່ລະໃບໄດ້ໜຶ່ງຄະແນນແລະຖືກເອົາອອກ. ຈັດຈອກຄືນໃໝ່ໃຫ້ຜູ້ຫຼິ້ນຄົນຕໍ່ໄປ. ຜູ້ໄດ້ຄະແນນຫຼາຍກວ່າຊະນະ; ຄະແ"
-      "ນນເທົ່າກັນແມ່ນສະເໝີ.",
+      "ຜູ້ຫຼິ້ນແຕ່ລະຄົນມີສາມໂອກາດໂຍນບານໃສ່ຈອກຈຳລອງເປົ່າສິບໃບທີ່ຈັດຄືກັນ. ປັດບານຂຶ້ນເທິງ: ທິດທາງ, ໄລຍະທາງ ແລະຄວາມໄວຂອງການປັດກຳນົດເສັ້ນທາງບານ. ຈອກທີ່ບ"
+      "ານລົງແຕ່ລະໃບໄດ້ໜຶ່ງຄະແນນແລະຖືກເອົາອອກ. ຈັດຈອກຄືນໃໝ່ໃຫ້ຜູ້ຫຼິ້ນຄົນຕໍ່ໄປ. ຜູ້ໄດ້ຄະແນນຫຼາຍກວ່າຊະນະ; ຄະແນນເທົ່າກັນແມ່ນສະເໝີ.",
     "versusTextBeerPongAim": "ການເລັງ",
     "versusTextBeerPongPower": "ແຮງໂຍນ",
     "versusTextBeerPongShoot": "ໂຍນ",
@@ -43278,8 +43275,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Kiekvienas žaidėjas turi tris metimus į tą pačią dešimties tuščių virtualių puodelių rikiuotę. Brauk kamuoliuką aukštyn: gesto kryptis, ilgis"
-      " ir greitis lemia jo skrydį. Galima naudoti papildomus taikymo ir jėgos valdiklius. Kiekvienas pataikytas puodelis duoda vieną tašką ir pašal"
-      "inamas. Puodeliai atstatomi kitam žaidėjui. Laimi surinkęs daugiau taškų; vienodas rezultatas reiškia lygiąsias.",
+      " ir greitis lemia jo skrydį. Kiekvienas pataikytas puodelis duoda vieną tašką ir pašalinamas. Puodeliai atstatomi kitam žaidėjui. Laimi surin"
+      "kęs daugiau taškų; vienodas rezultatas reiškia lygiąsias.",
     "versusTextBeerPongAim": "Taikymas",
     "versusTextBeerPongPower": "Jėga",
     "versusTextBeerPongShoot": "Mesti",
@@ -43859,9 +43856,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Cila mushani udi na mipata isatu ya kukandula bola ku bikopo dikumi byabula kintu, byatekwa mu musango umo mu mashano. Tshina bola mulu: nzil"
-      "a, butali ne lubilo lwa kutshina bileta nzila ya bola. Udi na kusala ne bintu bya kutala kwikwata ne bukole kana usaka. Cikopo cimo ne cimo m"
-      "udi bola eingila cipeta kipimo kimo, ne bo bacifumyapo. Bikopo bitekwa kabidi ku mushani ukonka. Udi na bipimo bingi ukonsha; kana bikokene, "
-      "kukokana.",
+      "a, butali ne lubilo lwa kutshina bileta nzila ya bola. Cikopo cimo ne cimo mudi bola eingila cipeta kipimo kimo, ne bo bacifumyapo. Bikopo bi"
+      "tekwa kabidi ku mushani ukonka. Udi na bipimo bingi ukonsha; kana bikokene, kukokana.",
     "versusTextBeerPongAim": "Kutala kwikwata",
     "versusTextBeerPongPower": "Bukole",
     "versusTextBeerPongShoot": "Kandula",
@@ -44437,9 +44433,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Munayi yonso udi ne mishindu isatu ya kusela bola mu bikopo dikumi bidi bitupu, biteke mu mushindu umue mu dinayi. Sela munwe ku bola wenda m"
-      "uulu: njila, bule ne lubilu lwa disela bidi bitua bola njila. Udi mua kusungula bintu bia kulongesha ditua dia bola ne bukole. Tshikopo tshio"
-      "nso tshidi bola wingilamu tshipesha point umue ne tshifumishibua. Bikopo bitekeshibua kabidi bua munayi udi ukonka. Udi ne ba point bungi ush"
-      "imuna; ba point bu bakokangana, adi makokangana.",
+      "uulu: njila, bule ne lubilu lwa disela bidi bitua bola njila. Tshikopo tshionso tshidi bola wingilamu tshipesha point umue ne tshifumishibua."
+      " Bikopo bitekeshibua kabidi bua munayi udi ukonka. Udi ne ba point bungi ushimuna; ba point bu bakokangana, adi makokangana.",
     "versusTextBeerPongAim": "Kulongesha ditua",
     "versusTextBeerPongPower": "Bukole",
     "versusTextBeerPongShoot": "Sela",
@@ -44987,8 +44982,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Katram spēlētājam ir trīs metieni pa vienādu desmit tukšu virtuālo glāzīšu izkārtojumu. Velc bumbiņu uz augšu: kustības virziens, garums un ā"
-      "trums nosaka tās lidojumu. Pieejamas arī papildu mērķēšanas un spēka vadības iespējas. Katra trāpītā glāzīte dod vienu punktu un tiek noņemta"
-      ". Glāzītes atjauno nākamajam spēlētājam. Uzvar lielākais punktu skaits; vienāds skaits nozīmē neizšķirtu.",
+      "trums nosaka tās lidojumu. Katra trāpītā glāzīte dod vienu punktu un tiek noņemta. Glāzītes atjauno nākamajam spēlētājam. Uzvar lielākais pun"
+      "ktu skaits; vienāds skaits nozīmē neizšķirtu.",
     "versusTextBeerPongAim": "Mērķēšana",
     "versusTextBeerPongPower": "Spēks",
     "versusTextBeerPongShoot": "Mest",
@@ -45542,12 +45537,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "बियर पोंग",
     "versusTextBeerPongInfo":
       "हर खिलाड़ी के दस गो खाली आभासी कप के एक जइसन सजावट पर तीन बेर गेंद फेंके के मौका मिलऽ हे। गेंद के ऊपर तरफ सरकावऽ: चाल के दिसा, दूरी आउ गति ओक"
-      "र उड़ान तय करऽ हे। चाहऽ त निशाना आउ ताकत के नियंत्रण इस्तेमाल कर सकऽ हऽ। जे कप में गेंद गिरऽ हे ओकर एक अंक मिलऽ हे आउ ऊ कप हट जा हे। अगिला खि"
-      "लाड़ी खातिर कप फेर सजावल जा हे। अधिक अंक वाला जीतऽ हे; बराबर अंक पर मुकाबला बराबर।",
+      "र उड़ान तय करऽ हे। जे कप में गेंद गिरऽ हे ओकर एक अंक मिलऽ हे आउ ऊ कप हट जा हे। अगिला खिलाड़ी खातिर कप फेर सजावल जा हे। अधिक अंक वाला जीतऽ हे;"
+      " बराबर अंक पर मुकाबला बराबर।",
     "versusTextBeerPongAim": "निशाना",
     "versusTextBeerPongPower": "ताकत",
     "versusTextBeerPongShoot": "फेंकऽ",
     "versusTextBeerPongCups": "बाकी कप",
+    "versusTextDarts": "डार्ट्स",
+    "versusTextDartsHorizontal": "आड़ा",
+    "versusTextDartsVertical": "खड़ा",
+    "versusTextDartsInfo":
+      "हर खिलाड़ी तीन गो डार्ट फेंकऽ हइ। पहिले आड़ा निशान रोकऽ, फेर खड़ा। तीनों के अंक जोड़ऽ। डबल के दू गुना, ट्रिपल के तीन गुना; बाहरी केंद्र 25, भ"
+      "ीतरी केंद्र 50। जेकर अंक बेसी, ऊ जीतऽ हइ; बराबर पर ड्रा।",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीए के सब सवाल आउर काम खोजऽ।",
     if (includesDrinkingPrompts)
@@ -46088,8 +46089,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "बीयर पोंग",
     "versusTextBeerPongInfo":
       "प्रत्येक खेलाड़ीके दसटा खाली आभासी कपक एके सन सजाओट दिस तीन बेर गेंद फेकबाक मौका भेटैत अछि। गेंदके ऊपर दिस सरकाउ: चालिक दिशा, दूरी आ गति ओकर "
-      "उड़ान तय करैत अछि। चाही तँ निशाना आ शक्तिक नियंत्रण उपयोग करू। जाहि कपमे गेंद पड़ैत अछि तकर एक अंक भेटैत अछि आ कप हटा देल जाइत अछि। अगिला खेल"
-      "ाड़ी लेल कप फेर सजाओल जाइत अछि। बेसी अंक बला जीतत; बराबर अंक होइ तँ बराबरी।",
+      "उड़ान तय करैत अछि। जाहि कपमे गेंद पड़ैत अछि तकर एक अंक भेटैत अछि आ कप हटा देल जाइत अछि। अगिला खेलाड़ी लेल कप फेर सजाओल जाइत अछि। बेसी अंक बला"
+      " जीतत; बराबर अंक होइ तँ बराबरी।",
     "versusTextBeerPongAim": "निशाना",
     "versusTextBeerPongPower": "शक्ति",
     "versusTextBeerPongShoot": "फेकू",
@@ -46663,9 +46664,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Tuloŋkeelaa kiliŋ-kiliŋ be se ka baloŋo fili siiñaa saba ka a lafaŋ ka taa weru taŋ ma, feeŋ te miŋolu kono, miŋolu be labenne cogo kiliŋ na "
-      "tuloo kono. I bulu sama baloŋo kan ka taa saŋfe: sama sila, a jaŋyaa ni a teliyaa le be baloŋo ka taa sila latige. Ni i b'a fe, i be se ka a "
-      "sila ni a faŋka ñaafo. Weru miŋ kono baloŋo be don, wo be poindi kiliŋ di, a be bo je. Weruolu be laben koteke tuloŋkeela nata ye. Moo miŋ la"
-      " poindiolu ka ca, a le be no; ni poindiolu ye kiliŋ ye, a be kiliŋ.",
+      "tuloo kono. I bulu sama baloŋo kan ka taa saŋfe: sama sila, a jaŋyaa ni a teliyaa le be baloŋo ka taa sila latige. Weru miŋ kono baloŋo be do"
+      "n, wo be poindi kiliŋ di, a be bo je. Weruolu be laben koteke tuloŋkeela nata ye. Moo miŋ la poindiolu ka ca, a le be no; ni poindiolu ye kil"
+      "iŋ ye, a be kiliŋ.",
     "versusTextBeerPongAim": "Sila",
     "versusTextBeerPongPower": "Faŋka",
     "versusTextBeerPongShoot": "Fili",
@@ -47216,8 +47217,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Sak zwer gagn trwa sans pou zet boul dan mem dispozision dis goble virtiel vid. Glis boul-la ver lao: direksion, distans ek vites mouvman-la "
-      "determinn so trase. Ena kontrol opsionel pou vize ek lafors. Sak goble ki boul rant ladan donn enn pwin ek retire li. Remet bann goble pou pr"
-      "osin zwer. Seki gagn plis pwin gagne; si pwin egal, match nil.",
+      "determinn so trase. Sak goble ki boul rant ladan donn enn pwin ek retire li. Remet bann goble pou prosin zwer. Seki gagn plis pwin gagne; si "
+      "pwin egal, match nil.",
     "versusTextBeerPongAim": "Vize",
     "versusTextBeerPongPower": "Lafors",
     "versusTextBeerPongShoot": "Zete",
@@ -47803,9 +47804,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Samy manana fanipazana baolina intelo amin'ilay firafitry ny kaopy virtoaly folo tsy misy na inona na inona ny mpilalao tsirairay. Sintomy mi"
-      "akatra ny baolina: ny lalana, halavirana ary hafainganam-pandehan'ny fihetsika no mamaritra ny fandehany. Misy fanaraha-maso azo isafidianana"
-      " ho an'ny fitifirana sy ny hery. Ny kaopy tsirairay idiran'ny baolina dia manome isa iray ary esorina. Averina apetraka ny kaopy ho an'ny mpi"
-      "lalao manaraka. Izay manana isa betsaka kokoa no mandresy; raha mitovy dia ady sahala.",
+      "akatra ny baolina: ny lalana, halavirana ary hafainganam-pandehan'ny fihetsika no mamaritra ny fandehany. Ny kaopy tsirairay idiran'ny baolin"
+      "a dia manome isa iray ary esorina. Averina apetraka ny kaopy ho an'ny mpilalao manaraka. Izay manana isa betsaka kokoa no mandresy; raha mito"
+      "vy dia ady sahala.",
     "versusTextBeerPongAim": "Fikendrena",
     "versusTextBeerPongPower": "Hery",
     "versusTextBeerPongShoot": "Atsipazo",
@@ -48351,8 +48352,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Бир понг",
     "versusTextBeerPongInfo":
       "Секој играч има три фрлања кон ист распоред од десет празни виртуелни чаши. Повлечи го топчето нагоре: насоката, должината и брзината на движ"
-      "ењето го одредуваат летот. Има и изборни контроли за нишанење и сила. Секоја погодена чаша носи еден поен и се отстранува. Чашите се враќаат "
-      "за следниот играч. Победува повисокиот резултат; еднакви поени значат нерешено.",
+      "ењето го одредуваат летот. Секоја погодена чаша носи еден поен и се отстранува. Чашите се враќаат за следниот играч. Победува повисокиот резу"
+      "лтат; еднакви поени значат нерешено.",
     "versusTextBeerPongAim": "Нишанење",
     "versusTextBeerPongPower": "Сила",
     "versusTextBeerPongShoot": "Фрли",
@@ -48908,9 +48909,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ബിയർ പോങ്",
     "versusTextBeerPongInfo":
       "ഓരോ കളിക്കാരനും പത്ത് കാലി വെർച്വൽ കപ്പുകളുടെ ഒരേ ക്രമീകരണത്തിലേക്ക് മൂന്ന് എറികൾ ലഭിക്കും. പന്ത് മുകളിലേക്ക് സ്വൈപ്പ് ചെയ്യുക: ചലനത്തിന്റെ ദ"
-      "ിശയും ദൂരവും വേഗവും പന്തിന്റെ സഞ്ചാരം നിർണയിക്കും. ലക്ഷ്യവും ശക്തിയും ക്രമീകരിക്കാൻ ഐച്ഛിക നിയന്ത്രണങ്ങളുണ്ട്. പന്ത് പതിക്കുന്ന ഓരോ കപ്പിനും "
-      "ഒരു പോയിന്റ് ലഭിക്കും; ആ കപ്പ് നീക്കം ചെയ്യും. അടുത്ത കളിക്കാരനായി കപ്പുകൾ വീണ്ടും ക്രമീകരിക്കും. കൂടുതൽ പോയിന്റ് നേടുന്നയാൾ ജയിക്കും; തുല്യ "
-      "പോയിന്റ് വന്നാൽ സമനില.",
+      "ിശയും ദൂരവും വേഗവും പന്തിന്റെ സഞ്ചാരം നിർണയിക്കും. പന്ത് പതിക്കുന്ന ഓരോ കപ്പിനും ഒരു പോയിന്റ് ലഭിക്കും; ആ കപ്പ് നീക്കം ചെയ്യും. അടുത്ത കളിക്ക"
+      "ാരനായി കപ്പുകൾ വീണ്ടും ക്രമീകരിക്കും. കൂടുതൽ പോയിന്റ് നേടുന്നയാൾ ജയിക്കും; തുല്യ പോയിന്റ് വന്നാൽ സമനില.",
     "versusTextBeerPongAim": "ലക്ഷ്യം",
     "versusTextBeerPongPower": "ശക്തി",
     "versusTextBeerPongShoot": "എറിയുക",
@@ -49456,8 +49456,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Бир понг",
     "versusTextBeerPongInfo":
       "Тоглогч бүр адилхан байрлуулсан арван хоосон виртуал аяганд бөмбөгийг гурван удаа шиднэ. Бөмбөгийг дээш шудар: хөдөлгөөний чиглэл, зай, хурд "
-      "нь нисэх замыг тодорхойлно. Хүсвэл онилох болон хүч тохируулах удирдлага ашиглаж болно. Бөмбөг орсон аяга бүр нэг оноо өгч, хасагдана. Дарааг"
-      "ийн тоглогчид зориулж аягануудыг дахин байрлуулна. Илүү оноотой нь хожно; оноо тэнцвэл тэнцээ.",
+      "нь нисэх замыг тодорхойлно. Бөмбөг орсон аяга бүр нэг оноо өгч, хасагдана. Дараагийн тоглогчид зориулж аягануудыг дахин байрлуулна. Илүү оноо"
+      "той нь хожно; оноо тэнцвэл тэнцээ.",
     "versusTextBeerPongAim": "Онилох",
     "versusTextBeerPongPower": "Хүч",
     "versusTextBeerPongShoot": "Шидэх",
@@ -50020,8 +50020,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "বিয়র পোং",
     "versusTextBeerPongInfo":
       "শান্নরিবা মী খুদিংমক্না অমসুং মান্নবা মওংদা থম্লিবা অহাংবা ভর্চুয়েল কপ তরা অসিদা বল অহুমলক তাংথকপা য়াই। বল অদু মথক্তা আঙুলনা চিংখৎলো: চিংবগ"
-      "ী মফম, লাপ্পা অমসুং থৌনা অদুনা বলগী পায়বা মায়কৈ লেপশিনগনি। পাম্লবদি তাকপগী অমসুং পাঙ্গল কন্ট্রোল শীজিন্নবিয়ু। বল চঙলিবা কপ অমমমদা পোইন্ত অ"
-      "মা ফংগনি অমসুং কপ অদু লৌথক্কনি। মথংগী শান্নরিবা মীদা কপশিং অমুক থমগনি। পোইন্ত হেনবা মী মায় পাক্কনি; পোইন্ত মান্নবদি মান্নরে।",
+      "ী মফম, লাপ্পা অমসুং থৌনা অদুনা বলগী পায়বা মায়কৈ লেপশিনগনি। বল চঙলিবা কপ অমমমদা পোইন্ত অমা ফংগনি অমসুং কপ অদু লৌথক্কনি। মথংগী শান্নরিবা মীদা"
+      " কপশিং অমুক থমগনি। পোইন্ত হেনবা মী মায় পাক্কনি; পোইন্ত মান্নবদি মান্নরে।",
     "versusTextBeerPongAim": "তাকপা",
     "versusTextBeerPongPower": "পাঙ্গল",
     "versusTextBeerPongShoot": "তাংথকউ",
@@ -50574,8 +50574,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ဗဳယျာပံင်",
     "versusTextBeerPongInfo":
       "ညးဝေၚ်တၠညးတၠ ဂွံအခေါၚ် ပန်ဘော ပိအလန် နကဵုသၞောဝ်ခွက် ၁၀ မသၟးသၟး မစုတ်လဝ်တုပ်ညးသ္ကံ ပ္ဍဲဂိမ်း။ ပကတ်ဘော ကဵုတ္ၚေက်ဂးလ္တူ၊ တၚ်တရဴ၊ သ္ၚောဲ၊ ဂၠိၚ်မြ"
-      "က် မပကတ်ဂှ် ပိုၚ်ခြာတရဴဘော။ ယဝ်မိက်ဂွံပ သုၚ်စောဲကိရိယာ မထိၚ်ဒက်တရဴ ကေုာံဇြဟတ်ဂွံ။ ခွက်မဘောလုပ်လ္ပာ်ဂှ် ဇၟာပ်ခွက်ဂွံမွဲစၟတ် တုဲပတိတ်ခွက်ဂှ်။ က"
-      "လေၚ်စုတ်ခွက်တံ ပွမံၚ်ညးဝေၚ်မဂတ။ ညးဂွံစၟတ်ဂၠိုၚ်ဂှ် အံၚ်ဇၞး၊ စၟတ်တုပ်ညးသ္ကံဂှ် တုပ်ညးသ္ကံ။",
+      "က် မပကတ်ဂှ် ပိုၚ်ခြာတရဴဘော။ ခွက်မဘောလုပ်လ္ပာ်ဂှ် ဇၟာပ်ခွက်ဂွံမွဲစၟတ် တုဲပတိတ်ခွက်ဂှ်။ ကလေၚ်စုတ်ခွက်တံ ပွမံၚ်ညးဝေၚ်မဂတ။ ညးဂွံစၟတ်ဂၠိုၚ်ဂှ် အံၚ"
+      "်ဇၞး၊ စၟတ်တုပ်ညးသ္ကံဂှ် တုပ်ညးသ္ကံ။",
     "versusTextBeerPongAim": "တရဴ",
     "versusTextBeerPongPower": "ဇြဟတ်",
     "versusTextBeerPongShoot": "ပန်ဘော",
@@ -51133,8 +51133,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Reemda fãa tara sor a tãabo n lob balã n paam gɔbse piiga sẽn ka tar bũmb n yãmbag n maan a yembr yẽgr pʋgẽ. Rɩk a zug n fɩl balã wã: fɩlgr s"
-      "or, zĩigã yʋʋg ne tao-tao n wɩlga balã sẽn na n yẽg taaba. Tõne n yãk sor la pãngã sã n dat. Gɔbga fãa balã sẽn kẽ a pʋgẽ maanda põẽ a yembr,"
-      " la b yãkda gɔbgã. B lebg n gãna gɔbsã sã n na n kõ reemda sẽn watã. Ned sẽn tar põẽ sẽn yɩɩd tõogda; sã n zem ne taaba, b zem ne taaba.",
+      "or, zĩigã yʋʋg ne tao-tao n wɩlga balã sẽn na n yẽg taaba. Gɔbga fãa balã sẽn kẽ a pʋgẽ maanda põẽ a yembr, la b yãkda gɔbgã. B lebg n gãna g"
+      "ɔbsã sã n na n kõ reemda sẽn watã. Ned sẽn tar põẽ sẽn yɩɩd tõogda; sã n zem ne taaba, b zem ne taaba.",
     "versusTextBeerPongAim": "Sor",
     "versusTextBeerPongPower": "Pãnga",
     "versusTextBeerPongShoot": "Lob",
@@ -51672,8 +51672,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "बिअर पाँग",
     "versusTextBeerPongInfo":
       "प्रत्येक खेळाडूला दहा रिकाम्या आभासी कपांच्या सारख्या मांडणीकडे तीन वेळा चेंडू फेकता येतो. चेंडू वरच्या दिशेने स्वाइप करा: हालचालीची दिशा, अं"
-      "तर आणि वेग त्याचा उड्डाणमार्ग ठरवतात. नेम आणि ताकद यांसाठी ऐच्छिक नियंत्रणे आहेत. प्रत्येक कपात चेंडू पडल्यास एक गुण मिळतो आणि तो कप काढला जा"
-      "तो. पुढच्या खेळाडूसाठी कप पुन्हा मांडले जातात. जास्त गुण मिळवणारा जिंकतो; समान गुण असल्यास बरोबरी.",
+      "तर आणि वेग त्याचा उड्डाणमार्ग ठरवतात. प्रत्येक कपात चेंडू पडल्यास एक गुण मिळतो आणि तो कप काढला जातो. पुढच्या खेळाडूसाठी कप पुन्हा मांडले जाता"
+      "त. जास्त गुण मिळवणारा जिंकतो; समान गुण असल्यास बरोबरी.",
     "versusTextBeerPongAim": "नेम",
     "versusTextBeerPongPower": "ताकद",
     "versusTextBeerPongShoot": "फेका",
@@ -52224,8 +52224,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Setiap pemain mendapat tiga balingan ke susunan yang sama bagi sepuluh cawan maya kosong. Leret bola ke atas: arah, jarak dan kelajuan lereta"
-      "n menentukan lintasannya. Kawalan sasaran dan daya turut tersedia sebagai pilihan. Setiap cawan yang terkena bola memberikan satu mata dan di"
-      "keluarkan. Cawan disusun semula untuk pemain seterusnya. Mata tertinggi menang; mata yang sama bermakna seri.",
+      "n menentukan lintasannya. Setiap cawan yang terkena bola memberikan satu mata dan dikeluarkan. Cawan disusun semula untuk pemain seterusnya. "
+      "Mata tertinggi menang; mata yang sama bermakna seri.",
     "versusTextBeerPongAim": "Sasaran",
     "versusTextBeerPongPower": "Daya",
     "versusTextBeerPongShoot": "Baling",
@@ -52774,8 +52774,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Kull plejer għandu tliet tefgħat lejn l-istess tqassim ta' għaxar tazzi virtwali vojta. Iżżerżaq il-ballun 'il fuq: id-direzzjoni, id-distanz"
-      "a u l-veloċità tal-moviment jiddeterminaw it-trajettorja tiegħu. Hemm kontrolli fakultattivi għall-mira u l-qawwa. Kull tazza milquta tagħti "
-      "punt u titneħħa. It-tazzi jerġgħu jitqiegħdu għall-plejer li jmiss. Jirbaħ min jikseb l-aktar punti; jekk il-punti jkunu ndaqs, tiġi draw.",
+      "a u l-veloċità tal-moviment jiddeterminaw it-trajettorja tiegħu. Kull tazza milquta tagħti punt u titneħħa. It-tazzi jerġgħu jitqiegħdu għall"
+      "-plejer li jmiss. Jirbaħ min jikseb l-aktar punti; jekk il-punti jkunu ndaqs, tiġi draw.",
     "versusTextBeerPongAim": "Mira",
     "versusTextBeerPongPower": "Qawwa",
     "versusTextBeerPongShoot": "Itfa'",
@@ -53331,9 +53331,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ဘီယာပေါင်",
     "versusTextBeerPongInfo":
       "ကစားသမားတစ်ဦးစီသည် အလွတ် ဒစ်ဂျစ်တယ်ခွက် ဆယ်ခွက် တူညီစွာစီထားသည့်နေရာသို့ ဘောလုံး သုံးကြိမ် ပစ်နိုင်သည်။ ဘောလုံးကို အပေါ်သို့ ပွတ်ဆွဲပါ။ လက်လှ"
-      "ုပ်ရှားမှု၏ ဦးတည်ချက်၊ အကွာအဝေးနှင့် အမြန်နှုန်းက ဘောလုံးလမ်းကြောင်းကို ဆုံးဖြတ်သည်။ လိုအပ်ပါက ချိန်ရွယ်မှုနှင့် အားကို ထိန်းညှိနိုင်သည်။ ဘော"
-      "လုံးဝင်သည့် ခွက်တိုင်း တစ်မှတ်ရပြီး ထိုခွက်ကို ဖယ်ရှားသည်။ နောက်ကစားသမားအတွက် ခွက်များကို ပြန်စီပေးသည်။ အမှတ်ပိုများသူ အနိုင်ရပြီး အမှတ်တူလျှ"
-      "င် သရေဖြစ်သည်။",
+      "ုပ်ရှားမှု၏ ဦးတည်ချက်၊ အကွာအဝေးနှင့် အမြန်နှုန်းက ဘောလုံးလမ်းကြောင်းကို ဆုံးဖြတ်သည်။ ဘောလုံးဝင်သည့် ခွက်တိုင်း တစ်မှတ်ရပြီး ထိုခွက်ကို ဖယ်ရှာ"
+      "းသည်။ နောက်ကစားသမားအတွက် ခွက်များကို ပြန်စီပေးသည်။ အမှတ်ပိုများသူ အနိုင်ရပြီး အမှတ်တူလျှင် သရေဖြစ်သည်။",
     "versusTextBeerPongAim": "ချိန်ရွယ်မှု",
     "versusTextBeerPongPower": "အား",
     "versusTextBeerPongShoot": "ပစ်ပါ",
@@ -53877,8 +53876,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Hver spiller har tre kast mot samme oppstilling med ti tomme virtuelle kopper. Sveip ballen oppover: retningen, lengden og hastigheten på sve"
-      "ipet bestemmer ballbanen. Du kan også bruke sikte- og kraftkontroller. Hver kopp du treffer gir ett poeng og fjernes. Koppene settes tilbake "
-      "til neste spiller. Høyest poengsum vinner; lik poengsum gir uavgjort.",
+      "ipet bestemmer ballbanen. Hver kopp du treffer gir ett poeng og fjernes. Koppene settes tilbake til neste spiller. Høyest poengsum vinner; li"
+      "k poengsum gir uavgjort.",
     "versusTextBeerPongAim": "Sikte",
     "versusTextBeerPongPower": "Kraft",
     "versusTextBeerPongShoot": "Kast",
@@ -54455,9 +54454,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Mutambi umwe ngaumwe unoposha bhora rutatu mumakapu gumi asina chiro akarongedzwa zvakafanana mumutambo. Kwesha bhora kuenda mudenga: kwarino"
-      "enda, mumango nokukasira kwekukwesha zvinopangidza kubhururuka kwaro. Pane zvekudzora kunanga nesimba kudai wechida. Kapu imwe ngaimwe inopin"
-      "da bhora inopa poindi rimwe yobviswa. Makapu anorongedzwazve kumutambi unoteera. Une mapoinzi akawanda unonyisa; kudai akaedzana, zvinoedzana"
-      ".",
+      "enda, mumango nokukasira kwekukwesha zvinopangidza kubhururuka kwaro. Kapu imwe ngaimwe inopinda bhora inopa poindi rimwe yobviswa. Makapu an"
+      "orongedzwazve kumutambi unoteera. Une mapoinzi akawanda unonyisa; kudai akaedzana, zvinoedzana.",
     "versusTextBeerPongAim": "Kunanga",
     "versusTextBeerPongPower": "Simba",
     "versusTextBeerPongShoot": "Posha",
@@ -54994,8 +54992,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "बियर पङ",
     "versusTextBeerPongInfo":
       "प्रत्येक खेलाडीले दसवटा खाली भर्चुअल कपको उही सजावटतर्फ तीन पटक बल फ्याँक्न पाउँछ। बललाई माथितिर स्वाइप गर्नुहोस्: चालको दिशा, दूरी र गतिले त"
-      "्यसको उडान तय गर्छ। निशाना र शक्तिका वैकल्पिक नियन्त्रण पनि छन्। बल परेको प्रत्येक कपबाट एक अङ्क मिल्छ र त्यो कप हटाइन्छ। अर्को खेलाडीका लागि"
-      " कपहरू फेरि सजाइन्छन्। धेरै अङ्क ल्याउनेले जित्छ; बराबर अङ्कमा बराबरी हुन्छ।",
+      "्यसको उडान तय गर्छ। बल परेको प्रत्येक कपबाट एक अङ्क मिल्छ र त्यो कप हटाइन्छ। अर्को खेलाडीका लागि कपहरू फेरि सजाइन्छन्। धेरै अङ्क ल्याउनेले जि"
+      "त्छ; बराबर अङ्कमा बराबरी हुन्छ।",
     "versusTextBeerPongAim": "निशाना",
     "versusTextBeerPongPower": "शक्ति",
     "versusTextBeerPongShoot": "फ्याँक्नुहोस्",
@@ -55551,8 +55549,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "बियर पङ",
     "versusTextBeerPongInfo":
       "हरेक खेलाडीं उही तरिकां सजाःगु दथुमे लाःगु ध्वखाःगु दस भर्चुअल कपय् स्वखः बल फयेत दइ। बलया स्वाइप यासे च्वय् यानादिसँ: दिशा, दूरी व गतिकं बलय"
-      "ा लँ निर्धारण याइ। इच्छा दइसा निशाना व शक्तिया नियन्त्रण प्रयोग याये फइ। बल दुहां वंगु हरेक कपं छगू अङ्क बी व कप ल्हुय्‌काइ। लिपाया खेलाडीया "
-      "निम्तिं कप हे तःइ। दकले अप्वः अङ्क कयेम्हं जित याइ; अङ्क बराबर जुयःसा बराबर जुइ।",
+      "ा लँ निर्धारण याइ। बल दुहां वंगु हरेक कपं छगू अङ्क बी व कप ल्हुय्‌काइ। लिपाया खेलाडीया निम्तिं कप हे तःइ। दकले अप्वः अङ्क कयेम्हं जित याइ; अङ"
+      "्क बराबर जुयःसा बराबर जुइ।",
     "versusTextBeerPongAim": "निशाना",
     "versusTextBeerPongPower": "शक्ति",
     "versusTextBeerPongShoot": "फयादिसँ",
@@ -56098,8 +56096,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Elke speler mag drie keer gooien op dezelfde opstelling van tien lege virtuele bekers. Veeg de bal omhoog: de richting, lengte en snelheid va"
-      "n de beweging bepalen de vlucht. Optionele bediening voor richting en kracht is beschikbaar. Elke geraakte beker levert één punt op en verdwi"
-      "jnt. Voor de volgende speler worden de bekers teruggezet. De hoogste score wint; bij gelijke scores is het gelijkspel.",
+      "n de beweging bepalen de vlucht. Elke geraakte beker levert één punt op en verdwijnt. Voor de volgende speler worden de bekers teruggezet. De"
+      " hoogste score wint; bij gelijke scores is het gelijkspel.",
     "versusTextBeerPongAim": "Richten",
     "versusTextBeerPongPower": "Kracht",
     "versusTextBeerPongShoot": "Gooien",
@@ -56678,9 +56676,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Wosewera aliyense ali ndi mipata itatu yoponya mpira ku makapu khumi opanda kanthu okonzedwa mofanana mumasewerawa. Kokerani mpirawo m'mwamba"
-      ": njira, kutalika ndi liwiro la kayendedwe kanu n’zimene zimatsimikiza mmene mpira ukuulukira. Pali zowongolera zolunjika ndi mphamvu ngati m"
-      "ukufuna. Kapu iliyonse imene mpira walowamo imapereka mfundo imodzi ndipo imachotsedwa. Makapu amakonzedwanso kwa wosewera wotsatira. Wopeza "
-      "mfundo zambiri amapambana; mfundo zikafanana zimakhala chikoka.",
+      ": njira, kutalika ndi liwiro la kayendedwe kanu n’zimene zimatsimikiza mmene mpira ukuulukira. Kapu iliyonse imene mpira walowamo imapereka m"
+      "fundo imodzi ndipo imachotsedwa. Makapu amakonzedwanso kwa wosewera wotsatira. Wopeza mfundo zambiri amapambana; mfundo zikafanana zimakhala "
+      "chikoka.",
     "versusTextBeerPongAim": "Kulunjika",
     "versusTextBeerPongPower": "Mphamvu",
     "versusTextBeerPongShoot": "Ponya",
@@ -57264,9 +57262,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Taphataan hundi kubbaa yeroo sadii gara kooppiiwwan duwwaa kudhan walfakkaatanii tapha keessatti qindaa'aniitti darbata. Kubbaa ol harkisi: k"
-      "allattiin, fageenyi fi saffisni sochii balaliinsa isaa murteessu. To'annoo xiyyeeffannoo fi humnaa yoo barbaadde fayyadamuu dandeessa. Kooppi"
-      "in kubbaan keessa seente hundi qabxii tokko kenna; achiis ni haqama. Kooppiiwwan taphataa itti aanuuf deebi'anii qindaa'u. Qabxii caalaa kan "
-      "qabu mo'a; qabxiin walqixa yoo ta'e walqixa xumurama.",
+      "allattiin, fageenyi fi saffisni sochii balaliinsa isaa murteessu. Kooppiin kubbaan keessa seente hundi qabxii tokko kenna; achiis ni haqama. "
+      "Kooppiiwwan taphataa itti aanuuf deebi'anii qindaa'u. Qabxii caalaa kan qabu mo'a; qabxiin walqixa yoo ta'e walqixa xumurama.",
     "versusTextBeerPongAim": "Xiyyeeffannoo",
     "versusTextBeerPongPower": "Humna",
     "versusTextBeerPongShoot": "Darbi",
@@ -57811,8 +57808,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ବିୟର ପଙ୍ଗ",
     "versusTextBeerPongInfo":
       "ପ୍ରତ୍ୟେକ ଖେଳାଳି ସମାନ ଭାବରେ ସଜାଯାଇଥିବା ଦଶଟି ଖାଲି ଭର୍ଚୁଆଲ୍ କପ୍‌ ଆଡ଼କୁ ତିନିଥର ବଲ୍ ଫିଙ୍ଗିପାରିବେ। ବଲ୍‌କୁ ଉପରକୁ ସ୍ୱାଇପ୍ କରନ୍ତୁ: ଗତିର ଦିଗ, ଦୂରତା ଓ ବ"
-      "େଗ ଏହାର ଉଡ଼ାଣ ନିର୍ଦ୍ଧାରଣ କରେ। ଇଚ୍ଛା କଲେ ଲକ୍ଷ୍ୟ ଓ ଶକ୍ତି ନିୟନ୍ତ୍ରଣ କରିପାରିବେ। ବଲ୍ ପଡ଼ିଥିବା ପ୍ରତି କପ୍‌ରୁ ଏକ ପଏଣ୍ଟ ମିଳେ ଓ ତାହା ହଟାଯାଏ। ପରବର୍ତ୍ତୀ "
-      "ଖେଳାଳିଙ୍କ ପାଇଁ କପ୍‌ଗୁଡ଼ିକ ପୁଣି ସଜାଯାଏ। ଅଧିକ ପଏଣ୍ଟ ପାଇଥିବା ଖେଳାଳି ଜିତନ୍ତି; ସମାନ ପଏଣ୍ଟ ହେଲେ ଡ୍ର।",
+      "େଗ ଏହାର ଉଡ଼ାଣ ନିର୍ଦ୍ଧାରଣ କରେ। ବଲ୍ ପଡ଼ିଥିବା ପ୍ରତି କପ୍‌ରୁ ଏକ ପଏଣ୍ଟ ମିଳେ ଓ ତାହା ହଟାଯାଏ। ପରବର୍ତ୍ତୀ ଖେଳାଳିଙ୍କ ପାଇଁ କପ୍‌ଗୁଡ଼ିକ ପୁଣି ସଜାଯାଏ। ଅଧିକ ପଏ"
+      "ଣ୍ଟ ପାଇଥିବା ଖେଳାଳି ଜିତନ୍ତି; ସମାନ ପଏଣ୍ଟ ହେଲେ ଡ୍ର।",
     "versusTextBeerPongAim": "ଲକ୍ଷ୍ୟ",
     "versusTextBeerPongPower": "ଶକ୍ତି",
     "versusTextBeerPongShoot": "ଫିଙ୍ଗନ୍ତୁ",
@@ -58354,8 +58351,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ਬੀਅਰ ਪੌਂਗ",
     "versusTextBeerPongInfo":
       "ਹਰ ਖਿਡਾਰੀ ਨੂੰ ਦਸ ਖਾਲੀ ਵਰਚੁਅਲ ਕੱਪਾਂ ਦੀ ਇੱਕੋ ਜਿਹੀ ਸਜਾਵਟ ਵੱਲ ਤਿੰਨ ਵਾਰ ਗੇਂਦ ਸੁੱਟਣ ਦਾ ਮੌਕਾ ਮਿਲਦਾ ਹੈ। ਗੇਂਦ ਨੂੰ ਉੱਪਰ ਵੱਲ ਸਵਾਈਪ ਕਰੋ: ਹਰਕਤ ਦੀ ਦਿਸ਼ਾ, ਦ"
-      "ੂਰੀ ਅਤੇ ਰਫ਼ਤਾਰ ਉਸ ਦੀ ਉਡਾਣ ਤੈਅ ਕਰਦੇ ਹਨ। ਨਿਸ਼ਾਨੇ ਅਤੇ ਤਾਕਤ ਦੇ ਵਿਕਲਪਿਕ ਕੰਟਰੋਲ ਵੀ ਹਨ। ਜਿਸ ਕੱਪ ਵਿੱਚ ਗੇਂਦ ਪੈਂਦੀ ਹੈ, ਉਸ ਦਾ ਇੱਕ ਅੰਕ ਮਿਲਦਾ ਹੈ ਅਤੇ ਕੱਪ ਹ"
-      "ਟਾ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਅਗਲੇ ਖਿਡਾਰੀ ਲਈ ਕੱਪ ਫਿਰ ਸਜਾਏ ਜਾਂਦੇ ਹਨ। ਵੱਧ ਅੰਕ ਵਾਲਾ ਜਿੱਤਦਾ ਹੈ; ਬਰਾਬਰ ਅੰਕ ਹੋਣ 'ਤੇ ਡਰਾਅ ਹੈ।",
+      "ੂਰੀ ਅਤੇ ਰਫ਼ਤਾਰ ਉਸ ਦੀ ਉਡਾਣ ਤੈਅ ਕਰਦੇ ਹਨ। ਜਿਸ ਕੱਪ ਵਿੱਚ ਗੇਂਦ ਪੈਂਦੀ ਹੈ, ਉਸ ਦਾ ਇੱਕ ਅੰਕ ਮਿਲਦਾ ਹੈ ਅਤੇ ਕੱਪ ਹਟਾ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਅਗਲੇ ਖਿਡਾਰੀ ਲਈ ਕੱਪ ਫਿਰ "
+      "ਸਜਾਏ ਜਾਂਦੇ ਹਨ। ਵੱਧ ਅੰਕ ਵਾਲਾ ਜਿੱਤਦਾ ਹੈ; ਬਰਾਬਰ ਅੰਕ ਹੋਣ 'ਤੇ ਡਰਾਅ ਹੈ।",
     "versusTextBeerPongAim": "ਨਿਸ਼ਾਨਾ",
     "versusTextBeerPongPower": "ਤਾਕਤ",
     "versusTextBeerPongShoot": "ਸੁੱਟੋ",
@@ -58900,12 +58897,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Every player get three chances to throw ball for di same arrangement of ten empty virtual cups. Swipe di ball go up; di direction, distance a"
-      "nd speed of your swipe go decide how di ball fly. You fit use aim and power controls if you want. Anytime ball enter one cup, you get one poi"
-      "nt and dem go remove di cup. Dem go arrange all di cups again for di next player. Person wey get more points win; if points equal, na draw.",
+      "nd speed of your swipe go decide how di ball fly. Anytime ball enter one cup, you get one point and dem go remove di cup. Dem go arrange all "
+      "di cups again for di next player. Person wey get more points win; if points equal, na draw.",
     "versusTextBeerPongAim": "Aim",
     "versusTextBeerPongPower": "Power",
     "versusTextBeerPongShoot": "Throw",
     "versusTextBeerPongCups": "Cups wey remain",
+    "versusTextDarts": "Darts",
+    "versusTextDartsHorizontal": "Horizontal",
+    "versusTextDartsVertical": "Vertical",
+    "versusTextDartsInfo":
+      "Each player throw three darts. Stop the horizontal marker first, then the vertical one. Add the three scores. Double na 2 times, triple na 3 "
+      "times; outer centre na 25, inner centre na 50. Highest total win; equal score na draw.",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "See all di drinking tasks.",
     if (includesDrinkingPrompts)
@@ -59449,8 +59452,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Każdy gracz ma trzy rzuty do takiego samego ustawienia dziesięciu pustych wirtualnych kubków. Przesuń piłeczkę w górę: kierunek, długość i sz"
-      "ybkość gestu wyznaczają jej tor lotu. Dostępne są opcjonalne ustawienia celowania i siły. Każdy trafiony kubek daje jeden punkt i zostaje usu"
-      "nięty. Kubki wracają na miejsce przed turą następnego gracza. Wygrywa gracz z większą liczbą punktów; równa liczba oznacza remis.",
+      "ybkość gestu wyznaczają jej tor lotu. Każdy trafiony kubek daje jeden punkt i zostaje usunięty. Kubki wracają na miejsce przed turą następneg"
+      "o gracza. Wygrywa gracz z większą liczbą punktów; równa liczba oznacza remis.",
     "versusTextBeerPongAim": "Celowanie",
     "versusTextBeerPongPower": "Siła",
     "versusTextBeerPongShoot": "Rzuć",
@@ -60002,8 +60005,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "بیر پونګ",
     "versusTextBeerPongInfo":
       "هر لوبغاړی د لسو تشو مجازي ګیلاسونو یوې شان ترتیب ته درې ځلې توپ غورځوي. توپ پورته خوا ته کش کړئ: د حرکت لوری، واټن او سرعت د توپ الوتنه ټاکي"
-      ". د نښه کولو او ځواک اختیاري کنټرولونه هم شته. هر ګیلاس چې توپ ورننوځي یو امتیاز ورکوي او لرې کېږي. د راتلونکي لوبغاړي لپاره ګیلاسونه بیا اېښ"
-      "ودل کېږي. د ډېرو امتیازونو لرونکی ګټي؛ برابر امتیازونه مساوي پایله ده.",
+      ". هر ګیلاس چې توپ ورننوځي یو امتیاز ورکوي او لرې کېږي. د راتلونکي لوبغاړي لپاره ګیلاسونه بیا اېښودل کېږي. د ډېرو امتیازونو لرونکی ګټي؛ برابر "
+      "امتیازونه مساوي پایله ده.",
     "versusTextBeerPongAim": "نښه",
     "versusTextBeerPongPower": "ځواک",
     "versusTextBeerPongShoot": "وغورځوئ",
@@ -60540,8 +60543,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Cada jogador tem três lançamentos contra a mesma formação de dez copos virtuais vazios. Deslize a bola para cima: a direção, a distância e a "
-      "velocidade do gesto determinam a trajetória. Há ajustes opcionais de mira e força. Cada copo acertado vale um ponto e é retirado. Os copos sã"
-      "o repostos para o jogador seguinte. Ganha quem tiver mais pontos; se forem iguais, há empate.",
+      "velocidade do gesto determinam a trajetória. Cada copo acertado vale um ponto e é retirado. Os copos são repostos para o jogador seguinte. Ga"
+      "nha quem tiver mais pontos; se forem iguais, há empate.",
     "versusTextBeerPongAim": "Mira",
     "versusTextBeerPongPower": "Força",
     "versusTextBeerPongShoot": "Lançar",
@@ -61092,12 +61095,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "बियर पोंग",
     "versusTextBeerPongInfo":
       "हर खिलाड़ी नै दस खाली आभासी कपां री एक जैसी सजावट पर तीन बेर गेंद फेंकण रो मौका मिलै। गेंद नै ऊपर री ओर सरकावो: चाल री दिशा, दूरी अर रफ्तार उ"
-      "णरी उड़ान तय करै। चाहो तो निशाणो अर ताकत रा नियंत्रण काम ले सको। जिण कप में गेंद जावै उणरो एक अंक मिलै अर ओ कप हट जावै। आगला खिलाड़ी खातर कप "
-      "फेर सजाया जावै। जिणरा अंक ज्यादा होवै ओ जीतै; बराबर अंक होवै तो बराबरी।",
+      "णरी उड़ान तय करै। जिण कप में गेंद जावै उणरो एक अंक मिलै अर ओ कप हट जावै। आगला खिलाड़ी खातर कप फेर सजाया जावै। जिणरा अंक ज्यादा होवै ओ जीतै; ब"
+      "राबर अंक होवै तो बराबरी।",
     "versusTextBeerPongAim": "निशाणो",
     "versusTextBeerPongPower": "ताकत",
     "versusTextBeerPongShoot": "फेंको",
     "versusTextBeerPongCups": "बच्या कप",
+    "versusTextDarts": "डार्ट्स",
+    "versusTextDartsHorizontal": "आड़ो",
+    "versusTextDartsVertical": "ऊभो",
+    "versusTextDartsInfo":
+      "हर खिलाड़ी तीन डार्ट फेंके। पैली आड़ो निशान रोकौ, फेर ऊभो। तीनूं रा अंक जोड़ौ। डबल रा दूगणा, ट्रिपल रा तीनगणा; बाहरो केंद्र 25, अंदरलो 50। जि"
+      "के अंक ज्यादा, वो जीते; बराबर होय तो ड्रा।",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीवण री सगळी बातां खोलो।",
     if (includesDrinkingPrompts)
@@ -61655,8 +61664,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Biyar pong",
     "versusTextBeerPongInfo":
       "Harek kéloyai cómon dáilla doic ta háli bhársuál fiála or dike tin bar bol maribar fursot faibo. Bol ore uore aul diyé táno: aul or dik, duro"
-      "t ar beg e bol or uraibar rasta thik goré. Sara nican ar taqot or kontrol istémal gorí fare. Harek fiála t bol hoile ek point foibo ar fiála "
-      "yán loizai bo. Baade kéloyai olla fiála guín abar saza bo. Zar besi point hé zitté; point soman óile soman.",
+      "t ar beg e bol or uraibar rasta thik goré. Harek fiála t bol hoile ek point foibo ar fiála yán loizai bo. Baade kéloyai olla fiála guín abar "
+      "saza bo. Zar besi point hé zitté; point soman óile soman.",
     "versusTextBeerPongAim": "Nican",
     "versusTextBeerPongPower": "Taqot",
     "versusTextBeerPongShoot": "Maro",
@@ -62212,8 +62221,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Bir pung",
     "versusTextBeerPongInfo":
       "Kuř amurar ɣares kraḍ n tikkal ad yeḍger takurt ɣar mraw n yikisan xawin deg wurar, yettwasebded s yiwet n tariqa. Sluḍ takurt ɣar ufella: ta"
-      "nila, lbeɛd d tɣawla n usluḍ ad sbedden amek ara tufeg. Ma texsed, zemred ad tesqedced lḥukm n yiswi d jjehd. Kuř akis i deg tekcem tkurt ad "
-      "yefk yiwen n uneqqiḍ u ad yettwakkes. Ikisan ad d-ttwarran i umurar i d-iteddun. Wenni ɣares kteṛ n ineqqiḍen ad irbeḥ; ma ɛden, d teqqaddem.",
+      "nila, lbeɛd d tɣawla n usluḍ ad sbedden amek ara tufeg. Kuř akis i deg tekcem tkurt ad yefk yiwen n uneqqiḍ u ad yettwakkes. Ikisan ad d-ttwa"
+      "rran i umurar i d-iteddun. Wenni ɣares kteṛ n ineqqiḍen ad irbeḥ; ma ɛden, d teqqaddem.",
     "versusTextBeerPongAim": "Iswi",
     "versusTextBeerPongPower": "Jjehd",
     "versusTextBeerPongShoot": "Ḍger",
@@ -62763,9 +62772,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Umukinyi wese afise amahirwe atatu yo gutera umupira ku bikombe cumi bigaragara mu rukino, bigaragara ubusa kandi bitondetse kumwe. Nyereza u"
-      "mupira uwudugije hejuru: aho werekeza, intera n'umuvuduko w'urugendo ni vyo bigena uko uguruka. Hari uburyo bwo guhitamwo intumbero n'inguvu "
-      "ushaka. Igikombe cose umupira winjiyemwo gitanga inota rimwe kigaca gikurwa. Ibikombe bisubizwa ku rutonde ku mukinyi akurikira. Uwufise aman"
-      "ota menshi aratsinda; amanota angana ni ukunganya.",
+      "mupira uwudugije hejuru: aho werekeza, intera n'umuvuduko w'urugendo ni vyo bigena uko uguruka. Igikombe cose umupira winjiyemwo gitanga inot"
+      "a rimwe kigaca gikurwa. Ibikombe bisubizwa ku rutonde ku mukinyi akurikira. Uwufise amanota menshi aratsinda; amanota angana ni ukunganya.",
     "versusTextBeerPongAim": "Intumbero",
     "versusTextBeerPongPower": "Inguvu",
     "versusTextBeerPongShoot": "Tera",
@@ -63317,8 +63325,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Fiecare jucător are trei aruncări către aceeași formație de zece pahare virtuale goale. Glisează mingea în sus: direcția, distanța și viteza "
-      "gestului îi determină traiectoria. Sunt disponibile comenzi opționale de țintire și putere. Fiecare pahar nimerit valorează un punct și este "
-      "eliminat. Paharele sunt repuse pentru următorul jucător. Câștigă cel cu mai multe puncte; punctajele egale înseamnă remiză.",
+      "gestului îi determină traiectoria. Fiecare pahar nimerit valorează un punct și este eliminat. Paharele sunt repuse pentru următorul jucător. "
+      "Câștigă cel cu mai multe puncte; punctajele egale înseamnă remiză.",
     "versusTextBeerPongAim": "Țintire",
     "versusTextBeerPongPower": "Putere",
     "versusTextBeerPongShoot": "Aruncă",
@@ -63881,8 +63889,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Бирпонг",
     "versusTextBeerPongInfo":
       "У каждого игрока три броска по одинаковой расстановке из десяти пустых виртуальных стаканов. Смахни мячик вверх: направление, длина и скорост"
-      "ь жеста определяют его полёт. При желании можно использовать настройки прицеливания и силы. Каждый стакан, в который попал мячик, приносит од"
-      "но очко и убирается. Для следующего игрока стаканы восстанавливаются. Побеждает набравший больше очков; при равном счёте — ничья.",
+      "ь жеста определяют его полёт. Каждый стакан, в который попал мячик, приносит одно очко и убирается. Для следующего игрока стаканы восстанавли"
+      "ваются. Побеждает набравший больше очков; при равном счёте — ничья.",
     "versusTextBeerPongAim": "Прицеливание",
     "versusTextBeerPongPower": "Сила броска",
     "versusTextBeerPongShoot": "Бросить",
@@ -64446,9 +64454,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Buri mukinnyi afite amahirwe atatu yo gutera umupira mu bikombe icumi birimo ubusa bitondetse kimwe mu mukino. Sunika umupira hejuru ukoreshe"
-      "je urutoki: icyerekezo, intera n'umuvuduko w'uko uwusunika bigena uko uguruka. Ushobora gukoresha uburyo bwo kugena aho utera n'imbaraga. Bur"
-      "i gikombe umupira uguyemo gitanga inota rimwe kigakurwaho. Ibikombe bisubizwa ku murongo ku mukinnyi ukurikira. Ufite amanota menshi aratsind"
-      "a; amanota angana bivuga kunganya.",
+      "je urutoki: icyerekezo, intera n'umuvuduko w'uko uwusunika bigena uko uguruka. Buri gikombe umupira uguyemo gitanga inota rimwe kigakurwaho. "
+      "Ibikombe bisubizwa ku murongo ku mukinnyi ukurikira. Ufite amanota menshi aratsinda; amanota angana bivuga kunganya.",
     "versusTextBeerPongAim": "Kugena aho utera",
     "versusTextBeerPongPower": "Imbaraga",
     "versusTextBeerPongShoot": "Tera",
@@ -65012,11 +65019,10 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteModeForFun": "ᱨᱟᱹᱥᱠᱟᱹ ᱞᱟᱹᱜᱤᱫ",
     "versusTextBeerPong": "ᱵᱤᱭᱟᱨ ᱯᱚᱝ",
     "versusTextBeerPongInfo":
-      "ᱡᱷᱚᱛᱚ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱯᱮ ᱫᱷᱟᱣ ᱵᱚᱞ ᱠᱚ ᱪᱟᱯᱟᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾ ᱱᱚᱣᱟ ᱵᱷᱟᱨᱪᱩᱣᱟᱞ ᱠᱷᱮᱞ ᱨᱮ ᱜᱮᱞ ᱠᱷᱟᱹᱞᱤ ᱠᱟᱯ ᱢᱮᱱᱟᱜᱼᱟ ᱾ ᱵᱟᱱᱟᱨ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱞᱟᱹᱜᱤᱫ ᱠᱟᱯ ᱫᱚ ᱢᱤᱫ ᱞᱮᱠᱟ ᱥᱟᱯᱲ"
-      "ᱟᱣ ᱢᱮᱱᱟᱜᱼᱟ ᱾ ᱵᱚᱞ ᱨᱮ ᱟᱢᱟᱜ ᱠᱟᱹᱴᱩᱵ ᱪᱮᱛᱟᱱ ᱥᱮᱡ ᱥᱞᱟᱭᱤᱰ ᱢᱮ ᱾ ᱟᱢᱟᱜ ᱠᱟᱹᱴᱩᱵ ᱪᱟᱞᱟᱣ ᱨᱮᱭᱟᱜ ᱫᱤᱥᱟᱹ, ᱡᱮᱞᱮᱝ ᱟᱨ ᱥᱯᱤᱰ ᱦᱚᱭ ᱨᱮ ᱵᱚᱞ ᱨᱮᱭᱟᱜ ᱰᱟᱦᱟᱨ ᱴᱷᱟᱹᱣᱠᱟᱹᱭᱟ ᱾ ᱡᱩᱫᱤ ᱟ"
-      "ᱢ ᱢᱚᱱᱮ ᱞᱮᱠᱟ, ᱵᱟᱹᱲᱛᱤ ᱠᱚᱱᱴᱨᱚᱞ ᱵᱮᱵᱷᱟᱨ ᱢᱮ ᱫᱤᱥᱟᱹ ᱟᱨ ᱪᱟᱯ ᱨᱮᱭᱟᱜ ᱫᱟᱲᱮ ᱵᱟᱪᱷᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱾ ᱛᱤᱱ ᱨᱮ ᱵᱚᱞ ᱠᱟᱯ ᱵᱷᱤᱛᱨᱭ ᱨᱮ ᱪᱟᱞᱟᱜᱼᱟ, ᱟᱢ ᱢᱤᱫ ᱯᱚᱭᱮᱱᱴ ᱧᱟᱢᱟᱢ ᱾ ᱚᱱᱟ ᱠᱟᱯ"
-      " ᱫᱚ ᱠᱷᱮᱞ ᱠᱷᱚᱱ ᱚᱰᱚᱠ ᱮᱱᱟ ᱾ ᱫᱚᱥᱟᱨ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱱᱟᱢ ᱜᱮᱞ ᱠᱟᱯ ᱟᱠᱚᱣᱟᱜ ᱟᱥᱚᱞ ᱴᱷᱟᱶ ᱨᱮ ᱫᱚᱦᱚ ᱠᱟᱜ ᱢᱮ ᱾ ᱡᱟᱦᱟᱸᱭ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱵᱟᱹᱲᱛᱤ ᱯᱚᱭᱮᱱᱴ ᱛᱟᱦᱮᱱᱟᱭ ᱩᱱᱤ "
-      "ᱡᱤᱛᱠᱟᱹᱨᱚᱜᱼᱟᱭ ᱾ ᱡᱩᱫᱤ ᱵᱟᱨᱭᱟ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱴᱷᱮᱱ ᱥᱚᱢᱟᱱ ᱯᱚᱭᱮᱱᱴ ᱛᱟᱦᱮᱸᱱ ᱠᱷᱟᱱ, ᱵᱟᱠᱤᱱ ᱡᱤᱛᱠᱟᱹᱨᱚᱜᱼᱟ ᱾",
+      "ᱡᱷᱚᱛᱚ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱯᱮ ᱫᱷᱟᱣ ᱵᱚᱞ ᱠᱚ ᱪᱟᱯᱟᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾ ᱱᱚᱣᱟ ᱵᱷᱟᱨᱪᱩᱣᱟᱞ ᱠᱷᱮᱞ ᱨᱮ ᱜᱮᱞ ᱠᱷᱟᱹᱞᱤ ᱠᱟᱯ ᱢᱮᱱᱟᱜᱼᱟ᱾ ᱵᱟᱱᱟᱨ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱞᱟᱹᱜᱤᱫ ᱠᱟᱯ ᱫᱚ ᱢᱤᱫ ᱞᱮᱠᱟ ᱥᱟᱯᱲᱟ"
+      "ᱣ ᱢᱮᱱᱟᱜᱼᱟ᱾ ᱵᱚᱞ ᱨᱮ ᱟᱢᱟᱜ ᱠᱟᱹᱴᱩᱵ ᱪᱮᱛᱟᱱ ᱥᱮᱡ ᱥᱞᱟᱭᱤᱰ ᱢᱮ᱾ ᱟᱢᱟᱜ ᱠᱟᱹᱴᱩᱵ ᱪᱟᱞᱟᱣ ᱨᱮᱭᱟᱜ ᱫᱤᱥᱟᱹ, ᱡᱮᱞᱮᱝ ᱟᱨ ᱥᱯᱤᱰ ᱦᱚᱭ ᱨᱮ ᱵᱚᱞ ᱨᱮᱭᱟᱜ ᱰᱟᱦᱟᱨ ᱴᱷᱟᱹᱣᱠᱟᱹᱭᱟ᱾ ᱛᱤᱱ ᱨᱮ ᱵᱚᱞ"
+      " ᱠᱟᱯ ᱵᱷᱤᱛᱨᱭ ᱨᱮ ᱪᱟᱞᱟᱜᱼᱟ, ᱟᱢ ᱢᱤᱫ ᱯᱚᱭᱮᱱᱴ ᱧᱟᱢᱟᱢ᱾ ᱚᱱᱟ ᱠᱟᱯ ᱫᱚ ᱠᱷᱮᱞ ᱠᱷᱚᱱ ᱚᱰᱚᱠ ᱮᱱᱟ᱾ ᱫᱚᱥᱟᱨ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱱᱟᱢ ᱜᱮᱞ ᱠᱟᱯ ᱟᱠᱚᱣᱟᱜ ᱟᱥᱚᱞ ᱴᱷᱟᱶ ᱨᱮ ᱫᱚᱦᱚ ᱠᱟ"
+      "ᱜ ᱢᱮ᱾ ᱡᱟᱦᱟᱸᱭ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱵᱟᱹᱲᱛᱤ ᱯᱚᱭᱮᱱᱴ ᱛᱟᱦᱮᱱᱟᱭ ᱩᱱᱤ ᱡᱤᱛᱠᱟᱹᱨᱚᱜᱼᱟᱭ᱾ ᱡᱩᱫᱤ ᱵᱟᱨᱭᱟ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱴᱷᱮᱱ ᱥᱚᱢᱟᱱ ᱯᱚᱭᱮᱱᱴ ᱛᱟᱦᱮᱸᱱ ᱠᱷᱟᱱ, ᱵᱟᱠᱤᱱ ᱡᱤᱛᱠᱟᱹᱨᱚᱜᱼᱟ᱾",
     "versusTextBeerPongAim": "ᱱᱤᱥᱟᱱ",
     "versusTextBeerPongPower": "ᱵᱚᱞ",
     "versusTextBeerPongShoot": "ᱩᱦᱩᱭ",
@@ -65555,8 +65561,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "بيئر پونگ",
     "versusTextBeerPongInfo":
       "هر رانديگر کي ڏهن خالي ورچوئل ڪوپن جي ساڳي ترتيب ڏانهن ٽي ڀيرا بال اڇلائڻ جو موقعو ملي ٿو. بال کي مٿي طرف سوائپ ڪريو: حرڪت جو رخ، فاصلو ۽ رفت"
-      "ار ان جي اڏام طئي ڪن ٿا. نشاني ۽ طاقت جا اختياري ڪنٽرول موجود آهن. هر ڪوپ جنهن ۾ بال پوي ٿو، هڪ پوائنٽ ڏئي ٿو ۽ هٽايو وڃي ٿو. ايندڙ رانديگر ل"
-      "اءِ ڪوپ ٻيهر ترتيب ڏنا وڃن ٿا. وڌيڪ پوائنٽون رکندڙ کٽي ٿو؛ برابر پوائنٽن تي مقابلو برابر آهي.",
+      "ار ان جي اڏام طئي ڪن ٿا. هر ڪوپ جنهن ۾ بال پوي ٿو، هڪ پوائنٽ ڏئي ٿو ۽ هٽايو وڃي ٿو. ايندڙ رانديگر لاءِ ڪوپ ٻيهر ترتيب ڏنا وڃن ٿا. وڌيڪ پوائنٽ"
+      "ون رکندڙ کٽي ٿو؛ برابر پوائنٽن تي مقابلو برابر آهي.",
     "versusTextBeerPongAim": "نشانو",
     "versusTextBeerPongPower": "طاقت",
     "versusTextBeerPongShoot": "اڇلايو",
@@ -66127,9 +66133,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Juohke speallis leat golbma balddusluvema seamma láhkai ordnejuvvon logi guorus virtuála gohpu vuostá. Sárgge spáppa bajás: lihkadeami guovlu"
-      ", guhkkodat ja leaktu mearridit man láhkai dat girdá. Sáhtát válljet maid čuohcahihttin- ja fápmudáhkkálemiid. Juohke gohppu masa spábba mann"
-      "á addá ovtta čuoggá ja váldojuvvo eret. Gohput ordnejuvvojit ođđasit boahtte speallái. Eanemus čuoggá oažžu vuoitá; seamma čuoggát leat dásse"
-      "árvu.",
+      ", guhkkodat ja leaktu mearridit man láhkai dat girdá. Juohke gohppu masa spábba manná addá ovtta čuoggá ja váldojuvvo eret. Gohput ordnejuvvo"
+      "jit ođđasit boahtte speallái. Eanemus čuoggá oažžu vuoitá; seamma čuoggát leat dásseárvu.",
     "versusTextBeerPongAim": "Čuohcahihttin",
     "versusTextBeerPongPower": "Fápmu",
     "versusTextBeerPongShoot": "Bálkes",
@@ -66705,9 +66710,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Joueur oko oko alingbi alɛkɛ boule mbage otâ na ndo verre bale-okô so ayeke na ye pëpe, asarani nzoni tongana oko na yâ ti ngia. Tïri boule n"
-      "a li: ndo, ndûndo na hio ti tïringo ayeke fa lege ti boule. Mo lingbi sara na moyen ti fa ndo na ngangu wala pepe. Verre oko oko so boule alï"
-      " na yâ ni amû point oko na zo so alɛkɛ boule, na ala longola verre ni. Ala lɛkɛ verre sô na pekô ti joueur so alondo na pekô. Zo so amû point"
-      " mingi agagne; tongana point alingbi, ala lingbi.",
+      "a li: ndo, ndûndo na hio ti tïringo ayeke fa lege ti boule. Verre oko oko so boule alï na yâ ni amû point oko na zo so alɛkɛ boule, na ala lo"
+      "ngola verre ni. Ala lɛkɛ verre sô na pekô ti joueur so alondo na pekô. Zo so amû point mingi agagne; tongana point alingbi, ala lingbi.",
     "versusTextBeerPongAim": "Fa ndo",
     "versusTextBeerPongPower": "Ngangu",
     "versusTextBeerPongShoot": "Lɛkɛ",
@@ -67264,8 +67268,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ⴱⵉⵔ ⵒⵓⵏⴳ",
     "versusTextBeerPongInfo":
       "ⴽⵓⵍⵍⵓ ⴰⵎⵓⵔⴰⵔ ⵖⵓⵔ-ⵙ ⴽⵔⴰⴹ ⵏ ⵜⵉⴽⴽⴰⵍ ⴰⴷ ⵉⴹⴳⴻⵔ ⵜⴰⴽⵓⵔⵜ ⵖ ⵎⵔⴰⵡ ⵏ ⵢⵉⴽⵉⵙⴰⵏ ⵅⴰⵡⵉⵏ, ⵎⵎⵓⴳⴳⴰⵔ ⵙ ⵢⴰⵏ ⵏ ⵍⵙⵟⴻⵔ ⵖ ⵡⵓⵔⴰⵔ. ⵙⵍⵓⴹ ⵜⴰⴽⵓⵔⵜ ⵙ ⵓⴼⵍⵍⴰ: ⵜⴰⵏⵉⵍⴰ, ⵜⴰⴳⴳⵓⴳⵜ "
-      "ⴷ ⵜⵖⴰⵡⵍⴰ ⵏ ⵓⵙⵍⵓⴹ ⴰⵔ ⵙⵙⴱⴻⴷⴷⴻⵏ ⴰⴱⵔⵉⴷ ⵏ ⵜⴽⵓⵔⵜ. ⵜⵣⵎⵔⵜ ⴰⴷ ⵜⵙⴽⵔⵜ ⵍⵃⴽⴻⵎ ⵏ ⵢⵉⵙⵡⵉ ⴷ ⵊⵊⴻⵀⴷ ⵎⴰ ⵜⵔⵉⵜ. ⴽⵓⵍⵍⵓ ⴰⴽⵉⵙ ⵉ ⵖ ⵜⴽⵛⵎ ⵜⴽⵓⵔⵜ ⴰⵔ ⵉⴼⴽⴰ ⵢⴰⵏ ⵓⵏⴻⵇⵇⴰⴹ, ⴰⵔ ⵉ"
-      "ⵜⵜⵡⴰⴽⴽⴰⵙ. ⵉⴽⵉⵙⴰⵏ ⵔⴰⴷ ⵜⵜⵡⴰⵙⵔⵙⵏ ⴷⴰⵖ ⵉ ⵓⵎⵓⵔⴰⵔ ⵉ ⴷ ⵉⵜⵜⴷⴷⵓ. ⵡⵉⵏ ⵖⵓⵔ ⵓⴳⴰⵔ ⵏ ⵜⵏⴻⵇⵇⴰⴹ ⵔⴰⴷ ⵉⵔⴱⵃ; ⵎⴰ ⵎⵚⴰⴷⴰⵏ, ⴷ ⵜⵇⴰⴷⴷⴰⵎ.",
+      "ⴷ ⵜⵖⴰⵡⵍⴰ ⵏ ⵓⵙⵍⵓⴹ ⴰⵔ ⵙⵙⴱⴻⴷⴷⴻⵏ ⴰⴱⵔⵉⴷ ⵏ ⵜⴽⵓⵔⵜ. ⴽⵓⵍⵍⵓ ⴰⴽⵉⵙ ⵉ ⵖ ⵜⴽⵛⵎ ⵜⴽⵓⵔⵜ ⴰⵔ ⵉⴼⴽⴰ ⵢⴰⵏ ⵓⵏⴻⵇⵇⴰⴹ, ⴰⵔ ⵉⵜⵜⵡⴰⴽⴽⴰⵙ. ⵉⴽⵉⵙⴰⵏ ⵔⴰⴷ ⵜⵜⵡⴰⵙⵔⵙⵏ ⴷⴰⵖ ⵉ ⵓⵎⵓⵔⴰⵔ ⵉ ⴷ"
+      " ⵉⵜⵜⴷⴷⵓ. ⵡⵉⵏ ⵖⵓⵔ ⵓⴳⴰⵔ ⵏ ⵜⵏⴻⵇⵇⴰⴹ ⵔⴰⴷ ⵉⵔⴱⵃ; ⵎⴰ ⵎⵚⴰⴷⴰⵏ, ⴷ ⵜⵇⴰⴷⴷⴰⵎ.",
     "versusTextBeerPongAim": "ⵉⵙⵡⵉ",
     "versusTextBeerPongPower": "ⵊⵊⴻⵀⴷ",
     "versusTextBeerPongShoot": "ⴹⴳⴻⵔ",
@@ -67810,8 +67814,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ပႃႇပွင်ႇ",
     "versusTextBeerPongInfo":
       "ၽူႈလဵၼ်ႈၵူႈၵေႃႉ မီးသုၼ်ႇထိုမ်ႈမၢၵ်ႇၸူးႁူဝ်ၵွၵ်းပဝ်ႇတုမ်ႉၼႂ်းၵဵမ်းသိပ်းဢၼ် ဢၼ်ၸႅၼ်ႇမိူၼ်ၵၼ် သၢမ်ပွၵ်ႈ။ ထတ်ႈမၢၵ်ႇၶိုၼ်ႈတၢင်းၼိူဝ်၊ တၢင်း ဢၼ်ယၢဝ"
-      "်းလႄႈ လွင်ႈဝႆးၶွင်ၵၢၼ်ထတ်ႈ မၵ်းမၼ်ႈတၢင်းမၢၵ်ႇၽိူဝ်ႇ။ သင်ၶႂ်ႈၸႂ်ႉ မီးတူဝ်ၵုမ်းထိင်းတႃႇယိူင်းလႄႈႁႅင်း။ ၵွၵ်းဢၼ်မၢၵ်ႇတူၵ်းၶဝ်ႈ လႆႈတႅမ်ႈၼိုင်ႈ သေ"
-      "ဢဝ်ၵွၵ်းၼၼ်ႉဢွၵ်ႇ။ ၸႅၼ်ႇၵွၵ်းၶိုၼ်းတွၼ်ႈတႃႇၽူႈလဵၼ်ႈထႅင်ႈၵေႃႉ။ ၵေႃႉလႆႈတႅမ်ႈၼမ်သုတ်းၵေႃႉပေႉ၊ တႅမ်ႈမိူၼ်ၵၼ်သေတႅမ်ႈႁၢင်ႊ။",
+      "်းလႄႈ လွင်ႈဝႆးၶွင်ၵၢၼ်ထတ်ႈ မၵ်းမၼ်ႈတၢင်းမၢၵ်ႇၽိူဝ်ႇ။ ၵွၵ်းဢၼ်မၢၵ်ႇတူၵ်းၶဝ်ႈ လႆႈတႅမ်ႈၼိုင်ႈ သေဢဝ်ၵွၵ်းၼၼ်ႉဢွၵ်ႇ။ ၸႅၼ်ႇၵွၵ်းၶိုၼ်းတွၼ်ႈတႃႇၽူႈလဵ"
+      "ၼ်ႈထႅင်ႈၵေႃႉ။ ၵေႃႉလႆႈတႅမ်ႈၼမ်သုတ်းၵေႃႉပေႉ၊ တႅမ်ႈမိူၼ်ၵၼ်သေတႅမ်ႈႁၢင်ႊ။",
     "versusTextBeerPongAim": "ယိူင်း",
     "versusTextBeerPongPower": "ႁႅင်း",
     "versusTextBeerPongShoot": "ထိုမ်ႈ",
@@ -68358,8 +68362,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "බියර් පොං",
     "versusTextBeerPongInfo":
       "සෑම ක්‍රීඩකයෙකුටම හිස් අතථ්‍ය කෝප්ප දහයක එකම සැකැස්මට පන්දුව තුන් වරක් විසි කළ හැක. පන්දුව ඉහළට ස්වයිප් කරන්න: චලනයේ දිශාව, දුර හා වේගය එහි ග"
-      "මන් මාර්ගය තීරණය කරයි. ඉලක්කය සහ බලය සකස් කිරීමට විකල්ප පාලක තිබේ. පන්දුව වැටෙන සෑම කෝප්පයකටම එක් ලකුණක් ලැබෙන අතර එය ඉවත් කෙරේ. ඊළඟ ක්‍රීඩකය"
-      "ා සඳහා කෝප්ප යළි සකස් කරයි. වැඩිම ලකුණු ලබන ක්‍රීඩකයා ජය ගනී; සමාන ලකුණු නම් ජය පරාජයක් නැත.",
+      "මන් මාර්ගය තීරණය කරයි. පන්දුව වැටෙන සෑම කෝප්පයකටම එක් ලකුණක් ලැබෙන අතර එය ඉවත් කෙරේ. ඊළඟ ක්‍රීඩකයා සඳහා කෝප්ප යළි සකස් කරයි. වැඩිම ලකුණු ලබන "
+      "ක්‍රීඩකයා ජය ගනී; සමාන ලකුණු නම් ජය පරාජයක් නැත.",
     "versusTextBeerPongAim": "ඉලක්කය",
     "versusTextBeerPongPower": "බලය",
     "versusTextBeerPongShoot": "විසි කරන්න",
@@ -68903,8 +68907,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Každý hráč má tri hody na rovnaké rozostavenie desiatich prázdnych virtuálnych pohárikov. Hoď loptičku potiahnutím nahor: smer, dĺžka a rýchl"
-      "osť gesta určujú jej dráhu. Dostupné sú voliteľné ovládače mierenia a sily. Každý zasiahnutý pohárik pridá jeden bod a odstráni sa. Poháriky "
-      "sa obnovia pre ďalšieho hráča. Vyhráva vyššie skóre; pri rovnosti bodov je remíza.",
+      "osť gesta určujú jej dráhu. Každý zasiahnutý pohárik pridá jeden bod a odstráni sa. Poháriky sa obnovia pre ďalšieho hráča. Vyhráva vyššie sk"
+      "óre; pri rovnosti bodov je remíza.",
     "versusTextBeerPongAim": "Mierenie",
     "versusTextBeerPongPower": "Sila",
     "versusTextBeerPongShoot": "Hodiť",
@@ -69467,12 +69471,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "بیئر پونگ",
     "versusTextBeerPongInfo":
       "ہر کھڈاری کوں دس خالی ورچوئل کپاں دی ہکّو جہی ترتیب ول تِن واری گیند سُٹن دا موقع ملدا اے۔ گیند کوں اُتے ول سوائپ کرو: حرکت دی سمت، وِتھ تے ر"
-      "فتار اوہدی اُڈاری طے کریندی ہن۔ نشانے تے طاقت دے اختیاری کنٹرول وی ہن۔ جیڑھے کپ وچ گیند پویندی اے، اوہدا ہک پوائنٹ ملدا اے تے کپ ہٹا دِتا وین"
-      "دا اے۔ اگلے کھڈاری کیتے کپ ول ترتیب دِتے ویندن۔ ودھ پوائنٹ آلا جتدا اے؛ برابر پوائنٹ تے برابر مقابلہ۔",
+      "فتار اوہدی اُڈاری طے کریندی ہن۔ جیڑھے کپ وچ گیند پویندی اے، اوہدا ہک پوائنٹ ملدا اے تے کپ ہٹا دِتا ویندا اے۔ اگلے کھڈاری کیتے کپ ول ترتیب دِت"
+      "ے ویندن۔ ودھ پوائنٹ آلا جتدا اے؛ برابر پوائنٹ تے برابر مقابلہ۔",
     "versusTextBeerPongAim": "نشانہ",
     "versusTextBeerPongPower": "طاقت",
     "versusTextBeerPongShoot": "سُٹو",
     "versusTextBeerPongCups": "باقی کپ",
+    "versusTextDarts": "ڈارٹس",
+    "versusTextDartsHorizontal": "افقی",
+    "versusTextDartsVertical": "عمودی",
+    "versusTextDartsInfo":
+      "ہر کھڈاری تِن واری ڈارٹ سُٹدا اے۔ پہلے افقی نشان روکو، ول عمودی نشان۔ تِنّاں واریاں دے پوائنٹ جوڑو۔ ڈبل دے دو گُݨے، ٹرپل دے ترے گُݨے؛ باہرلے "
+      "وچکار دے ۲۵ تے اندرلے دے ۵۰ پوائنٹ ہن۔ سبھ توں ودھ کل پوائنٹ آلا جتسی؛ برابر تے برابر مقابلہ۔",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "پیوݨ دے سارے سوال تے چیلنج لبھو۔",
     if (includesDrinkingPrompts)
@@ -70010,8 +70020,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Vsak igralec ima tri mete proti enaki postavitvi desetih praznih virtualnih lončkov. Povleci žogico navzgor: smer, dolžina in hitrost poteze "
-      "določijo njen let. Na voljo so tudi izbirni nadzor merjenja in moči. Vsak zadet lonček prinese eno točko in se odstrani. Lončki se postavijo "
-      "nazaj za naslednjega igralca. Zmaga večje število točk; enako število pomeni neodločen izid.",
+      "določijo njen let. Vsak zadet lonček prinese eno točko in se odstrani. Lončki se postavijo nazaj za naslednjega igralca. Zmaga večje število "
+      "točk; enako število pomeni neodločen izid.",
     "versusTextBeerPongAim": "Merjenje",
     "versusTextBeerPongPower": "Moč",
     "versusTextBeerPongShoot": "Vrzi",
@@ -70594,9 +70604,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Mutambi mumwe nemumwe anokanda bhora katatu kumakapu gumi asina chinhu akarongwa zvakafanana mumutambo. Svetera bhora uchikwidza: kwarinoenda"
-      ", chinhambwe nekumhanya kwekufambisa ndizvo zvinotara mafambiro aro. Pane zvinodzora kunanga nesimba kana uchida kuzvishandisa. Kapu yega yeg"
-      "a inopindwa nebhora inopa poindi imwe yobviswa. Makapu anodzorerwa kumutambi anotevera. Ane mapoinzi akawanda anokunda; akaenzana mutambo uno"
-      "pera musina anokunda.",
+      ", chinhambwe nekumhanya kwekufambisa ndizvo zvinotara mafambiro aro. Kapu yega yega inopindwa nebhora inopa poindi imwe yobviswa. Makapu anod"
+      "zorerwa kumutambi anotevera. Ane mapoinzi akawanda anokunda; akaenzana mutambo unopera musina anokunda.",
     "versusTextBeerPongAim": "Kunanga",
     "versusTextBeerPongPower": "Simba",
     "versusTextBeerPongShoot": "Kanda",
@@ -71163,9 +71172,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Bir bong",
     "versusTextBeerPongInfo":
       "Ciyaaryahan kastaa wuxuu saddex jeer kubbadda ku tuurayaa isla habka loo kala dhigay toban koob oo madhan oo ciyaarta ku jira. Kubbadda kor u"
-      " jiid: jihada, masaafada iyo xawaaraha jiidistu waxay go'aamiyaan duulimaadkeeda. Waxaa jira xakameyaal ikhtiyaari ah oo lagu hago beegsiga i"
-      "yo xoogga. Koob kasta oo kubbaddu gasho wuxuu keenayaa hal dhibic waana laga saarayaa. Koobabka dib ayaa loogu habeeyaa ciyaaryahanka xiga. K"
-      "an dhibcaha ugu badan hela ayaa guuleysta; dhibco siman waa barbaro.",
+      " jiid: jihada, masaafada iyo xawaaraha jiidistu waxay go'aamiyaan duulimaadkeeda. Koob kasta oo kubbaddu gasho wuxuu keenayaa hal dhibic waan"
+      "a laga saarayaa. Koobabka dib ayaa loogu habeeyaa ciyaaryahanka xiga. Kan dhibcaha ugu badan hela ayaa guuleysta; dhibco siman waa barbaro.",
     "versusTextBeerPongAim": "Beegsi",
     "versusTextBeerPongPower": "Xoog",
     "versusTextBeerPongShoot": "Tuur",
@@ -71713,8 +71721,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Çdo lojtar ka tre gjuajtje drejt së njëjtës renditje me dhjetë gota virtuale bosh. Rrëshqite topin lart: drejtimi, largësia dhe shpejtësia e "
-      "lëvizjes përcaktojnë fluturimin. Ka edhe kontrolle opsionale për shënjestrën dhe forcën. Çdo gotë e goditur jep një pikë dhe hiqet. Gotat riv"
-      "endosen për lojtarin tjetër. Fiton ai me më shumë pikë; pikët e barabarta japin barazim.",
+      "lëvizjes përcaktojnë fluturimin. Çdo gotë e goditur jep një pikë dhe hiqet. Gotat rivendosen për lojtarin tjetër. Fiton ai me më shumë pikë; "
+      "pikët e barabarta japin barazim.",
     "versusTextBeerPongAim": "Shënjestra",
     "versusTextBeerPongPower": "Forca",
     "versusTextBeerPongShoot": "Hidh",
@@ -72256,8 +72264,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Бир понг",
     "versusTextBeerPongInfo":
       "Сваки играч има три бацања на исти распоред десет празних виртуелних чаша. Превуци лоптицу нагоре: смер, дужина и брзина покрета одређују њен"
-      " лет. Доступне су опционе контроле циљања и снаге. Свака погођена чаша доноси један поен и уклања се. Чаше се враћају за следећег играча. Поб"
-      "еђује већи број поена; једнак број значи нерешено.",
+      " лет. Свака погођена чаша доноси један поен и уклања се. Чаше се враћају за следећег играча. Побеђује већи број поена; једнак број значи нере"
+      "шено.",
     "versusTextBeerPongAim": "Циљање",
     "versusTextBeerPongPower": "Снага",
     "versusTextBeerPongShoot": "Баци",
@@ -72825,9 +72833,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "I-Beer pong",
     "versusTextBeerPongInfo":
       "Umdlali ngamunye unemathuba lamatsatfu ekuphonsa ibhola etinkomishini letilishumi letingenalutfo letihlelwe ngalokufanako emdlalweni. Swayiph"
-      "ela ibhola etulu: indlela, libanga nesivinini sekunyakata kuncuma indlela lendiza ngayo. Kukhona kulawula kucondzisa nemandla uma ufuna. Inko"
-      "mishi ngayinye ibhola lelingena kuyo inika liphuzu linye bese iyasuswa. Tinkomishi tibuyiselwa endzaweni yato kumdlali lolandzelako. Lonemaph"
-      "uzu lamanyenti uyancoba; emaphuzu lalinganako asho kulingana.",
+      "ela ibhola etulu: indlela, libanga nesivinini sekunyakata kuncuma indlela lendiza ngayo. Inkomishi ngayinye ibhola lelingena kuyo inika liphu"
+      "zu linye bese iyasuswa. Tinkomishi tibuyiselwa endzaweni yato kumdlali lolandzelako. Lonemaphuzu lamanyenti uyancoba; emaphuzu lalinganako as"
+      "ho kulingana.",
     "versusTextBeerPongAim": "Kucondzisa",
     "versusTextBeerPongPower": "Emandla",
     "versusTextBeerPongShoot": "Phonsa",
@@ -73398,9 +73406,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Sebapali ka seng se lahlela bolo hararo likoping tse leshome tse se nang letho tse hlophisitsoeng ka tsela e tšoanang papaling. Hulela bolo h"
-      "olimo: tsela, sebaka le lebelo la motsamao li etsa qeto ea tsela eo e fofang ka eona. Ho na le likonopo tseo u ka khethang ho li sebelisa bak"
-      "eng sa ho shebisa le matla. Kopi e 'ngoe le e 'ngoe eo bolo e kenang ho eona e fana ka ntlha e le 'ngoe ebe ea tlosoa. Likopi li khutlisetsoa"
-      " bakeng sa sebapali se latelang. Ea nang le lintlha tse ngata oa hlola; lintlha tse lekanang ke papali e lekanang.",
+      "olimo: tsela, sebaka le lebelo la motsamao li etsa qeto ea tsela eo e fofang ka eona. Kopi e 'ngoe le e 'ngoe eo bolo e kenang ho eona e fana"
+      " ka ntlha e le 'ngoe ebe ea tlosoa. Likopi li khutlisetsoa bakeng sa sebapali se latelang. Ea nang le lintlha tse ngata oa hlola; lintlha tse"
+      " lekanang ke papali e lekanang.",
     "versusTextBeerPongAim": "Ho shebisa",
     "versusTextBeerPongPower": "Matla",
     "versusTextBeerPongShoot": "Lahlela",
@@ -73952,8 +73960,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Unggal pamaén boga tilu kasempetan ngalungkeun bal kana susunan anu sarua tina sapuluh gelas maya kosong. Geser bal ka luhur: arah, jarak jeu"
-      "ng laju gerakan nangtukeun lalampahan bal. Aya kontrol pilihan pikeun ngarahkeun bal jeung kakuatan. Unggal gelas anu diasupan bal méré hiji "
-      "poin sarta dipiceun. Gelas disusun deui keur pamaén saterusna. Anu panglobana poin meunang; lamun poinna sarua, imbang.",
+      "ng laju gerakan nangtukeun lalampahan bal. Unggal gelas anu diasupan bal méré hiji poin sarta dipiceun. Gelas disusun deui keur pamaén sateru"
+      "sna. Anu panglobana poin meunang; lamun poinna sarua, imbang.",
     "versusTextBeerPongAim": "Sasaran",
     "versusTextBeerPongPower": "Kakuatan",
     "versusTextBeerPongShoot": "Alungkeun",
@@ -74538,8 +74546,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Ɲɛlɛxibaa birin birin na nɔma balon woli amasɔxɔɲa saxan, kasan fu naxan kui sese mu na, e birin nu e tixi ki keren na ɲɛlɛxɛ kui. Balon nasɛ"
-      "ni kore ma: a kira, a kuye nun a xɔrɛxɔrɛya nan fama a kira yitade. I wama, i nɔma nɔde kira nun sɛnbɛ ra. Balon so kasan naxan kui, a poin k"
-      "eren sɔtɔma, kasan ba. Kasan nafalama a ki koroxi ɲɛlɛxibaa naxan na fafe bɛ. Poin gbegbe naxan sɔtɔ, na nan nɔma; xa e lan, ɲa lanxin.",
+      "ni kore ma: a kira, a kuye nun a xɔrɛxɔrɛya nan fama a kira yitade. Balon so kasan naxan kui, a poin keren sɔtɔma, kasan ba. Kasan nafalama a"
+      " ki koroxi ɲɛlɛxibaa naxan na fafe bɛ. Poin gbegbe naxan sɔtɔ, na nan nɔma; xa e lan, ɲa lanxin.",
     "versusTextBeerPongAim": "Kira",
     "versusTextBeerPongPower": "Sɛnbɛ",
     "versusTextBeerPongShoot": "Woli",
@@ -75078,8 +75086,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Varje spelare har tre kast mot samma uppställning med tio tomma virtuella muggar. Svep bollen uppåt: svepets riktning, längd och hastighet be"
-      "stämmer dess bana. Det finns valfria reglage för sikte och kraft. Varje träffad mugg ger en poäng och tas bort. Muggarna återställs inför näs"
-      "ta spelare. Flest poäng vinner; lika poäng ger oavgjort.",
+      "stämmer dess bana. Varje träffad mugg ger en poäng och tas bort. Muggarna återställs inför nästa spelare. Flest poäng vinner; lika poäng ger "
+      "oavgjort.",
     "versusTextBeerPongAim": "Sikte",
     "versusTextBeerPongPower": "Kraft",
     "versusTextBeerPongShoot": "Kasta",
@@ -75631,8 +75639,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Kila mchezaji anatupa mpira mara tatu kuelekea mpangilio uleule wa vikombe kumi pepe vilivyo tupu. Telezesha mpira juu: mwelekeo, umbali na k"
-      "asi ya mwendo wako huamua njia ya mpira hewani. Kuna vidhibiti vya hiari vya kulenga na nguvu. Kila kikombe ambacho mpira unaingia ndani yake"
-      " huleta pointi moja na huondolewa. Vikombe hupangwa upya kwa mchezaji anayefuata. Mwenye pointi nyingi zaidi hushinda; zikiwa sawa, ni sare.",
+      "asi ya mwendo wako huamua njia ya mpira hewani. Kila kikombe ambacho mpira unaingia ndani yake huleta pointi moja na huondolewa. Vikombe hupa"
+      "ngwa upya kwa mchezaji anayefuata. Mwenye pointi nyingi zaidi hushinda; zikiwa sawa, ni sare.",
     "versusTextBeerPongAim": "Kulenga",
     "versusTextBeerPongPower": "Nguvu",
     "versusTextBeerPongShoot": "Tupa",
@@ -76199,8 +76207,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Kila mngadzaji ana nafasi ndatu za kuponya mpira mrumbo wa vikombe kumi vitupu ndani ya mchezo, vipangwa sawa. Kokota mpira juu: upande, umba"
-      "li na haraka ya harakati zinaamua njia ya mpira. Zina vidhibiti vya kulenga na nguvu kama wahitaji. Kila kikombe mpira wingia ndani kina poin"
-      "ti moja, kisha kinaondolewa. Vikombe vipangwa tena kwa mngadzaji anayefuata. Aliye na pointi nyingi ashinda; zikiwa sawa, ni sare.",
+      "li na haraka ya harakati zinaamua njia ya mpira. Kila kikombe mpira wingia ndani kina pointi moja, kisha kinaondolewa. Vikombe vipangwa tena "
+      "kwa mngadzaji anayefuata. Aliye na pointi nyingi ashinda; zikiwa sawa, ni sare.",
     "versusTextBeerPongAim": "Kulenga",
     "versusTextBeerPongPower": "Nguvu",
     "versusTextBeerPongShoot": "Ponya",
@@ -76757,9 +76765,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "பீர் பாங்",
     "versusTextBeerPongInfo":
       "ஒவ்வொரு வீரருக்கும் பத்து காலியான மெய்நிகர் கோப்பைகள் கொண்ட ஒரே அமைப்பை நோக்கி மூன்று முறை பந்தை வீச வாய்ப்பு உண்டு. பந்தை மேல்நோக்கி விரலால்"
-      " தேய்த்து வீசுங்கள்: அசைவின் திசை, தூரம், வேகம் ஆகியவை அதன் பாதையைத் தீர்மானிக்கும். விருப்பமான குறி மற்றும் வலிமைக் கட்டுப்பாடுகளும் உள்ளன. "
-      "பந்து விழும் ஒவ்வொரு கோப்பைக்கும் ஒரு புள்ளி கிடைக்கும்; அந்தக் கோப்பை அகற்றப்படும். அடுத்த வீரருக்காக கோப்பைகள் மீண்டும் அமைக்கப்படும். அதிக"
-      " புள்ளிகள் பெறுபவர் வெல்வார்; சம புள்ளிகள் என்றால் சமநிலை.",
+      " தேய்த்து வீசுங்கள்: அசைவின் திசை, தூரம், வேகம் ஆகியவை அதன் பாதையைத் தீர்மானிக்கும். பந்து விழும் ஒவ்வொரு கோப்பைக்கும் ஒரு புள்ளி கிடைக்கும்;"
+      " அந்தக் கோப்பை அகற்றப்படும். அடுத்த வீரருக்காக கோப்பைகள் மீண்டும் அமைக்கப்படும். அதிக புள்ளிகள் பெறுபவர் வெல்வார்; சம புள்ளிகள் என்றால் சமநில"
+      "ை.",
     "versusTextBeerPongAim": "குறி",
     "versusTextBeerPongPower": "வலிமை",
     "versusTextBeerPongShoot": "வீசு",
@@ -77310,8 +77318,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "బీర్ పాంగ్",
     "versusTextBeerPongInfo":
       "ప్రతి ఆటగాడికి పది ఖాళీ వర్చువల్ కప్పుల ఒకే అమరికపై మూడు విసిరే అవకాశాలు ఉంటాయి. బంతిని పైకి స్వైప్ చేయండి: కదలిక దిశ, దూరం, వేగం దాని ప్రయాణ"
-      "ాన్ని నిర్ణయిస్తాయి. ఐచ్ఛిక లక్ష్యం, బలం నియంత్రణలు అందుబాటులో ఉన్నాయి. బంతి పడిన ప్రతి కప్పుకు ఒక పాయింట్ వచ్చి ఆ కప్పు తొలగించబడుతుంది. తదు"
-      "పరి ఆటగాడి కోసం కప్పులను మళ్లీ అమరుస్తారు. ఎక్కువ పాయింట్లు ఉన్నవారు గెలుస్తారు; సమాన పాయింట్లు ఉంటే డ్రా.",
+      "ాన్ని నిర్ణయిస్తాయి. బంతి పడిన ప్రతి కప్పుకు ఒక పాయింట్ వచ్చి ఆ కప్పు తొలగించబడుతుంది. తదుపరి ఆటగాడి కోసం కప్పులను మళ్లీ అమరుస్తారు. ఎక్కువ ప"
+      "ాయింట్లు ఉన్నవారు గెలుస్తారు; సమాన పాయింట్లు ఉంటే డ్రా.",
     "versusTextBeerPongAim": "లక్ష్యం",
     "versusTextBeerPongPower": "బలం",
     "versusTextBeerPongShoot": "విసరండి",
@@ -77877,8 +77885,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Jogadór ida-idak iha oportunidade atu soe bola dala tolu ba kopu virtuál mamuk sanulu ne'ebé tau ho arranju hanesan. Dada bola ba leten: dire"
-      "saun, distánsia no velocidade movimentu mak determina bola nia dalan. Iha kontrolu opsionál ba pontaria no forsa. Kopu ida-idak ne'ebé bola t"
-      "ama ba laran fó pontu ida no sei hasai. Kopu sira tau fali ba jogadór tuirmai. Ema ho pontu barak liu mak manán; se pontu hanesan, empata.",
+      "saun, distánsia no velocidade movimentu mak determina bola nia dalan. Kopu ida-idak ne'ebé bola tama ba laran fó pontu ida no sei hasai. Kopu"
+      " sira tau fali ba jogadór tuirmai. Ema ho pontu barak liu mak manán; se pontu hanesan, empata.",
     "versusTextBeerPongAim": "Pontaria",
     "versusTextBeerPongPower": "Forsa",
     "versusTextBeerPongShoot": "Soe",
@@ -78432,8 +78440,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Бир понг",
     "versusTextBeerPongInfo":
       "Ҳар бозигар ба як тартиби даҳ пиёлаи виртуалии холӣ се бор тӯб мепартояд. Тӯбро ба боло лағжонед: самт, масофа ва суръати ҳаракат парвози онр"
-      "о муайян мекунанд. Идораҳои ихтиёрии нишонгирӣ ва қувва низ ҳастанд. Ҳар пиёлае, ки тӯб ба он медарояд, як хол медиҳад ва хориҷ мешавад. Баро"
-      "и бозигари навбатӣ пиёлаҳо аз нав гузошта мешаванд. Касе, ки холҳои бештар дорад, мебарад; холҳои баробар мусовӣ аст.",
+      "о муайян мекунанд. Ҳар пиёлае, ки тӯб ба он медарояд, як хол медиҳад ва хориҷ мешавад. Барои бозигари навбатӣ пиёлаҳо аз нав гузошта мешаванд"
+      ". Касе, ки холҳои бештар дорад, мебарад; холҳои баробар мусовӣ аст.",
     "versusTextBeerPongAim": "Нишонгирӣ",
     "versusTextBeerPongPower": "Қувва",
     "versusTextBeerPongShoot": "Партофтан",
@@ -78966,8 +78974,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "เบียร์ปอง",
     "versusTextBeerPongInfo":
       "ผู้เล่นแต่ละคนมีสิทธิ์โยนลูกสามครั้งไปยังแก้วเสมือนเปล่าสิบใบที่จัดเรียงแบบเดียวกัน ปัดลูกบอลขึ้นด้านบน ทิศทาง ระยะทาง และความเร็วของการปัดจะ"
-      "กำหนดวิถีลูกบอล มีตัวควบคุมการเล็งและแรงโยนให้เลือกใช้ แก้วที่โยนลงได้แต่ละใบให้หนึ่งคะแนนและถูกนำออก จัดแก้วใหม่สำหรับผู้เล่นคนถัดไป ผู้ที่ไ"
-      "ด้คะแนนมากกว่าชนะ คะแนนเท่ากันถือว่าเสมอ",
+      "กำหนดวิถีลูกบอล แก้วที่โยนลงได้แต่ละใบให้หนึ่งคะแนนและถูกนำออก จัดแก้วใหม่สำหรับผู้เล่นคนถัดไป ผู้ที่ได้คะแนนมากกว่าชนะ คะแนนเท่ากันถือว่าเสม"
+      "อ",
     "versusTextBeerPongAim": "การเล็ง",
     "versusTextBeerPongPower": "แรงโยน",
     "versusTextBeerPongShoot": "โยน",
@@ -79509,13 +79517,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteModeForFun": "मजाके खातिर",
     "versusTextBeerPong": "बियर पोंग",
     "versusTextBeerPongInfo":
-      "हरेक खेलाड़ी दस खाली आभासी कपके उहे सजावटमे तीन बेर गेंद फेंक सकै। गेंद ऊपर दिस सरकाऊ: चालके दिसा, दूरी आ गति ओकर उड़ान तय करै। चाहला पर निसा"
-      "ना आ ताकतके नियन्त्रण काम ले सकै। जौन कपमे गेंद परै ओकर एक अङ्क मिलै आ उ कप हटाइ देल जाइ। दोसर खेलाड़ी बर कप फेर सजाएल जाइ। जकर बेसी अङ्क से "
-      "जितै; बराबर अङ्कमे बराबरी।",
+      "हरेक खेलाड़ी दस खाली आभासी कपके उहे सजावटमे तीन बेर गेंद फेंक सकै। गेंद ऊपर दिस सरकाऊ: चालके दिसा, दूरी आ गति ओकर उड़ान तय करै। जौन कपमे गेंद"
+      " परै ओकर एक अङ्क मिलै आ उ कप हटाइ देल जाइ। दोसर खेलाड़ी बर कप फेर सजाएल जाइ। जकर बेसी अङ्क से जितै; बराबर अङ्कमे बराबरी।",
     "versusTextBeerPongAim": "निसाना",
     "versusTextBeerPongPower": "ताकत",
     "versusTextBeerPongShoot": "फेंकु",
     "versusTextBeerPongCups": "बाकी कप",
+    "versusTextDarts": "डार्ट्स",
+    "versusTextDartsHorizontal": "आड़ा",
+    "versusTextDartsVertical": "सीधा",
+    "versusTextDartsInfo":
+      "हरेक खेलाड़ी तीन बेर डार्ट फेंकै। पहिले आड़ा चिन्ह रोकू, फेर सीधा चिन्ह। तीनू बेरके अङ्क जोड़ू। डबलमे दू गुणा, ट्रिपलमे तीन गुणा; बाहरके बीच "
+      "25, भीतरके बीच 50 अङ्क। जकर बेसी अङ्क से जितै; बराबर अङ्कमे बराबरी।",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पियेके सब चुनौती खोज।",
     if (includesDrinkingPrompts)
@@ -80052,13 +80065,18 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteModeForFun": "मजाके ताहीँ",
     "versusTextBeerPong": "बियर पोंग",
     "versusTextBeerPongInfo":
-      "हर खेलाड़ीक दस खाली आभासी कपनकी एक जैसी सजावटमे तीन बेर गेंद फेंकन पावै। गेंद ऊपरतिर सरकाओ: चालकी दिशा, दूरी अर गति ओकी उड़ान तय करै। चाहे तो"
-      " निशाना अर ताकतका नियन्त्रण चलाओ। जौन कपमे गेंद गिरै ओको एक अङ्क मिलै अर ओ कप हटै। अगला खेलाड़ी खाँ कप फेर सजाऐ जाँ। जाका ज्यादा अङ्क वा जीतै"
-      "; बराबर अङ्कमे बराबरी।",
+      "हर खेलाड़ीक दस खाली आभासी कपनकी एक जैसी सजावटमे तीन बेर गेंद फेंकन पावै। गेंद ऊपरतिर सरकाओ: चालकी दिशा, दूरी अर गति ओकी उड़ान तय करै। जौन कपम"
+      "े गेंद गिरै ओको एक अङ्क मिलै अर ओ कप हटै। अगला खेलाड़ी खाँ कप फेर सजाऐ जाँ। जाका ज्यादा अङ्क वा जीतै; बराबर अङ्कमे बराबरी।",
     "versusTextBeerPongAim": "निशाना",
     "versusTextBeerPongPower": "ताकत",
     "versusTextBeerPongShoot": "फेंको",
     "versusTextBeerPongCups": "बचे कप",
+    "versusTextDarts": "डार्ट्स",
+    "versusTextDartsHorizontal": "आड़ी",
+    "versusTextDartsVertical": "सीधी",
+    "versusTextDartsInfo":
+      "हर खेलारी तीन डार्ट फेके। पहिले आड़ी निशान रोकू, तब सीधी निशान। तीनों के अंक जोड़ू। डबल के दू गुना, ट्रिपल के तीन गुना; बाहरी केंद्र 25, भीतर"
+      "ी 50। जकर अंक बेसी से जीते, बराबर त ड्रा।",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "पीनकी सब चुनौतियाँ खोजो।",
     if (includesDrinkingPrompts)
@@ -80569,7 +80587,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ቢር ፖንግ",
     "versusTextBeerPongInfo":
       "ነፍሲ ወከፍ ተጻዋታይ ናብ ዓሰርተ ባዶ ቨርቹዋል ኩባያታት ብተመሳሳሊ ስርዓት ዝተሰርዑ ሰለስተ ግዜ ኩዕሶ ክድርቢ ይኽእል። ነታ ኩዕሶ ናብ ላዕሊ ምሰጋ፤ ኣንፈት፣ ርሕቀትን ፍጥነትን ናይቲ ምንቅስቓስ ኣንፈት በረራኣ ይውስኑ።"
-      " እንተደሊኻ መቆጻጸሪ ዕላማን ሓይልን ተጠቐም። ኩዕሶ ዝኣተወቶ ኩባያ ሓደ ነጥቢ ትህብ እሞ ትእለ። ንቐጻላይ ተጻዋታይ ኩባያታት ዳግማይ ይስርዑ። ዝያዳ ነጥቢ ዘለዎ ይስዕር፤ ነጥብታት እንተማዕሪዮም ማዕረ እዩ።",
+      " ኩዕሶ ዝኣተወቶ ኩባያ ሓደ ነጥቢ ትህብ እሞ ትእለ። ንቐጻላይ ተጻዋታይ ኩባያታት ዳግማይ ይስርዑ። ዝያዳ ነጥቢ ዘለዎ ይስዕር፤ ነጥብታት እንተማዕሪዮም ማዕረ እዩ።",
     "versusTextBeerPongAim": "ዕላማ",
     "versusTextBeerPongPower": "ሓይሊ",
     "versusTextBeerPongShoot": "ደርቢ",
@@ -81104,8 +81122,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "rouletteModeForFun": "እግል ፈርሓት",
     "versusTextBeerPong": "ቢር ፖንግ",
     "versusTextBeerPongInfo":
-      "ክል ሓደ ለዓቢ ሰለስ ጀረብ ቆሾ ልድርበ ምስል ዓሰር ባዶ ቨርቹዋል ኩባያት እት ማዕረ ስርዓት ለሰረዓ። ለቆሾ እግል ላዕሊ ስሓብ፤ ኣንፈትን ርሕቀትን ፍጥነትን ለምንቅስቃስ ኣንፈት በረራ ልፍረ። እግል ትፈቅር ዕላማ ወሓይል "
-      "ትቆፃፀር። ክል ኩባያ ቆሾ ለኣተያ ሓደ ነጥቢ ልሃብ ወልእል። እግል ለዓቢ ለትለ ኩባያት እከፍ ልሰረዓ። ለዓቢ ነጥቢ ኣክተር ልስዔር፤ ነጥቢ ማዕረ እተ ኣከ ማዕረ።",
+      "ክል ሓደ ለዓቢ ሰለስ ጀረብ ቆሾ ልድርበ ምስል ዓሰር ባዶ ቨርቹዋል ኩባያት እት ማዕረ ስርዓት ለሰረዓ። ለቆሾ እግል ላዕሊ ስሓብ፤ ኣንፈትን ርሕቀትን ፍጥነትን ለምንቅስቃስ ኣንፈት በረራ ልፍረ። ክል ኩባያ ቆሾ ለኣተያ ሓደ "
+      "ነጥቢ ልሃብ ወልእል። እግል ለዓቢ ለትለ ኩባያት እከፍ ልሰረዓ። ለዓቢ ነጥቢ ኣክተር ልስዔር፤ ነጥቢ ማዕረ እተ ኣከ ማዕረ።",
     "versusTextBeerPongAim": "ዕላማ",
     "versusTextBeerPongPower": "ሓይል",
     "versusTextBeerPongShoot": "ደርብ",
@@ -81639,8 +81657,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Bir pong",
     "versusTextBeerPongInfo":
       "Her oýunçy birmeňzeş düzülen on sany boş wirtual stakana üç gezek top zyňýar. Topy ýokary süýşür: hereketiň ugry, aralygy we tizligi onuň uçu"
-      "şyny kesgitleýär. Islege görä nyşana alma we güýç dolandyryşlary bar. Top düşen her stakan bir utuk berýär we aýrylýar. Indiki oýunçy üçin st"
-      "akanlar täzeden düzülýär. Köp utuk alan ýeňýär; utuklar deň bolsa, deňlik.",
+      "şyny kesgitleýär. Top düşen her stakan bir utuk berýär we aýrylýar. Indiki oýunçy üçin stakanlar täzeden düzülýär. Köp utuk alan ýeňýär; utuk"
+      "lar deň bolsa, deňlik.",
     "versusTextBeerPongAim": "Nyşana alma",
     "versusTextBeerPongPower": "Güýç",
     "versusTextBeerPongShoot": "Zyň",
@@ -82201,8 +82219,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Bir pong",
     "versusTextBeerPongInfo":
       "Har oyunçu da boş virtual stakanə eyni qaydaədə se kərə top atdə. Topi jurə tərəf bıkəş: kəşəsti səmt, məsafə və surət topi pərvazi təyin kar"
-      "de. İstəsə, nişon və quvvə kontrolonə istifadə bəkə. Har stakani ki top ə içi deşdə, i xal bədə və bedə kardedə. Bə dıjə oyunçu stakanon təzə"
-      "dən düzüledən. Kə ziodə xal ıştə, qələbə bəkə; xalon bərabər bi, bərabəri.",
+      "de. Har stakani ki top ə içi deşdə, i xal bədə və bedə kardedə. Bə dıjə oyunçu stakanon təzədən düzüledən. Kə ziodə xal ıştə, qələbə bəkə; xa"
+      "lon bərabər bi, bərabəri.",
     "versusTextBeerPongAim": "Nişon",
     "versusTextBeerPongPower": "Quvvə",
     "versusTextBeerPongShoot": "At",
@@ -82763,9 +82781,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Bir pong",
     "versusTextBeerPongInfo":
       "Kul amuddan ila kăraḍ n-ijərăn n-tabəluləq i-măraw n-išilkăwăn wăr illen hărăt, s-ăššil wa ittefar daɣ ăddăl. Əjər tabəluləq s-afus-năk ɣur a"
-      "fălla: ăbrid, ăgəggul d-ăzuzəl n-afus-năk ad isăssin ăbrid n-tabəluləq. Kud tărăḍ, ăsəmrəs ăṣṣil n-ăbrid d-tazmert. Kul ăšilkăw wa təkšăm tab"
-      "əluləq ad igraw ineqqiḍ iyyăn, ad ittwăkkəs. Išilkăwăn ad ăqqəlăn s-ăššil wa i-amuddan ilkămăn. Amuddan wa ila ineqqaḍăn ogăr ad irbəḥ; kud ə"
-      "nmăṣădan, tənəmṣădam.",
+      "fălla: ăbrid, ăgəggul d-ăzuzəl n-afus-năk ad isăssin ăbrid n-tabəluləq. Kul ăšilkăw wa təkšăm tabəluləq ad igraw ineqqiḍ iyyăn, ad ittwăkkəs."
+      " Išilkăwăn ad ăqqəlăn s-ăššil wa i-amuddan ilkămăn. Amuddan wa ila ineqqaḍăn ogăr ad irbəḥ; kud ənmăṣădan, tənəmṣădam.",
     "versusTextBeerPongAim": "Ăbrid",
     "versusTextBeerPongPower": "Tazmert",
     "versusTextBeerPongShoot": "Əjər",
@@ -83328,9 +83345,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Motshameki mongwe le mongwe o na le ditšhono tse tharo tsa go latlhela kgwele mo thulaganyong e e tshwanang ya dikopi tse lesome tse di lolea"
-      " mo motshamekong. Gogela kgwele kwa godimo: kwa o gogang teng, sekgala le lobelo di laola go fofa ga yone. Go na le ditaolo tsa go lebaganya "
-      "le maatla fa o batla. Kopi nngwe le nngwe e kgwele e tsenang mo go yone e naya ntlha e le nngwe e bo e ntshiwa. Dikopi di rulaganngwa gape go"
-      "re motshameki yo o latelang a tshameke. Yo o nang le dintlha tse dintsi o a fenya; fa dintlha di lekana, go a lekana.",
+      " mo motshamekong. Gogela kgwele kwa godimo: kwa o gogang teng, sekgala le lobelo di laola go fofa ga yone. Kopi nngwe le nngwe e kgwele e tse"
+      "nang mo go yone e naya ntlha e le nngwe e bo e ntshiwa. Dikopi di rulaganngwa gape gore motshameki yo o latelang a tshameke. Yo o nang le din"
+      "tlha tse dintsi o a fenya; fa dintlha di lekana, go a lekana.",
     "versusTextBeerPongAim": "Go lebaganya",
     "versusTextBeerPongPower": "Maatla",
     "versusTextBeerPongShoot": "Latlhela",
@@ -83896,9 +83913,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Bia pong",
     "versusTextBeerPongInfo":
       "Olgeta man bilong pilai i gat tripela taim bilong tromoi bal i go long wankain lain bilong tenpela kap nating insait long gem. Pulim bal i go"
-      " antap wantaim pinga: rot, longpela bilong muv na spid bilong muv i makim rot bilong bal. Sapos yu laik, yu ken makim we bal bai go na strong"
-      " bilong tromoi long ol kontrol. Wanpela kap bal i go insait long en i givim wanpela poin na ol bai rausim. Ol i putim ol kap bek bilong narap"
-      "ela man bilong pilai. Man i kisim planti poin moa i win; sapos poin i wankain, i dro.",
+      " antap wantaim pinga: rot, longpela bilong muv na spid bilong muv i makim rot bilong bal. Wanpela kap bal i go insait long en i givim wanpela"
+      " poin na ol bai rausim. Ol i putim ol kap bek bilong narapela man bilong pilai. Man i kisim planti poin moa i win; sapos poin i wankain, i dr"
+      "o.",
     "versusTextBeerPongAim": "Makim rot",
     "versusTextBeerPongPower": "Strong",
     "versusTextBeerPongShoot": "Tromoi",
@@ -84450,8 +84467,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Her oyuncunun aynı dizilimdeki on boş sanal bardağa üç atış hakkı vardır. Topu yukarı kaydır: hareketin yönü, mesafesi ve hızı topun uçuşunu "
-      "belirler. İsteğe bağlı nişan ve güç kontrolleri bulunur. İsabet edilen her bardak bir puan kazandırır ve kaldırılır. Bardaklar sonraki oyuncu"
-      " için yeniden dizilir. En çok puanı alan kazanır; eşit puan beraberliktir.",
+      "belirler. İsabet edilen her bardak bir puan kazandırır ve kaldırılır. Bardaklar sonraki oyuncu için yeniden dizilir. En çok puanı alan kazanı"
+      "r; eşit puan beraberliktir.",
     "versusTextBeerPongAim": "Nişan",
     "versusTextBeerPongPower": "Güç",
     "versusTextBeerPongShoot": "At",
@@ -85038,9 +85055,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Mutlangi un'wana ni un'wana u ni minkarhi yinharhu yo hoxa bolo eka malunghiselelo lama fanaka ya khume ra tikhapu leti nga riki na chinhu en"
-      "tlangwini. Kokela bolo ehenhla: tlhelo, mpfhuka ni rivilo ra ku koka swi lawula ndlela leyi yi hahaka ha yona. U nga tirhisa swilawuri swa ku"
-      " kongomisa ni ntamu loko u swi lava. Khapu yin'wana ni yin'wana leyi bolo yi nghenaka eka yona yi nyika yinhla yin'we kutani yi susiwa. Tikha"
-      "pu ti tlhela ti lulamisiwa eka mutlangi la landzelaka. Loyi a nga ni tinhla to tala u hlula; loko ti ringana, va ringana.",
+      "tlangwini. Kokela bolo ehenhla: tlhelo, mpfhuka ni rivilo ra ku koka swi lawula ndlela leyi yi hahaka ha yona. Khapu yin'wana ni yin'wana ley"
+      "i bolo yi nghenaka eka yona yi nyika yinhla yin'we kutani yi susiwa. Tikhapu ti tlhela ti lulamisiwa eka mutlangi la landzelaka. Loyi a nga n"
+      "i tinhla to tala u hlula; loko ti ringana, va ringana.",
     "versusTextBeerPongAim": "Ku kongomisa",
     "versusTextBeerPongPower": "Ntamu",
     "versusTextBeerPongShoot": "Hoxa",
@@ -85620,8 +85637,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Biyer pong",
     "versusTextBeerPongInfo":
       "Player jap jap-gi 10 thu cup khali virtual cha ga namesame chizum ga ball thur sem sum-gi zang rebe. Ball ogde swipe chu: swipe gi lam, ringb"
-      "u dang gyokpu-gi ball zang lam thag rebe. Gai wole ga aim dang shed khyongne cha rebe. Cup jap jap ga ball shongna point thur cha bi-le cup h"
-      "em shongma chu rebe. Player jiminang ga cup hem dahu cha ga thau rebe. Point mangpu cha mi zakpe; point thurpu auna thurpu.",
+      "u dang gyokpu-gi ball zang lam thag rebe. Cup jap jap ga ball shongna point thur cha bi-le cup hem shongma chu rebe. Player jiminang ga cup h"
+      "em dahu cha ga thau rebe. Point mangpu cha mi zakpe; point thurpu auna thurpu.",
     "versusTextBeerPongAim": "Zang ga lam",
     "versusTextBeerPongPower": "Shed",
     "versusTextBeerPongShoot": "Zang",
@@ -86181,8 +86198,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Бир понг",
     "versusTextBeerPongInfo":
       "Һәр уенчы бер үк тәртиптә тезелгән ун буш виртуаль стаканга өч тапкыр туп ыргыта. Тупны өскә таба шудыр: хәрәкәтнең юнәлеше, ераклыгы һәм тиз"
-      "леге аның очышын билгели. Теләсәң, төбәү һәм көч көйләүләрен куллана аласың. Туп кергән һәр стакан бер очко бирә һәм алып куела. Киләсе уенчы"
-      " өчен стаканнар яңадан тезелә. Күбрәк очко җыйган җиңә; очколар тигез булса, тигез исәп.",
+      "леге аның очышын билгели. Туп кергән һәр стакан бер очко бирә һәм алып куела. Киләсе уенчы өчен стаканнар яңадан тезелә. Күбрәк очко җыйган җ"
+      "иңә; очколар тигез булса, тигез исәп.",
     "versusTextBeerPongAim": "Төбәү",
     "versusTextBeerPongPower": "Көч",
     "versusTextBeerPongShoot": "Ыргыт",
@@ -86742,8 +86759,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Bir pung",
     "versusTextBeerPongInfo":
       "Yal amurar ɣur-s kraḍ n tikkal ad iḍger takurt ɣer mraw n yikisan xawin, ittwasbedden s yiwet n tarrayt deg wurar. Sluḍ takurt ɣer ufella: ta"
-      "nila, tajjart n umussu d tɣawla n usluḍ ad sbedden amek ad tufeg. Tzmrd ad tskerd lḥkem n yiswi d jjehd ma trid. Yal akis i deg tkcm tkurt ad"
-      " ifk yiwn n uneqqiḍ u ad ittwakkes. Ikisan ad ttwasbedden daɣ i umurar i d iteddun. Win ɣur ugar n tneqqiḍin ad irbeḥ; ma ɛedlen, d tqaddem.",
+      "nila, tajjart n umussu d tɣawla n usluḍ ad sbedden amek ad tufeg. Yal akis i deg tkcm tkurt ad ifk yiwn n uneqqiḍ u ad ittwakkes. Ikisan ad t"
+      "twasbedden daɣ i umurar i d iteddun. Win ɣur ugar n tneqqiḍin ad irbeḥ; ma ɛedlen, d tqaddem.",
     "versusTextBeerPongAim": "Iswi",
     "versusTextBeerPongPower": "Jjehd",
     "versusTextBeerPongShoot": "Ḍger",
@@ -87314,8 +87331,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "بىئېر پوڭ",
     "versusTextBeerPongInfo":
       "ھەر بىر ئويۇنچى ئوخشاش تىزىلغان ئون دانە قۇرۇق مەۋھۇم ئىستاكانغا توپنى ئۈچ قېتىم ئاتالايدۇ. توپنى يۇقىرىغا سۈركەڭ: ھەرىكەتنىڭ يۆنىلىشى، ئارىل"
-      "ىقى ۋە سۈرئىتى ئۇنىڭ ئۇچۇش يولىنى بەلگىلەيدۇ. خالىسىڭىز نىشان ۋە كۈچ تەڭشىگۈچلىرىنى ئىشلىتەلەيسىز. توپ چۈشكەن ھەر بىر ئىستاكان بىر نومۇر بېرى"
-      "دۇ ۋە ئېلىۋېتىلىدۇ. كېيىنكى ئويۇنچى ئۈچۈن ئىستاكانلار قايتا تىزىلىدۇ. كۆپ نومۇر ئالغان غەلىبە قىلىدۇ؛ نومۇر تەڭ بولسا تەڭلىشىدۇ.",
+      "ىقى ۋە سۈرئىتى ئۇنىڭ ئۇچۇش يولىنى بەلگىلەيدۇ. توپ چۈشكەن ھەر بىر ئىستاكان بىر نومۇر بېرىدۇ ۋە ئېلىۋېتىلىدۇ. كېيىنكى ئويۇنچى ئۈچۈن ئىستاكانلار"
+      " قايتا تىزىلىدۇ. كۆپ نومۇر ئالغان غەلىبە قىلىدۇ؛ نومۇر تەڭ بولسا تەڭلىشىدۇ.",
     "versusTextBeerPongAim": "نىشان",
     "versusTextBeerPongPower": "كۈچ",
     "versusTextBeerPongShoot": "ئات",
@@ -87871,8 +87888,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Бірпонг",
     "versusTextBeerPongInfo":
       "Кожен гравець має три кидки в однакову розстановку десяти порожніх віртуальних стаканчиків. Проведи м'ячиком угору: напрямок, довжина й швидк"
-      "ість жесту визначають його політ. Є додаткові засоби прицілювання й регулювання сили. Кожне влучання дає одне очко, а стаканчик прибирається."
-      " Для наступного гравця стаканчики відновлюються. Перемагає той, хто набрав більше очок; за рівного рахунку — нічия.",
+      "ість жесту визначають його політ. Кожне влучання дає одне очко, а стаканчик прибирається. Для наступного гравця стаканчики відновлюються. Пер"
+      "емагає той, хто набрав більше очок; за рівного рахунку — нічия.",
     "versusTextBeerPongAim": "Прицілювання",
     "versusTextBeerPongPower": "Сила",
     "versusTextBeerPongShoot": "Кинути",
@@ -88435,8 +88452,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "بیئر پونگ",
     "versusTextBeerPongInfo":
       "ہر کھلاڑی کو دس خالی ورچوئل کپوں کی ایک جیسی ترتیب پر تین بار گیند پھینکنے کا موقع ملتا ہے۔ گیند کو اوپر کی طرف سوائپ کریں: حرکت کی سمت، فاصل"
-      "ہ اور رفتار اس کا راستہ طے کرتے ہیں۔ نشانہ اور قوت کے اختیاری کنٹرول بھی موجود ہیں۔ ہر نشانے پر آنے والا کپ ایک پوائنٹ دیتا ہے اور ہٹا دیا جا"
-      "تا ہے۔ اگلے کھلاڑی کے لیے کپ دوبارہ ترتیب دیے جاتے ہیں۔ زیادہ پوائنٹس والا جیتتا ہے؛ برابر پوائنٹس پر مقابلہ برابر رہتا ہے۔",
+      "ہ اور رفتار اس کا راستہ طے کرتے ہیں۔ ہر نشانے پر آنے والا کپ ایک پوائنٹ دیتا ہے اور ہٹا دیا جاتا ہے۔ اگلے کھلاڑی کے لیے کپ دوبارہ ترتیب دیے ج"
+      "اتے ہیں۔ زیادہ پوائنٹس والا جیتتا ہے؛ برابر پوائنٹس پر مقابلہ برابر رہتا ہے۔",
     "versusTextBeerPongAim": "نشانہ",
     "versusTextBeerPongPower": "قوت",
     "versusTextBeerPongShoot": "پھینکیں",
@@ -88992,8 +89009,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Bir pong",
     "versusTextBeerPongInfo":
       "Har bir o‘yinchi bir xil joylashtirilgan o‘nta bo‘sh virtual stakanga uch marta to‘p uloqtiradi. To‘pni yuqoriga suring: harakat yo‘nalishi, "
-      "masofasi va tezligi uning uchish yo‘lini belgilaydi. Ixtiyoriy nishon va kuch boshqaruvlari bor. To‘p tushgan har bir stakan bir ochko beradi"
-      " va olib tashlanadi. Keyingi o‘yinchi uchun stakanlar qaytadan joylashtiriladi. Ko‘proq ochko olgan yutadi; ochkolar teng bo‘lsa, durang.",
+      "masofasi va tezligi uning uchish yo‘lini belgilaydi. To‘p tushgan har bir stakan bir ochko beradi va olib tashlanadi. Keyingi o‘yinchi uchun "
+      "stakanlar qaytadan joylashtiriladi. Ko‘proq ochko olgan yutadi; ochkolar teng bo‘lsa, durang.",
     "versusTextBeerPongAim": "Nishon",
     "versusTextBeerPongPower": "Kuch",
     "versusTextBeerPongShoot": "Uloqtirish",
@@ -89539,8 +89556,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Mỗi người chơi có ba lượt ném vào cùng một cách xếp gồm mười cốc ảo rỗng. Vuốt bóng lên trên: hướng, độ dài và tốc độ vuốt quyết định quỹ đạo"
-      ". Có thể dùng thêm bộ điều khiển ngắm và lực. Mỗi cốc trúng được một điểm và bị bỏ đi. Các cốc được xếp lại cho người chơi tiếp theo. Ai có n"
-      "hiều điểm hơn sẽ thắng; điểm bằng nhau thì hòa.",
+      ". Mỗi cốc trúng được một điểm và bị bỏ đi. Các cốc được xếp lại cho người chơi tiếp theo. Ai có nhiều điểm hơn sẽ thắng; điểm bằng nhau thì h"
+      "òa.",
     "versusTextBeerPongAim": "Ngắm",
     "versusTextBeerPongPower": "Lực ném",
     "versusTextBeerPongShoot": "Ném",
@@ -90120,9 +90137,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Mutthu khula enikhalana mikwaha miraru yo othaka bola mu ikopo khumi ikhanle tthiri, ipakiwe ntakhwani molikana. Kuruxa bola osulu: ephiro, o"
-      "takataka ni waakuveya wa okuruxa sinitthara ephiro ya bola. Munanwerya othawula ephiro ni ikuru mwattuna. Khula ekopo bola enikhwela enivaha "
-      "eponto emosa ni ekopo enikhumiheriwa. Ikopo sinipakiwa nave mutthu onittharelana. Onikhalana iponto sincipale onixintta; akhala solikana, oli"
-      "kana.",
+      "takataka ni waakuveya wa okuruxa sinitthara ephiro ya bola. Khula ekopo bola enikhwela enivaha eponto emosa ni ekopo enikhumiheriwa. Ikopo si"
+      "nipakiwa nave mutthu onittharelana. Onikhalana iponto sincipale onixintta; akhala solikana, olikana.",
     "versusTextBeerPongAim": "Ephiro",
     "versusTextBeerPongPower": "Ikuru",
     "versusTextBeerPongShoot": "Thaka",
@@ -90685,9 +90701,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Bépp way-fowe am na ñetti yoon yu mu man a sànni bal bi ci fukk kaas yu ñu dëfal benn niir te nekkul dara ci biir, ci po mi. Sikkal bal bi jë"
-      "m kaw: fi say loxo jëm, soriwaay ak gaawaay ñoo di dogal ni bal bi di naaw. Soo bëggee, man nga jëfandikoo jumtukaay yi ngay jubale ak doole."
-      " Kaas bu bal bi dugg ci biir jox na benn poñ te ñu dindi ko. Ñu delloo kaas yi ci seen bérab ngir way-fowe wi ci topp. Ki am poñ yi gën a bar"
-      "e mooy daan; su ñu yamalee, kenn daanul.",
+      "m kaw: fi say loxo jëm, soriwaay ak gaawaay ñoo di dogal ni bal bi di naaw. Kaas bu bal bi dugg ci biir jox na benn poñ te ñu dindi ko. Ñu de"
+      "lloo kaas yi ci seen bérab ngir way-fowe wi ci topp. Ki am poñ yi gën a bare mooy daan; su ñu yamalee, kenn daanul.",
     "versusTextBeerPongAim": "Jubale",
     "versusTextBeerPongPower": "Doole",
     "versusTextBeerPongShoot": "Sànni",
@@ -91250,9 +91265,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "I-Beer pong",
     "versusTextBeerPongInfo":
       "Umdlali ngamnye unamathuba amathathu okuphosa ibhola kwiikomityi ezilishumi ezingenanto ezihlelwe ngokufanayo kumdlalo. Tyibilikisa ibhola ph"
-      "ezulu: indlela, umgama nesantya sentshukumo ziqinisekisa indlela ebhabha ngayo. Zikho izilawuli ozikhethelayo zokujolisa namandla. Ikomityi n"
-      "ganye ibhola engena kuyo inika inqaku elinye ize isuswe. Iikomityi zibekelwa kwakhona umdlali olandelayo. Onamanqaku amaninzi uyaphumelela; u"
-      "kuba ayalingana umdlalo uphela ngokulingana.",
+      "ezulu: indlela, umgama nesantya sentshukumo ziqinisekisa indlela ebhabha ngayo. Ikomityi nganye ibhola engena kuyo inika inqaku elinye ize is"
+      "uswe. Iikomityi zibekelwa kwakhona umdlali olandelayo. Onamanqaku amaninzi uyaphumelela; ukuba ayalingana umdlalo uphela ngokulingana.",
     "versusTextBeerPongAim": "Ukujolisa",
     "versusTextBeerPongPower": "Amandla",
     "versusTextBeerPongShoot": "Phosa",
@@ -91804,8 +91818,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Olùṣeré kọ̀ọ̀kan ní ìgbà mẹ́ta láti ju bọ́ọ̀lù sí ìṣètò kan náà ti ife mẹ́wàá tí kò ní nǹkan nínú eré. Fa bọ́ọ̀lù sókè: ìtọ́sọ́nà, ìjìnnà àti"
-      " iyára ìṣípò rẹ ló ń pinnu bí bọ́ọ̀lù ṣe fò. O lè lo ìdarí ìfojúsùn àti agbára bí o bá fẹ́. Ife kọ̀ọ̀kan tí bọ́ọ̀lù bá wọ̀ ń fúnni ní àmì kan"
-      ", a sì yọ ọ́ kúrò. A tún ṣètò àwọn ife fún olùṣeré tó tẹ̀ lé. Ẹni tó ní àmì púpọ̀ jù ló ṣẹ́gun; bí àmì bá dọ́gba, kò sí ẹni tó ṣẹ́gun.",
+      " iyára ìṣípò rẹ ló ń pinnu bí bọ́ọ̀lù ṣe fò. Ife kọ̀ọ̀kan tí bọ́ọ̀lù bá wọ̀ ń fúnni ní àmì kan, a sì yọ ọ́ kúrò. A tún ṣètò àwọn ife fún olùṣ"
+      "eré tó tẹ̀ lé. Ẹni tó ní àmì púpọ̀ jù ló ṣẹ́gun; bí àmì bá dọ́gba, kò sí ẹni tó ṣẹ́gun.",
     "versusTextBeerPongAim": "Ìfojúsùn",
     "versusTextBeerPongPower": "Agbára",
     "versusTextBeerPongShoot": "Ju u",
@@ -92311,8 +92325,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_spins": "轉盤次數",
     "rouletteModeForFun": "玩吓啫",
     "versusTextBeerPong": "啤酒乒乓",
-    "versusTextBeerPongInfo":
-      "每位玩家有三次機會，向相同排列嘅十個空虛擬杯掟波。向上撥個波就可以掟出，手勢嘅方向、距離同速度決定個波嘅飛行路線。亦可以選擇用瞄準同力度控制。每掟中一個杯就有一分，嗰個杯會移走。到下一位玩家時，啲杯會重新擺好。分數高嗰位贏；同分就打和。",
+    "versusTextBeerPongInfo": "每位玩家有三次機會，向相同排列嘅十個空虛擬杯掟波。向上撥個波就可以掟出，手勢嘅方向、距離同速度決定個波嘅飛行路線。每掟中一個杯就有一分，嗰個杯會移走。到下一位玩家時，啲杯會重新擺好。分數高嗰位贏；同分就打和。",
     "versusTextBeerPongAim": "瞄準",
     "versusTextBeerPongPower": "力度",
     "versusTextBeerPongShoot": "掟波",
@@ -92862,9 +92875,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Moix boux guh youz miz sam baez daenj boq bae daih doengh cib aen boi hungq virtual hongj caenh caenh baenz yiengh doengz. Liz boq hwnj gwnz:"
-      " fanghyangq, gyanghlaiz caeuq soudoj gouz gyoet dingh boq feih hungq youq daih. Miz congzgaq daiz canh fanghyangq caeuq rengz danq aeu. Moix "
-      "aen boi boq haeuj ndei ndaej it faen, caemh yiengh aeu boi naengh ok. Boi dawz dauq boux gonq doengj laeng. Boux miz faen ceiq lai ndaej gvaq"
-      "; faen bingz couh bingz.",
+      " fanghyangq, gyanghlaiz caeuq soudoj gouz gyoet dingh boq feih hungq youq daih. Moix aen boi boq haeuj ndei ndaej it faen, caemh yiengh aeu b"
+      "oi naengh ok. Boi dawz dauq boux gonq doengj laeng. Boux miz faen ceiq lai ndaej gvaq; faen bingz couh bingz.",
     "versusTextBeerPongAim": "Fanghyangq",
     "versusTextBeerPongPower": "Rengz",
     "versusTextBeerPongShoot": "Daenj",
@@ -93423,8 +93435,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Beer pong",
     "versusTextBeerPongInfo":
       "Haina mtshezadji ana fursa ndatu za kupvosa mpira kwenye vikombe kumi vitupu vya mchezo vipangwa sawa. Kokota mpira djuu: upande, umbali na h"
-      "araka ya mwendo hufanya nzira ya mpira. Kuna vidhibiti vya kulenga na nguvu ukitaka. Kila kikombe ambacho mpira ungia ndani upata pointi moja"
-      " na kitolewa. Vikombe vipangwa tena kwa mtshezadji wa nyuma. Mwenza ana pointi nyingi ashinda; zikiwa sawa, ni sawa.",
+      "araka ya mwendo hufanya nzira ya mpira. Kila kikombe ambacho mpira ungia ndani upata pointi moja na kitolewa. Vikombe vipangwa tena kwa mtshe"
+      "zadji wa nyuma. Mwenza ana pointi nyingi ashinda; zikiwa sawa, ni sawa.",
     "versusTextBeerPongAim": "Kulenga",
     "versusTextBeerPongPower": "Nguvu",
     "versusTextBeerPongShoot": "Pvosa",
@@ -93977,8 +93989,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ⴱⵉⵔ ⵒⵓⵏⴳ",
     "versusTextBeerPongInfo":
       "ⵢⴰⵍ ⴰⵎⵓⵔⴰⵔ ⵖⵓⵔ-ⵙ ⴽⵔⴰⴹ ⵏ ⵜⵉⴽⴽⴰⵍ ⴰⴷ ⵉⴹⴳⴻⵔ ⵜⴰⴽⵓⵔⵜ ⵖⴻⵔ ⵎⵔⴰⵡ ⵏ ⵢⵉⴽⵉⵙⴰⵏ ⵉⵅⵡⴰⵏ, ⵉⵜⵜⵡⴰⵙⴱⴻⴷⴷⴻⵏ ⵙ ⵢⵉⵡⴻⵜ ⵏ ⵜⴰⵔⵔⴰⵢⵜ ⴳ ⵡⵓⵔⴰⵔ. ⵙⵍⵓⴹ ⵜⴰⴽⵓⵔⵜ ⵙ ⵓⴼⴻⵍⵍⴰ: ⵜⴰⵏⵉⵍⴰ"
-      ", ⵜⴰⴳⴳⵓⴳⵜ ⴷ ⵜⵖⴰⵡⵍⴰ ⵏ ⵓⵙⵍⵓⴹ ⴰⴷ ⵙⴱⴻⴷⴷⴻⵏ ⴰⵎⴻⴽ ⴰⴷ ⵜⵓⴼⴻⴳ. ⵜⵣⵎⴻⵔⵜ ⴰⴷ ⵜⵙⴽⴻⵔⵜ ⵍⵃⴽⴻⵎ ⵏ ⵢⵉⵙⵡⵉ ⴷ ⵜⵣⵎⴻⵔⵜ ⵎⴰ ⵜⵔⵉⴷ. ⵢⴰⵍ ⴰⴽⵉⵙ ⵉ ⴷⴻⴳ ⵜⴽⵛⵎ ⵜⴽⵓⵔⵜ ⴰⴷ ⵉⴼⴽ ⵢⴰⵏ ⵏ "
-      "ⵓⵏⴻⵇⵇⵉⴹ, ⴰⴷ ⵉⵜⵜⵡⴰⴽⴽⴻⵙ. ⵉⴽⵉⵙⴰⵏ ⴰⴷ ⵜⵜⵡⴰⵙⴱⴻⴷⴷⴻⵏ ⴷⴰⵖ ⵉ ⵓⵎⵓⵔⴰⵔ ⵉ ⴷ ⵉⵜⴻⴷⴷⵓⵏ. ⵡⵉⵏ ⵖⵓⵔ ⵓⴳⴰⵔ ⵏ ⵜⵏⴻⵇⵇⵉⴹⵉⵏ ⴰⴷ ⵉⵔⴱⴻⵃ; ⵎⴰ ⵎⵚⴰⴷⴰⵏ, ⴷ ⵜⵇⴰⴷⴷⴻⵎ.",
+      ", ⵜⴰⴳⴳⵓⴳⵜ ⴷ ⵜⵖⴰⵡⵍⴰ ⵏ ⵓⵙⵍⵓⴹ ⴰⴷ ⵙⴱⴻⴷⴷⴻⵏ ⴰⵎⴻⴽ ⴰⴷ ⵜⵓⴼⴻⴳ. ⵢⴰⵍ ⴰⴽⵉⵙ ⵉ ⴷⴻⴳ ⵜⴽⵛⵎ ⵜⴽⵓⵔⵜ ⴰⴷ ⵉⴼⴽ ⵢⴰⵏ ⵏ ⵓⵏⴻⵇⵇⵉⴹ, ⴰⴷ ⵉⵜⵜⵡⴰⴽⴽⴻⵙ. ⵉⴽⵉⵙⴰⵏ ⴰⴷ ⵜⵜⵡⴰⵙⴱⴻⴷⴷⴻⵏ ⴷⴰⵖ "
+      "ⵉ ⵓⵎⵓⵔⴰⵔ ⵉ ⴷ ⵉⵜⴻⴷⴷⵓⵏ. ⵡⵉⵏ ⵖⵓⵔ ⵓⴳⴰⵔ ⵏ ⵜⵏⴻⵇⵇⵉⴹⵉⵏ ⴰⴷ ⵉⵔⴱⴻⵃ; ⵎⴰ ⵎⵚⴰⴷⴰⵏ, ⴷ ⵜⵇⴰⴷⴷⴻⵎ.",
     "versusTextBeerPongAim": "ⵉⵙⵡⵉ",
     "versusTextBeerPongPower": "ⵜⴰⵣⵎⴻⵔⵜ",
     "versusTextBeerPongShoot": "ⴹⴳⴻⵔ",
@@ -94477,7 +94489,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "gameStats_spins": "转动次数",
     "rouletteModeForFun": "娱乐模式",
     "versusTextBeerPong": "啤酒乒乓",
-    "versusTextBeerPongInfo": "每位玩家有三次机会向相同排列的十个空虚拟杯投球。向上滑动球即可投出，滑动的方向、距离和速度决定球的飞行轨迹。也可选择使用瞄准和力度控制。每投中一个杯子得一分，该杯子随即移除。为下一位玩家重新摆好杯子。得分较高者获胜；得分相同时平局。",
+    "versusTextBeerPongInfo": "每位玩家有三次机会向相同排列的十个空虚拟杯投球。向上滑动球即可投出，滑动的方向、距离和速度决定球的飞行轨迹。每投中一个杯子得一分，该杯子随即移除。为下一位玩家重新摆好杯子。得分较高者获胜；得分相同时平局。",
     "versusTextBeerPongAim": "瞄准",
     "versusTextBeerPongPower": "力度",
     "versusTextBeerPongShoot": "投球",
@@ -95029,9 +95041,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "I-Beer pong",
     "versusTextBeerPongInfo":
       "Umdlali ngamunye unamathuba amathathu okuphonsa ibhola ezinkomishini eziyishumi ezingenalutho ezihlelwe ngendlela efanayo emdlalweni. Swayiph"
-      "ela ibhola phezulu: indlela, ibanga nesivinini somnyakazo kunquma indlela elindiza ngayo. Izilawuli zokuqondisa namandla ziyatholakala uma uz"
-      "ifuna. Inkomishi ngayinye ibhola elingena kuyo inika iphuzu elilodwa bese iyasuswa. Izinkomishi zibuyiselwa endaweni yazo kumdlali olandelayo"
-      ". Othola amaphuzu amaningi uyawina; amaphuzu alinganayo asho ukulingana.",
+      "ela ibhola phezulu: indlela, ibanga nesivinini somnyakazo kunquma indlela elindiza ngayo. Inkomishi ngayinye ibhola elingena kuyo inika iphuz"
+      "u elilodwa bese iyasuswa. Izinkomishi zibuyiselwa endaweni yazo kumdlali olandelayo. Othola amaphuzu amaningi uyawina; amaphuzu alinganayo as"
+      "ho ukulingana.",
     "versusTextBeerPongAim": "Ukuqondisa",
     "versusTextBeerPongPower": "Amandla",
     "versusTextBeerPongShoot": "Phonsa",
@@ -95603,9 +95615,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "biyara ponga",
     "versusTextBeerPongInfo":
       "hara khilari ke dasa go khali abhasi kapa ke eke jaisana sajavata men tina bera genda phenke ke mauka mili| genda ke upara ora sarakain: eha "
-      "cala ke disa, duri a gati okara urana taya kari| cahin ta nishana a takata ke niyantrana ke istemala karin| javana kapa men genda giri okara "
-      "eka anka mili a u kapa hata jai| agila khilari khatira kapa phera sajavala jai| jekara anka adhika hoi u jiti; barabara anka para mukabala ba"
-      "rabara rahi|",
+      "cala ke disa, duri a gati okara urana taya kari| | javana kapa men genda giri okara eka anka mili a u kapa hata jai| agila khilari khatira ka"
+      "pa phera sajavala jai| jekara anka adhika hoi u jiti; barabara anka para mukabala barabara rahi|",
     "versusTextBeerPongAim": "nishana",
     "versusTextBeerPongPower": "takata",
     "versusTextBeerPongShoot": "phenkin",
@@ -96171,9 +96182,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ߓߋߙ ߔߏߒ",
     "versusTextBeerPongInfo":
       "ߕߎߟߏߣߞߍߟߊ ߞߋߟߋߣ-ߞߋߟߋߣ ߓߍ ߛߋ ߞߊ ߓߊߟߏߣ ߝߌߟߌ ߛߌߢߍ ߛߊߓߊ ߞߊ ߢߍߛߌߣ ߥߍߙߌ ߕߊߣ ߡߊ, ߝߍߣ ߕߍ ߡߌߣߣߎ ߞߐߣߐ, ߡߌߣߣߎ ߟߊߓߍߣߣߋߣ ߓߍ ߗߏߜߏ ߞߋߟߋߣ ߣߊ ߕߎߟߏߣ ߞߐߣߐ. ߌ ߓߏ"
-      "ߟߏ ߣߐߜߐߣߌߣ ߛߊߡߊ ߓߊߟߏߣ ߞߊߣ ߞߊ ߕߊ ߛߊߣߝߍ: ߊ ߛߊߡߊ ߛߌߙߊߟߌ, ߊ ߞߊ ߖߊߣ ߣߌ ߊ ߞߊ ߕߋߟߌ ߘߋ ߓߍ ߓߊߟߏߣ ߞߊ ߔߊߣ ߛߌߙߊ ߟߊߕߌߜߍ. ߣߌ ߌ ߓ'ߊ ߝߍ ߌ ߓߍ ߛߋ ߞߊ ߓߊߟߏߣ ߞߊ ߛ"
-      "ߌߙߊ ߣߌ ߝߊߒߊ ߢߍߣߊߓߐ. ߓߊߟߏߣ ߓߍ ߘߏߣ ߥߍߙߌ ߡߌߣ ߞߐߣߐ, ߏ ߥߍߙߌ ߓߍ ߔߏߌߣߕ ߞߋߟߋߣ ߘߌ ߊߣߌ ߊ ߓߍ ߓߐ ߦߋߣ. ߥߍߙߌߥ ߓߍ ߟߊߓߍߣ ߞߏߞߎߙߊ ߕߎߟߏߣߞߍߟߊ ߣߊߕߊ ߦߋ. ߡߌߣ ߞߊ ߔߏߌ"
-      "ߣߕ ߗߊߦߊ ߣߌ ߕߐ ߕߊ ߦߋ ߏ ߘߋ ߓߍ ߛߋ; ߣߌ ߎ ߞߊ ߔߏߌߣߕߥ ߞߋߟߋߣ ߦߋ, ߎ ߓߍ ߓߍߣ.",
+      "ߟߏ ߣߐߜߐߣߌߣ ߛߊߡߊ ߓߊߟߏߣ ߞߊߣ ߞߊ ߕߊ ߛߊߣߝߍ: ߊ ߛߊߡߊ ߛߌߙߊߟߌ, ߊ ߞߊ ߖߊߣ ߣߌ ߊ ߞߊ ߕߋߟߌ ߘߋ ߓߍ ߓߊߟߏߣ ߞߊ ߔߊߣ ߛߌߙߊ ߟߊߕߌߜߍ. ߓߊߟߏߣ ߓߍ ߘߏߣ ߥߍߙߌ ߡߌߣ ߞߐߣߐ, ߏ ߥߍߙ"
+      "ߌ ߓߍ ߔߏߌߣߕ ߞߋߟߋߣ ߘߌ ߊߣߌ ߊ ߓߍ ߓߐ ߦߋߣ. ߥߍߙߌߥ ߓߍ ߟߊߓߍߣ ߞߏߞߎߙߊ ߕߎߟߏߣߞߍߟߊ ߣߊߕߊ ߦߋ. ߡߌߣ ߞߊ ߔߏߌߣߕ ߗߊߦߊ ߣߌ ߕߐ ߕߊ ߦߋ ߏ ߘߋ ߓߍ ߛߋ; ߣߌ ߎ ߞߊ ߔߏߌߣߕߥ ߞߋߟߋߣ "
+      "ߦߋ, ߎ ߓߍ ߓߍߣ.",
     "versusTextBeerPongAim": "ߛߌߙߊ",
     "versusTextBeerPongPower": "ߝߊߒߊ",
     "versusTextBeerPongShoot": "ߝߌߟߌ",
@@ -96781,9 +96792,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongInfo":
       "𞤳𞤢𞤤𞤢 𞤶𞤮𞤤𞤬𞤮 𞤭𞤲𞤢 𞤱𞤢𞥄𞤱𞤭 𞤱𞤫𞤪𞤤𞤢𞥄𞤣𞤫 𞤦𞤢𞤤 𞤤𞤢𞥄𞤦𞤭 𞤼𞤢𞤼𞤭. 𞤳𞤮𞤨𞥆𞤭𞥄𞤶𞤭 𞤧𞤢𞤨𞥆𞤮 𞤯𞤭 𞤲𞤺𞤢𞤤𞤢𞥄 𞤸𞤢𞤴 𞤸𞤵𞥄𞤲𞤣𞤫 𞤭𞤲𞤢 𞤲𞤺𞤮𞥄𞤣𞤭 𞤫 𞤲𞤣𞤫𞥄𞤯𞤮𞥄 𞤬𞤭𞤶𞤮 𞤾𞤭𞤪𞤼𞤵𞤫𞤤. 𞤳𞤮𞤨𞥆𞤫 𞤯𞤫𞥄 𞤭𞤲𞤢 𞤲𞤶𞤵𞤩𞤩𞤭𞤲𞤫𞥄 "
       "𞤸𞤮𞤲𞤮 𞤱𞤮𞥄𞤼𞤫𞤪𞤫 𞤱𞤮𞤲𞤢𞤲𞤣𞤫 𞤬𞤭𞤴𞤮𞥄𞤩𞤫 𞤯𞤭𞤯𞤮 𞤩𞤫𞥄 𞤬𞤮𞤬. 𞤧𞤭𞤬𞤼𞤮𞤪 𞤶𞤵𞤲𞥆𞤺𞤮 𞤥𞤢𞥄 𞤣𞤮𞤱 𞤫 𞤣𞤮𞤱 𞤦𞤢𞤤. 𞤼𞤭𞥄𞤥𞤲𞤺𞤢𞤤, 𞤲𞤶𞤵𞥄𞤼𞤫𞥄𞤲𞤣𞤭 𞤫 𞤲𞤶𞤢𞥄𞤱𞤫𞥄𞤳𞤭 𞤣𞤭𞤤𞥆𞤫 𞤶𞤵𞤲𞥆𞤺𞤮 𞤥𞤢𞥄 𞤭𞤲𞤢 𞤳𞤮𞤤𞥆𞤭𞤼𞤢 𞤤𞤢𞥄"
-      "𞤱𞤮𞤤 𞤦𞤢𞤤 𞤫 𞤲𞤣𞤫𞤪 𞤱𞤫𞥄𞤴𞤮. 𞤧𞤮 𞤢𞤯𞤢 𞤴𞤭𞤯𞤭, 𞤸𞤵𞥄𞤼𞤮𞤪𞤮 𞤳𞤵𞥄𞤼𞤮𞤪𞤯𞤫 𞤩𞤫𞤴𞤣𞤮𞥄𞤶𞤫 𞤲𞤺𞤢𞤥 𞤧𞤵𞤩𞤢𞥄𞤣𞤫 𞤬𞤫𞥄𞤪𞤫 𞤫 𞤣𞤮𞥄𞤤𞤫 𞤱𞤫𞤪𞤤𞤢𞥄𞤶𞤭 𞤯𞤭𞥄. 𞤧𞤮 𞤦𞤢𞤤 𞤲𞤢𞥄𞤼𞤭𞥄 𞤫 𞤲𞤣𞤫𞤪 𞤳𞤮𞤨𞥆𞤭, 𞤢𞤯𞤢 𞤸𞤫𞤩𞤢 𞤼𞤮"
-      "𞤩𞤩𞤫𞤪𞤫 𞤱𞤮𞥄𞤼𞤫𞤪𞤫. 𞤲𞤣𞤫𞤲 𞤳𞤮𞤨𞥆𞤵𞤪𞤵 𞤭𞤲𞤢 𞤭𞤼𞥆𞤢𞥄 𞤫 𞤨𞤭𞤶𞤭𞤪𞤤𞤮𞥄𞤶𞤭 𞤯𞤭𞥄. 𞤱𞤢𞤯𞤣𞤫 𞤳𞤮𞤨𞥆𞤭𞥄𞤶𞤭 𞤧𞤢𞤨𞥆𞤮 𞤯𞤭𞥄 𞤬𞤮𞤬 𞤲𞤺𞤢𞤪𞤼𞤭𞤪𞤢𞥄 𞤫 𞤲𞤮𞤳𞥆𞤵𞥄𞤶𞤭 𞤥𞤵𞤥 𞤫𞤲 𞤺𞤢𞤣𞤢𞤲𞤭 𞤲𞤺𞤢𞤥 𞤶𞤮𞤤𞤮𞥄𞤱𞤮 𞤺𞤢𞤪𞤮𞥄𞤱𞤮 "
-      "𞤮𞥄. 𞤳𞤮 𞤶𞤮𞤺𞤭𞥄𞤯𞤮 𞤼𞤮𞤩𞤩𞤫 𞤩𞤵𞤪𞤯𞤫 𞤸𞤫𞥄𞤱𞤣𞤫 𞤮𞥄 𞤸𞤫𞤩𞤢𞤼𞤢. 𞤧𞤮 𞤼𞤢𞤱𞤭𞥄 𞤬𞤵𞤤𞤩𞤫 𞤯𞤭𞤯𞤮 𞤩𞤫𞥄 𞤭𞤲𞤢 𞤲𞤶𞤮𞤺𞤭𞥄 𞤼𞤮𞤩𞤩𞤫 𞤺𞤮𞥄𞤼𞤫, 𞤸𞤢𞤴 𞤺𞤮𞥄𞤼𞤮 𞤫 𞤥𞤢𞤩𞤩𞤫 𞤸𞤫𞤩𞤢𞤼𞤢𞥄.",
+      "𞤱𞤮𞤤 𞤦𞤢𞤤 𞤫 𞤲𞤣𞤫𞤪 𞤱𞤫𞥄𞤴𞤮. 𞤧𞤮 𞤦𞤢𞤤 𞤲𞤢𞥄𞤼𞤭𞥄 𞤫 𞤲𞤣𞤫𞤪 𞤳𞤮𞤨𞥆𞤭, 𞤢𞤯𞤢 𞤸𞤫𞤩𞤢 𞤼𞤮𞤩𞤩𞤫𞤪𞤫 𞤱𞤮𞥄𞤼𞤫𞤪𞤫. 𞤲𞤣𞤫𞤲 𞤳𞤮𞤨𞥆𞤵𞤪𞤵 𞤭𞤲𞤢 𞤭𞤼𞥆𞤢𞥄 𞤫 𞤨𞤭𞤶𞤭𞤪𞤤𞤮𞥄𞤶𞤭 𞤯𞤭𞥄. 𞤱𞤢𞤯𞤣𞤫 𞤳𞤮𞤨𞥆𞤭𞥄𞤶𞤭 𞤧𞤢𞤨𞥆𞤮 𞤯𞤭𞥄"
+      " 𞤬𞤮𞤬 𞤲𞤺𞤢𞤪𞤼𞤭𞤪𞤢𞥄 𞤫 𞤲𞤮𞤳𞥆𞤵𞥄𞤶𞤭 𞤥𞤵𞤥 𞤫𞤲 𞤺𞤢𞤣𞤢𞤲𞤭 𞤲𞤺𞤢𞤥 𞤶𞤮𞤤𞤮𞥄𞤱𞤮 𞤺𞤢𞤪𞤮𞥄𞤱𞤮 𞤮𞥄. 𞤳𞤮 𞤶𞤮𞤺𞤭𞥄𞤯𞤮 𞤼𞤮𞤩𞤩𞤫 𞤩𞤵𞤪𞤯𞤫 𞤸𞤫𞥄𞤱𞤣𞤫 𞤮𞥄 𞤸𞤫𞤩𞤢𞤼𞤢. 𞤧𞤮 𞤼𞤢𞤱𞤭𞥄 𞤬𞤵𞤤𞤩𞤫 𞤯𞤭𞤯𞤮 𞤩𞤫𞥄 𞤭𞤲𞤢 𞤲𞤶𞤮𞤺𞤭𞥄 "
+      "𞤼𞤮𞤩𞤩𞤫 𞤺𞤮𞥄𞤼𞤫, 𞤸𞤢𞤴 𞤺𞤮𞥄𞤼𞤮 𞤫 𞤥𞤢𞤩𞤩𞤫 𞤸𞤫𞤩𞤢𞤼𞤢𞥄.",
     "versusTextBeerPongAim": "𞤤𞤢𞥄𞤱𞤮𞤤",
     "versusTextBeerPongPower": "𞤧𞤫𞤥𞥆𞤦𞤫",
     "versusTextBeerPongShoot": "𞤱𞤫𞤣𞥆𞤵",
@@ -97361,8 +97372,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "بير پونگ",
     "versusTextBeerPongInfo":
       "ٵر ويىنشى بٸردەي ورنالاسقان ون بوس ۋيرتۋالدى ستاقانعا دوپتى ٷش رەت لاقتىرادى. دوپتى جوعارى قاراي سىرعىت: قيمىلدىڭ باعىتى, ۇزىندىعى مەن جىلدام"
-      "دىعى ونىڭ ۇشۋ جولىن انىقتايدى. قوسىمشا كۅزدەۋ جٵنە كٷش باسقارۋ تەتٸكتەرٸ بار. دوپ تٷسكەن ٵر ستاقان بٸر ۇپاي بەرەدٸ دە, الىنىپ تاستالادى. كەلە"
-      "سٸ ويىنشى ٷشٸن ستاقاندار قايتا قويىلادى. كۅپ ۇپاي جيناعان جەڭەدٸ; ۇپايلار تەڭ بولسا, تەڭ ويىن.",
+      "دىعى ونىڭ ۇشۋ جولىن انىقتايدى. دوپ تٷسكەن ٵر ستاقان بٸر ۇپاي بەرەدٸ دە, الىنىپ تاستالادى. كەلەسٸ ويىنشى ٷشٸن ستاقاندار قايتا قويىلادى. كۅپ ۇپ"
+      "اي جيناعان جەڭەدٸ; ۇپايلار تەڭ بولسا, تەڭ ويىن.",
     "versusTextBeerPongAim": "كۅزدەۋ",
     "versusTextBeerPongPower": "كٷش",
     "versusTextBeerPongShoot": "لاقتىر",
@@ -97975,8 +97986,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "بەەر پۆنگ",
     "versusTextBeerPongInfo":
       "ھەر لیستیکڤان سێ جاران تۆپێ بەر بی ھەمان رێزا دەھ قەدەھێن ڤالا یێن مەجازی داڤێژە. تۆپێ بەر بی ژۆر ڤە بیکیشینە: الی, دیرێژاھی وو لەزا تەڤگەرێ "
-      "فیرینا وێ دییار دیکین. کۆنترۆلێن بیژارتە یێن ارمانجگیرتین وو ھێزێ ھەنە. ھەر قەدەھا کو تۆپ دیکەڤە ناڤێ یەک خال دیدە وو تێ راکیرین. قەدەھ ژی بۆ"
-      " لیستیکڤانێ دین ژی نوو ڤە تێن دانین. یێ کو خالێن زێدەتیر بی دەست دیخە بی سەر دیکەڤە; خالێن وەکھەڤ تێ واتەیا وەکھەڤی.",
+      "فیرینا وێ دییار دیکین. ھەر قەدەھا کو تۆپ دیکەڤە ناڤێ یەک خال دیدە وو تێ راکیرین. قەدەھ ژی بۆ لیستیکڤانێ دین ژی نوو ڤە تێن دانین. یێ کو خالێن "
+      "زێدەتیر بی دەست دیخە بی سەر دیکەڤە; خالێن وەکھەڤ تێ واتەیا وەکھەڤی.",
     "versusTextBeerPongAim": "ارمانجگیرتین",
     "versusTextBeerPongPower": "ھێز",
     "versusTextBeerPongShoot": "باڤێژە",
@@ -98546,9 +98557,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ߓߋߙ ߔߏߒ",
     "versusTextBeerPongInfo":
       "ߕߎߟߏߒߞߋߟߊ ߞߌߟߌߒ-ߞߌߟߌߒ ߓߋ ߛߋ ߞߊ ߓߊߟߏߒߏ ߝߌߟߌ ߛߌߢߊ ߛߊߓߊ ߞߊ ߊ ߟߊߝߊߒ ߞߊ ߕߊ ߥߋߙߎ ߕߊߒ ߡߊ, ߝߋߒ ߕߋ ߡߌߒߏߟߎ ߞߏߣߏ, ߡߌߒߏߟߎ ߓߋ ߟߊߓߋߣߣߋ ߗߏߜߏ ߞߌߟߌߒ ߣߊ ߕߎߟߏ ߞ"
-      "ߏߣߏ. ߌ ߓߎߟߎ ߛߊߡߊ ߓߊߟߏߒߏ ߞߊߣ ߞߊ ߕߊ ߛߊߒߝߋ: ߛߊߡߊ ߛߌߟߊ, ߊ ߖߊߒߦߊ ߣߌ ߊ ߕߋߟߌߦߊ ߟߋ ߓߋ ߓߊߟߏߒߏ ߞߊ ߕߊ ߛߌߟߊ ߟߊߕߌߜߋ. ߣߌ ߌ ߓ'ߊ ߝߋ, ߌ ߓߋ ߛߋ ߞߊ ߊ ߛߌߟߊ ߣߌ ߊ ߝ"
-      "ߊߒߞߊ ߢߊߝߏ. ߥߋߙߎ ߡߌߒ ߞߏߣߏ ߓߊߟߏߒߏ ߓߋ ߘߏߣ, ߥߏ ߓߋ ߔߏߌߣߘߌ ߞߌߟߌߒ ߘߌ, ߊ ߓߋ ߓߏ ߖߋ. ߥߋߙߎߏߟߎ ߓߋ ߟߊߓߋߣ ߞߏߕߋߞߋ ߕߎߟߏߒߞߋߟߊ ߣߊߕߊ ߦߋ. ߡߏ ߡߌߒ ߟߊ ߔߏߌߣߘߌߏߟߎ ߞߊ "
-      "ߗߊ, ߊ ߟߋ ߓߋ ߣߏ; ߣߌ ߔߏߌߣߘߌߏߟߎ ߦߋ ߞߌߟߌߒ ߦߋ, ߊ ߓߋ ߞߌߟߌߒ.",
+      "ߏߣߏ. ߌ ߓߎߟߎ ߛߊߡߊ ߓߊߟߏߒߏ ߞߊߣ ߞߊ ߕߊ ߛߊߒߝߋ: ߛߊߡߊ ߛߌߟߊ, ߊ ߖߊߒߦߊ ߣߌ ߊ ߕߋߟߌߦߊ ߟߋ ߓߋ ߓߊߟߏߒߏ ߞߊ ߕߊ ߛߌߟߊ ߟߊߕߌߜߋ. ߥߋߙߎ ߡߌߒ ߞߏߣߏ ߓߊߟߏߒߏ ߓߋ ߘߏߣ, ߥߏ ߓߋ ߔߏ"
+      "ߌߣߘߌ ߞߌߟߌߒ ߘߌ, ߊ ߓߋ ߓߏ ߖߋ. ߥߋߙߎߏߟߎ ߓߋ ߟߊߓߋߣ ߞߏߕߋߞߋ ߕߎߟߏߒߞߋߟߊ ߣߊߕߊ ߦߋ. ߡߏ ߡߌߒ ߟߊ ߔߏߌߣߘߌߏߟߎ ߞߊ ߗߊ, ߊ ߟߋ ߓߋ ߣߏ; ߣߌ ߔߏߌߣߘߌߏߟߎ ߦߋ ߞߌߟߌߒ ߦߋ, ߊ ߓߋ ߞ"
+      "ߌߟߌߒ.",
     "versusTextBeerPongAim": "ߛߌߟߊ",
     "versusTextBeerPongPower": "ߝߊߒߞߊ",
     "versusTextBeerPongShoot": "ߝߌߟߌ",
@@ -99119,9 +99130,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ᠪᠢᠷ ᠫᠣᠩᠭ",
     "versusTextBeerPongInfo":
       "ᠲᠣᠭᠯᠠᠭᠴᠢ ᠪᠦᠷᠢ ᠠᠳᠠᠯᠢᠬᠠᠨ ᠪᠠᠢᠷᠢᠯᠠᠭᠤᠯᠤᠭᠰᠠᠨ ᠠᠷᠪᠠᠨ ᠬᠣᠭᠤᠰᠤᠨ ᠸᠢᠷᠲᠤᠠᠯ ᠠᠶᠠᠭᠠᠨ᠎ᠳᠤ ᠪᠥᠮᠪᠦᠭᠡ᠎ᠶᠢ ᠭᠤᠷᠪᠠᠨ ᠤᠳᠠᠭ᠎ᠠ ᠰᠢᠳᠡᠨ᠎ᠡ. ᠪᠥᠮᠪᠦᠭᠡ᠎ᠶᠢ ᠳᠡᠭᠡᠭᠰᠢ ᠱᠤᠳᠠᠷ: ᠬᠥᠳᠡᠯᠭᠡᠭᠡᠨ"
-      "᠎ᠦ ᠴᠢᠭᠯᠡᠯ, ᠵᠠᠢ, ᠬᠤᠷᠳᠤ ᠨᠢ ᠨᠢᠰᠬᠦ ᠵᠠᠮ᠎ᠢ ᠲᠣᠳᠤᠷᠬᠠᠢᠯᠠᠨ᠎ᠠ. ᠬᠦᠰᠡᠪᠡᠯ ᠣᠨᠢᠯᠠᠬᠤ ᠪᠣᠯᠤᠨ ᠬᠦᠴᠦ ᠲᠣᠬᠢᠷᠠᠭᠤᠯᠬᠤ ᠤᠳᠤᠷᠢᠳᠤᠯᠭ᠎ᠠ ᠠᠰᠢᠭᠯᠠᠵᠤ ᠪᠣᠯᠤᠨ᠎ᠠ. ᠪᠥᠮᠪᠦᠭᠡ ᠣᠷᠤᠭᠰᠠᠨ ᠠᠶᠠᠭ"
-      "᠎ᠠ ᠪᠦᠷᠢ ᠨᠢᠭᠡᠨ ᠣᠨᠤᠭ᠎ᠠ ᠥᠭᠴᠦ, ᠬᠠᠰᠠᠭᠳᠠᠨᠠ. ᠳᠠᠷᠠᠭ᠎ᠠ᠎ᠶᠢᠨ ᠲᠣᠭᠯᠠᠭᠴᠢ᠎ᠳᠤ ᠵᠣᠷᠢᠭᠤᠯᠵᠤ ᠠᠶᠠᠭ᠎ᠠ᠎ᠨᠤᠭᠤᠳ᠎ᠢ ᠳᠠᠬᠢᠨ ᠪᠠᠢᠷᠢᠯᠠᠭᠤᠯᠤᠨ᠎ᠠ. ᠢᠯᠡᠭᠦᠦ ᠣᠨᠤᠭᠠᠲᠠᠢ ᠨᠢ ᠬᠣᠵᠨᠤ; ᠣᠨᠤᠭ᠎ᠠ"
-      " ᠲᠡᠩᠴᠡᠪᠡᠯ ᠲᠡᠩᠴᠡᠭᠡ.",
+      "᠎ᠦ ᠴᠢᠭᠯᠡᠯ, ᠵᠠᠢ, ᠬᠤᠷᠳᠤ ᠨᠢ ᠨᠢᠰᠬᠦ ᠵᠠᠮ᠎ᠢ ᠲᠣᠳᠤᠷᠬᠠᠢᠯᠠᠨ᠎ᠠ. ᠪᠥᠮᠪᠦᠭᠡ ᠣᠷᠤᠭᠰᠠᠨ ᠠᠶᠠᠭ᠎ᠠ ᠪᠦᠷᠢ ᠨᠢᠭᠡᠨ ᠣᠨᠤᠭ᠎ᠠ ᠥᠭᠴᠦ, ᠬᠠᠰᠠᠭᠳᠠᠨᠠ. ᠳᠠᠷᠠᠭ᠎ᠠ᠎ᠶᠢᠨ ᠲᠣᠭᠯᠠᠭᠴᠢ᠎ᠳᠤ ᠵᠣᠷᠢᠭᠤᠯ"
+      "ᠵᠤ ᠠᠶᠠᠭ᠎ᠠ᠎ᠨᠤᠭᠤᠳ᠎ᠢ ᠳᠠᠬᠢᠨ ᠪᠠᠢᠷᠢᠯᠠᠭᠤᠯᠤᠨ᠎ᠠ. ᠢᠯᠡᠭᠦᠦ ᠣᠨᠤᠭᠠᠲᠠᠢ ᠨᠢ ᠬᠣᠵᠨᠤ; ᠣᠨᠤᠭ᠎ᠠ ᠲᠡᠩᠴᠡᠪᠡᠯ ᠲᠡᠩᠴᠡᠭᠡ.",
     "versusTextBeerPongAim": "ᠣᠨᠢᠯᠠᠬᠤ",
     "versusTextBeerPongPower": "ᠬᠦᠴᠦ",
     "versusTextBeerPongShoot": "ᠰᠢᠳᠡᠬᠦ",
@@ -99668,8 +99678,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ꯕꯤꯌ়ꯔ ꯄꯣꯪ",
     "versusTextBeerPongInfo":
       "ꯁꯟꯅꯔꯤꯕ ꯃꯤ ꯈꯨꯗꯤꯪꯃꯛꯅ ꯑꯃꯁꯨꯪ ꯃꯟꯅꯕ ꯃꯑꯣꯪꯗ ꯊꯝꯂꯤꯕ ꯑꯍꯪꯕ ꯚꯔ꯭ꯆꯨꯌ়ꯦꯜ ꯀꯞ ꯇꯔ ꯑꯁꯤꯗ ꯕꯜ ꯑꯍꯨꯃꯂꯛ ꯇꯪꯊꯀꯄ ꯌ়ꯏ꯫ ꯕꯜ ꯑꯗꯨ ꯃꯊꯛꯇ ꯑꯉꯨꯂꯅ ꯆꯤꯪꯈৎꯂꯣ: ꯆꯤꯪꯕꯒꯤ ꯃꯐꯝ, ꯂꯞꯄ ꯑꯃꯁꯨꯪ ꯊꯧꯅ"
-      " ꯑꯗꯨꯅ ꯕꯂꯒꯤ ꯄꯌ়ꯕ ꯃꯌ়ꯀꯩ ꯂꯦꯄꯁꯤꯅꯒꯅꯤ꯫ ꯄꯝꯂꯕꯗꯤ ꯇꯀꯄꯒꯤ ꯑꯃꯁꯨꯪ ꯄꯡꯒꯜ ꯀꯟꯠꯔꯣꯜ ꯁꯤꯖꯤꯟꯅꯕꯤꯌ়ꯨ꯫ ꯕꯜ ꯆꯉꯂꯤꯕ ꯀꯞ ꯑꯃꯃꯃꯗ ꯄꯣꯏꯟꯠ ꯑꯃ ꯐꯪꯒꯅꯤ ꯑꯃꯁꯨꯪ ꯀꯞ ꯑꯗꯨ ꯂꯧꯊꯛꯀꯅꯤ꯫ ꯃꯊꯪꯒꯤ ꯁꯟꯅ"
-      "ꯔꯤꯕ ꯃꯤꯗ ꯀꯄꯁꯤꯪ ꯑꯃꯨꯛ ꯊꯃꯒꯅꯤ꯫ ꯄꯣꯏꯟꯠ ꯍꯦꯅꯕ ꯃꯤ ꯃꯌ় ꯄꯛꯀꯅꯤ; ꯄꯣꯏꯟꯠ ꯃꯟꯅꯕꯗꯤ ꯃꯟꯅꯔꯦ꯫",
+      " ꯑꯗꯨꯅ ꯕꯂꯒꯤ ꯄꯌ়ꯕ ꯃꯌ়ꯀꯩ ꯂꯦꯄꯁꯤꯅꯒꯅꯤ꯫ ꯕꯜ ꯆꯉꯂꯤꯕ ꯀꯞ ꯑꯃꯃꯃꯗ ꯄꯣꯏꯟꯠ ꯑꯃ ꯐꯪꯒꯅꯤ ꯑꯃꯁꯨꯪ ꯀꯞ ꯑꯗꯨ ꯂꯧꯊꯛꯀꯅꯤ꯫ ꯃꯊꯪꯒꯤ ꯁꯟꯅꯔꯤꯕ ꯃꯤꯗ ꯀꯄꯁꯤꯪ ꯑꯃꯨꯛ ꯊꯃꯒꯅꯤ꯫ ꯄꯣꯏꯟꯠ ꯍꯦꯅꯕ ꯃꯤ ꯃꯌ় "
+      "ꯄꯛꯀꯅꯤ; ꯄꯣꯏꯟꯠ ꯃꯟꯅꯕꯗꯤ ꯃꯟꯅꯔꯦ꯫",
     "versusTextBeerPongAim": "ꯇꯀꯄ",
     "versusTextBeerPongPower": "ꯄꯡꯒꯜ",
     "versusTextBeerPongShoot": "ꯇꯪꯊꯀꯎ",
@@ -100222,8 +100232,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "بیئر پونگ",
     "versusTextBeerPongInfo":
       "ہر کھڈاری نوں دس خالی ورچوئل کپاں دی اکّو جہی سجاوٹ ول تن واری گیند سُٹن دا موقع ملدا اے۔ گیند نوں اُتے ول سوائپ کرو: حرکت دی دِشا، وِتھ تے ر"
-      "فتار اوہدی اُڈاری طے کردے نیں۔ نشانے تے طاقت دے اختیاری کنٹرول وی نیں۔ جس کپ وچ گیند پیندی اے، اوہدا اک پوائنٹ ملدا اے تے کپ ہٹا دِتا جاندا ا"
-      "ے۔ اگلے کھڈاری لئی کپ فیر سجائے جاندے نیں۔ ودھ پوائنٹ آلا جتدا اے؛ برابر پوائنٹ ہون تے ڈرا۔",
+      "فتار اوہدی اُڈاری طے کردے نیں۔ جس کپ وچ گیند پیندی اے، اوہدا اک پوائنٹ ملدا اے تے کپ ہٹا دِتا جاندا اے۔ اگلے کھڈاری لئی کپ فیر سجائے جاندے نی"
+      "ں۔ ودھ پوائنٹ آلا جتدا اے؛ برابر پوائنٹ ہون تے ڈرا۔",
     "versusTextBeerPongAim": "نشانہ",
     "versusTextBeerPongPower": "طاقت",
     "versusTextBeerPongShoot": "سُٹو",
@@ -100867,8 +100877,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "ⴱⵉⵔ ⵒⵓⵏⴳ",
     "versusTextBeerPongInfo":
       "ⴽⵓⵔ ⴰⵎⵓⵔⴰⵔ ⵖⴰⵔⴻⵙ ⴽⵔⴰⴹ ⵏ ⵜⵉⴽⴽⴰⵍ ⴰⴷ ⵢⴻⴹⴳⴻⵔ ⵜⴰⴽⵓⵔⵜ ⵖⴰⵔ ⵎⵔⴰⵡ ⵏ ⵢⵉⴽⵉⵙⴰⵏ ⵅⴰⵡⵉⵏ ⴷⴻⴳ ⵡⵓⵔⴰⵔ, ⵢⴻⵜⵜⵡⴰⵙⴻⴱⴷⴻⴷ ⵙ ⵢⵉⵡⴻⵜ ⵏ ⵜⴰⵔⵉⵇⴰ. ⵙⵍⵓⴹ ⵜⴰⴽⵓⵔⵜ ⵖⴰⵔ ⵓⴼⴻⵍⵍⴰ: ⵜⴰ"
-      "ⵏⵉⵍⴰ, ⵍⴱⴻⵄⴷ ⴷ ⵜⵖⴰⵡⵍⴰ ⵏ ⵓⵙⵍⵓⴹ ⴰⴷ ⵙⴱⴻⴷⴷⴻⵏ ⴰⵎⴻⴽ ⴰⵔⴰ ⵜⵓⴼⴻⴳ. ⵎⴰ ⵜⴻⵅⵙⴻⴷ, ⵣⴻⵎⵔⴻⴷ ⴰⴷ ⵜⴻⵙⵇⴻⴷⵛⴻⴷ ⵍⵃⵓⴽⵎ ⵏ ⵢⵉⵙⵡⵉ ⴷ ⵊⵊⴻⵀⴷ. ⴽⵓⵔ ⴰⴽⵉⵙ ⵉ ⴷⴻⴳ ⵜⴻⴽⵛⴻⵎ ⵜⴽⵓⵔⵜ ⴰⴷ "
-      "ⵢⴻⴼⴽ ⵢⵉⵡⴻⵏ ⵏ ⵓⵏⴻⵇⵇⵉⴹ ⵓ ⴰⴷ ⵢⴻⵜⵜⵡⴰⴽⴽⴻⵙ. ⵉⴽⵉⵙⴰⵏ ⴰⴷ ⴷ-ⵜⵜⵡⴰⵔⵔⴰⵏ ⵉ ⵓⵎⵓⵔⴰⵔ ⵉ ⴷ-ⵉⵜⴻⴷⴷⵓⵏ. ⵡⴻⵏⵏⵉ ⵖⴰⵔⴻⵙ ⴽⵜⴻⵕ ⵏ ⵉⵏⴻⵇⵇⵉⴹⴻⵏ ⴰⴷ ⵉⵔⴱⴻⵃ; ⵎⴰ ⵄⴷⴻⵏ, ⴷ ⵜⴻⵇⵇⴰⴷⴷⴻⵎ.",
+      "ⵏⵉⵍⴰ, ⵍⴱⴻⵄⴷ ⴷ ⵜⵖⴰⵡⵍⴰ ⵏ ⵓⵙⵍⵓⴹ ⴰⴷ ⵙⴱⴻⴷⴷⴻⵏ ⴰⵎⴻⴽ ⴰⵔⴰ ⵜⵓⴼⴻⴳ. ⴽⵓⵔ ⴰⴽⵉⵙ ⵉ ⴷⴻⴳ ⵜⴻⴽⵛⴻⵎ ⵜⴽⵓⵔⵜ ⴰⴷ ⵢⴻⴼⴽ ⵢⵉⵡⴻⵏ ⵏ ⵓⵏⴻⵇⵇⵉⴹ ⵓ ⴰⴷ ⵢⴻⵜⵜⵡⴰⴽⴽⴻⵙ. ⵉⴽⵉⵙⴰⵏ ⴰⴷ ⴷ-ⵜⵜⵡⴰ"
+      "ⵔⵔⴰⵏ ⵉ ⵓⵎⵓⵔⴰⵔ ⵉ ⴷ-ⵉⵜⴻⴷⴷⵓⵏ. ⵡⴻⵏⵏⵉ ⵖⴰⵔⴻⵙ ⴽⵜⴻⵕ ⵏ ⵉⵏⴻⵇⵇⵉⴹⴻⵏ ⴰⴷ ⵉⵔⴱⴻⵃ; ⵎⴰ ⵄⴷⴻⵏ, ⴷ ⵜⴻⵇⵇⴰⴷⴷⴻⵎ.",
     "versusTextBeerPongAim": "ⵉⵙⵡⵉ",
     "versusTextBeerPongPower": "ⵊⵊⴻⵀⴷ",
     "versusTextBeerPongShoot": "ⴹⴳⴻⵔ",
@@ -101428,8 +101438,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "बियर पोंग",
     "versusTextBeerPongInfo":
       "हर रांदीगर खे ॾह खाली वर्चुअल कपनि जी साई तरतीब ॾांहं टे भेरा बाल उछलाइण जो मौको मिले थो। बाल खे मथे तरफ़ स्वाइप करियो: हरकत जो रुख़, फ़ासिलो"
-      " ऐं रफ़्तार उन जी उड़ाम तय कनि था। निशाने ऐं ताक़त जा इख़्तियारी कंट्रोल मौजूद आहिनि। हर कप जंहिं में बाल पवे थो, हिकु पॉइंट ॾे थो ऐं हटायो व"
-      "ञे थो। अॻिले रांदीगर लाइ कप वरी तरतीब ॾिना वञनि था। वधीक पॉइंट वठण वारो खटे थो; बराबर पॉइंटनि ते मुक़ाबलो बराबर आहे।",
+      " ऐं रफ़्तार उन जी उड़ाम तय कनि था। हर कप जंहिं में बाल पवे थो, हिकु पॉइंट ॾे थो ऐं हटायो वञे थो। अॻिले रांदीगर लाइ कप वरी तरतीब ॾिना वञनि था।"
+      " वधीक पॉइंट वठण वारो खटे थो; बराबर पॉइंटनि ते मुक़ाबलो बराबर आहे।",
     "versusTextBeerPongAim": "निशानो",
     "versusTextBeerPongPower": "ताक़त",
     "versusTextBeerPongShoot": "उछलायो",
@@ -101969,8 +101979,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Bir pung",
     "versusTextBeerPongInfo":
       "Kullu amurar ɣur-s kraḍ n tikkal ad iḍger takurt ɣ mraw n yikisan xawin, mmuggar s yan n lsṭer ɣ wurar. Sluḍ takurt s uflla: tanila, taggugt "
-      "d tɣawla n usluḍ ar ssbedden abrid n tkurt. Tzmrt ad tskrt lḥkem n yiswi d jjehd ma trit. Kullu akis i ɣ tkcm tkurt ar ifka yan uneqqaḍ, ar i"
-      "ttwakkas. Ikisan rad ttwasrsn daɣ i umurar i d ittddu. Win ɣur ugar n tneqqaḍ rad irbḥ; ma mṣadan, d tqaddam.",
+      "d tɣawla n usluḍ ar ssbedden abrid n tkurt. Kullu akis i ɣ tkcm tkurt ar ifka yan uneqqaḍ, ar ittwakkas. Ikisan rad ttwasrsn daɣ i umurar i d"
+      " ittddu. Win ɣur ugar n tneqqaḍ rad irbḥ; ma mṣadan, d tqaddam.",
     "versusTextBeerPongAim": "Iswi",
     "versusTextBeerPongPower": "Jjehd",
     "versusTextBeerPongShoot": "Ḍger",
@@ -102524,8 +102534,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "Bir pong",
     "versusTextBeerPongInfo":
       "Svaki igrač ima tri bacanja na isti raspored deset praznih virtuelnih čaša. Prevuci lopticu nagore: smer, dužina i brzina pokreta određuju nj"
-      "en let. Dostupne su opcione kontrole ciljanja i snage. Svaka pogođena čaša donosi jedan poen i uklanja se. Čaše se vraćaju za sledećeg igrača"
-      ". Pobeđuje veći broj poena; jednak broj znači nerešeno.",
+      "en let. Svaka pogođena čaša donosi jedan poen i uklanja se. Čaše se vraćaju za sledećeg igrača. Pobeđuje veći broj poena; jednak broj znači n"
+      "erešeno.",
     "versusTextBeerPongAim": "Ciljanje",
     "versusTextBeerPongPower": "Snaga",
     "versusTextBeerPongShoot": "Baci",
@@ -103091,8 +103101,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "بیر پونگ",
     "versusTextBeerPongInfo":
       "ھەر ویۇنچی بیرمەڭزەش دۈزۈلەن ون سانی بوش ویرتۇال ستاكانا ۈچ گەزەك توپ زیڭیار. توپی یوكاری سۈیشۈر: ھەرەكەتیڭ ۇگری, ارالیگی وە تیزلیگی ونۇڭ ۇچۇ"
-      "شینی كەسگیتلەیأر. یسلەگە گؤرأ نیشانا الما وە گۈیچ دولاندیریشلاری بار. توپ دۈشەن ھەر ستاكان بیر ۇتۇك بەریأر وە ایریلیار. یندیكی ویۇنچی ۈچین ست"
-      "اكانلار تأزەدەن دۈزۈلیأر. كؤپ ۇتۇك الان یەڭیأر; ۇتۇكلار دەڭ بولسا, دەڭلیك.",
+      "شینی كەسگیتلەیأر. توپ دۈشەن ھەر ستاكان بیر ۇتۇك بەریأر وە ایریلیار. یندیكی ویۇنچی ۈچین ستاكانلار تأزەدەن دۈزۈلیأر. كؤپ ۇتۇك الان یەڭیأر; ۇتۇك"
+      "لار دەڭ بولسا, دەڭلیك.",
     "versusTextBeerPongAim": "نیشانا الما",
     "versusTextBeerPongPower": "گۈیچ",
     "versusTextBeerPongShoot": "زیڭ",
@@ -103655,8 +103665,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "биер поң",
     "versusTextBeerPongInfo":
       "һәр бир ойунчи охшаш тизилған он данә қуруқ мәвһум истаканға топни үч қетим аталайду. топни йуқириға сүркәң: һәрикәтниң йөнилиши, арилиқи вә "
-      "сүрити униң учуш йолини бәлгиләйду. халисиңиз нишан вә күч тәңшигүчлирини ишлитәләйсиз. топ чүшкән һәр бир истакан бир номур бериду вә еливет"
-      "илиду. кейинки ойунчи үчүн истаканлар қайта тизилиду. көп номур алған ғәлибә қилиду; номур тәң болса тәңлишиду.",
+      "сүрити униң учуш йолини бәлгиләйду. топ чүшкән һәр бир истакан бир номур бериду вә еливетилиду. кейинки ойунчи үчүн истаканлар қайта тизилиду"
+      ". көп номур алған ғәлибә қилиду; номур тәң болса тәңлишиду.",
     "versusTextBeerPongAim": "нишан",
     "versusTextBeerPongPower": "күч",
     "versusTextBeerPongShoot": "ат",
@@ -104225,8 +104235,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPong": "بیر پانگ",
     "versusTextBeerPongInfo":
       "هار بیر و̈یینچی بیر خیل جایلاشتیریلگان و̈نتا بو̈ش ۋیرتۇال ستاکانگا ۇچ مارتا تو̈پ ۇلاقتیرادی. تو̈پنی یۇقاریگا سۇرینگ: هاراکات یو̈نالیشی, ماساف"
-      "اسی ۋا تەزلیگی ۇنینگ ۇچیش یو̈لینی بەلگیلایدی. یختییاریی نیشان ۋا کۇچ باشقارۇۋلاری بار. تو̈پ تۇشگان هار بیر ستاکان بیر اچکا بەرادی ۋا الیب تاش"
-      "لانادی. کەیینگی و̈یینچی ۇچۇن ستاکانلار قایتادان جایلاشتیریلادی. کو̈پراق اچکا الگان یۇتادی; اچکالار تەنگ بو̈لسا, دۇرانگ.",
+      "اسی ۋا تەزلیگی ۇنینگ ۇچیش یو̈لینی بەلگیلایدی. تو̈پ تۇشگان هار بیر ستاکان بیر اچکا بەرادی ۋا الیب تاشلانادی. کەیینگی و̈یینچی ۇچۇن ستاکانلار قا"
+      "یتادان جایلاشتیریلادی. کو̈پراق اچکا الگان یۇتادی; اچکالار تەنگ بو̈لسا, دۇرانگ.",
     "versusTextBeerPongAim": "نیشان",
     "versusTextBeerPongPower": "کۇچ",
     "versusTextBeerPongShoot": "ۇلاقتیریش",
@@ -104710,7 +104720,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextCumulativeTimerInfo": "輪流使用同一個隱藏的秒錶。在累計時間超過5秒之前停表，把手機交給對方，下一個回合繼續計時。先超過5秒的玩家輸。",
     "versusTextCumulativeTimerRunning": "累計時間已隱藏。請在超過5秒之前停表。",
     "versusTextRules": "規則",
-    "versusTextBeerPongInfo": "每位玩家有三次機會向相同排列的十個空虛擬杯投球。向上滑動球即可投出，滑動的方向、距離和速度決定球的飛行軌跡。也可選擇使用瞄準和力度控制。每投中一個杯子得一分，該杯子隨即移除。爲下一位玩家重新擺好杯子。得分較高者獲勝；得分相同時平局。",
+    "versusTextBeerPongInfo": "每位玩家有三次機會向相同排列的十個空虛擬杯投球。向上滑動球即可投出，滑動的方向、距離和速度決定球的飛行軌跡。每投中一個杯子得一分，該杯子隨即移除。爲下一位玩家重新擺好杯子。得分較高者獲勝；得分相同時平局。",
     "versusTextBeerPongAim": "瞄準",
     "versusTextBeerPongCups": "剩餘杯子",
     "versusTextDarts": "飛鏢",

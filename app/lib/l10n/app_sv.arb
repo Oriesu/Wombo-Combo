@@ -581,7 +581,7 @@
   "gameStats_spins": "Snurr",
   "rouletteModeForFun": "På skoj",
   "versusTextBeerPong": "Beer pong",
-  "versusTextBeerPongInfo": "Varje spelare har tre kast mot samma uppställning med tio tomma virtuella muggar. Svep bollen uppåt: svepets riktning, längd och hastighet bestämmer dess bana. Det finns valfria reglage för sikte och kraft. Varje träffad mugg ger en poäng och tas bort. Muggarna återställs inför nästa spelare. Flest poäng vinner; lika poäng ger oavgjort.",
+  "versusTextBeerPongInfo": "Varje spelare har tre kast mot samma uppställning med tio tomma virtuella muggar. Svep bollen uppåt: svepets riktning, längd och hastighet bestämmer dess bana. Varje träffad mugg ger en poäng och tas bort. Muggarna återställs inför nästa spelare. Flest poäng vinner; lika poäng ger oavgjort.",
   "versusTextBeerPongAim": "Sikte",
   "versusTextBeerPongPower": "Kraft",
   "versusTextBeerPongShoot": "Kasta",

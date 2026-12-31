@@ -550,7 +550,7 @@
   "achievementDescription_impostor_role_master": "U igri Uljez pobedi istim igračem kao civil, uljez i tajni agent.",
   "achievementTitle_impostor_role_master": "Majstor svih uloga",
   "versusTextBeerPong": "Bir pong",
-  "versusTextBeerPongInfo": "Svaki igrač ima tri bacanja na isti raspored deset praznih virtuelnih čaša. Prevuci lopticu nagore: smer, dužina i brzina pokreta određuju njen let. Dostupne su opcione kontrole ciljanja i snage. Svaka pogođena čaša donosi jedan poen i uklanja se. Čaše se vraćaju za sledećeg igrača. Pobeđuje veći broj poena; jednak broj znači nerešeno.",
+  "versusTextBeerPongInfo": "Svaki igrač ima tri bacanja na isti raspored deset praznih virtuelnih čaša. Prevuci lopticu nagore: smer, dužina i brzina pokreta određuju njen let. Svaka pogođena čaša donosi jedan poen i uklanja se. Čaše se vraćaju za sledećeg igrača. Pobeđuje veći broj poena; jednak broj znači nerešeno.",
   "versusTextBeerPongAim": "Ciljanje",
   "versusTextBeerPongPower": "Snaga",
   "versusTextBeerPongShoot": "Baci",

@@ -581,7 +581,7 @@
   "gameStats_spins": "转动次数",
   "rouletteModeForFun": "娱乐模式",
   "versusTextBeerPong": "啤酒乒乓",
-  "versusTextBeerPongInfo": "每位玩家有三次机会向相同排列的十个空虚拟杯投球。向上滑动球即可投出，滑动的方向、距离和速度决定球的飞行轨迹。也可选择使用瞄准和力度控制。每投中一个杯子得一分，该杯子随即移除。为下一位玩家重新摆好杯子。得分较高者获胜；得分相同时平局。",
+  "versusTextBeerPongInfo": "每位玩家有三次机会向相同排列的十个空虚拟杯投球。向上滑动球即可投出，滑动的方向、距离和速度决定球的飞行轨迹。每投中一个杯子得一分，该杯子随即移除。为下一位玩家重新摆好杯子。得分较高者获胜；得分相同时平局。",
   "versusTextBeerPongAim": "瞄准",
   "versusTextBeerPongPower": "力度",
   "versusTextBeerPongShoot": "投球",

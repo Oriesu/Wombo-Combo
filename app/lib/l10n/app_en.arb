@@ -597,7 +597,7 @@
   "gameStats_spins": "Spins",
   "rouletteModeForFun": "For fun",
   "versusTextBeerPong": "Beer pong",
-  "versusTextBeerPongInfo": "Each player has three throws at the same rack of ten empty virtual cups. Flick the ball upward to throw it: the direction, distance and speed of your swipe determine its flight. Optional aim and power controls are available. Each cup hit scores one point and is removed. The rack resets for the next player. The higher score wins; equal scores draw.",
+  "versusTextBeerPongInfo": "Each player has three throws at the same rack of ten empty virtual cups. Flick the ball upward to throw it: the direction, distance and speed of your swipe determine its flight. Each cup hit scores one point and is removed. The rack resets for the next player. The higher score wins; equal scores draw.",
   "versusTextBeerPongAim": "Aim",
   "versusTextBeerPongPower": "Power",
   "versusTextBeerPongShoot": "Throw",

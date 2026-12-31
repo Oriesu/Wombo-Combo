@@ -581,7 +581,7 @@
   "gameStats_spins": "Tours",
   "rouletteModeForFun": "Pour le plaisir",
   "versusTextBeerPong": "Beer pong",
-  "versusTextBeerPongInfo": "Chaque joueur dispose de trois lancers sur la même disposition de dix gobelets virtuels vides. Faites glisser la balle vers le haut : la direction, la distance et la vitesse du geste déterminent sa trajectoire. Des commandes de visée et de puissance sont disponibles en option. Chaque gobelet atteint rapporte un point et est retiré. Les gobelets sont remis en place pour le joueur suivant. Le plus grand score gagne ; à égalité, match nul.",
+  "versusTextBeerPongInfo": "Chaque joueur dispose de trois lancers sur la même disposition de dix gobelets virtuels vides. Faites glisser la balle vers le haut : la direction, la distance et la vitesse du geste déterminent sa trajectoire. Chaque gobelet atteint rapporte un point et est retiré. Les gobelets sont remis en place pour le joueur suivant. Le plus grand score gagne ; à égalité, match nul.",
   "versusTextBeerPongAim": "Visée",
   "versusTextBeerPongPower": "Puissance",
   "versusTextBeerPongShoot": "Lancer",
