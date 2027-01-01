@@ -13,7 +13,7 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
   );
 
   Widget _overlayDismissHint(OverlayLayoutMetrics metrics) => Container(
-    margin: const EdgeInsets.only(bottom: 20),
+    margin: EdgeInsets.zero,
     padding: EdgeInsets.symmetric(horizontal: metrics.padding(16), vertical: metrics.gap(8)),
     decoration: _overlayInsetDecoration(20),
     child: Text(
@@ -86,6 +86,19 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
     child: child
   );
 
+  Widget _overlayPanelWithHint(OverlayLayoutMetrics metrics, Widget child, VoidCallback dismiss) => Column(
+    mainAxisSize: MainAxisSize.min,
+    children: [
+      _overlayPanel(metrics, child),
+      GestureDetector(onTap: dismiss, child: _overlayDismissHint(metrics))
+    ]
+  );
+
+  Widget _dicePanelWithHint(OverlayLayoutMetrics metrics, Widget child) =>
+      _overlayPanelWithHint(metrics, child, _logic.hideDiceOverlay);
+  Widget _timerPanelWithHint(OverlayLayoutMetrics metrics, Widget child) =>
+      _overlayPanelWithHint(metrics, child, _logic.skipTimer);
+
   Widget _overlayTitle(OverlayLayoutMetrics metrics, String text, {double size = 32}) => Text(
     text, textAlign: TextAlign.center, style: TextStyle(
       fontSize: metrics.font(size, minimum: 18), fontWeight: FontWeight.bold,
@@ -111,11 +124,9 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
               child: SingleChildScrollView(
                 child: GestureDetector(
                   onTap: () {},
-                  child: _overlayPanel(metrics, Column(
+                  child: _dicePanelWithHint(metrics, Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        _overlayDismissHint(metrics),
-
                         _buildOverlayPlayerHeader(metrics, gameLogic.diceOverlayPlayerName, gameLogic.diceOverlayPlayerPosition),
 
                         SizedBox(height: metrics.gap(25)),
@@ -226,10 +237,9 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
             child: SingleChildScrollView(
               child: GestureDetector(
                 onTap: () {},
-                child: _overlayPanel(metrics, Column(
+                child: _timerPanelWithHint(metrics, Column(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      _overlayDismissHint(metrics),
                       _buildOverlayPlayerHeader(metrics, gameLogic.currentPlayerName, gameLogic.currentPlayerPosition),
 
                       SizedBox(height: metrics.gap(25)),

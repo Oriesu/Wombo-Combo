@@ -327,6 +327,9 @@ class EventAssetBundle extends CachingAssetBundle {
 
 class AppEventPalette {
   static const versusCellColor = Color(0xFF856554);
+  /// Keep the mode's hue visible instead of replacing it with neutral dark ink.
+  static Color modeAccentText(Color base, {double lightTint = 0, double darkTint = 0.35}) =>
+      Color.lerp(base, Colors.white, darkAppearance ? darkTint : lightTint)!;
   static AppEventTheme get selected => AppEventThemeController.instance.selected;
   static bool get isSeasonal => usesFestiveSurfaces || isHalloween;
   static bool get isChristmas => selected == AppEventTheme.christmas;

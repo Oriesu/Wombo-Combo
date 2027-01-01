@@ -350,8 +350,8 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
 
   Color _promptColor() {
     if (_isTeams) {
-      return !AppEventPalette.isSeasonal && AppEventPalette.darkAppearance
-          ? AppEventPalette.darkInk : _accentColor();
+      return AppEventPalette.isSeasonal ? _accentColor()
+          : AppEventPalette.modeAccentText(_accentColor());
     }
     if (AppEventPalette.isSeasonal) {
       return AppEventPalette.usesFestiveSurfaces
@@ -631,7 +631,8 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
       decoration: TextDecoration.none,
       fontSize: LayoutMetrics.font(context, 15),
       fontWeight: FontWeight.w500,
-      color: AppAccessibility.readableAccentText(context, _promptColor()),
+      color: _isTeams && !AppEventPalette.isSeasonal ? _promptColor()
+          : AppAccessibility.readableAccentText(context, _promptColor()),
       height: _isTruthDare ? 1.6 : 1.5
     );
     final promptPanel = Semantics(

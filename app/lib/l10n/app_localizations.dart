@@ -412,7 +412,6 @@ class AppLocalizations {
 
   String rouletteColorResult(String color) => _format('rouletteColorResult', <String, Object>{'color': color});
 
-  String get tapToSkip => _text('tapToSkip');
 
   String get homeWidgetFirstLaunch => _text('homeWidgetFirstLaunch');
 

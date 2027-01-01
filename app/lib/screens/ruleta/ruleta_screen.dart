@@ -1530,7 +1530,7 @@ class _RuletaGifOverlayState extends State<_RuletaGifOverlay> {
   Widget build(BuildContext context) {
     return Semantics(
       button: true,
-      label: context.l10n.tapToSkip,
+      label: context.l10n.tapAnywhereToContinue,
       onTap: _terminar,
       child: ExcludeSemantics(
         child: GestureDetector(
@@ -1548,7 +1548,7 @@ class _RuletaGifOverlayState extends State<_RuletaGifOverlay> {
                     fontWeight: FontWeight.w600,
                     decoration: TextDecoration.none
                   );
-                  final caption = context.l10n.tapToSkip;
+                  final caption = context.l10n.tapAnywhereToContinue;
                   final captionPainter = TextPainter(
                     text: TextSpan(text: caption, style: captionStyle),
                     textDirection: Directionality.of(context),

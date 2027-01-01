@@ -96,9 +96,9 @@ class VersusGameFrame extends StatelessWidget {
   final String? result;
   final String? status;
 
-  static Color rulesTextColor(BuildContext context) => AppAccessibility.readableAccentText(context,
-    AppEventPalette.isSeasonal ? AppEventPalette.action(context)
-      : AppEventPalette.darkAppearance ? AppEventPalette.darkInk : AppEventPalette.versusCellColor);
+  static Color rulesTextColor(BuildContext context) => AppEventPalette.isSeasonal
+      ? AppAccessibility.readableAccentText(context, AppEventPalette.action(context))
+      : AppEventPalette.modeAccentText(AppEventPalette.versusCellColor, lightTint: 0.38, darkTint: 0.55);
 
   @override
   Widget build(BuildContext context) {
