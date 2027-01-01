@@ -18,7 +18,7 @@ import '../../achievements/achievement_service.dart';
 import '../../achievements/achievement_catalog.dart' show AchievementRewards;
 import '../../achievements/cloud_progress.dart' show newCloudId;
 import '../../l10n/l10n.dart';
-import '../../common/ad_banner.dart';
+import '../../common/game_bottom_bar.dart';
 import '../../common/platform_configuration.dart';
 import 'ruleta_logic.dart';
 
@@ -257,18 +257,12 @@ class RuletaScreenState extends State<RuletaScreen> with GamePlayClock<RuletaScr
           Scaffold(
             resizeToAvoidBottomInset: false,
             backgroundColor: Colors.transparent,
-            bottomNavigationBar: _hasPlayers ? null : Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                SafeArea(
-                  top: false,
-                  child: ConstrainedBox(
-                    constraints: const BoxConstraints(maxWidth: 500),
-                    child: Padding(padding: const EdgeInsets.fromLTRB(12, 0, 12, 12), child: _buildControles())
-                  )
-                ),
-                if (!usesWebGameLayout) const AdBanner()
-              ]
+            bottomNavigationBar: _hasPlayers ? null : GameBottomBar(
+              showBanner: !usesWebGameLayout,
+              footer: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 500),
+                child: Padding(padding: const EdgeInsets.symmetric(horizontal: 12), child: _buildControles())
+              )
             ),
             body: Stack(
               fit: StackFit.expand,

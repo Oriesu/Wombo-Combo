@@ -22,6 +22,7 @@ import '../versus/games/versus_cumulative_timer_screen.dart';
 import '../versus/games/versus_beer_pong_screen.dart';
 import '../versus/games/versus_darts_screen.dart';
 import '../../common/ad_banner.dart';
+import '../../common/game_bottom_bar.dart';
 import '../../common/platform_configuration.dart';
 import '../../common/screen_components.dart';
 import '../../common/event_theme.dart';
@@ -305,9 +306,7 @@ class _VersusScreenState extends State<GenericVersusScreen> with GamePlayClock<G
             ValueListenableBuilder<bool>(
               valueListenable: _bannerConfirmed,
               child: RepaintBoundary(child: AdBanner(onConfirmedChanged: (value) => _bannerConfirmed.value = value)),
-              builder: (context, confirmed, banner) => SafeArea(
-                top: false, left: false, right: false, bottom: confirmed, child: banner!
-              )
+              builder: (context, confirmed, banner) => GameBannerSafeArea(confirmed: confirmed, child: banner!)
             )
           ]
         )
