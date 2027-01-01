@@ -9,7 +9,6 @@ import 'package:wombo_combo_test_target/data/prompt_pool_indices.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_repository.dart';
 import 'package:wombo_combo_test_target/screens/generic/generic_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_tic_tac_toe_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_challenge.dart';
 import 'package:wombo_combo_test_target/screens/versus/versus_physical_challenge_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/versus_screen.dart';
 

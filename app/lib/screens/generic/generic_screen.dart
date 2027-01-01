@@ -9,6 +9,7 @@ import '../../common/player/player_name.dart';
 import '../../common/player/player_provider.dart';
 import '../../common/app_accessibility.dart';
 
+import 'generic_game_footer.dart';
 import 'generic_logic.dart';
 import 'generic_layout_metrics.dart';
 import '../../common/layout_metrics.dart';
@@ -20,11 +21,10 @@ import '../../data/prompt_pool_indices.dart';
 import '../../achievements/achievement_catalog.dart';
 import '../../achievements/achievement_service.dart';
 import '../../l10n/l10n.dart';
-import '../../common/ad_banner.dart';
-import '../../common/platform_configuration.dart';
+import 'generic_game_screen.dart';
 import '../../common/screen_components.dart';
 import '../../common/event_theme.dart';
-import '../versus/versus_screen.dart';
+import 'generic_versus_screen.dart';
 import '../versus/versus_text.dart';
 
 enum SimplePromptGame {
@@ -287,13 +287,12 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     }
   }
 
-  (String, LightButtonTone?) _mainAction() => switch (widget.game) {
-    SimplePromptGame.yoNunca => (context.l10n.yoNuncaUpper, null),
-    SimplePromptGame.quienMasProbable => (context.l10n.mostLikelyUpper, null),
-    SimplePromptGame.terriblesDecisiones => (context.l10n.whatDoYouPreferUpper, null),
-    SimplePromptGame.oneTwoThree => (context.l10n.nextChallenge, null),
-    SimplePromptGame.equipos => (context.l10n.nextChallenge, null),
-    SimplePromptGame.verdadReto => ('', null)
+  String _mainAction() => switch (widget.game) {
+    SimplePromptGame.yoNunca => context.l10n.yoNuncaUpper,
+    SimplePromptGame.quienMasProbable => context.l10n.mostLikelyUpper,
+    SimplePromptGame.terriblesDecisiones => context.l10n.whatDoYouPreferUpper,
+    SimplePromptGame.oneTwoThree || SimplePromptGame.equipos => context.l10n.nextChallenge,
+    SimplePromptGame.verdadReto => ''
   };
 
   String _instruction() {
@@ -378,130 +377,62 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     }
   }
 
-  Widget _buildHeader(GenericLayoutMetrics metrics) {
+  Widget _buildTurn(GenericLayoutMetrics metrics) {
     final contentWidth = metrics.contentWidth;
-    Widget? turnContent;
-    if ((_isTruthDare || _isOneTwoThree) && _hasPlayers) {
-      final turnColor = AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen
-        : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.lightPrimaryText
-          : (AppEventPalette.isSeasonal ? AppEventPalette.primary(context)
-            : (_isOneTwoThree ? const Color(0xFFFFC107) : const Color(0xFFFF00CC))));
-      turnContent = Container(
-        padding: EdgeInsets.symmetric(horizontal: contentWidth * 0.055, vertical: metrics.headerHeight * 0.10),
-        decoration: BoxDecoration(
-          color: AppEventPalette.usesFestiveSurfaces ? AppEventPalette.primary(context) : turnColor.withValues(alpha: 0.15),
-          borderRadius: BorderRadius.circular(15),
-          border: AppEventPalette.usesFestiveSurfaces ? Border.all(color: AppEventPalette.border(context)) : null
-        ),
-        child: RichText(
-          text: TextSpan(
-            children: [
-              TextSpan(
-                text: '${context.l10n.turnOf} ',
-                style: TextStyle(
-                  fontSize: (contentWidth * 0.044).clamp(14.0, 16.0).toDouble(),
-                  color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.lightPrimaryText
-                )
-              ),
-              PlayerName.span(context, logic.currentPlayer, players: logic.players,
-                style: TextStyle(
-                  fontSize: (contentWidth * 0.044).clamp(14.0, 16.0).toDouble(),
-                  fontWeight: FontWeight.w700,
-                  color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen
-                    : AppAccessibility.readableAccentText(context, turnColor)
-                )
-              )
-            ]
-          )
-        )
-      );
-    }
-
-    return GameTitle.panel(
-      ConstrainedBox(
-        constraints: const BoxConstraints(minHeight: 36),
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
+    final turnColor = AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen
+      : (AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.lightPrimaryText
+        : (AppEventPalette.isSeasonal ? AppEventPalette.primary(context)
+          : (_isOneTwoThree ? const Color(0xFFFFC107) : const Color(0xFFFF00CC))));
+    return Container(
+      padding: EdgeInsets.symmetric(horizontal: contentWidth * 0.055, vertical: metrics.headerHeight * 0.10),
+      decoration: BoxDecoration(
+        color: AppEventPalette.usesFestiveSurfaces ? AppEventPalette.primary(context) : turnColor.withValues(alpha: 0.15),
+        borderRadius: BorderRadius.circular(15),
+        border: AppEventPalette.usesFestiveSurfaces ? Border.all(color: AppEventPalette.border(context)) : null
+      ),
+      child: RichText(
+        text: TextSpan(
           children: [
-            GameTitle(text: _title(), fontSize: metrics.headerTitleFontSize),
-            if (turnContent != null) ...[
-              SizedBox(height: metrics.headerHeight * 0.13),
-              turnContent
-            ]
+            TextSpan(
+              text: '${context.l10n.turnOf} ',
+              style: TextStyle(
+                fontSize: (contentWidth * 0.044).clamp(14.0, 16.0).toDouble(),
+                color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen : AppEventPalette.lightPrimaryText
+              )
+            ),
+            PlayerName.span(context, logic.currentPlayer, players: logic.players,
+              style: TextStyle(
+                fontSize: (contentWidth * 0.044).clamp(14.0, 16.0).toDouble(),
+                fontWeight: FontWeight.w700,
+                color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasAccentGreen
+                  : AppAccessibility.readableAccentText(context, turnColor)
+              )
+            )
           ]
         )
-      ),
-      padding: EdgeInsets.symmetric(horizontal: metrics.headerPadding + 32, vertical: metrics.headerPadding)
+      )
     );
   }
 
   Widget _buildActionSection(GenericLayoutMetrics metrics) {
     if (_isTruthDare) return _buildTruthDareChoices(metrics);
 
-    final (label, tone) = _mainAction();
-    final style = tone != null && !AppEventPalette.isSeasonal
-        ? GameActionButton.actionStyle(context, tone: tone)
-        : ElevatedButton.styleFrom(
-            backgroundColor: _accentColor(),
-            foregroundColor: AppEventPalette.isSeasonal ? Theme.of(context).colorScheme.onPrimary : Colors.white,
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(metrics.mainActionHeight * 0.16),
-              side: AppEventPalette.usesFestiveSurfaces ? BorderSide(color: AppEventPalette.border(context), width: 2) : BorderSide.none
-            )
-          );
-
-    return SizedBox(
-      width: double.infinity,
-      height: metrics.mainActionHeight,
-      child: ElevatedButton(
-        onPressed: () async {
-          if (_isOneTwoThree && _generating123) return;
-          AppAudioController.instance.playTick();
-          if (!_isOneTwoThree) {
-            await _generatePrompt();
-            return;
-          }
-          setState(() => _generating123 = true);
-          try {
-            await _generatePrompt();
-          } finally {
-            if (mounted) setState(() => _generating123 = false);
-          }
-        },
-        style: style.merge(ElevatedButton.styleFrom(
-          padding: EdgeInsets.symmetric(horizontal: metrics.mainActionHeight * 0.08),
-          minimumSize: Size.fromHeight(metrics.mainActionHeight),
-          elevation: 6,
-          shadowColor: Colors.black.withValues(alpha: 0.4)
-        )),
-        child: LayoutBuilder(
-          builder: (context, button) {
-            final side = metrics.mainIconSide;
-            final icon = Image.asset(_iconPath(), width: side, height: side, fit: BoxFit.contain, excludeFromSemantics: true);
-
-            return Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Flexible(flex: 5, child: Center(child: SizedBox(width: side, height: side, child: FittedBox(fit: BoxFit.contain, child: icon)))),
-                SizedBox(height: metrics.mainIconLabelGap),
-                Flexible(
-                  flex: 3,
-                  child: Center(
-                    child: FittedBox(
-                      fit: BoxFit.scaleDown,
-                      child: Text(
-                        label,
-                        style: TextStyle(fontSize: metrics.mainLabelFontSize, fontWeight: FontWeight.w700),
-                        textAlign: TextAlign.center
-                      )
-                    )
-                  )
-                )
-              ]
-            );
-          }
-        )
-      )
+    return GenericMainAction(
+      metrics: metrics, label: _mainAction(), iconPath: _iconPath(), color: _accentColor(),
+      onPressed: () async {
+        if (_isOneTwoThree && _generating123) return;
+        AppAudioController.instance.playTick();
+        if (!_isOneTwoThree) {
+          await _generatePrompt();
+          return;
+        }
+        setState(() => _generating123 = true);
+        try {
+          await _generatePrompt();
+        } finally {
+          if (mounted) setState(() => _generating123 = false);
+        }
+      }
     );
   }
 
@@ -622,7 +553,6 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
   }
 
   Widget _buildContentSection(GenericLayoutMetrics metrics) {
-    final contentWidth = metrics.contentWidth;
     final maxPromptHeight = metrics.maxPromptHeight;
     final teamChallenge = _activeTeamVersusChallenge;
     final promptParts = logic.playerPromptParts();
@@ -635,83 +565,52 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
           : AppAccessibility.readableAccentText(context, _promptColor()),
       height: _isTruthDare ? 1.6 : 1.5
     );
-    final promptPanel = Semantics(
-      liveRegion: true,
-      child: GamePanel(
-        width: double.infinity,
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-        borderColor: AppAccessibility.highContrast(context) ? AppEventPalette.uiWhite : AppEventPalette.neutralInk(Colors.white24),
-        constraints: BoxConstraints(maxHeight: maxPromptHeight),
-        child: SingleChildScrollView(
-          primary: false,
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              if (promptParts == null)
-                easterDareText(Text(_displayPrompt(), style: promptStyle, textAlign: TextAlign.center))
-              else
-                Text.rich(
-                  PlayerName.promptSpan(context, promptParts, logic.players, LayoutMetrics.font(context, 15), style: promptStyle),
-                  style: promptStyle, textAlign: TextAlign.center, softWrap: true),
-              if (teamChallenge != null) ...[
-                SizedBox(height: maxPromptHeight * 0.055),
-                ElevatedButton(
-                  onPressed: () {
-                    AppAudioController.instance.playTick();
-                    _launchTeamVersus(teamChallenge);
-                  },
-                  style: GameActionButton.actionStyle(context, minimumSize: const Size(120, 48),
-                    side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none),
-                  child: Text(
-                    VersusText.of(context).value(teamChallenge.onPhone ? 'start' : 'rules'),
-                    textAlign: TextAlign.center,
-                    style: TextStyle(
-                      fontSize: metrics.instructionFontSize,
-                      fontWeight: FontWeight.w700
-                    )
-                  )
+    final promptPanel = GenericPromptPanel(
+      maxHeight: maxPromptHeight,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          if (promptParts == null)
+            easterDareText(Text(_displayPrompt(), style: promptStyle, textAlign: TextAlign.center))
+          else
+            Text.rich(
+              PlayerName.promptSpan(context, promptParts, logic.players, LayoutMetrics.font(context, 15), style: promptStyle),
+              style: promptStyle, textAlign: TextAlign.center, softWrap: true),
+          if (teamChallenge != null) ...[
+            SizedBox(height: maxPromptHeight * 0.055),
+            ElevatedButton(
+              onPressed: () {
+                AppAudioController.instance.playTick();
+                _launchTeamVersus(teamChallenge);
+              },
+              style: GameActionButton.actionStyle(context, minimumSize: const Size(120, 48),
+                side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.border(context)) : BorderSide.none),
+              child: Text(
+                VersusText.of(context).value(teamChallenge.onPhone ? 'start' : 'rules'),
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  fontSize: metrics.instructionFontSize,
+                  fontWeight: FontWeight.w700
                 )
-              ],
-              if (!_isTruthDare && _showDrinkingRules) ...[
-                SizedBox(height: maxPromptHeight * 0.05),
-                Container(
-                  padding: EdgeInsets.symmetric(horizontal: contentWidth * 0.047, vertical: maxPromptHeight * 0.023),
-                  decoration: BoxDecoration(
-                    color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetFill
-                      : (AppEventPalette.usesFestiveSurfaces ? AppEventPalette.primary(context)
-                        : const Color(0xFFFF6B6B).withValues(alpha: 0.1)),
-                    borderRadius: BorderRadius.circular(20),
-                    border: Border.all(color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetBorder
-                      : (AppEventPalette.usesFestiveSurfaces ? AppEventPalette.border(context)
-                        : const Color(0xFFFF6B6B).withValues(alpha: 0.3)))
-                  ),
-                  child: Text(
-                    _instruction(),
-                    style: TextStyle(
-                      fontSize: metrics.instructionFontSize,
-                      fontWeight: FontWeight.w600,
-                      color: AppEventPalette.christmasDarkStyled ? AppEventPalette.christmasInsetForeground
-                            : (AppEventPalette.usesFestiveSurfaces ? AppEventPalette.lightPrimaryText
-                            : AppAccessibility.readableAccentText(context, const Color(0xFFFF6B6B)))
-                    ),
-                    textAlign: TextAlign.center
-                  )
-                )
-              ],
-              if (_isOneTwoThree) ...[
-                SizedBox(height: maxPromptHeight * 0.045),
-                GameTimerDisplay(
-                  seconds: logic.timeLeft,
-                  durationSeconds: logic.timerSeconds,
-                  fontSize: metrics.timerFontSize,
-                  captionFontSize: metrics.timerCaptionFontSize,
-                  captionGap: maxPromptHeight * 0.025,
-                  easterEgg: true
-                )
-              ]
-            ]
-          )
-        )
+              )
+            )
+          ],
+          if (!_isTruthDare && _showDrinkingRules) ...[
+            SizedBox(height: maxPromptHeight * 0.05),
+            GenericPromptLabel(_instruction())
+          ],
+          if (_isOneTwoThree) ...[
+            SizedBox(height: maxPromptHeight * 0.045),
+            GameTimerDisplay(
+              seconds: logic.timeLeft,
+              durationSeconds: logic.timerSeconds,
+              fontSize: metrics.timerFontSize,
+              captionFontSize: metrics.timerCaptionFontSize,
+              captionGap: maxPromptHeight * 0.025,
+              easterEgg: true
+            )
+          ]
+        ]
       )
     );
 
@@ -942,146 +841,27 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     );
   }
 
-  Widget _buildBackButton() {
-    final screen = MediaQuery.sizeOf(context);
-    return Padding(
-      padding: EdgeInsets.only(top: screen.height * 0.975 * 0.0075, bottom: screen.height * 0.975 * 0.010),
-      child: Align(
-        alignment: Alignment.centerLeft,
-        child: GameBackButton(
-          label: context.l10n.back,
-          onPressed: () => Navigator.pop(context),
-          iconSize: (screen.width * 0.046).clamp(16.0, 22.0).toDouble(),
-          padding: EdgeInsets.symmetric(horizontal: screen.width * 0.025, vertical: screen.height * 0.975 * 0.006),
-          minimumSize: Size(screen.width * 0.22, (screen.height * 0.975 * 0.043).clamp(48.0, 64.0).toDouble())
-        )
-      )
-    );
-  }
-
-  Widget _buildFooter() {
-    final backButton = _buildBackButton();
-
-    if (_isOneTwoThree) {
-      return Padding(
-        padding: const EdgeInsets.fromLTRB(16, 6, 16, 12),
-        child: Row(children: [
-          backButton,
-          const SizedBox(width: 10),
-          Expanded(child: ElevatedButton(
-            onPressed: _waitingToStartTimer && !_generating123 ? () {
-              AppAudioController.instance.playTick();
-              setState(() => _waitingToStartTimer = false);
-              logic.startTimer();
-            } : null,
-            style: GameActionButton.actionStyle(context, minimumSize: const Size(0, 50),
-              side: BorderSide(color: AppEventPalette.isSeasonal
-                ? AppEventPalette.actionBorder(context) : AppEventPalette.neutralInk(Colors.white24))),
-            child: Text(context.l10n.startTimer, textAlign: TextAlign.center,
-              style: TextStyle(fontWeight: FontWeight.w700, fontSize: LayoutMetrics.font(context, 15)))
-          ))
-        ])
-      );
-    }
-
-    if (!_canViewTeams) {
-      return Align(alignment: Alignment.centerLeft, child: backButton);
-    }
-
-    // Match the shared Versus footer: centred controls, identical height
-    // and a flexible right-hand button across screen widths.
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 6, 16, 12),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.center,
-        children: [
-          GameBackButton(
-            label: context.l10n.back,
-            onPressed: () => Navigator.pop(context),
-            iconSize: LayoutMetrics.icon(context, 16),
-            radius: 10,
-            minimumSize: const Size(86, 50)
-          ),
-          const SizedBox(width: 10),
-          Expanded(
-            child: SizedBox(
-              height: 50,
-              child: _buildTeamsButton()
-            )
-          )
-        ]
-      )
-    );
-  }
+  Widget _buildFooter() => GenericGameFooter(
+    onBack: () => Navigator.pop(context),
+    action: _isOneTwoThree ? GenericFooterAction(
+      label: context.l10n.startTimer,
+      onPressed: _waitingToStartTimer && !_generating123 ? () {
+        setState(() => _waitingToStartTimer = false);
+        logic.startTimer();
+      } : null
+    ) : _canViewTeams ? SizedBox(height: 50, child: _buildTeamsButton()) : null
+  );
 
   @override
-  Widget build(BuildContext context) {
-    final screen = MediaQuery.sizeOf(context);
-
-    return GameScaffold(
-      easterEggId: _achievementMode.storageKey,
-      bottomNavigationBar: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          SafeArea(
-            top: false,
-            child: Center(
-              child: SizedBox(width: (screen.width * GenericLayoutMetrics.widthFraction) .clamp(0.0, 500.0).toDouble(), child: _buildFooter())
-            )
-          ),
-          if (!usesWebGameLayout) const AdBanner()
-        ]
-      ),
-      body: Stack(
-        fit: StackFit.expand,
-        children: [
-          SafeArea(
-            bottom: false,
-            child: LayoutBuilder(
-              builder: (context, viewport) {
-                final contentWidth = (viewport.maxWidth * GenericLayoutMetrics.widthFraction).clamp(0.0, 500.0).toDouble();
-                final metrics = GenericLayoutMetrics(
-                  screenHeight: screen.height,
-                  viewportHeight: viewport.maxHeight,
-                  contentWidth: contentWidth,
-                  hasTurn: (_isTruthDare || _isOneTwoThree) && _hasPlayers,
-                  isTruthDare: _isTruthDare,
-                  adFree: usesWebGameLayout
-                );
-
-                return SingleChildScrollView(
-                  child: Align(
-                    alignment: Alignment.topCenter,
-                    child: SizedBox(
-                      width: contentWidth,
-                      child: Padding(
-                        padding: EdgeInsets.only(top: metrics.topPadding, bottom: metrics.bottomPadding),
-                        child: Column(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            ConstrainedBox(constraints: BoxConstraints(minHeight: metrics.headerHeight), child: _buildHeader(metrics)),
-                            SizedBox(height: metrics.headerActionGap),
-                            SizedBox(
-                              width: _isTruthDare ? contentWidth : contentWidth * GenericLayoutMetrics.mainButtonWidthFraction,
-                              child: _buildActionSection(metrics)
-                            ),
-                            if (logic.showContent) ...[
-                              SizedBox(height: metrics.actionPromptGap),
-                              _buildContentSection(metrics)
-                            ]
-                          ]
-                        )
-                      )
-                    )
-                  )
-                );
-              }
-            )
-          )
-        ]
-      )
-    );
-  }
+  Widget build(BuildContext context) => GenericGameScreen(
+    easterEggId: _achievementMode.storageKey,
+    title: _title(),
+    subtitle: (_isTruthDare || _isOneTwoThree) && _hasPlayers ? _buildTurn : null,
+    isTruthDare: _isTruthDare,
+    action: _buildActionSection,
+    prompt: logic.showContent ? _buildContentSection : null,
+    footer: _buildFooter()
+  );
 
   @override
   void dispose() {

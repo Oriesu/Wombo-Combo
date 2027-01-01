@@ -90,9 +90,9 @@
     "web": "top_bar/audio/app_audio_platform_web.dart"
   },
   "top_bar/audio/audio_native_tick.dart": {
-    "android": "top_bar/audio/audio_native_tick.dart",
-    "android_legacy": "top_bar/audio/audio_native_tick.dart",
-    "ios": "top_bar/audio/audio_native_tick.dart",
+    "android": "top_bar/audio/audio_native_tick_android.dart",
+    "android_legacy": "top_bar/audio/audio_native_tick_android.dart",
+    "ios": null,
     "web": null
   },
   "top_bar/audio/audio_tick_pool.dart": {

@@ -14,11 +14,15 @@ SOURCE = Path(__file__).resolve().parent
 PLATFORMS = ("android", "android_legacy", "ios", "web")
 
 
+sys.path.insert(0, str(ROOT))
+from scripts.audits.verify_asset_layout import expected_sources
+
+
 def replacements(platform):
     return {
         "wombo_combo_test_target": "wombo_combo_android" if platform == "android_legacy" else f"wombo_combo_{platform}",
         "__AUDIO_EXT__": "m4a" if platform == "ios" else "ogg",
-        "__ASSET_COUNT__": "719" if platform == "web" else "720",
+        "__ASSET_COUNT__": str(len(expected_sources(platform))),
         "__CATALOG_PACKAGE__": "wombo_combo_assets_ios" if platform == "ios" else "wombo_combo_assets_non_ios",
         "__OTHER_CATALOG_PACKAGE__": "wombo_combo_assets_non_ios" if platform == "ios" else "wombo_combo_assets_ios",
         "__OTHER_ICON_PACKAGE__": "wombo_combo_assets_standard" if platform == "android_legacy" else "wombo_combo_assets_legacy",
@@ -27,12 +31,13 @@ def replacements(platform):
 
 
 def materialize(platform, directory):
+    tokens = replacements(platform)
     for source in sorted(SOURCE.rglob("*_test.dart")):
         relative = source.relative_to(SOURCE)
         if relative == Path("updates/play_update_service_test.dart") and platform not in ("android", "android_legacy"):
             continue
         content = source.read_text(encoding="utf-8")
-        for token, value in replacements(platform).items():
+        for token, value in tokens.items():
             content = content.replace(token, value)
         if re.search(r"__[A-Z_]+__", content) or "wombo_combo_test_target" in content:
             raise ValueError(f"Unresolved test parameter in {source}")

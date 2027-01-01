@@ -5,13 +5,14 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/screens/games/games_screen.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_versus_screen.dart' show GenericVersusScreen;
 import 'package:wombo_combo_test_target/screens/versus/games/versus_brisca_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_beer_pong_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_darts_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_cumulative_timer_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_line_games_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_secret_sum_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_screen.dart';
+import 'package:wombo_combo_test_target/screens/versus/versus_screen.dart' show VersusChallenge;
 
 void main() {
   testWidgets('gallery fits normal screens and scrolls internally for large text', (tester) async {
@@ -65,7 +66,8 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(card);
       await tester.pumpAndSettle();
-      expect(tester.widget<VersusScreen>(find.byType(VersusScreen)).fixedChallenge, game);
+      expect(find.byType(GenericVersusScreen), findsOneWidget);
+      expect(tester.widget<GenericVersusScreen>(find.byType(GenericVersusScreen)).fixedChallenge, game);
       expect(find.byType(screen), findsOneWidget);
       final start = find.text('Start');
       await tester.ensureVisible(start);
