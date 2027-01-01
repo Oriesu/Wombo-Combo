@@ -1,3 +1,4 @@
+import 'dart:async' show Timer;
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -57,6 +58,23 @@ class _BottlePainter extends CustomPainter {
   bool shouldRepaint(_BottlePainter oldDelegate) => oldDelegate.color != color;
 }
 
+class BottleTurnCounter {
+  static const turn = 2 * math.pi;
+  double _remainder = 0;
+
+  int addDelta(double delta) {
+    _remainder += delta;
+    var turns = 0;
+    while (_remainder.abs() >= turn - 1e-9) {
+      _remainder -= _remainder.sign * turn;
+      turns++;
+    }
+    return turns;
+  }
+
+  void reset() => _remainder = 0;
+}
+
 class _BottleGameOverlay extends StatefulWidget {
   const _BottleGameOverlay();
 
@@ -69,7 +87,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
   @override
   String get statisticsMode => 'bottle';
 
-  static const _turn = 2 * math.pi;
+  static const _turn = BottleTurnCounter.turn;
   static const _spinSensitivity = 2.0;
   static const _maxSpinVelocity = 35.0 * _spinSensitivity;
   static const _velocityWindow = Duration(milliseconds: 100);
@@ -77,6 +95,9 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
   late final AnimationController _controller;
   final _samples = <(Duration, double)>[];
   final _angle = ValueNotifier<double>(0);
+  final _turnTicks = BottleTurnCounter();
+  Timer? _turnTickTimer;
+  int _pendingTurnTicks = 0;
   double _dragTravel = 0;
   double? _lastPointerAngle;
   int? _pointer;
@@ -85,10 +106,27 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
   void initState() {
     super.initState();
     _controller = AnimationController.unbounded(vsync: this)
-      ..addListener(() => _angle.value = _controller.value)
+      ..addListener(() => _setAngle(_controller.value))
       ..addStatusListener((status) {
         if (status == AnimationStatus.completed && _pointer == null) _finish();
       });
+  }
+
+  void _setAngle(double angle) {
+    final turns = _turnTicks.addDelta(angle - _angle.value);
+    _angle.value = angle;
+    _pendingTurnTicks += turns;
+    _playTurnTick();
+  }
+
+  void _playTurnTick() {
+    if (_pendingTurnTicks == 0 || _turnTickTimer != null) return;
+    _pendingTurnTicks--;
+    AppAudioController.instance.playTick();
+    _turnTickTimer = Timer(const Duration(milliseconds: 60), () {
+      _turnTickTimer = null;
+      _playTurnTick();
+    });
   }
 
   void _finish() => _angle.value %= _turn;
@@ -129,7 +167,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
     }
     final delta = (next - previous + math.pi) % _turn - math.pi;
     _dragTravel += delta.abs();
-    _angle.value += delta;
+    _setAngle(_angle.value + delta);
     _record(event.timeStamp);
   }
 
@@ -167,6 +205,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
     final random = math.Random();
     GameStatistics.instance.bottleSpin();
     if (AppAccessibility.reduceMotion(context)) {
+      _turnTicks.reset();
       _angle.value = random.nextDouble() * _turn;
       return;
     }
@@ -192,6 +231,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
 
   @override
   void dispose() {
+    _turnTickTimer?.cancel();
     _controller.dispose();
     _angle.dispose();
     super.dispose();

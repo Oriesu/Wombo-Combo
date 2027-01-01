@@ -85,6 +85,7 @@ class _GameStatisticsScreenState extends State<_GameStatisticsScreen> {
     return ExpansionTile(
       key: PageStorageKey(title),
       initiallyExpanded: expanded,
+      onExpansionChanged: (_) => AppAudioController.instance.playTick(),
       shape: const Border(), collapsedShape: const Border(),
       tilePadding: const EdgeInsets.symmetric(horizontal: 4),
       childrenPadding: const EdgeInsets.fromLTRB(4, 0, 4, 8),

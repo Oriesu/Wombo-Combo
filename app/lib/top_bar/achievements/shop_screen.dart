@@ -15,10 +15,14 @@ import '../../common/webp_icon.dart';
 import '../../common/player/avatar_image.dart';
 import '../../l10n/l10n.dart';
 import '../achievement_top_bar.dart';
+import '../audio/app_audio_controller.dart';
 import '../bottle_game_overlay.dart';
 import 'shop_feature_animation.dart';
 
-Future<void> openRewardShop(BuildContext context) => Navigator.of(context).push(gameScreenRoute((_) => const _ShopScreen(), context: context));
+Future<void> openRewardShop(BuildContext context) {
+  AppAudioController.instance.playTick();
+  return Navigator.of(context).push(gameScreenRoute((_) => const _ShopScreen(), context: context));
+}
 
 class _ShopScreen extends StatefulWidget {
   const _ShopScreen();
@@ -150,6 +154,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                     ElevatedButton(
                       key: const ValueKey('shop-buy'),
                       onPressed: !isAvailable || purchasing || (price > 0 && (balance == null || balance < price)) ? null : () async {
+                        AppAudioController.instance.playTick();
                         setDialogState(() { purchasing = true; purchaseFailed = false; });
                         try {
                           await service.purchase(id);
@@ -314,7 +319,10 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     final enabled = !owned && (!mechanic || RewardShop.purchasableMechanics.contains(id)) && (price == 0 || (balance != null && balance >= price));
     final free = !service.owns(id) && price == 0 && RewardShop.available(id, DateTime.now());
     final label = _label(id);
-    void onTap() => _showOffer(id, balance);
+    void onTap() {
+      AppAudioController.instance.playTick();
+      _showOffer(id, balance);
+    }
     final symbol = _symbol(context, id, width * (mechanic ? 0.35 : 0.66));
     return Semantics(label: owned ? label : '$label · $price ${context.l10n.versusText("precisionPoints")}',
       value: owned ? context.l10n.achievementsUnlocked : enabled ? context.l10n.shopText('buy') : context.l10n.achievementsLocked,
