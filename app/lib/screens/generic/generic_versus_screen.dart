@@ -25,7 +25,6 @@ import '../../common/ad_banner.dart';
 import '../../common/platform_configuration.dart';
 import '../../common/screen_components.dart';
 import '../../common/event_theme.dart';
-import 'generic_game_footer.dart';
 import 'generic_versus_game_frame.dart';
 import '../../data/prompt_pool_repository.dart';
 import '../versus/games/versus_higher_lower_screen.dart';
@@ -72,6 +71,14 @@ class _VersusScreenState extends State<GenericVersusScreen> with GamePlayClock<G
   int _round = 0;
   int _lastRecordedRound = 0;
   int _gameRevision = 0;
+  final _bannerConfirmed = ValueNotifier<bool>(false);
+
+  @override
+  void dispose() {
+    _bannerConfirmed.dispose();
+    super.dispose();
+  }
+
 
   void _returnToRules() {
     if (mounted) setState(() => _gameRevision++);
@@ -289,12 +296,19 @@ class _VersusScreenState extends State<GenericVersusScreen> with GamePlayClock<G
     }
 
     return VersusBannerHost(
+      confirmed: _bannerConfirmed,
       child: DecoratedBox(
         decoration: GameScaffold.decorationFor(context),
         child: Column(
           children: [
             Expanded(child: content),
-            const CompactGameBottomBar(banner: RepaintBoundary(child: AdBanner()))
+            ValueListenableBuilder<bool>(
+              valueListenable: _bannerConfirmed,
+              child: RepaintBoundary(child: AdBanner(onConfirmedChanged: (value) => _bannerConfirmed.value = value)),
+              builder: (context, confirmed, banner) => SafeArea(
+                top: false, left: false, right: false, bottom: confirmed, child: banner!
+              )
+            )
           ]
         )
       )

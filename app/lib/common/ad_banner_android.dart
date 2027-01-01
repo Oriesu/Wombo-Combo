@@ -118,7 +118,9 @@ class AdBannerPreloader extends ChangeNotifier {
 }
 
 class AdBanner extends StatefulWidget {
-  const AdBanner({super.key});
+  const AdBanner({super.key, this.onConfirmedChanged});
+
+  final ValueChanged<bool>? onConfirmedChanged;
 
   @override
   State<AdBanner> createState() => _AdBannerState();
@@ -130,6 +132,9 @@ class _AdBannerState extends State<AdBanner> {
   BannerAd? _bannerAd;
   bool _bannerIsReady = false;
   int? _width;
+  bool _reportedConfirmed = false;
+  bool _confirmed = false;
+  bool _reportScheduled = false;
 
   @override
   void initState() {
@@ -173,13 +178,26 @@ class _AdBannerState extends State<AdBanner> {
     });
   }
 
+  void _reportConfirmed(bool confirmed) {
+    _confirmed = confirmed;
+    if (_reportScheduled || _reportedConfirmed == confirmed || widget.onConfirmedChanged == null) return;
+    _reportScheduled = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _reportScheduled = false;
+      if (!mounted || _reportedConfirmed == _confirmed) return;
+      _reportedConfirmed = _confirmed;
+      widget.onConfirmedChanged?.call(_confirmed);
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     final bannerAd = _bannerAd;
 
-    if (!AdMobConsentManager.instance.canRequestAds || !_bannerIsReady || bannerAd == null || bannerAd.responseInfo == null) {
-      return const SizedBox.shrink();
-    }
+    final confirmed = AdMobConsentManager.instance.canRequestAds && _bannerIsReady &&
+        bannerAd != null && bannerAd.responseInfo != null;
+    _reportConfirmed(confirmed);
+    if (!confirmed) return const SizedBox.shrink();
 
     return Center(
       heightFactor: 1,

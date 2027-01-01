@@ -1,5 +1,7 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
+import '../../common/ad_banner.dart';
 import '../../common/app_accessibility.dart';
 import '../../common/event_theme.dart';
 import '../../common/layout_metrics.dart';
@@ -7,19 +9,37 @@ import '../../top_bar/audio/app_audio_controller.dart';
 import '../../common/screen_components.dart';
 import '../../l10n/l10n.dart';
 
-class CompactGameBottomBar extends StatelessWidget {
-  const CompactGameBottomBar({super.key, this.footer, this.banner, this.bannerHosted = false});
+class GameBottomBar extends StatefulWidget {
+  const GameBottomBar({super.key, required this.footer, this.showBanner = false, this.bannerConfirmed});
 
-  final Widget? footer, banner;
-  final bool bannerHosted;
+  final Widget footer;
+  final bool showBanner;
+  final ValueListenable<bool>? bannerConfirmed;
 
   @override
-  Widget build(BuildContext context) => SafeArea(
-    top: false,
-    bottom: !bannerHosted,
-    child: Column(mainAxisSize: MainAxisSize.min, children: [
-      if (footer != null) footer!,
-      if (banner != null) banner!
+  State<GameBottomBar> createState() => _GameBottomBarState();
+}
+
+class _GameBottomBarState extends State<GameBottomBar> {
+  final _localConfirmed = ValueNotifier<bool>(false);
+
+  @override
+  void dispose() {
+    _localConfirmed.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => ValueListenableBuilder<bool>(
+    valueListenable: widget.bannerConfirmed ?? _localConfirmed,
+    child: widget.showBanner ? AdBanner(onConfirmedChanged: (value) => _localConfirmed.value = value) : null,
+    builder: (context, confirmed, banner) => Column(mainAxisSize: MainAxisSize.min, children: [
+      SafeArea(
+        top: false,
+        bottom: !confirmed,
+        child: Padding(padding: EdgeInsets.only(bottom: confirmed ? 0 : 12), child: widget.footer)
+      ),
+      if (banner != null) SafeArea(top: false, left: false, right: false, bottom: confirmed, child: banner)
     ])
   );
 }
@@ -32,7 +52,7 @@ class GenericGameFooter extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.fromLTRB(16, 6, 16, 8),
+    padding: const EdgeInsets.fromLTRB(16, 6, 16, 0),
     child: Row(children: [
       GameBackButton(
         label: context.l10n.back, onPressed: onBack, iconSize: LayoutMetrics.icon(context, 16),
