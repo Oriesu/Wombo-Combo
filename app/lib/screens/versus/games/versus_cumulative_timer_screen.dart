@@ -6,7 +6,7 @@ import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/screen_components.dart';
-import '../versus_game_frame.dart';
+import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 import 'versus_cumulative_timer.dart';
 

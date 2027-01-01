@@ -1,3 +1,4 @@
+import '../data/main_game_mode.dart';
 import 'dart:async' show Timer, unawaited;
 import 'dart:convert';
 
@@ -414,7 +415,8 @@ class AchievementService extends ChangeNotifier {
     });
   }
 
-  Future<void> recordGenericModePlayed(GenericAchievementMode mode) {
+  Future<void> recordGenericModePlayed(MainGameMode mode) {
+    if (!genericAchievementKeys.containsKey(mode)) throw ArgumentError.value(mode, 'mode');
     return _enqueue(() async {
       await _ensureInitialized();
       final prefs = _prefs!;

@@ -72,40 +72,16 @@ abstract final class AchievementPoolKeys {
   ];
 }
 
-enum GenericAchievementMode {
-  neverHaveIEver,
-  mostLikely,
-  terribleDecisions,
-  truthOrDare,
-  oneTwoThree,
-  teamChallenges,
-  impostor,
-  versus
-}
-
-extension GenericAchievementModeKey on GenericAchievementMode {
-  String get storageKey => switch (this) {
-    GenericAchievementMode.neverHaveIEver => MainGameMode.neverHaveIEver.storageKey,
-    GenericAchievementMode.mostLikely => MainGameMode.mostLikely.storageKey,
-    GenericAchievementMode.terribleDecisions => MainGameMode.terribleDecisions.storageKey,
-    GenericAchievementMode.truthOrDare => MainGameMode.truthOrDare.storageKey,
-    GenericAchievementMode.oneTwoThree => MainGameMode.oneTwoThree.storageKey,
-    GenericAchievementMode.teamChallenges => MainGameMode.teamChallenges.storageKey,
-    GenericAchievementMode.impostor => MainGameMode.impostor.storageKey,
-    GenericAchievementMode.versus => MainGameMode.versus.storageKey
-  };
-
-  String get achievementKey => switch (this) {
-    GenericAchievementMode.neverHaveIEver => AchievementKeys.genericNeverPlayed,
-    GenericAchievementMode.mostLikely => AchievementKeys.genericMostLikelyPlayed,
-    GenericAchievementMode.terribleDecisions => AchievementKeys.genericTerriblePlayed,
-    GenericAchievementMode.truthOrDare => AchievementKeys.genericTruthDarePlayed,
-    GenericAchievementMode.oneTwoThree => AchievementKeys.generic321Played,
-    GenericAchievementMode.teamChallenges => AchievementKeys.genericTeamsPlayed,
-    GenericAchievementMode.impostor => AchievementKeys.genericImpostorPlayed,
-    GenericAchievementMode.versus => AchievementKeys.genericVersusPlayed
-  };
-}
+const genericAchievementKeys = <MainGameMode, String>{
+  MainGameMode.neverHaveIEver: AchievementKeys.genericNeverPlayed,
+  MainGameMode.mostLikely: AchievementKeys.genericMostLikelyPlayed,
+  MainGameMode.terribleDecisions: AchievementKeys.genericTerriblePlayed,
+  MainGameMode.truthOrDare: AchievementKeys.genericTruthDarePlayed,
+  MainGameMode.oneTwoThree: AchievementKeys.generic321Played,
+  MainGameMode.teamChallenges: AchievementKeys.genericTeamsPlayed,
+  MainGameMode.impostor: AchievementKeys.genericImpostorPlayed,
+  MainGameMode.versus: AchievementKeys.genericVersusPlayed,
+};
 
 class AchievementSyncUpdate {
   AchievementSyncUpdate({
@@ -204,9 +180,9 @@ class AchievementRules {
   }) {
     final update = AchievementSyncUpdate();
 
-    for (final mode in GenericAchievementMode.values) {
+    for (final mode in genericAchievementKeys.keys) {
       if (playedModes.contains(mode.storageKey)) {
-        update.unlock.add(mode.achievementKey);
+        update.unlock.add(genericAchievementKeys[mode]!);
       }
     }
 

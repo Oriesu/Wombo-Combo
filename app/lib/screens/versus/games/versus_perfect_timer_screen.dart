@@ -4,7 +4,7 @@ import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/layout_metrics.dart';
-import '../versus_game_frame.dart';
+import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 
 /// Two hidden stopwatch attempts, played consecutively on one phone.

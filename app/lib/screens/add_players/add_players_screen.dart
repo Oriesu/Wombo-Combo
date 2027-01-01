@@ -26,7 +26,7 @@ import '../../common/ad_banner.dart';
 import '../../l10n/l10n.dart';
 import '../caballos/caballos_screen.dart';
 import '../ruleta/ruleta_screen.dart';
-import '../versus/versus_screen.dart';
+import '../generic/generic_versus_screen.dart';
 import '../impostor/impostor_screen.dart';
 
 class AddPlayersScreen extends StatefulWidget {
@@ -284,7 +284,7 @@ class _AddPlayersScreenState extends State<AddPlayersScreen> {
         _startGameWithTransition(SimplePromptScreen(game: SimplePromptGame.oneTwoThree, players: players));
       break;
       case MainGameMode.versus:
-        _startGameWithTransition(VersusScreen(players: List<String>.of(players)));
+        _startGameWithTransition(GenericVersusScreen(players: List<String>.of(players)));
       break;
       case MainGameMode.teamChallenges:
         _startGameWithTransition(SimplePromptScreen(game: SimplePromptGame.equipos, players: players));

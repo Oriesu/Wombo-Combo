@@ -1,3 +1,4 @@
+import '../../data/main_game_mode.dart';
 import '../../achievements/game_statistics.dart';
 import '../../achievements/game_play_clock.dart';
 import 'dart:async' show unawaited;
@@ -14,7 +15,6 @@ import '../../common/event_theme.dart';
 import '../../l10n/app_locale_scope.dart';
 import '../../l10n/l10n.dart';
 import '../../top_bar/audio/app_audio_controller.dart';
-import '../../achievements/achievement_catalog.dart';
 import '../../achievements/achievement_service.dart';
 import 'impostor_logic.dart';
 import 'impostor_words.dart';
@@ -137,7 +137,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
       if (!mounted) return;
       GameStatistics.instance.game('impostor', anonymous ? const <String>[] : playerNames,
         anonymousCount: anonymous ? playerNames.length : null);
-      unawaited(AchievementService.instance.recordGenericModePlayed(GenericAchievementMode.impostor));
+      unawaited(AchievementService.instance.recordGenericModePlayed(MainGameMode.impostor));
       AppAudioController.instance.playTick();
       setState(() {
         _game = game;

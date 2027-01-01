@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_beer_pong.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_beer_pong_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
 
 BeerPongShot? aimAt(BeerPong game, int cup) {
   final target = BeerPong.cups[cup];

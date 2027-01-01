@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'versus_game_frame.dart';
+import '../generic/generic_versus_game_frame.dart';
 
 class VersusPhysicalChallengeScreen extends StatelessWidget {
   const VersusPhysicalChallengeScreen({

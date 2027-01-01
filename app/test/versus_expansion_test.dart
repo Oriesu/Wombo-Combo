@@ -11,7 +11,7 @@ import 'package:wombo_combo_test_target/data/prompt_pool_indices.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_keys.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_secret_sum_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/versus_challenge.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

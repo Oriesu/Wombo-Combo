@@ -10,7 +10,7 @@ import '../../../common/seasonal_cards.dart';
 import '../../../l10n/poker_rules_labels.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../top_bar/audio/app_audio_controller.dart';
-import '../versus_game_frame.dart';
+import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 import '../../../common/webp_icon.dart';
 

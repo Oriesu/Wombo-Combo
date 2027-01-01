@@ -8,7 +8,7 @@ import '../../../common/screen_components.dart';
 import '../../../l10n/l10n.dart';
 import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../caballos/caballos_logic.dart';
-import '../versus_game_frame.dart';
+import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 import 'brisca_match.dart';
 

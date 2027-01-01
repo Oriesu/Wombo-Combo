@@ -5,7 +5,7 @@ import '../../../common/app_accessibility.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/screen_components.dart';
-import '../versus_game_frame.dart';
+import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 import 'versus_tile_style.dart';
 

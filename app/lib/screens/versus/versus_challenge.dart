@@ -4,22 +4,22 @@ import 'versus_text.dart';
 enum VersusChallenge {
   rockPaper,
   oddsEvens,
-  ticTacToe,
-  pong,
-  memory,
-  poker,
-  wanted,
-  tapRace,
-  trafficLight,
-  perfectTimer,
+  ticTacToe('ui_grid_on.webp'),
+  pong('minigame_pong.svg'),
+  memory('ui_extension.webp'),
+  poker('minigame_poker.svg'),
+  wanted('ui_center_focus_strong.webp'),
+  tapRace('ui_touch_app.webp'),
+  trafficLight('ui_traffic.webp'),
+  perfectTimer('minigame_perfect_timer.svg'),
   thumbWar,
   armWrestle,
   staring,
   highFive,
   danceDuel,
-  higherLower,
-  cardMatch,
-  precision,
+  higherLower('ui_trending_up.webp'),
+  cardMatch('minigame_card_match.svg'),
+  precision('ui_gps_fixed.webp'),
   fashionShow,
   squatDuel,
   pushUpDuel,
@@ -29,36 +29,22 @@ enum VersusChallenge {
   twerkDuel,
   objectFlirtDuel,
   floorRaceDuel,
-  blackjack,
-  diceDuel,
-  connectFour,
-  slidingTicTacToe,
-  brisca,
-  secretSum,
-  barrierRace,
-  cumulativeTimer,
-  beerPong,
-  darts;
+  blackjack('minigame_blackjack.svg'),
+  diceDuel('ui_casino.webp'),
+  connectFour('minigame_connect_four.svg'),
+  slidingTicTacToe('minigame_sliding_tic_tac_toe.svg'),
+  brisca('ui_style.webp'),
+  secretSum('minigame_secret_sum.svg'),
+  barrierRace('minigame_barrier_race.svg'),
+  cumulativeTimer('minigame_cumulative_timer.svg'),
+  beerPong('minigame_beer_pong.svg'),
+  darts('minigame_darts.svg');
 
-  bool get onPhone => this == VersusChallenge.ticTacToe ||
-      this == VersusChallenge.pong || this == VersusChallenge.memory ||
-      this == VersusChallenge.poker || this == VersusChallenge.wanted ||
-      this == VersusChallenge.tapRace ||
-      this == VersusChallenge.trafficLight ||
-      this == VersusChallenge.perfectTimer ||
-      this == VersusChallenge.higherLower ||
-      this == VersusChallenge.cardMatch ||
-      this == VersusChallenge.precision ||
-      this == VersusChallenge.blackjack ||
-      this == VersusChallenge.diceDuel ||
-      this == VersusChallenge.connectFour ||
-      this == VersusChallenge.slidingTicTacToe ||
-      this == VersusChallenge.brisca ||
-      this == VersusChallenge.secretSum ||
-      this == VersusChallenge.barrierRace ||
-      this == VersusChallenge.cumulativeTimer ||
-      this == VersusChallenge.beerPong ||
-      this == VersusChallenge.darts;
+  const VersusChallenge([this.galleryIcon]);
+
+  final String? galleryIcon;
+
+  bool get onPhone => galleryIcon != null;
 
   String title(VersusText text) => text.value(switch (this) {
     VersusChallenge.rockPaper => 'rockPaper',

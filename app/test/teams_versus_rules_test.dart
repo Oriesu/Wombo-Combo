@@ -10,7 +10,7 @@ import 'package:wombo_combo_test_target/data/prompt_pool_repository.dart';
 import 'package:wombo_combo_test_target/screens/generic/generic_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_tic_tac_toe_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/versus_physical_challenge_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_screen.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_versus_screen.dart';
 
 void main() {
   testWidgets('Teams Rules opens instructions for an external Versus challenge', (tester) async {
@@ -34,7 +34,7 @@ void main() {
     await tester.ensureVisible(button);
     await tester.tap(button);
     await tester.pumpAndSettle();
-    final versus = tester.widget<VersusScreen>(find.byType(VersusScreen));
+    final versus = tester.widget<GenericVersusScreen>(find.byType(GenericVersusScreen));
     expect(versus.fixedChallenge, challenge);
     expect(versus.teamMatch, isTrue);
     final rules = tester.widget<VersusPhysicalChallengeScreen>(find.byType(VersusPhysicalChallengeScreen));
@@ -64,7 +64,7 @@ void main() {
     await tester.ensureVisible(button);
     await tester.tap(button);
     await tester.pumpAndSettle();
-    final versus = tester.widget<VersusScreen>(find.byType(VersusScreen));
+    final versus = tester.widget<GenericVersusScreen>(find.byType(GenericVersusScreen));
     expect(versus.fixedChallenge, challenge);
     expect(versus.teamMatch, isTrue);
     expect(find.byType(VersusTicTacToeScreen), findsOneWidget);

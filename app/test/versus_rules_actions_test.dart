@@ -3,7 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 import 'package:wombo_combo_test_target/common/event_theme.dart';
 
-import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
 
 void main() {
   testWidgets('Random rules show independent Next Challenge and Start actions', (tester) async {

@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_cumulative_timer.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_cumulative_timer_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
 
 class ManualStopwatch extends Stopwatch {
   int _elapsed = 0;

@@ -7,7 +7,6 @@ import '../../common/event_theme.dart';
 import '../../top_bar/audio/app_audio_controller.dart';
 import '../../common/drinking_prompts.dart';
 import '../../top_bar/appearance/app_drinking_rules_controller.dart';
-import '../versus/versus_drinking_prompt.dart';
 import '../../l10n/l10n.dart';
 import '../versus/versus_text.dart';
 import 'generic_game_footer.dart';
@@ -318,4 +317,12 @@ class VersusGameFrame extends StatelessWidget {
       footer: footerActions
     );
   }
+}
+
+class VersusDrinkingPrompt extends StatelessWidget {
+  const VersusDrinkingPrompt({super.key});
+
+  @override
+  Widget build(BuildContext context) => includesDrinkingPrompts
+      ? GenericPromptLabel(context.l10n.versusText('drinkingPrompt')) : const SizedBox.shrink();
 }

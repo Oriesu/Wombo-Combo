@@ -7,8 +7,8 @@ import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../l10n/l10n.dart';
-import '../../../top_bar/audio/app_audio_controller.dart';
-import '../versus_game_frame.dart';
+import '../../../common/card_flip_transition.dart';
+import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 import '../../../common/webp_icon.dart';
 
@@ -39,7 +39,7 @@ class _BlackjackCard {
 
 enum _BlackjackPhase { intro, passPhone, playing, showdown }
 
-class _BlackjackState extends State<VersusBlackjackScreen> {
+class _BlackjackState extends State<VersusBlackjackScreen> with CardFlipTransition<VersusBlackjackScreen> {
   final _random = math.Random();
   final _hands = <List<_BlackjackCard>>[<_BlackjackCard>[], <_BlackjackCard>[]];
   final _cardScrollControllers = <ScrollController>[
@@ -48,7 +48,6 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
   late final List<_BlackjackCard> _deck;
   _BlackjackPhase _phase = _BlackjackPhase.intro;
   int _player = 0;
-  bool _flippingCard = false;
 
   @override
   void initState() {
@@ -96,27 +95,14 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
     return first > second ? 0 : 1;
   }
 
-  /// Reveal cards at the midpoint of the flip sound, as in Caballos.
-  Future<void> _flipCardTo(VoidCallback change) async {
-    if (_flippingCard) return;
-    setState(() => _flippingCard = true);
-    if (!AppAccessibility.reduceMotion(context)) {
-      await AppAudioController.instance.playCardFlipUntilMidpoint();
-    }
-    if (!mounted) return;
-    setState(() {
-      change();
-      _flippingCard = false;
-    });
-  }
 
   void _revealHand() {
-    if (_phase != _BlackjackPhase.passPhone || _flippingCard) return;
-    unawaited(_flipCardTo(() => _phase = _BlackjackPhase.playing));
+    if (_phase != _BlackjackPhase.passPhone || flippingCard) return;
+    unawaited(flipCardTo(() => _phase = _BlackjackPhase.playing));
   }
 
   void _finishTurn() {
-    if (_phase != _BlackjackPhase.playing || _flippingCard) return;
+    if (_phase != _BlackjackPhase.playing || flippingCard) return;
     setState(() {
       if (_player == 0) {
         _player = 1;
@@ -128,14 +114,14 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
   }
 
   void _hit() {
-    if (_phase != _BlackjackPhase.playing || _flippingCard ||
+    if (_phase != _BlackjackPhase.playing || flippingCard ||
         _deck.isEmpty || _total(_player) >= 21) {
       return;
     }
     // Keep the final card on screen even at 21 or a bust. The player
     // advances explicitly with the continuation button.
     final player = _player;
-    unawaited(_flipCardTo(() {
+    unawaited(flipCardTo(() {
       _hands[player].add(_deck.removeLast());
       // Keep the newly drawn card visible when the row overflows.
       WidgetsBinding.instance.addPostFrameCallback((_) {
@@ -260,7 +246,7 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
                 fontSize: LayoutMetrics.font(context, 16))),
             const SizedBox(height: 12),
             _button(text.value('pokerReveal'),
-                _flippingCard ? null : _revealHand)
+                flippingCard ? null : _revealHand)
           ]);
         }
         return Column(mainAxisSize: MainAxisSize.min, children: [
@@ -277,7 +263,7 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
             const SizedBox(height: 10),
             if (_total(_player) < 21) ...[
               _button(text.value('blackjackHit'),
-                  _flippingCard ? null : _hit),
+                  flippingCard ? null : _hit),
               const SizedBox(height: 10)
             ],
             _button(
@@ -286,7 +272,7 @@ class _BlackjackState extends State<VersusBlackjackScreen> {
                       ? context.l10n.nextPlayer
                       : context.l10n.continueButton)
                   : text.value('blackjackStand'),
-              _flippingCard ? null : _finishTurn
+              flippingCard ? null : _finishTurn
             )
           ]
         ]);

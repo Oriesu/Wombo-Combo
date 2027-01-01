@@ -1,9 +1,10 @@
+import 'package:wombo_combo_test_target/data/main_game_mode.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_catalog.dart';
 
 void main() {
   test('Party Mode Explorer requires every current main mode for new players', () {
-    final modes = GenericAchievementMode.values.map((m) => m.storageKey).toSet();
+    final modes = genericAchievementKeys.keys.map((m) => m.storageKey).toSet();
     modes.remove('impostor');
     expect(AchievementRules.forGenericModes(modes).unlock, isNot(contains(AchievementKeys.genericAllPlayed)));
     expect(AchievementRules.forGenericModes(modes, legacyExplorerUnlocked: true).unlock, contains(AchievementKeys.genericAllPlayed));

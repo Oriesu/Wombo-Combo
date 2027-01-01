@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../../../common/app_accessibility.dart';
 import '../../../common/player/player_name.dart';
-import '../versus_game_frame.dart';
+import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 import 'versus_barrier_race.dart';
 import 'versus_tile_style.dart';

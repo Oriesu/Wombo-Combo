@@ -5,7 +5,7 @@ import 'package:wombo_combo_test_target/common/screen_components.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_pong_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_precision_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_tap_race_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
 
 void main() {
   testWidgets('Pong updates the painter without replacing the game frame during a rally', (tester) async {
