@@ -28,5 +28,5 @@
   "winsHidalgosToDistribute": "{count, plural, =1{تاراتۋغا 1 ستاقان ۇتادى} other{تاراتۋغا {count} ستاقان ۇتادى}}",
   "winsSipsToDistribute": "{count, plural, =1{تاراتۋغا 1 جۇتىم ۇتادى} other{تاراتۋغا {count} جۇتىم ۇتادى}}",
   "rouletteModeShots": "ريۋمكالار",
-  "versusTextDrinkingPrompt": "جەڭيمپازعا بەس تيگيڭيز. جەڭيمپاز نەمەسە ويىندا نە بەس تيگۋدە جەڭيلگەندەر يشەدي."
+  "versusTextDrinkingPrompt": "جەڭيمپازعا بەس تيگيڭيز. ويىندا نە بەس تيگۋدە جەڭيلگەندەر يشەدي."
 }

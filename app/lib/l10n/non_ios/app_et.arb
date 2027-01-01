@@ -70,5 +70,5 @@
     }
   },
   "rouletteModeShots": "Pitsid",
-  "versusTextDrinkingPrompt": "Panustage võitjale. Joob kas võitja, mängu kaotanud mängijad või panuse kaotanud mängijad."
+  "versusTextDrinkingPrompt": "Panustage võitjale. Joovad mängu või panuse kaotanud mängijad."
 }
