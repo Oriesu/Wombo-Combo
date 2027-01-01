@@ -12,6 +12,7 @@ dependencies:
 flutter:
   assets:
     - barajaEsp/
+    - bottles/bottle_game.webp
     - dados/
     - eventos/halloween/
     - eventos/halloween/barajaEsp/

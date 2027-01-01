@@ -23,7 +23,7 @@ This register identifies third-party and public-domain resources, their applicab
 
 ## Asset declaration check
 
-At this revision, `app/assets/bottles/` contains tracked WebP files but is not declared in `app/assets/pubspec.yaml`. The asset-layout verifier reports them as missing. The bottle overlay attempts to load `bottles/bottle_game.webp` and has a painted fallback; source presence alone does not establish that the image is bundled. Review the intended files and their provenance before changing the package declaration or removing unused resources. This is a build/resource issue, not a license grant.
+Only `app/assets/bottles/bottle_game.webp` is packaged for the bottle overlay and Game Stats exporter. The other tracked bottle designs are source-only: they are explicitly listed in `SOURCE_ONLY_ASSETS` in the asset-layout verifier and are not shipped in the Flutter asset package. This avoids adding roughly 12 MB of unused artwork to each app. Review provenance and intended use before packaging any additional designs; update both the manifest and verifier when promoting one to a runtime asset. The declaration does not grant rights to the artwork.
 
 ## Publication boundary
 

@@ -15,7 +15,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 APP = HERE.parent.parent
 sys.path.insert(0, str(APP.parent))
-from scripts.localization.arb_catalogs import load_non_ios_arb
+from scripts.localization.arb_catalogs import load_block_arb, load_non_ios_arb
+from scripts.localization.play_locale_routes import load_game_routes, load_representatives, resolve_game_block
 
 ARB_DIR = APP / "lib" / "l10n"
 ASSET_DIR = APP / "assets"
@@ -85,7 +86,7 @@ GAMES = {
 GROUPS = {
     "classic": (["rockPaper", "oddsEvens", "ticTacToe", "diceDuel", "connectFour", "slidingTicTacToe", "secretSum", "barrierRace"], "icons/ui_grid_on.webp"),
     "cards": (["poker", "higherLower", "cardMatch", "blackjack", "brisca"], "icons/ui_style.webp"),
-    "reaction": (["pong", "tapRace", "trafficLight", "perfectTimer", "cumulativeTimer", "precision"], "icons/ui_traffic.webp"),
+    "reaction": (["pong", "tapRace", "trafficLight", "perfectTimer", "cumulativeTimer", "precision", "beerPong", "darts"], "icons/ui_traffic.webp"),
     "observation": (["memory", "wanted"], "icons/ui_center_focus_strong.webp"),
     "physical": (["thumbWar", "armWrestle", "squatDuel", "pushUpDuel", "flexibilityDuel", "floorRaceDuel"], "icons/ui_gps_fixed.webp"),
     "social": (["staring", "highFive", "jokeDuel", "paranormalStoryDuel", "objectFlirtDuel"], "icons/ui_extension.webp"),
@@ -142,8 +143,9 @@ def validate_runtime_schema():
     match = re.search(r"\bversusGroups\s*=\s*<String, String>\{([^}]+)\}", source)
     actual = dict(re.findall(r"'([^']+)':\s*'([^']+)'", match[1])) if match else {}
     expected = {mode: group for group, (members, _) in GROUPS.items() for mode in members}
-    if actual != expected or len(expected) != 33:
-        raise ValueError("Versus grouping and Dart reporter differ")
+    member_count = sum(len(members) for members, _ in GROUPS.values())
+    if actual != expected or member_count != len(expected):
+        raise ValueError("Versus grouping and Dart reporter differ or contain duplicates")
     enum_source = (APP / "lib" / "screens" / "versus" / "versus_challenge.dart").read_text(encoding="utf-8")
     enum_body = re.search(r"enum VersusChallenge\s*\{([^;]+);", enum_source)
     if not enum_body or set(re.findall(r"\b\w+\b", enum_body[1])) != set(expected):
@@ -162,7 +164,20 @@ class Localizer:
             raise ValueError(f"Unsupported Play Console locale: {locale}")
         self.locale = locale
         self.words = LABELS[base]
-        self.arb = load_non_ios_arb(ARB_DIR / f"app_{base}.arb")
+        if base == "zh_Hant":
+            # Traditional Chinese is a script-specific block, not a generic
+            # app_zh_Hant.arb file. Resolve the same block as the application.
+            routes_source = (APP / "lib" / "l10n" / "locale_routes.dart").read_text(encoding="utf-8")
+            representatives = load_representatives(routes_source)
+            block = resolve_game_block(
+                "zh_Hant_HK" if locale == "zh-HK" else "zh_Hant_TW",
+                load_game_routes(routes_source), set(representatives)
+            )
+            if not block.startswith("zh_Hant"):
+                raise ValueError(f"{locale}: no Traditional Chinese game block")
+            self.arb = load_block_arb(ARB_DIR, block)
+        else:
+            self.arb = load_non_ios_arb(ARB_DIR / f"app_{base}.arb")
         # Respect regional wording when the game's corresponding ARB exists.
         # Regional ARBs are partial overlays; missing keys inherit the base.
         regional = ARB_DIR / f"app_{locale.replace('-', '_')}.arb"
