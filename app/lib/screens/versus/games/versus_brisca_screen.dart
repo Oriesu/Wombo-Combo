@@ -2,6 +2,7 @@ import 'dart:async' show unawaited;
 import 'package:flutter/material.dart';
 
 import '../../../common/app_accessibility.dart';
+import '../../../common/card_flip_transition.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../common/player/player_name.dart';
@@ -24,32 +25,34 @@ class VersusBriscaScreen extends StatefulWidget {
   State<VersusBriscaScreen> createState() => _VersusBriscaScreenState();
 }
 
-class _VersusBriscaScreenState extends State<VersusBriscaScreen> {
+class _VersusBriscaScreenState extends State<VersusBriscaScreen> with CardFlipTransition<VersusBriscaScreen> {
   late final _match = BriscaMatch.shuffled();
   bool _started = false;
   bool _handVisible = false;
 
   void _start() {
-    unawaited(AppAudioController.instance.playCardFlipUntilMidpoint());
-    setState(() => _started = true);
+    if (flippingCard || _started) return;
+    unawaited(flipCardTo(() => _started = true));
   }
 
   void _play(int index) {
-    if (!_handVisible) return;
+    if (!_handVisible || flippingCard || _match.finished || _match.trickWinner != null) return;
     final player = _match.turn;
-    if (!_match.play(player, index)) return;
-    unawaited(AppAudioController.instance.playCardFlipUntilMidpoint());
-    setState(() => _handVisible = false);
+    if (index < 0 || index >= _match.hand(player).length) return;
+    unawaited(flipCardTo(() {
+      _match.play(player, index);
+      _handVisible = false;
+    }));
   }
 
   void _revealHand() {
-    unawaited(AppAudioController.instance.playCardFlipUntilMidpoint());
-    setState(() => _handVisible = true);
+    if (flippingCard) return;
+    unawaited(flipCardTo(() => _handVisible = true));
   }
 
   void _nextTrick() {
-    unawaited(AppAudioController.instance.playCardFlipUntilMidpoint());
-    setState(_match.nextTrick);
+    if (flippingCard) return;
+    unawaited(flipCardTo(_match.nextTrick));
   }
 
   String _suit(BuildContext context, String suit) => switch (suit) {
@@ -155,7 +158,7 @@ class _VersusBriscaScreenState extends State<VersusBriscaScreen> {
             runSpacing: 8,
             children: [
               for (var index = 0; index < hand.length; index++)
-                _card(context, hand[index], height, onTap: () => _play(index))
+                _card(context, hand[index], height, onTap: flippingCard ? null : () => _play(index))
             ]
           )
         ],
@@ -168,7 +171,7 @@ class _VersusBriscaScreenState extends State<VersusBriscaScreen> {
           ],
           ElevatedButton(
             style: GameActionButton.versusStyle(context, player: _match.turn),
-            onPressed: pendingNext ? () {
+            onPressed: flippingCard ? null : pendingNext ? () {
               AppAudioController.instance.playTick();
               _nextTrick();
             } : _revealHand,

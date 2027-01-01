@@ -8,6 +8,7 @@ import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/screen_components.dart';
+import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../l10n/l10n.dart';
 import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
@@ -72,9 +73,12 @@ class _DartsScreenState extends State<VersusDartsScreen> {
     if (!_started || _showResult || _game.finished) return;
     final reduced = AppAccessibility.reduceMotion(context);
     if (_lockedX == null) {
+      final x = _axis(true, reduced);
+      final elapsed = _clock.elapsedMilliseconds;
+      AppAudioController.instance.playTick();
       setState(() {
-        _lockedX = _axis(true, reduced);
-        _verticalStartMs = _clock.elapsedMilliseconds;
+        _lockedX = x;
+        _verticalStartMs = elapsed;
       });
       return;
     }
@@ -84,6 +88,7 @@ class _DartsScreenState extends State<VersusDartsScreen> {
     final player = _game.player;
     final hit = _game.shoot(point.dx, point.dy);
     if (hit == null) return;
+    AppAudioController.instance.playTick();
     setState(() {
       _lastPlayer = player;
       _lastPoint = point;
@@ -94,6 +99,7 @@ class _DartsScreenState extends State<VersusDartsScreen> {
 
   void _continue() {
     if (!_showResult || _game.finished) return;
+    AppAudioController.instance.playTick();
     if (_game.waitingForNext) _game.nextPlayer();
     setState(() {
       _showResult = false;

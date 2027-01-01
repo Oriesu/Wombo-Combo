@@ -52,7 +52,10 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     await tester.runAsync(() => GameData.ensureLoaded(const Locale('en')));
     await tester.pumpWidget(MaterialApp(
-      builder: (_, child) => DefaultAssetBundle(bundle: AppEventThemeController.instance.bundle, child: child!),
+      builder: (context, child) => DefaultAssetBundle(
+        bundle: AppEventThemeController.instance.bundle,
+        child: MediaQuery(data: MediaQuery.of(context).copyWith(disableAnimations: true), child: child!)
+      ),
       home: const GamesScreen()
     ));
     final grid = tester.widget<GridView>(find.byKey(const ValueKey('games_minigames_grid')));

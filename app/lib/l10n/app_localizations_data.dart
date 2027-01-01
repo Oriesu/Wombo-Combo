@@ -743,8 +743,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Qunxa kaasitte",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "maysole amol anaakar. iyyaay taaqubem? maysole, digir gacteh tan digir abeynit, akkek anaakar gacteh tan digir abeynit.",
+      "versusTextDrinkingPrompt": "maysole amol anaakar. iyyaay taaqubem? Digir gacteh tan digir abeynit, akkek anaakar gacteh tan digir abeynit.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Qangara geytam dudde week hinnay maxcanna qagitta num isi figgaan inkih uqubay"
   },
@@ -1319,7 +1318,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "rouletteModeShots": "Shot",
     if (includesDrinkingPrompts)
       "versusTextDrinkingPrompt":
-        "Taruhan bak pemenang. Soe nyang jep? Nyang meunang, awak meu'en nyang taloe lam meu'en, atawa awak meu'en nyang taloe lam taruhan.",
+        "Taruhan bak pemenang. Soe nyang jep? Awak meu'en nyang taloe lam meu'en, atawa awak meu'en nyang taloe lam taruhan.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Soe nyang hana jeuet jipike saboh atawa jiulang nyang ka jeut jipeugah, jép abéh asoe glah jih"
   },
@@ -1865,7 +1864,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Sopies",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Wed op die wenner. Die wenner, die spelers wat die wedstryd verloor, of dié wat die weddenskap verloor, drink.",
+      "versusTextDrinkingPrompt": "Wed op die wenner. Die spelers wat die wedstryd verloor of die weddenskap verloor, drink.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Wie niks meer kan uitdink of iets herhaal nie, maak hul glas leeg"
   },
@@ -2420,8 +2419,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "rouletteModeShots": "Nsa nkuruwa nketewa",
     if (includesDrinkingPrompts)
       "versusTextDrinkingPrompt":
-        "Fa kyakyatow to nea odi nkonim no so. Hena na ɔnom nsa? Nea odi nkonim, agodifo a wodi nkogu wɔ agoru no mu, anaa agodifo a wɔhwere kyakyat"
-        "ow no.",
+        "Fa kyakyatow to nea odi nkonim no so. Hena na ɔnom nsa? Agodifo a wodi nkogu wɔ agoru no mu, anaa agodifo a wɔhwere kyakyatow no.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Obi a onnya bi nka anaa ɔsan ka nea wɔaka dedaw no nnom ne kuruwa no nyinaa"
   },
@@ -2941,7 +2939,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ትናንሽ የመጠጥ ብርጭቆዎች",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "በአሸናፊው ላይ ውርርድ. ማን ይጠጣል? አሸናፊው፣ በጨዋታው የተሸነፉ ተጫዋቾች ወይም በውርርድ የተሸነፉ ተጫዋቾች።",
+      "versusTextDrinkingPrompt": "በአሸናፊው ላይ ውርርድ. ማን ይጠጣል? በጨዋታው የተሸነፉ ተጫዋቾች ወይም በውርርድ የተሸነፉ ተጫዋቾች።",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "አዲስ ያልተናገረ ወይም የደገመ ብርጭቆውን ይጨርስ"
   },
@@ -3509,7 +3507,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "كؤوس صغيرة",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "راهنوا على الفائز. يشرب الفائز، أو يشرب اللاعبون الذين يخسرون اللعبة أو الرهان.",
+      "versusTextDrinkingPrompt": "راهنوا على الفائز. يشرب اللاعبون الذين يخسرون اللعبة أو الرهان.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "من لا يجد إجابة جديدة أو يكرر إجابة سابقة يُنهي مشروبه."
   },
@@ -4056,7 +4054,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "শ্বট",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "বিজয়ীৰ ওপৰত বাজি ধৰিব। কোনে মদ খায়? বিজয়ী, খেলত পৰাস্ত হোৱা খেলুৱৈ বা বাজিত পৰাস্ত হোৱা খেলুৱৈ।",
+      "versusTextDrinkingPrompt": "বিজয়ীৰ ওপৰত বাজি ধৰিব। কোনে মদ খায়? খেলত পৰাস্ত হোৱা খেলুৱৈ বা বাজিত পৰাস্ত হোৱা খেলুৱৈ।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "যিয়ে নতুন নাম ক'ব নোৱাৰে বা পুনৰায় কয়, নিজৰ গিলাচ শেষ কৰিব"
   },
@@ -4611,7 +4609,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "विजेता पर दांव लगावा। कौन पियत है? विजेता, खिलाड़ी जे खेल हार जात हैं, या खिलाड़ी जे दांव हार जात हैं।",
+      "versusTextDrinkingPrompt": "विजेता पर दांव लगावा। कौन पियत है? खिलाड़ी जे खेल हार जात हैं, या खिलाड़ी जे दांव हार जात हैं।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जे कउनो जवाब न सोच पावै या दोहरावै, ऊ आपन ड्रिंक खतम करी"
   },
@@ -5154,7 +5152,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Qədəhlər",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Qalibə mərc edin. Kim içir? Qalib, oyunu itirən oyunçular və ya bahisi itirən oyunçular.",
+      "versusTextDrinkingPrompt": "Qalibə mərc edin. Kim içir? Oyunu itirən oyunçular və ya bahisi itirən oyunçular.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Heç nə tapa bilməyən və ya deyiləni təkrarlayan içkisini bitirir"
   },
@@ -5718,8 +5716,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شاٹ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "فاتح ءِ سرا شرط بندی کن اِت۔ کئے پیئت؟ فاتح، ھما کھڈکار کہ گوازی ءَ ہار کن اَنت، یا ھما کھڈکار کہ شرط ءَ ہار کن اَنت۔",
+      "versusTextDrinkingPrompt": "فاتح ءِ سرا شرط بندی کن اِت۔ کئے پیئت؟ ھما کھڈکار کہ گوازی ءَ ہار کن اَنت، یا ھما کھڈکار کہ شرط ءَ ہار کن اَنت۔",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "هرکس که گپے نزانت یا یکے ءَ باز گۆشیت، وتی گلاس ءَ سرجم نوشیت"
   },
@@ -6277,7 +6274,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Amakompe ayanono aya bwalwa",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Ukubebeta pa wacimfya. Ni bani abamwa? Uwacimfya, abakubelenga abaonaika, nelyo abakubelenga abaonaula ukubebeta.",
+      "versusTextDrinkingPrompt": "Ukubebeta pa wacimfya. Ni bani abamwa? Abakubelenga abaonaika, nelyo abakubelenga abaonaula ukubebeta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Uushishiba icakulanda nangu uwabwekeshapo alingile ukupwisha ifili mu kombe lyakwe"
   },
@@ -6831,7 +6828,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Шотове",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Заложете на победителя. Пие победителят или тези, които загубят играта или залога.",
+      "versusTextDrinkingPrompt": "Заложете на победителя. Пият тези, които загубят играта или залога.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Който не се сети или повтори, си допива питието"
   },
@@ -7388,7 +7385,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "विजेता पर दांव लगाईं. के पीयेला? जीते वाला, खेल हारल खिलाड़ी, भा दांव हार जाए वाला खिलाड़ी.",
+      "versusTextDrinkingPrompt": "विजेता पर दांव लगाईं. के पीयेला? खेल हारल खिलाड़ी, भा दांव हार जाए वाला खिलाड़ी.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जेकरा जवाब ना सूझे चाहे पुरान जवाब फेर बोले ऊ आपन गिलास खतम करी"
   },
@@ -7969,7 +7966,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Pari kɛ setigi kan. Jɔn bɛ min? Setigi, ntolatanna minnu bɔnɛna tulon na, walima ntolatanna minnu bɔnɛna pari la.",
+      "versusTextDrinkingPrompt": "Pari kɛ setigi kan. Jɔn bɛ min? Ntolatanna minnu bɔnɛna tulon na, walima ntolatanna minnu bɔnɛna pari la.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Min ma se ka jaabi di walima min ye jaabi kɔrɔ fɔ kokura, o ka a ka minni ban"
   },
@@ -8513,7 +8510,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "শট",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "বিজয়ীর ওপর বাজি ধরুন। বিজয়ী পান করবে, অথবা যারা খেলা বা বাজি হারবে তারা পান করবে।",
+      "versusTextDrinkingPrompt": "বিজয়ীর ওপর বাজি ধরুন। যারা খেলা বা বাজি হারবে তারা পান করবে।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "যে আটকে যাবে বা রিপিট করবে, সে নিজের পানীয়টা শেষ করবে"
   },
@@ -9074,7 +9071,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ཆང་ཕོར་ཆུང་ཆུང་།",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "རྒྱལ་མཁན་ལ་རྒྱན་ཞོག ། རྒྱལ་མཁན་ནམ་རྩེད་མོ་ཕམ་པའམ་རྒྱན་ཤོར་བའི་རྩེད་མོ་བ་ཚོས་འཐུང་དགོས།",
+      "versusTextDrinkingPrompt": "རྒྱལ་མཁན་ལ་རྒྱན་ཞོག ། རྩེད་མོ་ཕམ་པའམ་རྒྱན་ཤོར་བའི་རྩེད་མོ་བ་ཚོས་འཐུང་དགོས།",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ལན་བཤད་མ་ཐུབ་མཁན་ནམ་ལན་བསྐྱར་བཤད་མཁན་གྱིས་རང་གི་བཏུང་བ་འཐུང་ཚར་བར་བྱ།"
   },
@@ -9650,8 +9647,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शटफोर",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "देरहायारिखौ रां दोन। देरहायारिया लोंगोन, एबा गेलेनायाव जेननाय गेलेग्राफोरा एबा रां दोननायाव जेननाय गेलेग्राफोरा लोंगोन।",
+      "versusTextDrinkingPrompt": "देरहायारिखौ रां दोन। गेलेनायाव जेननाय गेलेग्राफोरा एबा रां दोननायाव जेननाय गेलेग्राफोरा लोंगोन।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जाय फिननाय मोननो हाया एबा एखे फिननायखौ फिन बुंयो, बियो गावनि ग्लास लोंफोजोबथों"
   },
@@ -10187,7 +10183,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Xarrups",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Aposteu pel guanyador. Beu el guanyador, qui perdi el joc o qui perdi l’aposta.",
+      "versusTextDrinkingPrompt": "Aposteu pel guanyador. Beuen els qui perdin el joc o l’aposta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Qui no en sàpiga cap més o repeteixi s'acaba la copa"
   },
@@ -10750,7 +10746,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "rouletteModeShots": "Mga shot",
     if (includesDrinkingPrompts)
       "versusTextDrinkingPrompt":
-        "Pusta sa nakadaog. Kinsay muinom? Ang mananaog, ang mga magdudula nga mapildi sa dula, o ang mga magdudula nga mapildi sa pusta.",
+        "Pusta sa nakadaog. Kinsay muinom? Ang mga magdudula nga mapildi sa dula, o ang mga magdudula nga mapildi sa pusta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ang dili makatubag o mosubli sa tubag nga nasulti na maghurot sa iyang ilimnon"
   },
@@ -11309,7 +11305,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شۆت",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "گرەو لەسەر براوە بکە. کێ دەخواتەوە؟ براوە، ئەو یاریزانانەی یارییەکە دەدۆڕێن، یان ئەو یاریزانانەی گرەوەکە دەدۆڕێن.",
+      "versusTextDrinkingPrompt": "گرەو لەسەر براوە بکە. کێ دەخواتەوە؟ ئەو یاریزانانەی یارییەکە دەدۆڕێن، یان ئەو یاریزانانەی گرەوەکە دەدۆڕێن.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "هەر کەسێک نەیزانی دانەیەک بڵێت یان دووبارەی کردەوە دەبێت پەرداخەکەی تەواو بکات"
   },
@@ -11873,8 +11869,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "parye lo sa ki gannyen. lekel ki bwar? sa ki gannyen, bann zwer ki perdi sa zwe, oubyen bann zwer ki perdi sa paryaz.",
+      "versusTextDrinkingPrompt": "parye lo sa ki gannyen. lekel ki bwar? Bann zwer ki perdi sa zwe, oubyen bann zwer ki perdi sa paryaz.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Sa ki pa konn larepons oubyen ki repet en larepons i fini son ver"
   },
@@ -12429,7 +12424,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Panáky",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Vsaďte si na vítěze. Pije vítěz, nebo ti, kdo prohrají hru či sázku.",
+      "versusTextDrinkingPrompt": "Vsaďte si na vítěze. Pijí ti, kdo prohrají hru či sázku.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kdo si nevzpomene na nic nového nebo něco zopakuje, vypije sklenici do dna"
   },
@@ -12973,7 +12968,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Sats på vinderen. Vinderen drikker, eller også drikker de, der taber spillet eller væddemålet.",
+      "versusTextDrinkingPrompt": "Sats på vinderen. De, der taber spillet eller væddemålet, drikker.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Den, der ikke kan komme på noget nyt eller gentager noget, bunder glasset"
   },
@@ -13515,8 +13510,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Wettet auf den Gewinner. Entweder trinkt der Gewinner, oder diejenigen, die das Spiel oder die Wette verlieren, trinken.",
+      "versusTextDrinkingPrompt": "Wettet auf den Gewinner. Wer das Spiel oder die Wette verliert, trinkt.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Wer nichts mehr weiß oder etwas wiederholt, trinkt sein Glas leer"
   },
@@ -14088,7 +14082,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shotey",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Araŋ ma nooru daŋ boro kaŋ ga hin se. Boro kaŋ ga hin ga haŋ, wala ciyako kaŋ ga ciyari wala nooru zaama ga haŋ.",
+      "versusTextDrinkingPrompt": "Araŋ ma nooru daŋ boro kaŋ ga hin se. ciyako kaŋ ga ciyari wala nooru zaama ga haŋ.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Boro kaŋ mana hin ka sanni fo ci wala na ye ka sanney ci ma nga haŋyaŋ banandi"
   },
@@ -14648,7 +14642,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "विजेता पर दांव लगाओ। कुन पींदा ऐ? विजेता, खेल हारने आले खिडाड़ी, या दांव हारने आले खिडाड़ी।",
+      "versusTextDrinkingPrompt": "विजेता पर दांव लगाओ। कुन पींदा ऐ? खेल हारने आले खिडाड़ी, या दांव हारने आले खिडाड़ी।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जिसगी कोई जवाब नेईं सुझदा जां ओह् दोहरांदा ऐ, ओह् अपना गिलास खत्म करै"
   },
@@ -15225,8 +15219,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ޝޮޓުތައް",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "މޮޅުވާ ފަރާތަށް ބެޓް ކުރާށެވެ. ކާކު ބޯނީ؟ މޮޅުވާ ކުޅުންތެރިން، މެޗުން ބަލިވާ ކުޅުންތެރިން ނުވަތަ ބެޓް ބަލިވާ ކުޅުންތެރިން.",
+      "versusTextDrinkingPrompt": "މޮޅުވާ ފަރާތަށް ބެޓް ކުރާށެވެ. ކާކު ބޯނީ؟ މެޗުން ބަލިވާ ކުޅުންތެރިން ނުވަތަ ބެޓް ބަލިވާ ކުޅުންތެރިން.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "އެއްޗެއް ވިސްނަން ނޭނގޭ ނޫނީ ކުރިން ބުނި އެއްޗެއް ބުނާ މީހާ އަމިއްލަ ގިލާސް ބޯ ނިމާލާނެ"
   },
@@ -15790,7 +15783,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ཆང་ཕོར་ཆུང་ཀུ།",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "རྒྱལ་ཁ་ཐོབ་མི་ལུ་རྒྱན་བཙུགས། རྒྱལ་ཁ་ཐོབ་མི་གིས་འཐུང་ནི་ཡང་ན་རྩེདམོ་དང་རྒྱན་ཕམ་མི་རྩེད་འགྲན་པ་ཚུ་གིས་འཐུང་ནི།",
+      "versusTextDrinkingPrompt": "རྒྱལ་ཁ་ཐོབ་མི་ལུ་རྒྱན་བཙུགས། རྩེདམོ་དང་རྒྱན་ཕམ་མི་རྩེད་འགྲན་པ་ཚུ་གིས་འཐུང་ནི།",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "མ་དྲན་པའམ་ལོག་སླབ་མི་གིས་རང་གི་འཐུང་ཆས་ཚར་རྫོགས་འཐུང།"
   },
@@ -16357,8 +16350,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Aha kpluviwo",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Da tsatsa ɖe amesi aɖu dzi la dzi. Amekae noa aha? Ame si ɖu dzi, fefewɔla siwo da le fefea me, alo fefewɔla siwo bu le tsatsadadaa me.",
+      "versusTextDrinkingPrompt": "Da tsatsa ɖe amesi aɖu dzi la dzi. Fefewɔla siwo da le fefea me, alo fefewɔla siwo bu le tsatsadadaa me, noa aha.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ne ame aɖe mate ŋu agblɔ ɖekae o alo wògblɔ si woagblɔ xoxo la, ano eƒe aha wu enu"
   },
@@ -16916,7 +16908,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Σφηνάκια",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Στοιχηματίστε στον νικητή. Πίνει ο νικητής ή όσοι χάσουν το παιχνίδι ή το στοίχημα.",
+      "versusTextDrinkingPrompt": "Στοιχηματίστε στον νικητή. Πίνουν όσοι χάσουν το παιχνίδι ή το στοίχημα.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Όποιος δεν βρίσκει απάντηση ή επαναλαμβάνει, τελειώνει το ποτό του"
   },
@@ -17460,7 +17452,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Bet on the winner. The winner drinks, or the players who lose the game or the bet drink.",
+      "versusTextDrinkingPrompt": "Bet on the winner. The players who lose the game or the bet drink.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Anyone who cannot think of one or repeats one finishes their drink"
   },
@@ -18004,7 +17996,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Chupitos",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Apostad por el ganador. Beben el ganador, quienes pierdan el juego o quienes pierdan la apuesta.",
+      "versusTextDrinkingPrompt": "Apostad por el ganador. Beben quienes pierdan el juego o la apuesta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el vaso"
   },
@@ -18548,7 +18540,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Pitsid",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Panustage võitjale. Joob kas võitja, mängu kaotanud mängijad või panuse kaotanud mängijad.",
+      "versusTextDrinkingPrompt": "Panustage võitjale. Joovad mängu või panuse kaotanud mängijad.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kes ei oska jätkata või kordab, joob oma joogi lõpuni"
   },
@@ -19093,7 +19085,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شات‌ها",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "روی برنده شرط ببندید. برنده می‌نوشد، یا کسانی که بازی یا شرط را می‌بازند می‌نوشند.",
+      "versusTextDrinkingPrompt": "روی برنده شرط ببندید. کسانی که بازی یا شرط را می‌بازند می‌نوشند.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "هرکی چیزی یادش نیاد یا تکراری بگه، لیوان مشروبش رو تموم می‌کنه"
   },
@@ -19659,7 +19651,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Kaasuuji pamari",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Bet e dow keɓɗo. Hol yaroowo? Jaaliiɗo, fiyooɓe ɓe ŋakkiraa fijo ngoo, walla fiyooɓe ɓe ŋakkiraa bettere ndee.",
+      "versusTextDrinkingPrompt": "Bet e dow keɓɗo. Hol yaroowo? Fiyooɓe ɓe ŋakkiraa fijo ngoo, walla fiyooɓe ɓe ŋakkiraa bettere ndee.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kala mo waawaa miijude gooto walla ruttinii gooto fof gasnata yarooje mum"
   },
@@ -20206,7 +20198,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shotit",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Lyökää vetoa voittajasta. Voittaja juo, tai pelin tai vedon hävinneet juovat.",
+      "versusTextDrinkingPrompt": "Lyökää vetoa voittajasta. Pelin tai vedon hävinneet juovat.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Se, joka ei keksi uutta tai toistaa jo sanotun, tyhjentää lasinsa"
   },
@@ -20770,7 +20762,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Mga tagay",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Pumusta sa mananalo. Iinom ang panalo, o iinom ang mga natalo sa laro o sa pustahan.",
+      "versusTextDrinkingPrompt": "Pumusta sa mananalo. Iinom ang mga natalo sa laro o sa pustahan.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kapag walang maisip o may naulit, ubusin ang inumin"
   },
@@ -21319,7 +21311,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Sjussar",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Vedda uppá vinnaran. Hvør drekkur? Vinnarin, leikararnir, sum tapa dystin, ella leikararnir, sum tapa veddingina.",
+      "versusTextDrinkingPrompt": "Vedda uppá vinnaran. Hvør drekkur? Leikararnir, sum tapa dystin, ella leikararnir, sum tapa veddingina.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Tann, sum ikki kemur í tankar um fleiri ella endurtekur seg, tømir glasið"
   },
@@ -21894,8 +21886,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Kɔ́pù kpɛví lɛ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Mi ze akwɛ́ do ayihúntɔ́ jí! Mɛ e ɖu ɖò ayihun ɔ jí é na nu, alǒ mɛ e jɛ́ ɖò ayihun ɔ jí é alǒ mɛ e jɛ́ ɖò akwɛ́ jí é na nu.",
+      "versusTextDrinkingPrompt": "Mi ze akwɛ́ do ayihúntɔ́ jí! Mɛ e jɛ́ ɖò ayihun ɔ jí alǒ mɛ e jɛ́ ɖò akwɛ́ jí é na nu.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Mɛ e ma sɔ nu ɖɔ ɖokpó ǎ alo e ɖɔ e ko xó ɔ́ na nu ahan tɔn bǐ"
   },
@@ -22436,7 +22427,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Pariez sur le gagnant. Le gagnant boit, ou bien les joueurs qui perdent la partie ou le pari boivent.",
+      "versusTextDrinkingPrompt": "Pariez sur le gagnant. Les joueurs qui perdent la partie ou le pari boivent.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "La personne qui sèche ou répète une réponse finit son verre"
   },
@@ -22984,8 +22975,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Trago michĩ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Apuesta pe oganáva rehe. Mávapa hoy’u? Pe oganáva, umi oha'ãva operdeva'ekue ñembosarái, térã umi oha'ãva operdeva'ekue apuesta.",
+      "versusTextDrinkingPrompt": "Apuesta pe oganáva rehe. Umi oha'ãva operdeva'ekue ñembosarái térã umi oha'ãva operdeva'ekue apuesta hoy’u.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Pe ndoikuaáiva mba'épa he'íta térã he'íva peteĩ respuesta oje'éma va'ekue ho'u opa iváso"
   },
@@ -23526,7 +23516,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "શૉટ્સ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "વિજેતા પર હોડ. કોણ પીવે છે? વિજેતા, રમત હારી ગયેલા ખેલાડીઓ અથવા શરત હારી ગયેલા ખેલાડીઓ.",
+      "versusTextDrinkingPrompt": "વિજેતા પર હોડ. કોણ પીવે છે? રમત હારી ગયેલા ખેલાડીઓ અથવા શરત હારી ગયેલા ખેલાડીઓ.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "જે નવું નામ ન કહી શકે કે દોહરાવે, પોતાનો ગ્લાસ પૂરો કરે"
   },
@@ -24077,8 +24067,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "rouletteModeShots": "Ƙananan kofunan giya",
     if (includesDrinkingPrompts)
       "versusTextDrinkingPrompt":
-        "Bet a kan nasara. Wa yake sha? Wanda ya yi nasara, ’yan wasan da suka yi rashin nasara a wasan, ko kuma ’yan wasan da suka yi rashin nasara"
-        " a fare.",
+        "Bet a kan nasara. Wa yake sha? ’yan wasan da suka yi rashin nasara a wasan, ko kuma ’yan wasan da suka yi rashin nasara a fare.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Wanda ya kasa ko ya maimaita ya ƙarasa abin shansa"
   },
@@ -24610,7 +24599,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "שוטים",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "המרו על המנצח. המנצח שותה, או שהשחקנים שמפסידים במשחק או בהימור שותים.",
+      "versusTextDrinkingPrompt": "המרו על המנצח. השחקנים שמפסידים במשחק או בהימור שותים.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "מי שנתקע או חוזר על תשובה שכבר נאמרה — מסיים את הכוס"
   },
@@ -25156,7 +25145,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट्स",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "विजेता पर दाँव लगाओ। विजेता पिएगा, या खेल अथवा दाँव हारने वाले खिलाड़ी पिएँगे।",
+      "versusTextDrinkingPrompt": "विजेता पर दाँव लगाओ। खेल अथवा दाँव हारने वाले खिलाड़ी पिएँगे।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जो नया जवाब न दे पाए या दोहरा दे, अपना गिलास खत्म करे"
   },
@@ -25709,7 +25698,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Čašice",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Kladite se na pobjednika. Pije pobjednik ili oni koji izgube igru ili okladu.",
+      "versusTextDrinkingPrompt": "Kladite se na pobjednika. Piju oni koji izgube igru ili okladu.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Tko ne zna dalje ili ponovi nešto, ispija čašu"
   },
@@ -26244,7 +26233,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Ti vè alkòl",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Parye sou gayan an. Ki moun ki bwè? Gayan an, jwè yo ki pèdi jwèt la, oswa jwè yo ki pèdi parye a.",
+      "versusTextDrinkingPrompt": "Parye sou gayan an. Ki moun ki bwè? Jwè yo ki pèdi jwèt la oswa jwè yo ki pèdi parye a.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Moun ki pa jwenn youn oswa ki repete yon repons fini bwason li"
   },
@@ -26797,7 +26786,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Felesek",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Fogadjatok a győztesre. A győztes iszik, vagy azok, akik elveszítik a játékot vagy a fogadást.",
+      "versusTextDrinkingPrompt": "Fogadjatok a győztesre. Azok isznak, akik elveszítik a játékot vagy a fogadást.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Aki nem tud újat vagy ismétel, kiissza az italát"
   },
@@ -27350,7 +27339,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "rouletteModeShots": "Բաժակներ",
     if (includesDrinkingPrompts)
       "versusTextDrinkingPrompt":
-        "Խաղադրույք կատարեք հաղթողի վրա. Ո՞վ է խմում: Հաղթողը, խաղացողները, ովքեր պարտվում են խաղը, կամ խաղացողները, ովքեր պարտվում են խաղադրույքը:",
+        "Խաղադրույք կատարեք հաղթողի վրա. Ո՞վ է խմում: խաղացողները, ովքեր պարտվում են խաղը, կամ խաղացողները, ովքեր պարտվում են խաղադրույքը:",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Չիմացողը կամ կրկնողը վերջացնում է իր խմիչքը"
   },
@@ -27901,7 +27890,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Sloki",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Bertaruhlah pada pemenang. Pemenang minum, atau pemain yang kalah dalam permainan atau taruhan minum.",
+      "versusTextDrinkingPrompt": "Bertaruhlah pada pemenang. Pemain yang kalah dalam permainan atau taruhan minum.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Yang nggak kepikiran atau mengulang jawaban harus menghabiskan minumannya"
   },
@@ -28453,7 +28442,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Obere iko mmanya",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Kụọrọ onye ga-emeri nzọ. Onye mmeri ga-aṅụ, ma ọ bụ ndị egwuregwu tụfuru egwuregwu ma ọ bụ nzọ ga-aṅụ.",
+      "versusTextDrinkingPrompt": "Kụọrọ onye ga-emeri nzọ. Ndị egwuregwu tụfuru egwuregwu ma ọ bụ nzọ ga-aṅụ.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Onye enweghị ihe ọzọ ọ ga-ekwu ma ọ bụ kwughachi ihe e kwuru ga-emechaa drink ya niile"
   },
@@ -28977,7 +28966,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ꎧꌺ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "ꊋꑌꌠꊿꇬꈨꈨꉉ！ꊋꑌꌠꊿꎧꅝ，ꀋꃅꈩꀜꇬꈔꌠꊿꎧꅝ，ꀋꃅꈨꈨꇬꈔꌠꊿꎧꅝ。",
+      "versusTextDrinkingPrompt": "ꊋꑌꌠꊿꇬꈨꈨꉉ！ꀋꃅꈩꀜꇬꈔꌠꊿꎧꅝ，ꀋꃅꈨꈨꇬꈔꌠꊿꎧꅝ。",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ꊿꇫꉘꀋꇉꅀꀱꌊꇫꅝꌠꆏ，ꊨꏦꎧꅝꌐꀐ"
   },
@@ -29522,7 +29511,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Skot",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Veðjaðu á sigurvegarann. Hver drekkur? Sigurvegarinn, leikmennirnir sem tapa leiknum eða þeir sem tapa veðmálinu.",
+      "versusTextDrinkingPrompt": "Veðjaðu á sigurvegarann. Hver drekkur? Leikmennirnir sem tapa leiknum eða veðmálinu.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Sá sem festist eða endurtekur sig klárar áfengisdrykkinn sinn"
   },
@@ -30062,7 +30051,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Scommettete sul vincitore. Beve il vincitore, oppure bevono i giocatori che perdono la partita o la scommessa.",
+      "versusTextDrinkingPrompt": "Scommettete sul vincitore. Bevono i giocatori che perdono la partita o la scommessa.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Chi non ne sa più o ripete una risposta finisce il bicchiere"
   },
@@ -30568,7 +30557,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ショット",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "勝者に賭けよう。勝者、またはゲームや賭けに負けた人が飲みます。",
+      "versusTextDrinkingPrompt": "勝者に賭けよう。ゲームや賭けに負けた人が飲みます。",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "思いつかないか、既出を言った人は飲み干す"
   },
@@ -31115,7 +31104,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Pasang taruhan marang sing menang. Sing menang, sing kalah ing dolanan, utawa sing kalah taruhan ngombe.",
+      "versusTextDrinkingPrompt": "Pasang taruhan marang sing menang. Sing kalah ing dolanan utawa sing kalah taruhan ngombe.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Sapa sing ora bisa mikir jawaban utawa mbaleni jawaban sing wis disebut kudu ngentekake ombene"
   },
@@ -31666,8 +31655,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "შოტები",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "ფსონი გამარჯვებულზე. ვინ სვამს? გამარჯვებული, მოთამაშეები, რომლებიც წააგებენ თამაშს, ან მოთამაშეები, რომლებიც წააგებენ ფსონს.",
+      "versusTextDrinkingPrompt": "ფსონი გამარჯვებულზე. ვინ სვამს? მოთამაშეები, რომლებიც წააგებენ თამაშს, ან მოთამაშეები, რომლებიც წააგებენ ფსონს.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ვინც ვერ გაიხსენებს ან გაიმეორებს, თავის ალკოჰოლურ სასმელს ბოლომდე სვამს"
   },
@@ -32239,8 +32227,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shotlar",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Jeńimpazǵa pul tigiń. Jeńimpaz ishedi, yamasa oyında utılǵan oyınshılar yamasa pul tikkeninde utılǵan oyınshılar ishedi.",
+      "versusTextDrinkingPrompt": "Jeńimpazǵa pul tigiń. Oyında utılǵan oyınshılar yamasa pul tikkeninde utılǵan oyınshılar ishedi.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Bir juwap taba almaǵan yamasa aytılǵan juwaptı tákirarlaǵan adam ishimligin aqırına shekem ishedi"
   },
@@ -32807,7 +32794,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Errit pari ɣef win ara yerbeḥ. Win i yerbḥen ad isew, neɣ imurar i yexsren urar neɣ pari ad swen.",
+      "versusTextDrinkingPrompt": "Errit pari ɣef win ara yerbeḥ. Imurar i yexsren urar neɣ pari ad swen.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Win ur d-nettaf ara tiririt neɣ iɛawden yiwet, ad isew ayen yellan deg tqḍuḥt-is"
   },
@@ -33393,8 +33380,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot ni",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Awng dang ai wa hpe bet galaw u. Kadai lu ai kun? Awng dang ai wa, sum mat ai player ni, shing nrai, bet sum mat ai player ni.",
+      "versusTextDrinkingPrompt": "Awng dang ai wa hpe bet galaw u. Kadai lu ai kun? Sum mat ai player ni, shing nrai, bet sum mat ai player ni.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ga n tam lu ai wa shing n rai bai tsun ai wa gaw shi a gawm ngut hkra lu ra ai"
   },
@@ -33956,7 +33942,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Aposta na kel ki ta ganha. Ken ki ta bebi? Kel ki ganha, kes ki perde jogu ô kes ki perde aposta.",
+      "versusTextDrinkingPrompt": "Aposta na kel ki ta ganha. Ken ki ta bebi? Kes ki perde jogu ô kes ki perde aposta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ken ki ka konsigi pensa na un ô ki ripiti un, ta kaba se bebida"
   },
@@ -34543,8 +34529,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Bet na muntu yina nungaka. Nani ke nwaka? Muntu me nunga, ba nsaka yina me konda nsaka, to ba nsaka yina me konda mbongo.",
+      "versusTextDrinkingPrompt": "Bet na muntu yina nungaka. Nani ke nwaka? Ba nsaka yina me konda nsaka, to ba nsaka yina me konda mbongo.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Muntu yina ke mona ve mvutu to ke vutula ngogo ya bo me tuba dezia, fwete manisa kopo na yandi"
   },
@@ -35091,7 +35076,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Рюмкалар",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Жеңімпазға бәс тігу. Кім ішеді? Жеңімпаз, ойында жеңілген ойыншылар немесе бәс тігуден ұтылған ойыншылар.",
+      "versusTextDrinkingPrompt": "Жеңімпазға бәс тігу. Кім ішеді? Ойында жеңілген ойыншылар немесе бәс тігуден ұтылған ойыншылар.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Білмей қалған немесе қайталаған адам өз сусынын тауысады"
   },
@@ -35669,8 +35654,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Immiartuaqqat",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Eqquisoq pillugu bet. Kikkut imigassartortarpat? Eqquisoq, sungiusaasut unamminermi ajugaasut, imaluunniit sungiusaasut ajugaasut.",
+      "versusTextDrinkingPrompt": "Ajugaasussaq pillugu eqqorniaritsi. Unammisartut unamminermi imaluunniit eqqorniarnermi ajorsartut imissapput.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Taaguisinnaajunnaartoq imaluunniit uteqqittoq imigassani nungullugu imissaaq"
   },
@@ -36207,7 +36191,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ស្រាមួយកែវតូច",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "ភ្នាល់លើអ្នកឈ្នះ។ អ្នកណាផឹក? អ្នកឈ្នះ អ្នកលេងដែលចាញ់ល្បែង ឬអ្នកលេងដែលចាញ់ការភ្នាល់។",
+      "versusTextDrinkingPrompt": "ភ្នាល់លើអ្នកឈ្នះ។ អ្នកណាផឹក? អ្នកលេងដែលចាញ់ល្បែង ឬអ្នកលេងដែលចាញ់ការភ្នាល់។",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "អ្នកណាគិតមិនចេញ ឬនិយាយឈ្មោះដដែល ត្រូវផឹកភេសជ្ជៈមានអាល់កុលរបស់ខ្លួនឲ្យអស់។"
   },
@@ -36760,7 +36744,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ಶಾಟ್‌ಗಳು",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "ವಿಜೇತರ ಮೇಲೆ ಬಾಜಿ. ಯಾರು ಕುಡಿಯುತ್ತಾರೆ? ವಿಜೇತರು, ಆಟದಲ್ಲಿ ಸೋತ ಆಟಗಾರರು ಅಥವಾ ಪಂತವನ್ನು ಕಳೆದುಕೊಳ್ಳುವ ಆಟಗಾರರು.",
+      "versusTextDrinkingPrompt": "ವಿಜೇತರ ಮೇಲೆ ಬಾಜಿ. ಯಾರು ಕುಡಿಯುತ್ತಾರೆ? ಆಟದಲ್ಲಿ ಸೋತ ಆಟಗಾರರು ಅಥವಾ ಪಂತವನ್ನು ಕಳೆದುಕೊಳ್ಳುವ ಆಟಗಾರರು.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ಹೊಸದು ಹೇಳಲಾಗದವರು ಅಥವಾ ಪುನರಾವರ್ತಿಸಿದವರು ತಮ್ಮ ಗ್ಲಾಸ್ ಮುಗಿಸಬೇಕು"
   },
@@ -37269,7 +37253,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "샷",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "승자에게 내기를 거세요. 승자가 마시거나 게임 또는 내기에서 진 사람들이 마십니다.",
+      "versusTextDrinkingPrompt": "승자에게 내기를 거세요. 게임 또는 내기에서 진 사람들이 마십니다.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "생각이 안 나거나 이미 나온 걸 말하면 자기 잔을 비워"
   },
@@ -37813,7 +37797,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट्स",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "जिखपी मनशाचेर बाजी मारप. कोण पिता? जिखपी, खेळ हारपी खेळगडे वा बाजी हारपी खेळगडे.",
+      "versusTextDrinkingPrompt": "जिखपी मनशाचेर बाजी मारप. कोण पिता? खेळ हारपी खेळगडे वा बाजी हारपी खेळगडे.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जो नवें उत्तर दिवंक शकना वा repeat करता, ताणें आपलो ग्लास सोंपोवचो"
   },
@@ -38363,8 +38347,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Ka sɔ-kau la nuu ɓe a baraa lee ma. Nuu ɓe a baraa lee a kpele, loo pɛlɛ-nuu ɓe a pɛlɛi kula loo a sɔ-kau kula a kpele.",
+      "versusTextDrinkingPrompt": "Ka sɔ-kau la nuu ɓe a baraa lee ma. Pɛlɛ-nuu ɓe a pɛlɛi kula loo a sɔ-kau kula a kpele.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Nuu ɓe a fe woo gbɛtɛ lono loo a woo pɔlɔi bɔ pɔɔ, a a kɔpɔ su ɓe a nɔ kpele nɔ pulu"
   },
@@ -38907,7 +38890,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shɔt drin dɛn",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Bet pan di wan we win. Udat de drink? Di wan we win, di pleya dɛn we lɔs di gem, ɔ di pleya dɛn we lɔs di bet.",
+      "versusTextDrinkingPrompt": "Bet pan di wan we win. Udat de drink? Di pleya dɛn we lɔs di gem, ɔ di pleya dɛn we lɔs di bet.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Udat nɔ ebul fɔ tink bɔt wan ɔ de ripit wan we dɛn dɔn tok fɔ dɔn in drin"
   },
@@ -39463,7 +39446,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شاٹس",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "ژینن وٲلس پٮ۪ٹھ شرط تھٲوِو۔ ژینن وول پیِہ، یا یِم کھیل ہارَن یا شرط ہارَن تِم پیِہ۔",
+      "versusTextDrinkingPrompt": "ژینن وٲلس پٮ۪ٹھ شرط تھٲوِو۔ یِم کھیل ہارَن یا شرط ہارَن تِم پیِہ۔",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "یُس جواب نہٕ زانِ یا دُبارٕ وَنِ، سُہ کَرِ پنُن گلاس خالی"
   },
@@ -40032,8 +40015,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Bet li ser serketî. Kî vedixwe? Serketî, lîstikvanên ku lîstikê winda dikin, an lîstikvanên ku behîsê winda dikin.",
+      "versusTextDrinkingPrompt": "Bet li ser serketî. Kî vedixwe? Lîstikvanên ku lîstikê winda dikin, an lîstikvanên ku behîsê winda dikin.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Yê ku nizane an bersivekê dubare dike qedeha xwe vala dike"
   },
@@ -40581,7 +40563,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Рюмкалар",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Жеңүүчүгө коюм. Ким ичет? Жеңүүчү, оюнду уттурган оюнчулар же коюмду уттурган оюнчулар.",
+      "versusTextDrinkingPrompt": "Жеңүүчүгө коюм. Ким ичет? Оюнду уттурган оюнчулар же коюмду уттурган оюнчулар.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Билбей калган же кайталаган адам стаканын түгөтөт"
   },
@@ -41153,8 +41135,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Wetten op de Gewënner. Wien drénkt? De Gewënner, d'Spiller déi d'Spill verléieren, oder d'Spiller déi d'Wette verléieren.",
+      "versusTextDrinkingPrompt": "Wetten op de Gewënner. Wien drénkt? D'Spiller déi d'Spill verléieren, oder d'Spiller déi d'Wette verléieren.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Wien näischt weess oder eng Äntwert widderhëlt, drénkt säi Glas eidel"
   },
@@ -41711,7 +41692,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Beetingi ku muwanguzi. Ani anywa? Omuwanguzi, abazannyi abafiirwa omuzannyo, oba abazannyi abafiirwa bbeeti.",
+      "versusTextDrinkingPrompt": "Beetingi ku muwanguzi. Ani anywa? Abazannyi abafiirwa omuzannyo, oba abazannyi abafiirwa bbeeti.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Buli atamanyi kyakwogera oba addamu okwogera ekyayogeddwa amaliriza ekyokunywa kye"
   },
@@ -42280,7 +42261,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Pari na moto oyo alongi. Nani amɛlaka masanga? Molongi, basani oyo balongi lisano, to basani oyo babungi pari.",
+      "versusTextDrinkingPrompt": "Pari na moto oyo alongi. Nani amɛlaka masanga? Basani oyo balongi lisano, to basani oyo babungi pari.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Moto nyonso oyo azangi eyano to azongeli eyano amɛla verre na ye nyonso"
   },
@@ -42813,7 +42794,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ເຫຼົ້າຈອກນ້ອຍ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "ວາງເດີມພັນກັບຜູ້ຊະນະ. ໃຜດື່ມ? ຜູ້ຊະນະ, ຜູ້ນຜູ້ທີ່ສູນເສຍເກມ, ຫຼືຜູ້ນຜູ້ທີ່ສູນເສຍການເດີມພັນ.",
+      "versusTextDrinkingPrompt": "ວາງເດີມພັນກັບຜູ້ຊະນະ. ໃຜດື່ມ? ຜູ້ນຜູ້ທີ່ສູນເສຍເກມ, ຫຼືຜູ້ນຜູ້ທີ່ສູນເສຍການເດີມພັນ.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ໃຜຄິດບໍ່ອອກ ຫຼືເວົ້າຊ້ຳ ຕ້ອງດື່ມເຫຼົ້າໃນແກ້ວໃຫ້ໝົດ."
   },
@@ -43372,7 +43353,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Taurelės",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Statykite už nugalėtoją. Geria nugalėtojas, žaidimą pralaimėję žaidėjai arba lažybas pralaimėję žaidėjai.",
+      "versusTextDrinkingPrompt": "Statykite už nugalėtoją. Geria žaidimą arba lažybas pralaimėję žaidėjai.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kas nebesugalvoja arba pakartoja, išgeria visą savo gėrimą."
   },
@@ -43939,7 +43920,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Tutai pari pa mushani ukakonsha. Mushani ukakonsha utoma, nansha bashani bajimija makayo nansha pari batoma.",
+      "versusTextDrinkingPrompt": "Tutai pari pa mushani ukakonsha. Bashani bajimija makayo nansha pari batoma.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Uno uyukile kiandamuna ke to uzongolola kiandamuna manija gilasi wandi"
   },
@@ -44523,7 +44504,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Beta pa mutshimuna. Nnganyi udi unua? Mutshimuna, banayi badi bajimija manaya, anyi banayi badi bajimija diteta.",
+      "versusTextDrinkingPrompt": "Beta pa mutshimuna. Nnganyi udi unua? Banayi badi bajimija manaya, anyi banayi badi bajimija diteta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Muntu udi kayi mua kupeta diandamuna to anyi upingana diandamuna udi ne bua kumana dinua diende"
   },
@@ -45072,7 +45053,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Šoti",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Lie­ciet likmes uz uzvarētāju. Dzer uzvarētājs, spēles zaudētāji vai derību zaudētāji.",
+      "versusTextDrinkingPrompt": "Lie­ciet likmes uz uzvarētāju. Dzer spēles zaudētāji vai derību zaudētāji.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kurš nevar nosaukt jaunu vai atkārtojas, izdzer savu dzērienu līdz galam."
   },
@@ -45626,7 +45607,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "जे जीते के हइ ओकरा पर दाँव लगावऽ। के पीतइ? जीते वाला, खेल हारल खिलाड़ी चाहे दाँव हारल खिलाड़ी।",
+      "versusTextDrinkingPrompt": "जे जीते के हइ ओकरा पर दाँव लगावऽ। के पीतइ? खेल हारल खिलाड़ी चाहे दाँव हारल खिलाड़ी।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जे कोनो जवाब नइ सोच सके चाहे दोहरावे, ऊ अपन ड्रिंक खतम करतइ"
   },
@@ -46178,7 +46159,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "विजेता पर दांव लगाउ। के पीबैत अछि ? विजेता, खेल हारय वाला खिलाड़ी, या दांव हारय वाला खिलाड़ी।",
+      "versusTextDrinkingPrompt": "विजेता पर दांव लगाउ। के पीबैत अछि ? खेल हारय वाला खिलाड़ी, या दांव हारय वाला खिलाड़ी।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जे कोनो जवाब नहि सोचि सकय वा दोहराबय, से अपन पूरा गिलास पीयत"
   },
@@ -46748,8 +46729,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Ali ka pari ke moo min be noo la. Moo min naata be min, walima tuloŋkeelaalu minnu filinta tuloŋo la walima pari la be min.",
+      "versusTextDrinkingPrompt": "Ali ka pari ke moo min be noo la. Tuloŋkeelaalu minnu filinta tuloŋo la walima pari la be min.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Moo min ma se ka jaabi soto walima a ka kiliŋ fota ko tuŋ, a ye a la min feŋ min ka a ban"
   },
@@ -47307,7 +47287,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Parye lor gagnan. Kisannla bwar? Gagnan, bann zwer ki perdi zwe-la, ouswa bann zwer ki perdi paryaz-la.",
+      "versusTextDrinkingPrompt": "Parye lor gagnan. Kisannla bwar? Bann zwer ki perdi zwe-la ouswa bann zwer ki perdi paryaz-la.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Seki pa trouv enn repons ouswa repet enn repons bizin fini so ver"
   },
@@ -47896,8 +47876,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Miloka amin'ny mpandresy. Iza no misotro? Ny mpandresy, ny mpilalao resy amin'ny lalao, na ny mpilalao very ny filokana.",
+      "versusTextDrinkingPrompt": "Miloka amin'ny mpandresy. Iza no misotro? Ny mpilalao resy amin'ny lalao, na ny mpilalao very ny filokana.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Izay tsy mahita valiny na mamerina azy dia manapitra ny vera fisotrony"
   },
@@ -48443,8 +48422,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Чашки",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Обложувајте се на победникот. Кој пие? Победникот, играчите кои ја губат играта или играчите кои го губат облогот.",
+      "versusTextDrinkingPrompt": "Обложувајте се на победникот. Кој пие? Играчите кои ја губат играта или играчите кои го губат облогот.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Кој ќе заглави или повтори, ја пие чашата до крај."
   },
@@ -49001,7 +48979,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ഷോട്ടുകൾ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "വിജയിയെ വാതുവെയ്ക്കുക. ആരാണ് കുടിക്കുന്നത്? വിജയി, കളിയിൽ തോറ്റ കളിക്കാർ, അല്ലെങ്കിൽ പന്തയത്തിൽ തോറ്റ കളിക്കാർ.",
+      "versusTextDrinkingPrompt": "വിജയിയെ വാതുവെയ്ക്കുക. ആരാണ് കുടിക്കുന്നത്? കളിയിൽ തോറ്റ കളിക്കാർ, അല്ലെങ്കിൽ പന്തയത്തിൽ തോറ്റ കളിക്കാർ.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "പുതിയത് പറയാനാകാത്തവരോ ആവർത്തിക്കുന്നവരോ സ്വന്തം ഗ്ലാസ് തീർക്കണം"
   },
@@ -49548,7 +49526,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Хундага",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Ялагч дээр бооцоо тавих. Хэн уух вэ? Ялагч, тоглоомд хожигдсон тоглогчид эсвэл бооцоо алдсан тоглогчид.",
+      "versusTextDrinkingPrompt": "Ялагч дээр бооцоо тавих. Хэн уух вэ? Тоглоомд хожигдсон тоглогчид эсвэл бооцоо алдсан тоглогчид.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Мэдэхгүй эсвэл давтсан хүн ундаагаа дуусгана"
   },
@@ -50113,8 +50091,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "শটশিং",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "ꯃꯥꯏꯄꯥꯛꯂꯕꯥ ꯃꯤꯑꯣꯏ ꯑꯗꯨꯗꯥ ꯕꯦꯠ ꯇꯧꯕꯥ꯫ ꯀꯅꯥꯅꯥ ꯊꯀꯏ? ꯃꯥꯏꯄꯥꯀꯄꯥ, ꯒꯦꯝ ꯑꯗꯨ ꯃꯥꯏꯊꯤꯕꯥ ꯄꯤꯕꯥ ꯄ꯭ꯂꯦꯌꯔꯁꯤꯡ ꯅꯠꯠꯔꯒꯥ ꯕꯦꯠ ꯑꯗꯨ ꯃꯥꯏꯊꯤꯕꯥ ꯄꯤꯕꯥ ꯄ꯭ꯂꯦꯌꯔꯁꯤꯡ꯫",
+      "versusTextDrinkingPrompt": "ꯃꯥꯏꯄꯥꯛꯂꯕꯥ ꯃꯤꯑꯣꯏ ꯑꯗꯨꯗꯥ ꯕꯦꯠ ꯇꯧꯕꯥ꯫ ꯀꯅꯥꯅꯥ ꯊꯀꯏ? ꯒꯦꯝ ꯑꯗꯨ ꯃꯥꯏꯊꯤꯕꯥ ꯄꯤꯕꯥ ꯄ꯭ꯂꯦꯌꯔꯁꯤꯡ ꯅꯠꯠꯔꯒꯥ ꯕꯦꯠ ꯑꯗꯨ ꯃꯥꯏꯊꯤꯕꯥ ꯄꯤꯕꯥ ꯄ꯭ꯂꯦꯌꯔꯁꯤꯡ꯫",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "হায়বা ঙমদবা নত্রগা হান্না হায়খ্রবা হায়বা মীনা মহাক্কী য়ু মথক লোইশিল্লু"
   },
@@ -50661,7 +50638,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ဂလာသ်ဍောတ်",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "စွံသြန် ပ္ဍဲညးအံၚ်ဇၞးမာန်။ ညးအံၚ်ဇၞးဂှ် သုၚ်၊ ဟွံသေၚ်မ္ဂး ညးမကျ ပ္ဍဲပေါဲဝေၚ် ဟွံသေၚ်မ္ဂး ပ္ဍဲသြန်စွံဂှ် သုၚ်။",
+      "versusTextDrinkingPrompt": "စွံသြန် ပ္ဍဲညးအံၚ်ဇၞးမာန်။ ညးမကျ ပ္ဍဲပေါဲဝေၚ် ဟွံသေၚ်မ္ဂး ပ္ဍဲသြန်စွံဂှ် သုၚ်။",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ညးချပ်ဟီုဂလာန်တၟိဟွံမာန် ဟွံသေၚ်မ္ဂး ဟီုဂလာန်မဟီုလဝ်တုဲတံဂှ် ဒးသုၚ်ဂလာသ်ဇကုအိုတ်"
   },
@@ -51220,8 +51197,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot rãmba",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Maan-y pari ned ning sẽn na n tõogã zug. Ned ning sẽn tõogã yũuda, walla reemdba nins sẽn pa tõog reemã walla pari wã yũuda.",
+      "versusTextDrinkingPrompt": "Maan-y pari ned ning sẽn na n tõogã zug. walla reemdba nins sẽn pa tõog reemã walla pari wã yũuda.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ned sẽn pʋ tõe n tags lebgr a yembr wall a lebgd n yeel lebgr kʋdga, a yũ a vɛɛrã n sa"
   },
@@ -51766,7 +51742,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट्स",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "विजेत्यावर पैज लावा. कोण पितो? विजेता, गेम गमावणारे खेळाडू किंवा पैज गमावणारे खेळाडू.",
+      "versusTextDrinkingPrompt": "विजेत्यावर पैज लावा. कोण पितो? गेम गमावणारे खेळाडू किंवा पैज गमावणारे खेळाडू.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जो नवं सांगू शकणार नाही किंवा रिपीट करेल, त्याने आपला ग्लास संपवायचा"
   },
@@ -52318,7 +52294,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Teguk arak",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Bertaruh pada pemenang. Pemenang minum, atau pemain yang kalah dalam permainan atau pertaruhan minum.",
+      "versusTextDrinkingPrompt": "Bertaruh pada pemenang. Pemain yang kalah dalam permainan atau pertaruhan minum.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Siapa yang tak dapat fikir jawapan lain atau ulang jawapan mesti habiskan minuman"
   },
@@ -52868,8 +52844,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Imħatri fuq ir-rebbieħ. Min jixrob? Ir-rebbieħ, il-plejers li jitilfu l-logħba, jew il-plejers li jitilfu l-imħatra.",
+      "versusTextDrinkingPrompt": "Imħatri fuq ir-rebbieħ. Min jixrob? Il-plejers li jitilfu l-logħba, jew il-plejers li jitilfu l-imħatra.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Min jeħel jew jirrepeti jispiċċa t-tazza."
   },
@@ -53426,8 +53401,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "အရက်တစ်ခွက်စာ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "အနိုင်ရသူကို လောင်းပါ။ ဘယ်သူသောက်လဲ အနိုင်ရရှိသူ၊ ဂိမ်းရှုံးသောကစားသမားများ၊ သို့မဟုတ် လောင်းကြေးဆုံးရှုံးသောကစားသမားများ။",
+      "versusTextDrinkingPrompt": "အနိုင်ရသူကို လောင်းပါ။ ဘယ်သူသောက်လဲ ဂိမ်းရှုံးသောကစားသမားများ၊ သို့မဟုတ် လောင်းကြေးဆုံးရှုံးသောကစားသမားများ။",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "စဉ်းစားမရသူ ဒါမှမဟုတ် ထပ်ပြောမိသူ ကိုယ့်ခွက်ကိုကုန်အောင်သောက်။"
   },
@@ -53972,7 +53946,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Sats på vinneren. Vinneren drikker, eller de som taper spillet eller veddemålet drikker.",
+      "versusTextDrinkingPrompt": "Sats på vinneren. De som taper spillet eller veddemålet drikker.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Den som ikke kommer på noe nytt eller gjentar noe som allerede er sagt, tømmer glasset"
   },
@@ -54544,7 +54518,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Mashoti",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Bheja pane anokunda. Ndiani anomwa? Mukundi, vatambi vanokundwa mumutambo, kana vatambi vanokundwa bheji.",
+      "versusTextDrinkingPrompt": "Bheja pane anokunda. Ndiani anomwa? Vatambi vanokundwa mumutambo, kana vatambi vanokundwa bheji.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Munhu usikakwanisi kufunga chimwe kana anodzokorora chimwe unopedza chinwiwa chake"
   },
@@ -55088,7 +55062,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "सटहरू",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "विजेता मा शर्त। कसले पिउने ? विजेता, खेल हारेका खेलाडीहरू, वा बाजी हार्ने खेलाडीहरू।",
+      "versusTextDrinkingPrompt": "विजेता मा शर्त। कसले पिउने ? खेल हारेका खेलाडीहरू, वा बाजी हार्ने खेलाडीहरू।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "केही भन्न नसके वा दोहोर्‍याए आफ्नो गिलास सकाऊ"
   },
@@ -55645,7 +55619,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शट",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "त्याःम्हसित बाजि तयादिसँ । सुनां त्वनी ? त्याःम्ह, कासा बुइपिं कासामित, बाय् बाजि तइपिं कासामित ।",
+      "versusTextDrinkingPrompt": "त्याःम्हसित बाजि तयादिसँ । सुनां त्वनी ? कासा बुइपिं कासामित, बाय् बाजि तइपिं कासामित ।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जवाफ मनासम्ह वा निकः धयाम्हं थःगु गिलास फुक्क त्वनेमा"
   },
@@ -56191,7 +56165,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shotjes",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Wed op de winnaar. De winnaar drinkt, of de spelers die het spel of de weddenschap verliezen drinken.",
+      "versusTextDrinkingPrompt": "Wed op de winnaar. De spelers die het spel of de weddenschap verliezen drinken.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Wie niets meer weet of iets herhaalt, drinkt zijn glas leeg"
   },
@@ -56774,8 +56748,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Mashoti",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Kubetcherana wopambana. Ndani amamwa? Wopambana, osewera omwe ataya masewerawo, kapena osewera omwe ataya kubetcha.",
+      "versusTextDrinkingPrompt": "Kubetcherana wopambana. Ndani amamwa? Osewera omwe ataya masewerawo, kapena osewera omwe ataya kubetcha.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Aliyense amene walephera kupeza yankho kapena wabwereza yankho amalize chakumwa chake"
   },
@@ -57360,8 +57333,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shoota",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Kan injifate irratti bet godhi. Eenyutu dhuga? Kan mo'ate, taphattoota tapha mo'aman, ykn taphattoota bet mo'aman.",
+      "versusTextDrinkingPrompt": "Kan injifate irratti bet godhi. Eenyutu dhuga? Taphattoota tapha mo'aman, ykn taphattoota bet mo'aman.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Namni tokko yaaduu hin dandeenye ykn irra deebi'e dhugaatii isaa haa fixu"
   },
@@ -57906,7 +57878,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ଶଟ୍",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "ବିଜେତାଙ୍କ ଉପରେ ବାଜି ଲଗାନ୍ତୁ। ବିଜେତା, ଖେଳରେ ହାରିଥିବା ଖେଳାଳି କିମ୍ବା ବାଜି ହାରିଥିବା ଖେଳାଳି ପିଅନ୍ତୁ।",
+      "versusTextDrinkingPrompt": "ବିଜେତାଙ୍କ ଉପରେ ବାଜି ଲଗାନ୍ତୁ। ଖେଳରେ ହାରିଥିବା ଖେଳାଳି କିମ୍ବା ବାଜି ହାରିଥିବା ଖେଳାଳି ପିଅନ୍ତୁ।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ଯିଏ ନୂଆ ଗୋଟିଏ କହିପାରିବ ନାହିଁ କିମ୍ବା ପୁଣି କହିବ, ନିଜ ଗ୍ଲାସ ଶେଷ କରିବ"
   },
@@ -58449,7 +58421,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ਸ਼ਾਟ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "ਜੇਤੂ 'ਤੇ ਸੱਟਾ. ਕੌਣ ਪੀਂਦਾ ਹੈ? ਜੇਤੂ, ਉਹ ਖਿਡਾਰੀ ਜੋ ਖੇਡ ਹਾਰ ਜਾਂਦੇ ਹਨ, ਜਾਂ ਉਹ ਖਿਡਾਰੀ ਜੋ ਬਾਜ਼ੀ ਹਾਰ ਜਾਂਦੇ ਹਨ।",
+      "versusTextDrinkingPrompt": "ਜੇਤੂ 'ਤੇ ਸੱਟਾ. ਕੌਣ ਪੀਂਦਾ ਹੈ? ਉਹ ਖਿਡਾਰੀ ਜੋ ਖੇਡ ਹਾਰ ਜਾਂਦੇ ਹਨ, ਜਾਂ ਉਹ ਖਿਡਾਰੀ ਜੋ ਬਾਜ਼ੀ ਹਾਰ ਜਾਂਦੇ ਹਨ।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ਜੋ ਨਵਾਂ ਨਾ ਦੱਸ ਸਕੇ ਜਾਂ ਦੁਹਰਾ ਦੇਵੇ, ਆਪਣਾ ਗਲਾਸ ਖਤਮ ਕਰੇ"
   },
@@ -58995,7 +58967,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Bet for who go win. Na di winner, di people wey lose di game, or di people wey lose di bet go drink.",
+      "versusTextDrinkingPrompt": "Bet for who go win. Na di people wey lose di game or di people wey lose di bet go drink.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Anybody wey no fit think of another one, or repeat one, finish im drink"
   },
@@ -59563,7 +59535,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Kieliszki",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Postawcie na zwycięzcę. Pije zwycięzca albo piją gracze, którzy przegrali grę lub zakład.",
+      "versusTextDrinkingPrompt": "Postawcie na zwycięzcę. Piją gracze, którzy przegrali grę lub zakład.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kto nie potrafi podać kolejnego albo się powtórzy, dopija swój napój"
   },
@@ -60103,7 +60075,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "کوچني جامونه",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "په ګټونکي شرط. څوک څښي؟ ګټونکي، هغه لوبغاړي چې لوبه یې بایللې، یا هغه لوبغاړي چې شرط یې بایللی.",
+      "versusTextDrinkingPrompt": "په ګټونکي شرط. څوک څښي؟ هغه لوبغاړي چې لوبه یې بایللې، یا هغه لوبغاړي چې شرط یې بایللی.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "څوک چې ونه پوهېږي یا تکرار وکړي، خپل ګیلاس دې خلاص کړي"
   },
@@ -60639,7 +60611,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Apostem no vencedor. Bebe o vencedor, ou bebem os jogadores que perderem o jogo ou a aposta.",
+      "versusTextDrinkingPrompt": "Apostem no vencedor. Bebem os jogadores que perderem o jogo ou a aposta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quem não souber ou repetir acaba o copo"
   },
@@ -61193,7 +61165,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "जीतण आळा पर दांव लगाओ। कुण पीवै? जीतण आळो, खेल हारण आळा खिलाड़ी या दांव हारण आळा खिलाड़ी।",
+      "versusTextDrinkingPrompt": "जीतण आळा पर दांव लगाओ। कुण पीवै? खेल हारण आळा खिलाड़ी या दांव हारण आळा खिलाड़ी।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जिण नै कोई याद नीं आवै या पैली बोली बात बोलै वो आपरी दारू खत्म करै"
   },
@@ -61756,7 +61728,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Soth mot",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Zittóyal ór uore bazi dóro. Zittóyalé mot háibou, noile zi kéloya kélat haré ya bazi haré hitara mot háibou.",
+      "versusTextDrinkingPrompt": "Zittóyal ór uore bazi dóro. noile zi kéloya kélat haré ya bazi haré hitara mot háibou.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ze ekkuán zuab tuaí no fare ya ekkuán zuab abar hoó, híte nizor fiyala hótom goribou"
   },
@@ -62313,7 +62285,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Ggem rrahan x wenni i teɣřim ad irbeḥ. Wenni i d-irebḥen ad isu, neɣ imuraren i xesren urar neɣ rrahan ad ssen.",
+      "versusTextDrinkingPrompt": "Ggem rrahan x wenni i teɣřim ad irbeḥ. Imuraren i xesren urar neɣ rrahan ad ssen.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Win war yufi ca ict neɣ ɛawden tin qbeř ad ikemmer ccṛab nnes"
   },
@@ -62874,7 +62846,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Uturahuri tw'inzoga",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Bet ku wutsinda. Ni nde anywa? Uwutsinda, abakinyi batsinzwe urukino, canke abakinyi batsinzwe urukino.",
+      "versusTextDrinkingPrompt": "Tega ku wutsinda. Abakinyi batsinzwe urukino canke batsinzwe ku gutega baranywa.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Uwubuze ico avuga canke asubiyemwo icavuzwe aramara ico ariko aranywa"
   },
@@ -63431,7 +63403,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shoturi",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Pariați pe câștigător. Bea câștigătorul sau beau cei care pierd jocul ori pariul.",
+      "versusTextDrinkingPrompt": "Pariați pe câștigător. Beau cei care pierd jocul ori pariul.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Cine nu mai știe sau repetă ceva își golește paharul"
   },
@@ -64006,7 +63978,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Шоты",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Сделайте ставку на победителя. Пьёт победитель или те, кто проиграл игру или пари.",
+      "versusTextDrinkingPrompt": "Сделайте ставку на победителя. Пьют те, кто проиграл игру или пари.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Кто не сможет продолжить или повторится, допивает до дна"
   },
@@ -64552,7 +64524,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Uturahuri tw’inzoga",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Tega ku uzatsinda. Uwatsinze, abatsinzwe umukino cyangwa abatsinzwe mu gutega baranywa.",
+      "versusTextDrinkingPrompt": "Tega ku uzatsinda. Abatsinzwe umukino cyangwa abatsinzwe mu gutega baranywa.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Utabona ikindi cyangwa usubiramo icyavuzwe arangize icyo anywa"
   },
@@ -65120,8 +65092,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "rouletteModeShots": "ᱥᱚᱴ",
     if (includesDrinkingPrompts)
       "versusTextDrinkingPrompt":
-        "ᱡᱤᱛᱠᱟᱹᱨᱤᱡ ᱪᱮᱛᱟᱱ ᱨᱮ ᱵᱟᱹᱡᱤ ᱢᱮ ᱾ ᱚᱠᱚᱭ ᱧᱩᱭᱟᱭ? ᱡᱤᱛᱠᱟᱹᱨᱤᱡ, ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱠᱚ ᱡᱟᱦᱟᱸᱭ ᱠᱚ ᱠᱷᱮᱞ ᱠᱚ ᱦᱟᱨᱟᱣ ᱮᱫᱟ, ᱟᱨ ᱵᱟᱝ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱠᱚ ᱡᱟᱦᱟᱸᱭ ᱵᱟᱹᱡᱤ ᱠᱚ ᱦᱟᱨᱟᱣ "
-        "ᱮᱫᱟ᱾",
+        "ᱡᱤᱛᱠᱟᱹᱨᱤᱡ ᱪᱮᱛᱟᱱ ᱨᱮ ᱵᱟᱹᱡᱤ ᱢᱮ ᱾ ᱚᱠᱚᱭ ᱧᱩᱭᱟᱭ? ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱠᱚ ᱡᱟᱦᱟᱸᱭ ᱠᱚ ᱠᱷᱮᱞ ᱠᱚ ᱦᱟᱨᱟᱣ ᱮᱫᱟ, ᱟᱨ ᱵᱟᱝ ᱠᱷᱤᱞᱟᱲᱤᱭᱟᱹ ᱠᱚ ᱡᱟᱦᱟᱸᱭ ᱵᱟᱹᱡᱤ ᱠᱚ ᱦᱟᱨᱟᱣ ᱮᱫᱟ᱾",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ᱚᱠᱚᱭ ᱵᱟᱭ ᱩᱭᱦᱟᱹᱨ ᱫᱟᱲᱮ ᱥᱮ ᱢᱟᱲᱟᱝ ᱨᱚᱲ ᱫᱚᱦᱲᱟᱭᱟᱭ, ᱩᱱᱤ ᱟᱡᱟᱜ ᱫᱟᱨᱩ ᱧᱩ ᱪᱟᱵᱟ ᱢᱟᱭ"
   },
@@ -65661,7 +65632,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شاٽس",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "فاتح تي شرط رکو. ڪير پيئندو؟ فاتح، رانديگرن جيڪي راند کي وڃائي ڇڏيو، يا رانديگرن کي جيڪي شرط وڃائي.",
+      "versusTextDrinkingPrompt": "فاتح تي شرط رکو. ڪير پيئندو؟ رانديگرن جيڪي راند کي وڃائي ڇڏيو، يا رانديگرن کي جيڪي شرط وڃائي.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "جنهن کي نئون جواب نه سُجهي يا جواب ورجائي، پنهنجو ڊرنڪ ختم ڪري"
   },
@@ -66234,7 +66205,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Šohtat",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Bidjet vuorbádahttinruđaid vuoitti ala. Vuoiti juhká, dahje sii geat masset spealu dahje vuorbádahttima juhket.",
+      "versusTextDrinkingPrompt": "Bidjet vuorbádahttinruđaid vuoitti ala. Sii geat masset spealu dahje vuorbádahttima juhket.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Gii ii gávnna ovttage vástádusa dahje geardduha ovtta, gorá iežas láse"
   },
@@ -66811,7 +66782,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Sala pari na zo so agagne. Zo so agagne anyon, wala azo so aperdre na ndembo wala na pari anyon.",
+      "versusTextDrinkingPrompt": "Sala pari na zo so agagne. Azo azo so aperdre na ndembo wala na pari anyon.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Zo so agi réponse pepe wala akiri tene oko so i tene awe anyon verre ti lo kwe"
   },
@@ -67362,7 +67333,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ⵍⴽⵉⵙⴰⵏ ⵉⵎⵥⵢⴰⵏ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "ⵙⴽⵔⵜ ⵔⵔⴰⵀⴰⵏⴰⵜ ⵖⴼ ⵡⵉⵏⵏⴰ ⵔⴰⴷ ⵉⵔⴱⵃ. ⵡⵉⵏⵏⴰ ⵉⵔⴱⵃ ⵔⴰⴷ ⵉⵙⵓ, ⵏⵖ ⵉⵎⵓⵔⴰⵔⵏ ⵍⵍⵉ ⵉⵅⵙⵔⵏ ⵓⵔⴰⵔ ⵏⵖ ⵔⵔⴰⵀⴰⵏ ⵔⴰⴷ ⵙⵓⵏ.",
+      "versusTextDrinkingPrompt": "ⵙⴽⵔⵜ ⵔⵔⴰⵀⴰⵏⴰⵜ ⵖⴼ ⵡⵉⵏⵏⴰ ⵔⴰⴷ ⵉⵔⴱⵃ. ⵉⵎⵓⵔⴰⵔⵏ ⵍⵍⵉ ⵉⵅⵙⵔⵏ ⵓⵔⴰⵔ ⵏⵖ ⵔⵔⴰⵀⴰⵏ ⵔⴰⴷ ⵙⵓⵏ.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ⵡⵉⵏ ⵓⵔ ⵢⵓⴼⵉⵏ ⵓⵍⴰ ⵢⴰⵜ ⵏ ⵜⵖⴰⵡⵙⴰ ⵏⵖ ⵉⵄⴰⵡⴷⵏ ⵜⵉⵏ ⵉⵄⴷⴷⴰⵏ ⴰⴷ ⵉⴽⵎⵎⵍ ⵛⵛⵔⴰⴱ ⵏⵏⵙ"
   },
@@ -67914,8 +67885,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "လဝ်ႈၵွၵ်းလဵၵ်ႉ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "ဝၢင်းငိုၼ်းတီႈၽူႈဢွင်ႇပေႉ။ ၽူႈဢွင်ႇပေႉ သူပ်း ဢမ်ႇၼၼ် ၽူႈလဵၼ်ႈ ဢၼ်သုမ်းပၢင်လဵၼ်ႈ ဢမ်ႇၼၼ် ၽူႈလဵၼ်ႈ ဢၼ်သုမ်းငိုၼ်းပိတ်ႉ သူပ်း။",
+      "versusTextDrinkingPrompt": "ဝၢင်းငိုၼ်းတီႈၽူႈဢွင်ႇပေႉ။ ၽူႈလဵၼ်ႈ ဢၼ်သုမ်းပၢင်လဵၼ်ႈ ဢမ်ႇၼၼ် ၽူႈလဵၼ်ႈ ဢၼ်သုမ်းငိုၼ်းပိတ်ႉ သူပ်း။",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ၽႂ်ဢမ်ႇဝူၼ်ႉဢွၵ်ႇ ဢမ်ႇၼၼ်လၢတ်ႈထပ်း ၵိၼ်ၼႂ်းၵွၵ်းႁႂ်ႈသဵင်ႈ"
   },
@@ -68463,8 +68433,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ෂොට්",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "ජයග්රාහකයා මත ඔට්ටු අල්ලන්න. කවුද බොන්නේ? ජයග්‍රාහකයා, ක්‍රීඩාවෙන් පැරදුණු ක්‍රීඩකයින් හෝ ඔට්ටුව පැරදුණු ක්‍රීඩකයින්.",
+      "versusTextDrinkingPrompt": "ජයග්රාහකයා මත ඔට්ටු අල්ලන්න. කවුද බොන්නේ? ක්‍රීඩාවෙන් පැරදුණු ක්‍රීඩකයින් හෝ ඔට්ටුව පැරදුණු ක්‍රීඩකයින්.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "අලුත් එකක් කියන්න බැරි වුණොත් හෝ නැවත කිව්වොත් තමන්ගේ වීදුරුව ඉවර කරන්න"
   },
@@ -69017,7 +68986,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Poldecáky",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Stavte na víťaza. Pije víťaz alebo tí, ktorí prehrajú hru či stávku.",
+      "versusTextDrinkingPrompt": "Stavte na víťaza. Pijú tí, ktorí prehrajú hru či stávku.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kto si nespomenie na nič nové alebo niečo zopakuje, vypije pohár do dna"
   },
@@ -69573,7 +69542,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شاٹ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "جتݨ آلے تے شرط لاوو۔ جتݨ آلا پیسی، یا کھیڈ ہارݨ آلے کھڈاری یا شرط ہارݨ آلے کھڈاری پیسن۔",
+      "versusTextDrinkingPrompt": "جتݨ آلے تے شرط لاوو۔ کھیڈ ہارن آلے کھڈاری یا شرط ہارن آلے کھڈاری پیسن۔",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "جیہڑا کوئی جواب نہ سوچ سڳے یا ہکو جواب دوبارہ ݙیوے، او پورا گلاس پیوے"
   },
@@ -70142,7 +70111,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Šilca",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Stavite na zmagovalca. Pije zmagovalec ali pa tisti, ki izgubijo igro ali stavo.",
+      "versusTextDrinkingPrompt": "Stavite na zmagovalca. Pijejo tisti, ki izgubijo igro ali stavo.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kdor se ne spomni novega odgovora ali ponovi že povedano, izprazni kozarec"
   },
@@ -70709,7 +70678,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Magirazi madiki edoro",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Bet pane anokunda. Ndiani anonwa? Mukundi, vatambi vanorasikirwa nemutambo, kana vatambi vanorasikirwa nebheji.",
+      "versusTextDrinkingPrompt": "Bet pane anokunda. Ndiani anonwa? Vatambi vanorasikirwa nemutambo, kana vatambi vanorasikirwa nebheji.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Anotadza kufunga nezvechimwe kana kudzokorora zvataurwa anopedza chinwiwa chake"
   },
@@ -71275,7 +71244,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Koobab yaryar",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "sharad ku guulaysta Yaa cabba Guuleystaha, ciyaartoyda laga badiyay ciyaarta, ama ciyaartoyda lumiyay sharadka.",
+      "versusTextDrinkingPrompt": "Sharad ku guulaysta. Yaa cabba? Ciyaartoyda laga badiyay ciyaarta ama ciyaartoyda lumiyay sharadka.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Qofkii wax kale waaya ama wax hore loo sheegay ku celceliya, cabitaankiisa ha dhammeeyo"
   },
@@ -71823,7 +71792,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Gota të vogla",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Bast për fituesin. Kush pi? Fituesi, lojtarët që humbasin lojën, ose lojtarët që humbin bastin.",
+      "versusTextDrinkingPrompt": "Bast për fituesin. Kush pi? Lojtarët që humbasin lojën, ose lojtarët që humbin bastin.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Kush ngec ose përsërit, mbaron gotën."
   },
@@ -72374,7 +72343,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Чашице",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Кладите се на победника. Пије победник или они који изгубе игру или опкладу.",
+      "versusTextDrinkingPrompt": "Кладите се на победника. Пију они који изгубе игру или опкладу.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ко не зна даље или понови нешто, испија чашу"
   },
@@ -72944,7 +72913,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "rouletteModeShots": "Ema-shot",
     if (includesDrinkingPrompts)
       "versusTextDrinkingPrompt":
-        "Bheja kuloyo lophumelelako. Ngubani lonatsako? Lophumelelako, badlali labalahlekelwa ngumdlalo, noma badlali labalahlekelwa kubheja.",
+        "Bheja kuloyo lophumelelako. Ngubani lonatsako? Badlali labalahlekelwa ngumdlalo, noma badlali labalahlekelwa kubheja.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Lowehluleka kucabanga ngemphendvulo noma lophindza leyashiwo ucedza sinatselo sakhe"
   },
@@ -73517,8 +73486,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Likhalase tse nyenyane tsa joala",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Bechang ka motho eo le nahanang hore o tla hlōla. Motho ea hlōlang oa noa, kapa libapali tse lahleheloang ke papali kapa beche lia noa.",
+      "versusTextDrinkingPrompt": "Bechang ka motho eo le nahanang hore o tla hlōla. Libapali tse lahleheloang ke papali kapa beche lia noa.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "E mong le e mong ea sa tsebeng karabo kapa ea phetang karabo e seng e boletsoe o qeta seno sa hae"
   },
@@ -74064,8 +74032,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Bet dina meunangna. Saha anu nginum? Tien Juara, pamaén anu kaleungitan pertandingan, atanapi pamaén anu kaleungitan taruhan.",
+      "versusTextDrinkingPrompt": "Bet dina meunangna. Saha anu nginum? Pamaén anu kaleungitan pertandingan, atanapi pamaén anu kaleungitan taruhan.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Saha nu teu bisa mikir jawaban atawa malikan jawaban nu geus disebut kudu ngabéakkeun inumanana"
   },
@@ -74651,8 +74618,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Wo xa pari sa bara naxan nɔma. Bara naxan nɔma xa min, hanma ɲɛlɛxibaa naxee mu nɔma na xa min, hanma naxee pari mu nɔma na xa min.",
+      "versusTextDrinkingPrompt": "Wo xa pari sa bara naxan nɔma. hanma ɲɛlɛxibaa naxee mu nɔma na xa min, hanma naxee pari mu nɔma na xa min.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Mixi naxan mu nɔma yaabi nde sɔtɔde hanma a yaabi falaxi gbilen, a xa a xa yulɛ min a yati"
   },
@@ -75192,7 +75158,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Satsa på vinnaren. Vinnaren dricker, eller så dricker de som förlorar spelet eller vadet.",
+      "versusTextDrinkingPrompt": "Satsa på vinnaren. De som förlorar spelet eller vadet dricker.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Den som inte kommer på något eller upprepar ett sveper glaset"
   },
@@ -75745,7 +75711,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Glasi ndogo za pombe",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Wekeni dau kwa mshindi. Mshindi, wanaoshindwa katika mchezo au wanaoshindwa katika dau wanakunywa.",
+      "versusTextDrinkingPrompt": "Wekeni dau kwa mshindi. Wanaoshindwa katika mchezo au wanaoshindwa katika dau wanakunywa.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Anayeshindwa kutaja mpya au akarudia, amalize kinywaji chake."
   },
@@ -76307,7 +76273,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Wekeni pari zenu kwa atashinda. Atashinda anwa, au wachezaji walioshindwa mchezo au pari wanwa.",
+      "versusTextDrinkingPrompt": "Wekeni pari zenu kwa atashinda. Wachezaji walioshindwa mchezo au pari wanwa.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Mutru asidzui jibu au aliyerudia jibu anwe verre yake yote"
   },
@@ -76873,8 +76839,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ஷாட்கள்",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "வெற்றியாளர் மீது பந்தயம் கட்டுங்கள். வெற்றியாளர் குடிப்பார், அல்லது விளையாட்டிலோ பந்தயத்திலோ தோற்றவர்கள் குடிப்பார்கள்.",
+      "versusTextDrinkingPrompt": "வெற்றியாளர் மீது பந்தயம் கட்டுங்கள். விளையாட்டிலோ பந்தயத்திலோ தோற்றவர்கள் குடிப்பார்கள்.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "புதிதாக ஒன்றை சொல்ல முடியாவிட்டாலும் அல்லது மீண்டும் சொன்னாலும், தங்கள் கோப்பையை முழுவதும் குடிக்க வேண்டும்"
   },
@@ -77425,7 +77390,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "షాట్లు",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "విజేతపై పందెం వేయండి. ఎవరు తాగుతారు? విజేత, ఆటలో ఓడిపోయిన ఆటగాళ్ళు లేదా పందెం ఓడిపోయిన ఆటగాళ్ళు.",
+      "versusTextDrinkingPrompt": "విజేతపై పందెం వేయండి. ఎవరు తాగుతారు? ఆటలో ఓడిపోయిన ఆటగాళ్ళు లేదా పందెం ఓడిపోయిన ఆటగాళ్ళు.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "కొత్తది చెప్పలేకపోయినా లేదా మళ్లీ చెప్పినా, తమ గ్లాస్ మొత్తం తాగాలి"
   },
@@ -77993,8 +77958,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Aposta ba manan-na'in. Sé mak hemu? Manán-na'in, jogadór sira ne'ebé lakon jogu, ka jogadór sira ne'ebé lakon aposta.",
+      "versusTextDrinkingPrompt": "Aposta ba manan-na'in. Sé mak hemu? Jogadór sira ne'ebé lakon jogu, ka jogadór sira ne'ebé lakon aposta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ema ne'ebé la hatene ka repete resposta ida tenke hemu nia bebida hotu"
   },
@@ -78549,7 +78513,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "rouletteModeShots": "Қадаҳҳо",
     if (includesDrinkingPrompts)
       "versusTextDrinkingPrompt":
-        "Шартгузорӣ ба ғолиб. Кӣ менӯшад? Ғолиб, бозигароне, ки бозиро аз даст медиҳанд, ё бозигароне, ки шартро аз даст медиҳанд.",
+        "Шартгузорӣ ба ғолиб. Кӣ менӯшад? Бозигароне, ки бозиро аз даст медиҳанд, ё бозигароне, ки шартро аз даст медиҳанд.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Касе, ки дигар чизе ба ёдаш наояд ё ҷавобро такрор кунад, нӯшокиашро то охир менӯшад"
   },
@@ -79083,7 +79047,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ช็อต",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "เดิมพันที่ผู้ชนะ ผู้ชนะดื่ม หรือผู้ที่แพ้เกมหรือแพ้เดิมพันดื่ม",
+      "versusTextDrinkingPrompt": "เดิมพันที่ผู้ชนะ ผู้ที่แพ้เกมหรือแพ้เดิมพันดื่ม",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ใครคิดไม่ออกหรือพูดซ้ำ ต้องดื่มให้หมดแก้ว"
   },
@@ -79626,7 +79590,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "सट",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "जितै वलापर बाजी लगाउ। जितैवाला पियै, या खेलमे हारैवाला खेलाड़ी या बाजी हारैवाला खेलाड़ी पियैं।",
+      "versusTextDrinkingPrompt": "जितै वलापर बाजी लगाउ। खेलमे हारैवाला खेलाड़ी या बाजी हारैवाला खेलाड़ी पियैं।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जे जवाब नै जानै कि दोहरावै उ आपन गिलास पूरा पिय"
   },
@@ -80174,7 +80138,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "सट",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "जीतनवाला पर बाजी लगाओ। जीतनवाला पिऐ, या खेल हारनवाला खिलाड़ी या बाजी हारनवाला खिलाड़ी पिऐ।",
+      "versusTextDrinkingPrompt": "जीतनवाला पर बाजी लगाओ। खेल हारनवाला खिलाड़ी या बाजी हारनवाला खिलाड़ी पिऐ।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जौन जवाब ना जानै या दोहरावै बो अपनी गिलास पूरो पिऐ"
   },
@@ -80695,7 +80659,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ንኣሽቱ ብርጭቆታት",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "ኣብቲ ዝሰዓረ ውርርድ። መን ይሰቲ? እቲ ዝሰዓረ፡ እቶም ኣብቲ ጸወታ ዝስዓሩ ተጻወትቲ፡ ወይ ድማ እቶም ኣብ ውርርድ ዝሰዓሩ ተጻወትቲ።",
+      "versusTextDrinkingPrompt": "ኣብቲ ዝሰዓረ ውርርድ። እቶም ኣብ ጸወታ ወይ ኣብ ውርርድ ዝተሳዕሩ ተጻወትቲ ይሰትዩ።",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "መልሲ ዝሰኣነ ወይ ዝደገመ መስተኡ ይወድእ"
   },
@@ -81225,7 +81189,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ሻትስ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "ለተዐወተ ዋርዶ ተክላ። ለተዐወተ ይሰቴ፣ ወእለ ለጨዋታ ከስሩ ወይ ለዋርዶ ከስሩ ይሰተው።",
+      "versusTextDrinkingPrompt": "ለተዐወተ ዋርዶ ተክላ። ወእለ ለጨዋታ ከስሩ ወይ ለዋርዶ ከስሩ ይሰተው።",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "መልሲ ለኢልፈልጥ አው ለደገመ ሰብ ኩባየሁ ልወድእ"
   },
@@ -81766,7 +81730,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Bulgarçalar",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Winnereňiji üçin jedel. Kim içýär? Winnereňiji, oýunda utulan oýunçylar ýa-da jedelini ýitiren oýunçylar.",
+      "versusTextDrinkingPrompt": "Winnereňiji üçin jedel. Kim içýär? Oýunda utulan oýunçylar ýa-da jedelini ýitiren oýunçylar.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Bilmedik ýa-da gaýtalap aýdan adam stakanyny gutarsyn"
   },
@@ -82322,7 +82286,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Şoton",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Qələbə karde kəsiku mərc bıkə. Qalib bıvo, ya oyunu uduzə oyunçiyon ya mərci uduzə oyunçiyon bıvon.",
+      "versusTextDrinkingPrompt": "Qələbə karde kəsiku mərc bıkə. oyunu uduzə oyunçiyon ya mərci uduzə oyunçiyon bıvon.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "I cavabı tap nəkardə ya təkrar kardə kas ıştə içəy tamom bəkə"
   },
@@ -82884,8 +82848,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Ilkăsan mədrin",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Əgăt ēḥāre fəl amuddan wa tənnăm ad irbəḥ. Amuddan wa irbəḥăn ad išwu, meɣ imuddan win ixṣărăn ăddăl meɣ ēḥāre ad əšwăn.",
+      "versusTextDrinkingPrompt": "Əgăt ēḥāre fəl amuddan wa tənnăm ad irbəḥ. Imuddan win ixṣărăn ăddăl meɣ ēḥāre ad əšwăn.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Wa wăr iddob ad i-d-yaf iyen meɣ wa əɣăl wa t-iwănnăn ad išwu alkăs-net ketnet"
   },
@@ -83464,8 +83427,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
       "rouletteModeShots": "Digalase tse dinnye tsa bojalwa",
     if (includesDrinkingPrompts)
       "versusTextDrinkingPrompt":
-        "Bet ka mofenyi. Ke mang yo o nwang? Mofenyi, batshameki ba ba latlhegelwang ke motshameko, kgotsa batshameki ba ba latlhegelwang ke go betš"
-        "ha.",
+        "Bet ka mofenyi. Ke mang yo o nwang? Batshameki ba ba latlhegelwang ke motshameko, kgotsa batshameki ba ba latlhegelwang ke go betšha.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Mongwe le mongwe yo o sa itseng karabo kgotsa yo o ipoeletsang karabo e e setseng e builwe o fetsa senô sa gagwe"
   },
@@ -84032,7 +83994,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Ol liklik glas alkohol",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Bet long wina. Husat i save dring? Wina, ol pilaia husat i lus long gem, o ol pilaia husat i lus long bet.",
+      "versusTextDrinkingPrompt": "Bet long wina. Husat i save dring? Ol pilaia husat i lus long gem, o ol pilaia husat i lus long bet.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Husat i no inap tingim wanpela o i kolim samting ol i kolim pinis, em i pinisim dring bilong em"
   },
@@ -84577,7 +84539,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shotlar",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Kazanana bahis oynayın. Kazanan ya da oyunu veya bahsi kaybeden oyuncular içer.",
+      "versusTextDrinkingPrompt": "Kazanana bahis oynayın. Oyunu veya bahsi kaybeden oyuncular içer.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Bulamayan ya da tekrar eden içkisini bitirir."
   },
@@ -85169,7 +85131,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Becha eka muhluri. Who drinks? The winner, the players who lose the game, or the players who lose the bet.",
+      "versusTextDrinkingPrompt": "Becha eka muhluri. Vatlangi lava hluriweke eka ntlangu kumbe eka ku becha va nwa.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Loyi a nga kotiki ku ehleketa hi nhlamulo kumbe a vuyelela yin'wana u nwa a heta swo nwa swa yena"
   },
@@ -85743,8 +85705,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot-ba",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Zakpe songo-ga ngün phi! Zakpe songo jam-chhen, ya le-wa nangka shor-le songo-ba ya ngün phi-wa shor-le songo-ba jam-chhen.",
+      "versusTextDrinkingPrompt": "Zakpe songo-ga ngün phi! le-wa nangka shor-le songo-ba ya ngün phi-wa shor-le songo-ba jam-chhen.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Dri län ma bi-le rebe ya dri län goma cha gi yek-khan rang ga mok thamcherang jam-chhen"
   },
@@ -86311,7 +86272,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Шотлар",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Җиңүчегә акча куегыз. Җиңүче эчә, яки уенда йә бәхәстә оттырганнар эчә.",
+      "versusTextDrinkingPrompt": "Җиңүчегә акча куегыз. Уенда йә бәхәстә оттырганнар эчә.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Берәр җавап таба алмаган яки кабатлаган кеше эчемлеген эчеп бетерә"
   },
@@ -86866,7 +86827,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Lkisan imeẓyanen",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Gget rrahan ɣf win i teɣlem ad irbeḥ. Win i irbḥn ad isew, neɣ imurarn i ixsrn urar neɣ rrahan ad sewen.",
+      "versusTextDrinkingPrompt": "Gget rrahan ɣf win i teɣlem ad irbeḥ. Imurarn i ixsrn urar neɣ rrahan ad sewen.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Win ur izmir ša ad yaf yut n tɣawsa nɣ i ɛawden tin nna iɛeddan ad ikemmel ccrab-nns"
   },
@@ -87450,7 +87411,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شوت",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "يەڭگۈچىگە ياخشى. كىم ئىچىدۇ؟ يەڭگۈچى ، مۇسابىقىدە ئۇتتۇرغان توپچىلار ياكى دو تىكىشتە مەغلۇپ بولغان توپچىلار.",
+      "versusTextDrinkingPrompt": "يەڭگۈچىگە دو تىكىڭ. كىم ئىچىدۇ؟ مۇسابىقىدە ئۇتتۇرغان توپچىلار ياكى دو تىكىشتە مەغلۇپ بولغان توپچىلار.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ھېچنېمە تاپالمىغان ياكى بۇرۇن ئېيتىلغاننى تەكرارلىغان كىشى ئىچىملىكىنى تۈگەتسۇن"
   },
@@ -88019,7 +87980,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Шоти",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Зробіть ставку на переможця. П’є переможець або ті, хто програв гру чи парі.",
+      "versusTextDrinkingPrompt": "Зробіть ставку на переможця. П’ють ті, хто програв гру чи парі.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Хто не зможе відповісти або повториться, допиває до дна"
   },
@@ -88565,7 +88526,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شاٹس",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "جیتنے والے پر شرط لگاؤ۔ جیتنے والا، کھیل ہارنے والے یا شرط ہارنے والے پیتے ہیں۔",
+      "versusTextDrinkingPrompt": "جیتنے والے پر شرط لگاؤ۔ کھیل ہارنے والے یا شرط ہارنے والے پیتے ہیں۔",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "جسے کچھ نہ سوجھے یا بات دہرائے، اپنا ڈرنک ختم کرے"
   },
@@ -89122,7 +89083,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Qadahlar",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "G'olibga tikish. Kim ichadi? G'olib, o'yinni yo'qotgan o'yinchilar yoki garovni yo'qotgan o'yinchilar.",
+      "versusTextDrinkingPrompt": "G'olibga tikish. Kim ichadi? O'yinni yo'qotgan o'yinchilar yoki garovni yo'qotgan o'yinchilar.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Bilmay qolgan yoki takrorlagan o‘z ichimligini tugatadi"
   },
@@ -89669,7 +89630,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Ly rượu nhỏ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Đặt cược vào người thắng. Người thắng uống, hoặc những người thua trò chơi hay thua cược uống.",
+      "versusTextDrinkingPrompt": "Đặt cược vào người thắng. Những người thua trò chơi hay thua cược uống.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ai không nghĩ ra hoặc nói trùng thì phải uống cạn ly"
   },
@@ -90244,8 +90205,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Mpake aposta sanyu ya mutthu onootta oxintta. Mutthu onoxintta awurye, pooti atthu aaxinttiwa mwiitthoni wala aaxinttiwa ni aposta awurye.",
+      "versusTextDrinkingPrompt": "Mpake aposta sanyu ya mutthu onootta oxintta. Pooti atthu aaxinttiwa mwiitthoni wala aaxinttiwa ni aposta awurye.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Mutthu ohinwerya ohimya nimo wala ohokolowa nimo amalihe yoowurya awe"
   },
@@ -90816,7 +90776,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shot yi",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Bet ci ki raw. Kan mooy naan? Ki jël raw-gàddu gi, joueur yi ñàkk match bi, wala joueur yi ñàkk pari bi.",
+      "versusTextDrinkingPrompt": "Bet ci ki raw. Kan mooy naan? Joueur yi ñàkk match bi wala joueur yi ñàkk pari bi.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ku xamul lenn wala baamtu lenn lu ñu waxoon ba noppi, na jeexal sa naan"
   },
@@ -91385,8 +91345,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Ii-shot",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Betha ophumeleleyo. Ngubani oselayo? Ophumeleleyo, abadlali abaphulukene nomdlalo, okanye abadlali abaphulukene nokubheja.",
+      "versusTextDrinkingPrompt": "Betha ophumeleleyo. Ngubani oselayo? Abadlali abaphulukene nomdlalo, okanye abadlali abaphulukene nokubheja.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ongakwazi ukucinga ngempendulo okanye ophinda esele ithethiwe ugqiba isiselo sakhe"
   },
@@ -91933,7 +91892,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Àwọn ife ọtí kéékèèké",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Ẹ tẹtẹ fún ẹni tí yóò ṣẹ́gun. Ẹni tó ṣẹ́gun ló máa mu, tàbí àwọn tó pàdánù eré tàbí tẹ́tẹ́ náà ni yóò mu.",
+      "versusTextDrinkingPrompt": "Ẹ tẹtẹ fún ẹni tí yóò ṣẹ́gun. àwọn tó pàdánù eré tàbí tẹ́tẹ́ náà ni yóò mu.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ẹnikẹ́ni tí kò bá rí ọ̀kan sọ tàbí tó tún ọ̀kan sọ gbọ́dọ̀ mu ohun mímu rẹ tán"
   },
@@ -92437,7 +92396,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "一口酒",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "賭贏家。邊個飲酒？贏家、輸咗個遊戲嘅玩家，或者係輸咗個賭注嘅玩家。",
+      "versusTextDrinkingPrompt": "賭贏家。邊個飲酒？輸咗個遊戲嘅玩家，或者係輸咗個賭注嘅玩家。",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "諗唔到或者講重複嘅人飲晒自己杯酒"
   },
@@ -92984,8 +92943,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Laeuj boi iq",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "Cuengq gij cawjduz hawj boux ndaej gvaq. Boux ndaej gvaq gwn laeuj, roxnaeuz bouxguh'angq su gij youxi roxnaeuz su gij cawjduz gwn laeuj.",
+      "versusTextDrinkingPrompt": "Cuengq gij cawjduz hawj boux ndaej gvaq. bouxguh'angq su gij youxi roxnaeuz su gij cawjduz gwn laeuj.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Siengj mbouj ok roxnaeuz gangj doxdoengz, gwn liux boi"
   },
@@ -93545,7 +93503,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Shots",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Wekani pari zenu kwa atshinda. Atshinda anwa, au watru washindwa mtrizi au pari wanwa.",
+      "versusTextDrinkingPrompt": "Wekani pari zenu kwa atshinda. watru washindwa mtrizi au pari wanwa.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Mndru asidjue djibu au aliyerudia djibu anwe glasi yahe yontsi"
   },
@@ -94099,7 +94057,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ⵍⴽⵉⵙⴰⵏ ⵉⵎⵥⵥⵉⵢⵏ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "ⵙⴽⵔⵜ ⵔⵔⴰⵀⴰⵏ ⵖⴼ ⵡⵉⵏ ⵉ ⵜⵖⵉⵍⵎ ⴰⴷ ⵉⵔⴱⴻⵃ. ⵡⵉⵏ ⵉ ⵉⵔⴱⵃⵏ ⴰⴷ ⵉⵙⵓ, ⵏⵖ ⵉⵎⵓⵔⴰⵔⵏ ⵏⵏⴰ ⵉⵅⵙⵔⵏ ⴰⵙⵓⵔⴰⵔ ⵏⵖ ⵔⵔⴰⵀⴰⵏ ⴰⴷ ⵙⵡⵏ.",
+      "versusTextDrinkingPrompt": "ⵙⴽⵔⵜ ⵔⵔⴰⵀⴰⵏ ⵖⴼ ⵡⵉⵏ ⵉ ⵜⵖⵉⵍⵎ ⴰⴷ ⵉⵔⴱⴻⵃ. ⵉⵎⵓⵔⴰⵔⵏ ⵏⵏⴰ ⵉⵅⵙⵔⵏ ⴰⵙⵓⵔⴰⵔ ⵏⵖ ⵔⵔⴰⵀⴰⵏ ⴰⴷ ⵙⵡⵏ.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ⵡⴰⵏⵏⴰ ⵓⵔ ⵉⵣⵎⵉⵔ ⴰⴷ ⵢⴰⴼ ⵢⴰⵜ ⵏⵉⵖ ⵉⵄⴰⵡⴷⴻⵏ ⵜⵉⵏ ⵉⵄⴻⴷⴷⴰⵏ ⴰⴷ ⵉⵙⴻⵎⵎⴻⴷ ⵛⵛⵔⴰⴱ ⵏⵏⵙ"
   },
@@ -94600,7 +94558,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "小杯酒",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "押注赢家。由赢家喝，或由输掉游戏或赌注的人喝。",
+      "versusTextDrinkingPrompt": "押注赢家。输掉游戏或赌注的人喝。",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "想不到或重复的人把自己的酒喝完"
   },
@@ -95162,7 +95120,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Amashothi",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Ukubhejwa owinile. Ubani ophuzayo? Owinile, abadlali abahlulwa umdlalo, noma abadlali abahlulwa ukubheja.",
+      "versusTextDrinkingPrompt": "Ukubhejwa owinile. Ubani ophuzayo? Abadlali abahlulwa umdlalo, noma abadlali abahlulwa ukubheja.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ongakwazi ukuphendula noma ophinda impendulo uqeda isiphuzo sakhe"
   },
@@ -95725,7 +95683,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "shot",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Vijeta par daav lagaain. Jeetewaala piye, ya khel athva daav haare waale khilaadi pien.",
+      "versusTextDrinkingPrompt": "Vijeta par daav lagaain. Khel athva daav haare waale khilaadi pien.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "jekaraa jawaab na sujhe chaahe puraan jawaab pher bole u aapan gilaas khatam kari"
   },
@@ -96296,7 +96254,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ߗߏߕ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "ߔߊߙߌ ߞߍ ߛߋߕߌߞߌ ߞߊߣ. ߖߐߣ ߓߍ ߡߌߣ? ߛߋߕߌߞߌ, ߣߕߏߟߊߕߊߣߣߊ ߡߌߣߣߎ ߓߐߣߍߣߊ ߕߎߟߏߣ ߣߊ, ߥߊߟߌߡߊ ߣߕߏߟߊߕߊߣߣߊ ߡߌߣߣߎ ߓߐߣߍߣߊ ߔߊߙߌ ߟߊ.",
+      "versusTextDrinkingPrompt": "ߔߊߙߌ ߞߍ ߛߋߕߌߞߌ ߞߊߣ. ߖߐߣ ߓߍ ߡߌߣ? ߣߕߏߟߊߕߊߣߣߊ ߡߌߣߣߎ ߓߐߣߍߣߊ ߕߎߟߏߣ ߣߊ, ߥߊߟߌߡߊ ߣߕߏߟߊߕߊߣߣߊ ߡߌߣߣߎ ߓߐߣߍߣߊ ߔߊߙߌ ߟߊ.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ߡߌߣ ߡߊ ߛߋ ߞߊ ߖߊߊߓߌ ߘߌ ߥߊߟߌߡߊ ߡߌߣ ߦߋ ߖߊߊߓߌ ߞߐߙߐ ߝߐ ߞߏߞߎߙߊ, ߏ ߞߊ ߊ ߞߊ ߡߌߣߣߌ ߓߊߣ"
   },
@@ -96341,13 +96299,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "winsHidalgosToDistribute": <String, String>{"=1": "GANÁ 1 COPA PARA REPARTIR", "other": "GANÁ {count} COPAS PARA REPARTIR"},
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Apuesten por el ganador. Bebe el ganador, o beben quienes pierdan el juego o la apuesta.",
+      "versusTextDrinkingPrompt": "Apuesten por el ganador. Beben quienes pierdan el juego o la apuesta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago"
   },
   "block:es_CL": <String, Object>{
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Apuesten por el ganador. Bebe el ganador, o beben quienes pierdan el juego o la apuesta.",
+      "versusTextDrinkingPrompt": "Apuesten por el ganador. Beben quienes pierdan el juego o la apuesta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago"
   },
@@ -96355,13 +96313,13 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "deck": "Baraja",
     "webLoadGamesFailed": "No se pudieron cargar los juegos. Revisa tu conexión.",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Apuesten por el ganador. Bebe el ganador, o beben quienes pierdan el juego o la apuesta.",
+      "versusTextDrinkingPrompt": "Apuesten por el ganador. Beben quienes pierdan el juego o la apuesta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago"
   },
   "block:es_US": <String, Object>{
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Apuesten por el ganador. Bebe el ganador, o beben quienes pierdan el juego o la apuesta.",
+      "versusTextDrinkingPrompt": "Apuesten por el ganador. Beben quienes pierdan el juego o la apuesta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quien no sepa o repita, se acaba el trago"
   },
@@ -96910,7 +96868,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "𞤑𞤢𞥄𞤧𞤵𞥅𞤶𞤭 𞤨𞤢𞤥𞤢𞤪𞤭",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "𞤦𞤫𞤼 𞤫 𞤣𞤮𞤱 𞤳𞤫𞤩𞤯𞤮. 𞤸𞤮𞤤 𞤴𞤢𞤪𞤮𞤮𞤱𞤮? 𞤶𞤢𞤢𞤤𞤭𞤭𞤯𞤮, 𞤬𞤭𞤴𞤮𞤮𞤩𞤫 𞤩𞤫 𞤲𞤺𞤢𞤳𞤳𞤭𞤪𞤢𞤢 𞤬𞤭𞤶𞤮 𞤲𞤺𞤮𞤮, 𞤱𞤢𞤤𞤤𞤢 𞤬𞤭𞤴𞤮𞤮𞤩𞤫 𞤩𞤫 𞤲𞤺𞤢𞤳𞤳𞤭𞤪𞤢𞤢 𞤦𞤫𞤼𞤼𞤫𞤪𞤫 𞤲𞤣𞤫𞤫.",
+      "versusTextDrinkingPrompt": "𞤦𞤫𞤼 𞤫 𞤣𞤮𞤱 𞤳𞤫𞤩𞤯𞤮. 𞤸𞤮𞤤 𞤴𞤢𞤪𞤮𞤮𞤱𞤮? 𞤬𞤭𞤴𞤮𞤮𞤩𞤫 𞤩𞤫 𞤲𞤺𞤢𞤳𞤳𞤭𞤪𞤢𞤢 𞤬𞤭𞤶𞤮 𞤲𞤺𞤮𞤮, 𞤱𞤢𞤤𞤤𞤢 𞤬𞤭𞤴𞤮𞤮𞤩𞤫 𞤩𞤫 𞤲𞤺𞤢𞤳𞤳𞤭𞤪𞤢𞤢 𞤦𞤫𞤼𞤼𞤫𞤪𞤫 𞤲𞤣𞤫𞤫.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "𞤑𞤢𞤤𞤢 𞤥𞤮 𞤱𞤢𞥄𞤱𞤢𞥄 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤺𞤮𞥅𞤼𞤮 𞤱𞤢𞤤𞥆𞤢 𞤪𞤵𞤼𞥆𞤭𞤲𞤭𞥅 𞤺𞤮𞥅𞤼𞤮 𞤬𞤮𞤬 𞤺𞤢𞤧𞤲𞤢𞤼𞤢 𞤴𞤢𞤪𞤮𞥅𞤶𞤫 𞤥𞤵𞤥"
   },
@@ -97488,7 +97446,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ريۋمكالار",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "جەڭيمپازعا بەس تيگيڭيز. جەڭيمپاز نەمەسە ويىندا نە بەس تيگۋدە جەڭيلگەندەر يشەدي.",
+      "versusTextDrinkingPrompt": "جەڭيمپازعا بەس تيگيڭيز. ويىندا نە بەس تيگۋدە جەڭيلگەندەر يشەدي.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "بىلمەي قالغان نەمەسە قايتالاغان ادام ٴوز سۋسىنىن تاۋىسادى"
   },
@@ -97555,7 +97513,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "selectedPlayerDrinks": "선택된 참가자가 마셔",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "승자에게 내기를 거세요. 승자가 마시거나 경기나 내기에서 진 사람들이 마십니다."
+      "versusTextDrinkingPrompt": "승자에게 내기를 거세요. 경기나 내기에서 진 사람들이 마십니다."
   },
   "block:ku_Arab_LB": <String, Object>{
     "achievementDescription_christmas_list_switch": "د دەما نۆئێلێ دە لیستکڤانەکی د ناڤبەرا لیستەیێن باش ئوو خراب ئێن بابا نۆئێل دە بگوهەزینە.",
@@ -98104,8 +98062,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شۆتس",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "لی سەر یێ کو بی سەر دیکەڤە بەهیس بیکین. یێ کو بی سەر دیکەڤە ڤەدیخوە, ان لیستیکڤانێن کو لیستیکێ ان بەهیسێ ویندا دیکین ڤەدیخوین.",
+      "versusTextDrinkingPrompt": "لی سەر یێ کو بی سەر دیکەڤە بەهیس بیکین. لیستیکڤانێن کو لیستیکێ ان بەهیسێ ویندا دیکین ڤەدیخوین.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "یێ کو نزانە ئان بەرسڤەکێ دوبارە دکە قەدەها خوە ڤالا دکە"
   },
@@ -98677,8 +98634,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ߛߤߏߕߛ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt":
-        "ߊߟߌ ߞߊ ߔߊߙߌ ߞߋ ߡߏߏ ߡߌߣ ߓߋ ߣߏߏ ߟߊ. ߡߏߏ ߡߌߣ ߣߊߊߕߊ ߓߋ ߡߌߣ, ߥߊߟߌߡߊ ߕߎߟߏߒߞߋߋߟߊߊߟߎ ߡߌߣߣߎ ߝߌߟߌߣߕߊ ߕߎߟߏߒߏ ߟߊ ߥߊߟߌߡߊ ߔߊߙߌ ߟߊ ߓߋ ߡߌߣ.",
+      "versusTextDrinkingPrompt": "ߊߟߌ ߞߊ ߔߊߙߌ ߞߋ ߡߏߏ ߡߌߣ ߓߋ ߣߏߏ ߟߊ. ߥߊߟߌߡߊ ߕߎߟߏߒߞߋߋߟߊߊߟߎ ߡߌߣߣߎ ߝߌߟߌߣߕߊ ߕߎߟߏߒߏ ߟߊ ߥߊߟߌߡߊ ߔߊߙߌ ߟߊ ߓߋ ߡߌߣ.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ߡߐ߱ ߡߍ߲ ߡߊ߫ ߛߋ߫ ߞߊ߬ ߖߋ߬ߓߌ߬ ߛߐ߬ߘߐ߲߬ ߥߊߟߌߡߊ ߊ߬ ߞߊ߬ ߞߋߟߋ߲ ߝߏߕߊ ߞߏ߫ ߕߎ߲߸ ߊ߬ ߦߋ߫ ߊ߬ ߟߊ߫ ߡߍ߲ ߝߋ߲ ߡߍ߲ ߞߊ߬ ߊ߬ ߓߊ߲"
   },
@@ -99250,7 +99206,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ᠬᠤᠨᠳᠠᠭ᠎ᠠ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "ᠢᠯᠠᠭᠴᠢ ᠳᠡᠭᠡᠷ᠎ᠡ ᠥᠷᠢᠰᠦᠭᠡᠷᠡᠢ᠃ ᠢᠯᠠᠭᠴᠢ ᠡᠰᠡᠪᠡᠯ ᠲᠣᠭᠯᠠᠭᠠᠮ ᠪᠤᠶᠤ ᠥᠷᠢᠰᠦᠯᠳᠦᠭᠡᠨ ᠳᠦ ᠢᠯᠠᠭᠳᠠᠭᠰᠠᠳ ᠤᠤᠭᠤᠨ᠎ᠠ᠃",
+      "versusTextDrinkingPrompt": "ᠢᠯᠠᠭᠴᠢ ᠳᠡᠭᠡᠷ᠎ᠡ ᠥᠷᠢᠰᠦᠭᠡᠷᠡᠢ᠃ ᠲᠣᠭᠯᠠᠭᠠᠮ ᠪᠤᠶᠤ ᠥᠷᠢᠰᠦᠯᠳᠦᠭᠡᠨ ᠳᠦ ᠢᠯᠠᠭᠳᠠᠭᠰᠠᠳ ᠤᠤᠭᠤᠨ᠎ᠠ᠃",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ᠮᠡᠳᠡᠬᠦ ᠦᠭᠡᠢ ᠡᠰᠪᠡᠯ ᠳᠠᠪᠲᠠᠭᠰᠠᠨ ᠬᠦᠮᠦᠨ ᠤᠮᠳᠠᠭ᠎ᠠ᠎ᠪᠠᠨ ᠳᠠᠭᠤᠰᠬᠠᠨ᠎ᠠ"
   },
@@ -100350,7 +100306,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "شاٹس",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "فاتح تے شرط لاو۔ فاتح، کھیڈ ہارن آلے کھڈاری یا شرط ہارن آلے کھڈاری پیندے نیں۔",
+      "versusTextDrinkingPrompt": "فاتح تے شرط لاو۔ کھیڈ ہارن آلے کھڈاری یا شرط ہارن آلے کھڈاری پیندے نیں۔",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "جو نواں نہ دس سکے یا دہرا دیوے، اپنا گلاس ختم کرے"
   },
@@ -100449,7 +100405,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "thoseWhoDidDrink": "Quem já fez isso ou passou por isso bebe! 🍻",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Apostem no vencedor. O vencedor bebe, ou bebem os jogadores que perderem o jogo ou a aposta.",
+      "versusTextDrinkingPrompt": "Apostem no vencedor. Bebem os jogadores que perderem o jogo ou a aposta.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Quem não souber ou repetir termina o drink"
   },
@@ -100996,7 +100952,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ⵙⵀⵓⵜ",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "ⴳⴳⴻⵎ ⵔⵔⴰⵀⴰⵏ ⵅ ⵡⴻⵏⵏⵉ ⵉ ⵜⴻⵖⵔⵉⵎ ⴰⴷ ⵉⵔⴱⴻⵃ. ⵡⴻⵏⵏⵉ ⵉ ⴷ-ⵉⵔⴻⴱⵃⴻⵏ ⴰⴷ ⵉⵙⵓ, ⵏⴻⵖ ⵉⵎⵓⵔⴰⵔⴻⵏ ⵉ ⵅⴻⵙⵔⴻⵏ ⵓⵔⴰⵔ ⵏⴻⵖ ⵔⵔⴰⵀⴰⵏ ⴰⴷ ⵙⵙⴻⵏ.",
+      "versusTextDrinkingPrompt": "ⴳⴳⴻⵎ ⵔⵔⴰⵀⴰⵏ ⵅ ⵡⴻⵏⵏⵉ ⵉ ⵜⴻⵖⵔⵉⵎ ⴰⴷ ⵉⵔⴱⴻⵃ. ⵉⵎⵓⵔⴰⵔⴻⵏ ⵉ ⵅⴻⵙⵔⴻⵏ ⵓⵔⴰⵔ ⵏⴻⵖ ⵔⵔⴰⵀⴰⵏ ⴰⴷ ⵙⵙⴻⵏ.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ⵡⵉⵏ ⵡⴰⵔ ⵢⵓⴼⵉ ⵛⴰ ⵉⵛⵜ ⵏⴻⵖ ⵄⴰⵡⴷⴻⵏ ⵜⵉⵏ ⵇⴱⴻⵔ ⴰⴷ ⵉⴽⴻⵎⵎⴻⵔ ⵛⵛⵕⴰⴱ ⵏⵏⴻⵙ"
   },
@@ -101557,7 +101513,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "शॉट्स",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "जीतण वारे ते शर्त रखो। जीतण वारो पींदो, या खेल या शर्त हाराइण वारा खिलाड़ी पींदा।",
+      "versusTextDrinkingPrompt": "जीतण वारे ते शर्त रखो। खेल या शर्त हाराइण वारा खिलाड़ी पींदा।",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "जेको बि हिकु जे बारे में न सोचंदो आहे या हिक खे दुहराई न सघंदो आहे , उन्हनि जो पीणु ख़तम करे थो"
   },
@@ -102098,7 +102054,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Lkisan imẓyan",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Skr rrahanat ɣf winna rad irbḥ. Winna irbḥ rad isu, nɣ imurarn lli ixsrn urar nɣ rrahan rad sun.",
+      "versusTextDrinkingPrompt": "Skr rrahanat ɣf winna rad irbḥ. imurarn lli ixsrn urar nɣ rrahan rad sun.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Win ur yufin ula yat n tɣawsa nɣ iɛawdn tin iɛddan ad ikmml ccrab nns"
   },
@@ -102667,7 +102623,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Čašice",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "Kladite se na pobednika. Pije pobednik ili oni koji izgube igru ili opkladu.",
+      "versusTextDrinkingPrompt": "Kladite se na pobednika. Piju oni koji izgube igru ili opkladu.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Ko ne zna dalje ili ponovi nešto, ispija čašu"
   },
@@ -103220,7 +103176,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "بۇلگارچالار",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "يېڭيجيه جدل اديڭ. يېڭيجي يا اويوندا يا جدلده اوتولانلار ايچيار.",
+      "versusTextDrinkingPrompt": "يېڭيجيه جدل اديڭ. اويوندا يا جدلده اوتولانلار ايچيار.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "بیلمېدیک یا-دا گایتالاپ ایدان ادام ستاکانىنى گۇتارسىن"
   },
@@ -103790,7 +103746,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "Шот",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "йәңгүчигә до тикиң. йәңгүчи йаки ойунда йаки до тикиштә уттурғанлар ичиду.",
+      "versusTextDrinkingPrompt": "йәңгүчигә до тикиң. ойунда йаки до тикиштә уттурғанлар ичиду.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "Һечнемә тапалмиған яки бурун ейтилғанни тәкрарлиған киши ичимликини түгәтсун"
   },
@@ -104354,7 +104310,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "قاداهلار",
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "غالبگه شرط تیکیڭ. غالب یا اویینده یا گرویده یوتقزگەنلر ایچادی.",
+      "versusTextDrinkingPrompt": "غالبگه شرط تیکیڭ. اویینده یا گرویده یوتقزگەنلر ایچادی.",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "بیلمای قالگان یاکی تاکرارلاگان ۉز یچیملیگینی توگاتادی"
   },
@@ -104826,7 +104782,7 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "winsSipsToDistribute": <String, String>{"=1": "贏得1口，可分配", "other": "贏得{count}口，可分配"},
     if (includesDrinkingPrompts)
-      "versusTextDrinkingPrompt": "押注獲勝者。獲勝者、遊戲的輸家或輸掉賭注的人喝飲料。",
+      "versusTextDrinkingPrompt": "押注獲勝者。遊戲的輸家或輸掉賭注的人喝飲料。",
     if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "想不到或講重複的人把自己的酒喝完"
   }

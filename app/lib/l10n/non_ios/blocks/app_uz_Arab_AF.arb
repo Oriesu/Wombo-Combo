@@ -28,5 +28,5 @@
   "winsHidalgosToDistribute": "{count, plural, =1{تارقاتیش اوچون 1 ستکان یوتادی} other{تارقاتیش اوچون {count} ستکان یوتادی}}",
   "winsSipsToDistribute": "{count, plural, =1{تارقاتیش اوچون 1 قولتوم یوتادی} other{تارقاتیش اوچون {count} قولتوم یوتادی}}",
   "rouletteModeShots": "قاداهلار",
-  "versusTextDrinkingPrompt": "غالبگه شرط تیکیڭ. غالب یا اویینده یا گرویده یوتقزگەنلر ایچادی."
+  "versusTextDrinkingPrompt": "غالبگه شرط تیکیڭ. اویینده یا گرویده یوتقزگەنلر ایچادی."
 }

@@ -10,6 +10,15 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final rules = AppDrinkingRulesController.instance;
 
+  test('the Versus drinking label excludes the winner as a drinker', () {
+    if (!includesDrinkingPrompts) return;
+    expect(AppLocalizations(const Locale('en')).versusText('drinkingPrompt'),
+      'Bet on the winner. The players who lose the game or the bet drink.');
+    expect(AppLocalizations(const Locale('es', 'MX')).versusText('drinkingPrompt'),
+      'Apuesten por el ganador. Beben quienes pierdan el juego o la apuesta.');
+  });
+
+
   Widget app({bool anonymous = false, bool? override}) => MaterialApp(
     locale: const Locale('en'),
     localizationsDelegates: AppLocalizations.localizationsDelegates,
