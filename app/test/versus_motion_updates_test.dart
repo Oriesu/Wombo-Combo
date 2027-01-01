@@ -53,6 +53,9 @@ void main() {
     expect(tester.widget<VersusGameFrame>(frame).next, isNull);
     expect(find.text('STOP!'), findsNWidgets(2));
     expect(find.byType(GameTimerDisplay), findsNothing);
+    await tester.tap(find.text('STOP!').first);
+    await tester.pump();
+    expect(find.textContaining('1/3'), findsOneWidget);
     await tester.pumpWidget(const SizedBox.shrink());
     expect(tester.takeException(), isNull);
   });
