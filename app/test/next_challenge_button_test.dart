@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:wombo_combo_test_target/common/event_theme.dart';
+import 'package:wombo_combo_test_target/common/screen_components.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/screens/generic/generic_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_higher_lower_screen.dart';
@@ -51,8 +52,9 @@ void main() {
           (call) async => call.method == 'saveWidgetData' ? true : null);
         await tester.tap(find.text('Next Challenge'));
         await tester.pumpAndSettle();
-        expect(action('Next Challenge').onPressed, isNull);
+        expect(action('Next Challenge').onPressed, isNotNull);
         expect(action('Start Timer').onPressed, isNotNull);
+        expect(find.ancestor(of: find.byType(GameTimerDisplay), matching: find.byType(GamePanel)), findsWidgets);
         expect(style(tester, 'Start Timer').backgroundColor!.resolve({}), first);
         await tester.tap(find.text('Start Timer'));
         await tester.pump(Duration.zero);
@@ -61,7 +63,7 @@ void main() {
         expect(style(tester, 'Next Challenge').backgroundColor!.resolve({}), const Color(0xFFE68F2C));
         await tester.tap(find.text('Next Challenge'));
         await tester.pumpAndSettle();
-        expect(action('Next Challenge').onPressed, isNull);
+        expect(action('Next Challenge').onPressed, isNotNull);
         expect(action('Start Timer').onPressed, isNotNull);
         await tester.pumpWidget(const SizedBox.shrink());
       }

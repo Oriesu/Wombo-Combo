@@ -208,6 +208,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
         builder: (_) => VersusScreen(
           players: <String>[context.l10n.blueTeam, context.l10n.redTeam],
           teamMatch: true,
+          drinkingEnabled: _showDrinkingRules,
           fixedChallenge: challenge
         )
       )
@@ -449,7 +450,8 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
       width: double.infinity,
       height: metrics.mainActionHeight,
       child: ElevatedButton(
-        onPressed: _isOneTwoThree && (_waitingToStartTimer || _generating123) ? null : () async {
+        onPressed: () async {
+          if (_isOneTwoThree && _generating123) return;
           AppAudioController.instance.playTick();
           if (!_isOneTwoThree) {
             await _generatePrompt();
@@ -690,6 +692,17 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                     textAlign: TextAlign.center
                   )
                 )
+              ],
+              if (_isOneTwoThree) ...[
+                SizedBox(height: maxPromptHeight * 0.045),
+                GameTimerDisplay(
+                  seconds: logic.timeLeft,
+                  durationSeconds: logic.timerSeconds,
+                  fontSize: metrics.timerFontSize,
+                  captionFontSize: metrics.timerCaptionFontSize,
+                  captionGap: maxPromptHeight * 0.025,
+                  easterEgg: true
+                )
               ]
             ]
           )
@@ -700,21 +713,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     return AnimatedOpacity(
       opacity: logic.showContent ? 1.0 : 0.0,
       duration: AppAccessibility.duration(context, const Duration(milliseconds: 500)),
-      child: _isOneTwoThree ? Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          promptPanel,
-          SizedBox(height: maxPromptHeight * 0.045),
-          GameTimerDisplay(
-            seconds: logic.timeLeft,
-            durationSeconds: logic.timerSeconds,
-            fontSize: metrics.timerFontSize,
-            captionFontSize: metrics.timerCaptionFontSize,
-            captionGap: maxPromptHeight * 0.025,
-            easterEgg: true
-          )
-        ]
-      ) : promptPanel
+      child: promptPanel
     );
   }
 

@@ -14,6 +14,30 @@ import 'package:wombo_combo_test_target/screens/versus/games/versus_secret_sum_s
 import 'package:wombo_combo_test_target/screens/versus/versus_screen.dart';
 
 void main() {
+  testWidgets('gallery fits normal screens and scrolls internally for large text', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    await tester.runAsync(() => GameData.ensureLoaded(const Locale('en')));
+    tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(500, 1000);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+    await tester.pumpWidget(MaterialApp(
+      builder: (_, child) => DefaultAssetBundle(bundle: AppEventThemeController.instance.bundle, child: child!),
+      home: const GamesScreen()
+    ));
+    final grid = find.byKey(const ValueKey('games_minigames_grid'));
+    final scroll = find.descendant(of: grid, matching: find.byType(Scrollable));
+    expect(tester.state<ScrollableState>(scroll).position.maxScrollExtent, 0);
+    tester.view.physicalSize = const Size(320, 480);
+    tester.platformDispatcher.textScaleFactorTestValue = 2;
+    await tester.pumpAndSettle();
+    expect(tester.state<ScrollableState>(scroll).position.maxScrollExtent, greaterThan(0));
+    await tester.scrollUntilVisible(find.text('Darts'), 200, scrollable: scroll);
+    expect(find.text('Darts'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('the gallery opens expanded playable Versus routes', (tester) async {
     SharedPreferences.setMockInitialValues({});
     await tester.runAsync(() => GameData.ensureLoaded(const Locale('en')));
@@ -35,7 +59,10 @@ void main() {
       ('Darts', VersusChallenge.darts, VersusDartsScreen)
     ]) {
       final card = find.text(title);
-      await tester.ensureVisible(card);
+      final grid = find.byKey(const ValueKey('games_minigames_grid'));
+      await tester.scrollUntilVisible(card, 250,
+        scrollable: find.descendant(of: grid, matching: find.byType(Scrollable)));
+      await tester.pumpAndSettle();
       await tester.tap(card);
       await tester.pumpAndSettle();
       expect(tester.widget<VersusScreen>(find.byType(VersusScreen)).fixedChallenge, game);

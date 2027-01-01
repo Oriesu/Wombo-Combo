@@ -1,4 +1,5 @@
 import 'dart:async' show unawaited;
+import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -87,7 +88,13 @@ class GamesScreen extends StatelessWidget {
     );
   }
 
-  Widget _buildCard(BuildContext context, VersusChallenge game) {
+  TextStyle _labelStyle(BuildContext context, [double? fontSize]) => TextStyle(
+    color: AppEventPalette.headingColor,
+    fontSize: fontSize ?? LayoutMetrics.font(context, 15),
+    fontWeight: FontWeight.w700
+  );
+
+  Widget _buildCard(BuildContext context, VersusChallenge game, double labelSize) {
     final name = game.title(VersusText.of(context));
     final highContrast = AppAccessibility.highContrast(context);
     return Semantics(
@@ -103,37 +110,19 @@ class GamesScreen extends StatelessWidget {
             child: Ink(
               decoration: gameGridCardDecoration(context, BorderRadius.circular(12), highContrast: highContrast),
               child: Padding(
-                padding: const EdgeInsets.all(10),
-                child: LayoutBuilder(
-                  builder: (context, constraints) => Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      Expanded(
-                        flex: 3,
-                        child: FittedBox(
-                          fit: BoxFit.scaleDown,
-                          child: _buildIcon(context, game)
-                        )
-                      ),
-                      const SizedBox(height: 6),
-                      Expanded(
-                        flex: 2,
-                        child: Center(
-                          child: Text(
-                            name,
-                            textAlign: TextAlign.center,
-                            maxLines: 3,
-                            overflow: TextOverflow.ellipsis,
-                            style: TextStyle(
-                              color: AppEventPalette.headingColor,
-                              fontSize: LayoutMetrics.font(context, 15),
-                              fontWeight: FontWeight.w700
-                            )
-                          )
-                        )
+                padding: const EdgeInsets.all(6),
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Expanded(
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: _buildIcon(context, game)
                       )
-                    ]
-                  )
+                    ),
+                    const SizedBox(height: 4),
+                    Text(name, textAlign: TextAlign.center, style: _labelStyle(context, labelSize))
+                  ]
                 )
               )
             )
@@ -146,105 +135,81 @@ class GamesScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final title = titleFor(context);
-    final largeText = AppAccessibility.largeText(context);
     final viewportWidth = MediaQuery.sizeOf(context).width;
-    final gutter = viewportWidth * LayoutMetrics.outerGutter;
+    final gutter = math.min(viewportWidth, LayoutMetrics.maxContentWidth) * LayoutMetrics.outerGutter;
 
     return GameScaffold(
       body: SafeArea(
-        child: Stack(
-          children: [
-            Positioned.fill(
-              child: SingleChildScrollView(
-                padding: EdgeInsets.fromLTRB(gutter, 16, gutter, 110),
-                child: Center(
-                  child: ConstrainedBox(
-                    constraints: const BoxConstraints(maxWidth: 500),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        GameTitle.panel(GameTitle.heading(title, GameTitle.titleStyle(fontSize: LayoutMetrics.font(context, 26)))),
-                        const SizedBox(height: 16),
-                        GamePanel(
-                          christmasRed: true,
-                          padding: const EdgeInsets.all(12),
-                          child: LayoutBuilder(
-                            builder: (context, _) {
-                              const spacing = 10.0;
-                              return GridView.builder(
-                                key: const ValueKey('games_minigames_grid'),
-                                shrinkWrap: true,
-                                physics: const NeverScrollableScrollPhysics(),
-                                itemCount: _games.length,
-                                gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-                                  crossAxisCount: 3,
-                                  crossAxisSpacing: spacing,
-                                  mainAxisSpacing: spacing,
-                                  childAspectRatio: largeText ? 0.70 : 1.03
-                                ),
-                                itemBuilder: (context, index) => _buildCard(context, _games[index])
-                              );
-                            }
-                          )
-                        )
-                      ]
+        child: Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 500),
+            child: Padding(
+              padding: EdgeInsets.fromLTRB(gutter, 16, gutter, 12),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  GameTitle.panel(GameTitle.heading(title, GameTitle.titleStyle(fontSize: LayoutMetrics.font(context, 26)))),
+                  const SizedBox(height: 12),
+                  Expanded(
+                    child: GamePanel(
+                      christmasRed: true,
+                      padding: const EdgeInsets.all(12),
+                      child: LayoutBuilder(builder: (context, bounds) {
+                        const spacing = 10.0;
+                        const columns = 3;
+                        final rows = (_games.length / columns).ceil();
+                        final tileWidth = math.max(1.0, (bounds.maxWidth - spacing * (columns - 1)) / columns);
+                        final fittedHeight = (bounds.maxHeight - spacing * (rows - 1)) / rows;
+                        // Measure translated labels at the user's actual text scale.
+                        // Fit all rows when possible; otherwise scroll only the grid.
+                        var labelSize = LayoutMetrics.font(context, 15);
+                        double measureLabels(double size) {
+                          var height = AppAccessibility.minimumTouchSize;
+                          final style = DefaultTextStyle.of(context).style.merge(_labelStyle(context, size));
+                          for (final game in _games) {
+                            final painter = TextPainter(
+                              text: TextSpan(text: game.title(VersusText.of(context)), style: style),
+                              textAlign: TextAlign.center, textDirection: Directionality.of(context),
+                              textScaler: MediaQuery.textScalerOf(context)
+                            )..layout(maxWidth: math.max(1.0, tileWidth - 12));
+                            height = math.max(height, painter.height.ceilToDouble() + 34);
+                            painter.dispose();
+                          }
+                          return height;
+                        }
+                        var minHeight = measureLabels(labelSize);
+                        // Preserve the user's accessibility text size. For ordinary
+                        // text, gently reduce the label before enabling scrolling.
+                        if (!AppAccessibility.largeText(context)) {
+                          while (minHeight > fittedHeight && labelSize > 12) {
+                            labelSize = math.max(12.0, labelSize - 0.5);
+                            minHeight = measureLabels(labelSize);
+                          }
+                        }
+                        return GridView.builder(
+                          key: const ValueKey('games_minigames_grid'),
+                          padding: EdgeInsets.zero,
+                          itemCount: _games.length,
+                          gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                            crossAxisCount: columns, crossAxisSpacing: spacing, mainAxisSpacing: spacing,
+                            mainAxisExtent: math.max(minHeight, fittedHeight)
+                          ),
+                          itemBuilder: (context, index) => _buildCard(context, _games[index], labelSize)
+                        );
+                      })
                     )
+                  ),
+                  const SizedBox(height: 12),
+                  Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    child: GameBackButton(label: context.l10n.back,
+                      onPressed: () => Navigator.of(context).pop(),
+                      iconSize: LayoutMetrics.icon(context, 16))
                   )
-                )
-              )
-            ),
-            // An independent upper layer keeps Back visible while the grid
-            // scrolls underneath, including on small or landscape screens.
-            Positioned(
-              left: 0,
-              right: 0,
-              bottom: 0,
-              child: DecoratedBox(
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: Alignment.topCenter,
-                    end: Alignment.bottomCenter,
-                    colors: [
-                      Colors.transparent,
-                      AppAccessibility.highContrast(context)
-                          ? Colors.black
-                          : AppEventPalette.isSeasonal ? AppEventPalette.scaffoldColor(context)
-                            : AppEventPalette.normalTone(const Color(0xFF24002F), 0.34)
-                    ]
-                  )
-                ),
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 24, 16, 12),
-                  child: Center(
-                    child: ConstrainedBox(
-                      constraints: const BoxConstraints(maxWidth: 500),
-                      child: Row(
-                        textDirection: TextDirection.ltr,
-                        children: [
-                          // Give the shared translucent Back button an
-                          // opaque surface so scrolling cards cannot show through.
-                          DecoratedBox(
-                            decoration: BoxDecoration(
-                              color: AppAccessibility.highContrast(context)
-                                  ? Colors.black
-                                  : AppEventPalette.isSeasonal ? AppEventPalette.scaffoldColor(context)
-                                    : AppEventPalette.normalTone(const Color(0xFF38154D), 0.42),
-                              borderRadius: BorderRadius.circular(12)
-                            ),
-                            child: GameBackButton(
-                              label: context.l10n.back,
-                              onPressed: () => Navigator.of(context).pop(),
-                              iconSize: LayoutMetrics.icon(context, 16)
-                            )
-                          )
-                        ]
-                      )
-                    )
-                  )
-                )
+                ]
               )
             )
-          ]
+          )
         )
       )
     );

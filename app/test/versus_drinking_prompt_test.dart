@@ -24,7 +24,7 @@ void main() {
     ))
   );
 
-  testWidgets('Versus shows the drinking panel only when enabled and named', (tester) async {
+  testWidgets('Versus shows the drinking panel when enabled for all entry contexts', (tester) async {
     SharedPreferences.setMockInitialValues({});
     await rules.initialize();
     await tester.pumpWidget(app(override: true));
@@ -33,7 +33,11 @@ void main() {
     await tester.pumpWidget(app(override: false));
     expect(find.byType(VersusDrinkingPrompt), findsNothing);
     await tester.pumpWidget(app(anonymous: true, override: true));
+    expect(find.byType(VersusDrinkingPrompt), includesDrinkingPrompts ? findsOneWidget : findsNothing);
+    await rules.setEnabled(false);
+    await tester.pump();
     expect(find.byType(VersusDrinkingPrompt), findsNothing);
+    await rules.setEnabled(true);
   });
 
   testWidgets('Versus follows the global drinking preference without a board override', (tester) async {

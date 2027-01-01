@@ -115,8 +115,9 @@ class VersusGameFrame extends StatelessWidget {
     final t = VersusText.of(context);
     final anonymous = VersusPresentationScope.isAnonymous(context);
     final displayPlayers = showPlayers && !anonymous;
-    final displayDrinkingPrompt = includesDrinkingPrompts && showBetPrompt && !anonymous &&
-        (VersusPresentationScope.drinkingOverride(context) ?? AppDrinkingRulesController.instance.enabled);
+    final displayDrinkingPrompt = includesDrinkingPrompts && showBetPrompt &&
+        AppDrinkingRulesController.instance.enabled &&
+        (VersusPresentationScope.drinkingOverride(context) ?? true);
     final highContrast = AppAccessibility.highContrast(context);
     final largeText = AppAccessibility.largeText(context);
     final maxWidth = LayoutMetrics.screenWidth(context);
