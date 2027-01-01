@@ -12,15 +12,15 @@ extension _WomboComboOverlayBuilders on _WomboComboScreenState {
     color: _overlayInsetText, fontWeight: FontWeight.w500, height: 1.4
   );
 
-  Widget _overlayDismissHint(OverlayLayoutMetrics metrics) => Container(
-    margin: EdgeInsets.zero,
+  Widget _overlayDismissHint(OverlayLayoutMetrics metrics) => Padding(
     padding: EdgeInsets.symmetric(horizontal: metrics.padding(16), vertical: metrics.gap(8)),
-    decoration: _overlayInsetDecoration(20),
     child: Text(
       context.l10n.tapAnywhereToContinue,
       style: TextStyle(
-        color: _overlayInsetText.withValues(alpha: 0.85),
-        fontSize: LayoutMetrics.font(context, 12)
+        color: AppEventPalette.lightTextColor(Colors.white),
+        fontSize: LayoutMetrics.font(context, 16),
+        fontWeight: FontWeight.w600,
+        decoration: TextDecoration.none
       ),
       textAlign: TextAlign.center
     )
