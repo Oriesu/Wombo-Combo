@@ -133,32 +133,50 @@ class _BugReportDialogState extends State<BugReportDialog> {
 
   @override
   Widget build(BuildContext context) {
-    return GameOverlayPanel(
-      width: double.infinity,
-      child: SingleChildScrollView(
-        padding: const EdgeInsets.fromLTRB(20, 16, 20, 20),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: <Widget>[
-            _buildHeader(),
-            const SizedBox(height: 18),
-            _buildCategorySelector(),
-            const SizedBox(height: 18),
-            _buildDetailsField(),
-            const SizedBox(height: 14),
-            Text(
-              context.l10n.bugReportDiagnosticsNote,
-              style: TextStyle(
-                color: AppAccessibility.readableText(context, _christmasDark ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.74)
-                    : AppEventPalette.lightTextColor(Colors.white).withValues(alpha: 0.52)),
-                fontSize: LayoutMetrics.font(context, 11.5),
-                height: 1.35
-              )
+    final size = MediaQuery.sizeOf(context);
+
+    return Material(
+      type: MaterialType.transparency,
+      child: SafeArea(
+        minimum: const EdgeInsets.symmetric(horizontal: 16, vertical: 20),
+        child: Center(
+          child: ConstrainedBox(
+            constraints: BoxConstraints(
+              maxWidth: (LayoutMetrics.screenWidth(context) * 0.92 * LayoutMetrics.safety).clamp(0.0, 480.0).toDouble(),
+              maxHeight: size.height * 0.82 * LayoutMetrics.safety
             ),
-            const SizedBox(height: 20),
-            _buildActions()
-          ]
+            child: Container(
+              width: double.infinity,
+              decoration: gameOverlayDecoration(context),
+              clipBehavior: Clip.antiAlias,
+              child: SingleChildScrollView(
+                padding: const EdgeInsets.fromLTRB(20, 16, 20, 20),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: <Widget>[
+                    _buildHeader(),
+                    const SizedBox(height: 18),
+                    _buildCategorySelector(),
+                    const SizedBox(height: 18),
+                    _buildDetailsField(),
+                    const SizedBox(height: 14),
+                    Text(
+                      context.l10n.bugReportDiagnosticsNote,
+                      style: TextStyle(
+                        color: AppAccessibility.readableText(context, _christmasDark ? AppEventPalette.christmasAccentGreen.withValues(alpha: 0.74)
+                            : AppEventPalette.lightTextColor(Colors.white).withValues(alpha: 0.52)),
+                        fontSize: LayoutMetrics.font(context, 11.5),
+                        height: 1.35
+                      )
+                    ),
+                    const SizedBox(height: 20),
+                    _buildActions()
+                  ]
+                )
+              )
+            )
+          )
         )
       )
     );

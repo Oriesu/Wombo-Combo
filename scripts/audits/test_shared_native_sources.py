@@ -15,9 +15,7 @@ class SharedNativeSourceTests(unittest.TestCase):
             project = ROOT / "platforms" / platform / "android"
             self.assertTrue((project / "app/src/main/AndroidManifest.xml").is_file())
             for directory in ("kotlin", "res"):
-                root = project / "app/src/main" / directory
-                expected = {"com/javiersanchez/wombo_combo/playgames/PlatformGameStatsReporter.kt"} if directory == "kotlin" else set()
-                self.assertEqual({path.relative_to(root).as_posix() for path in root.rglob("*") if path.is_file()}, expected)
+                self.assertFalse(any(path.is_file() for path in (project / "app/src/main" / directory).rglob("*")))
             gradle = (project / "app/build.gradle.kts").read_text(encoding="utf-8")
             self.assertIn('java.srcDir(sharedAndroidDir.resolve("app/src/main/kotlin"))', gradle)
             self.assertIn('res.srcDir(sharedAndroidDir.resolve("app/src/main/res"))', gradle)

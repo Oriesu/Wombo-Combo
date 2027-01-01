@@ -606,9 +606,7 @@ Locale _widgetsLocaleFor(Locale locale) {
   if (locale.languageCode == 'bho' && locale.scriptCode == 'Latn') return const Locale('fr');
   if (locale.languageCode == 'ug') return locale.scriptCode == 'Cyrl' ? const Locale('kk') : const Locale('ar');
   if (const {'Arab', 'Adlm', 'Nkoo'}.contains(locale.scriptCode) ||
-      (locale.scriptCode == null && const {'bal', 'ckb', 'dv', 'ks', 'skr'}.contains(locale.languageCode))) {
-    return const Locale('ar');
-  }
+      (locale.scriptCode == null && const {'bal', 'ckb', 'dv', 'ks', 'skr'}.contains(locale.languageCode))) return const Locale('ar');
   if (GlobalWidgetsLocalizations.delegate.isSupported(locale)) return locale;
   return _frameworkLocaleFallbacks[locale.languageCode] ?? const Locale('en');
 }

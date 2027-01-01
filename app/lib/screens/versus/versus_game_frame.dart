@@ -5,13 +5,14 @@ import '../../common/layout_metrics.dart';
 import '../../common/screen_components.dart';
 import '../../common/event_theme.dart';
 import '../../top_bar/audio/app_audio_controller.dart';
+import '../../common/ad_banner.dart';
+import '../../common/platform_configuration.dart';
 import '../../common/drinking_prompts.dart';
 import '../../top_bar/appearance/app_drinking_rules_controller.dart';
 import 'versus_drinking_prompt.dart';
 import '../../l10n/l10n.dart';
 import 'versus_text.dart';
-import '../generic/generic_game_footer.dart';
-import '../generic/generic_game_screen.dart';
+import '../generic/generic_layout_metrics.dart';
 
 /// Marks a Versus route whose banner is owned by the round-independent shell.
 /// This keeps the mounted AdWidget alive when the minigame changes.
@@ -169,16 +170,49 @@ class VersusGameFrame extends StatelessWidget {
       child: child
     );
 
-    final footerActions = GenericGameFooter(
-      onBack: rulesAction ?? onBack,
-      action: buttonLabel == null ? null : GenericFooterAction(
-        label: buttonLabel,
-        onPressed: () {
-          if (start != null) VersusPresentationScope.recordPlayed(context);
-          (footerNext ?? start)?.call();
-        }
-      )
-    );
+    final footerActions = SafeArea(
+            top: false,
+            child: Center(
+              heightFactor: 1,
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 500),
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 6, 16, 12),
+                  child: Row(
+                    children: [
+                      GameBackButton(
+                        label: context.l10n.back,
+                        onPressed: rulesAction ?? onBack,
+                        iconSize: LayoutMetrics.icon(context, 16),
+                        radius: 10,
+                        minimumSize: const Size(86, 48)
+                      ),
+                      if (buttonLabel != null) ...[
+                        const SizedBox(width: 10),
+                        Expanded(
+                          child: ElevatedButton(
+                            onPressed: () {
+                              AppAudioController.instance.playTick();
+                              if (start != null) {
+                                VersusPresentationScope.recordPlayed(context);
+                              }
+                              (footerNext ?? start)?.call();
+                            },
+                            style: GameActionButton.actionStyle(context, minimumSize: const Size(0, 50),
+                              side: BorderSide(color: AppEventPalette.isSeasonal ? AppEventPalette.actionBorder(context)
+                                : (highContrast ? AppEventPalette.uiWhite : AppEventPalette.neutralInk(Colors.white24)),
+                                width: AppEventPalette.isSeasonal ? 1.5 : 1)),
+                            child: Text(buttonLabel, textAlign: TextAlign.center, style: TextStyle(
+                              fontWeight: FontWeight.w700, fontSize: LayoutMetrics.font(context, 15)))
+                          )
+                        )
+                      ]
+                    ]
+                  )
+                )
+              )
+            )
+          );
 
     // When a game is running, reserve the entire remaining space for the
     // playable panel rather than leaving unused height below a scroll view.
@@ -227,95 +261,175 @@ class VersusGameFrame extends StatelessWidget {
       )
     );
 
-    return GenericGameScreen(
-      title: showTitle ? title.toUpperCase() : null,
-      subtitle: !displayPlayers ? null : (_) => Row(
+    return GameScaffold(
+      bottomNavigationBar: usesWebGameLayout ? footerActions : Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          footerActions,
+          if (!VersusBannerHost.isActive(context)) const AdBanner()
+        ]
+      ),
+      body: Column(
         children: [
           Expanded(
-            child: PlayerName(players[0],
-              maxLines: largeText ? 3 : 2,
-              overflow: TextOverflow.ellipsis,
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                fontSize: LayoutMetrics.font(context, 18),
-                fontWeight: FontWeight.w800, color: accentA))
-          ),
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 8),
-            child: Text(t.value('vs'), style: TextStyle(
-              color: AppAccessibility.readableAccentText(context, const Color(0xFFFFD26F)),
-              fontWeight: FontWeight.w900,
-              fontSize: LayoutMetrics.font(context, 23)))
-          ),
-          Expanded(
-            child: PlayerName(players[1],
-              maxLines: largeText ? 3 : 2,
-              overflow: TextOverflow.ellipsis,
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                fontSize: LayoutMetrics.font(context, 18),
-                fontWeight: FontWeight.w800, color: accentB))
-          )
-        ]
-      ),
-      action: rulesNext == null ? null : (metrics) => GenericMainAction(
-        metrics: metrics, label: context.l10n.nextChallenge, iconPath: 'assets/icons/versus.webp',
-        onPressed: () {
-          AppAudioController.instance.playTick();
-          rulesNext();
-        },
-        color: AppEventPalette.isSeasonal ? AppEventPalette.primary(context) : AppEventPalette.versusCellColor
-      ),
-      prompt: (metrics) => Column(mainAxisSize: MainAxisSize.min, children: [
-        if ((instructions?.isNotEmpty ?? false) || instructionsContent != null) ...[
-          GenericPromptPanel(
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                if (instructions?.isNotEmpty ?? false)
-                  Text(instructions!, textAlign: TextAlign.center, style: rulesStyle),
-                if (instructionsContent != null)
-                  DefaultTextStyle.merge(style: rulesStyle, child: instructionsContent!),
-                if (displayDrinkingPrompt) ...[
-                  const SizedBox(height: 12),
-                  const VersusDrinkingPrompt()
-                ]
-              ]
-            )
-          )
-        ],
-        if (displayDrinkingPrompt && (instructions?.isNotEmpty ?? false) == false && instructionsContent == null) ...[
-          const SizedBox(height: 12),
-          const VersusDrinkingPrompt()
-        ],
-        if (status != null || result != null) ...[
-          const SizedBox(height: 12),
-          panel(
-            child: Semantics(
-              liveRegion: true,
-              child: scoreboardLabel(result ?? status!)
-            )
-          )
-        ],
-        if (showContent) ...[
-          const SizedBox(height: 12),
-          panel(
-            padding: const EdgeInsets.all(10),
-            child: LayoutBuilder(
-              builder: (context, panelBounds) => contentBuilder?.call(
-                context,
-                Size(
-                  LayoutMetrics.containerWidth(panelBounds.maxWidth, 0.96),
-                  LayoutMetrics.containerHeight(metrics.viewportHeight, 0.90)
+            child: SafeArea(
+              top: true,
+              bottom: false,
+              child: LayoutBuilder(
+                builder: (context, viewport) => expandGameContent && showContent
+                    ? expandedGameBody(viewport)
+                    : SingleChildScrollView(
+                  padding: EdgeInsets.fromLTRB(
+                    viewport.maxWidth * 0.025,
+                    viewport.maxHeight * 0.012,
+                    viewport.maxWidth * 0.025,
+                    viewport.maxHeight * 0.025),
+                  child: ConstrainedBox(
+                    constraints: BoxConstraints(
+                      minHeight: viewport.maxHeight * (1 - 0.012 - 0.025)
+                    ),
+                    child: Align(
+                      // Leave surplus vertical space below the challenge.
+                      alignment: Alignment.topCenter,
+                      child: ConstrainedBox(
+                        constraints: BoxConstraints(
+                          maxWidth: LayoutMetrics.containerWidth(viewport.maxWidth, 0.95)
+                              .clamp(0.0, maxWidth).toDouble()),
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            if (showTitle || displayPlayers) GameTitle.panel(
+                              Column(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  if (showTitle) GameTitle.heading(title.toUpperCase(),
+                                    GameTitle.titleStyle(fontSize: LayoutMetrics.font(context, 23))),
+                                  if (displayPlayers) ...[
+                                    if (showTitle) const SizedBox(height: 12),
+                                    Row(
+                                      children: [
+                                        Expanded(
+                                          child: PlayerName(players[0],
+                                            maxLines: largeText ? 3 : 2,
+                                            overflow: TextOverflow.ellipsis,
+                                            textAlign: TextAlign.center,
+                                            style: TextStyle(
+                                              fontSize: LayoutMetrics.font(context, 18),
+                                              fontWeight: FontWeight.w800, color: accentA))
+                                        ),
+                                        Padding(
+                                          padding: const EdgeInsets.symmetric(horizontal: 8),
+                                          child: Text(t.value('vs'), style: TextStyle(
+                                            color: AppAccessibility.readableAccentText(context, const Color(0xFFFFD26F)),
+                                            fontWeight: FontWeight.w900,
+                                            fontSize: LayoutMetrics.font(context, 23)))
+                                        ),
+                                        Expanded(
+                                          child: PlayerName(players[1],
+                                            maxLines: largeText ? 3 : 2,
+                                            overflow: TextOverflow.ellipsis,
+                                            textAlign: TextAlign.center,
+                                            style: TextStyle(
+                                              fontSize: LayoutMetrics.font(context, 18),
+                                              fontWeight: FontWeight.w800, color: accentB))
+                                        )
+                                      ]
+                                    )
+                                  ]
+                                ]
+                              ),
+                              padding: const EdgeInsets.symmetric(horizontal: 52, vertical: 14)
+                            ),
+                            if (rulesNext != null) ...[
+                              SizedBox(height: MediaQuery.sizeOf(context).height * 0.045),
+                              FractionallySizedBox(
+                                widthFactor: GenericLayoutMetrics.mainButtonWidthFraction,
+                                child: SizedBox(
+                                  height: (MediaQuery.sizeOf(context).height * 0.975 * 0.112).clamp(48.0, double.infinity).toDouble(),
+                                  child: ElevatedButton(
+                                    onPressed: () {
+                                      AppAudioController.instance.playTick();
+                                      rulesNext();
+                                    },
+                                    style: LightButtonTone.withDisabledAppearance(ElevatedButton.styleFrom(
+                                      backgroundColor: AppEventPalette.isSeasonal ? AppEventPalette.action(context) : AppEventPalette.versusCellColor,
+                                      foregroundColor: AppEventPalette.isSeasonal ? AppEventPalette.actionText(context) : Colors.white,
+                                      shape: RoundedRectangleBorder(borderRadius: LightButtonTone.borderRadius,
+                                        side: AppEventPalette.isSeasonal ? BorderSide(color: AppEventPalette.actionBorder(context)) : BorderSide.none)
+                                    )),
+                                    child: LayoutBuilder(builder: (context, bounds) {
+                                      final side = bounds.maxHeight * 0.385;
+                                      return Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                                        Flexible(child: Image.asset('assets/icons/versus.webp', width: side, height: side,
+                                          fit: BoxFit.contain, excludeFromSemantics: true)),
+                                        SizedBox(height: bounds.maxHeight * 0.055),
+                                        Flexible(child: FittedBox(fit: BoxFit.scaleDown,
+                                          child: Text(context.l10n.nextChallenge, textAlign: TextAlign.center,
+                                            style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700))))
+                                      ]);
+                                    })
+                                  )
+                                )
+                              ),
+                              const SizedBox(height: 12)
+                            ],
+                            if ((instructions?.isNotEmpty ?? false) || instructionsContent != null) ...[
+                              const SizedBox(height: 12),
+                              panel(
+                                child: Column(
+                                  mainAxisSize: MainAxisSize.min,
+                                  children: [
+                                    if (instructions?.isNotEmpty ?? false)
+                                      Text(instructions!, textAlign: TextAlign.center, style: rulesStyle),
+                                    if (instructionsContent != null)
+                                      DefaultTextStyle.merge(style: rulesStyle, child: instructionsContent!),
+                                    if (displayDrinkingPrompt) ...[
+                                      const SizedBox(height: 12),
+                                      const VersusDrinkingPrompt()
+                                    ]
+                                  ]
+                                )
+                              )
+                            ],
+                            if (displayDrinkingPrompt && (instructions?.isNotEmpty ?? false) == false && instructionsContent == null) ...[
+                              const SizedBox(height: 12),
+                              const VersusDrinkingPrompt()
+                            ],
+                            if (status != null || result != null) ...[
+                              const SizedBox(height: 12),
+                              panel(
+                                child: Semantics(
+                                  liveRegion: true,
+                                  child: scoreboardLabel(result ?? status!)
+                                )
+                              )
+                            ],
+                            if (showContent) ...[
+                              const SizedBox(height: 12),
+                              panel(
+                                padding: const EdgeInsets.all(10),
+                                child: LayoutBuilder(
+                                  builder: (context, panelBounds) => contentBuilder?.call(
+                                    context,
+                                    Size(
+                                      LayoutMetrics.containerWidth(panelBounds.maxWidth, 0.96),
+                                      LayoutMetrics.containerHeight(viewport.maxHeight, 0.90)
+                                    )
+                                  ) ?? content
+                                )
+                              )
+                            ]
+                          ]
+                        )
+                      )
+                    )
+                  )
                 )
-              ) ?? content
+              )
             )
           )
         ]
-      ]),
-      expandedBody: expandGameContent && showContent ? expandedGameBody : null,
-      bannerHosted: VersusBannerHost.isActive(context),
-      footer: footerActions
+      )
     );
   }
 }

@@ -99798,6 +99798,9 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     if (includesDrinkingPrompts)
       "rouletteModeShots": "ꯁꯇꯁꯤꯡ",
     if (includesDrinkingPrompts)
+      "versusTextDrinkingPrompt":
+        "ꯃꯥꯏꯄꯥꯛꯂꯕꯥ ꯃꯤꯑꯣꯏ ꯑꯗꯨꯗꯥ ꯕꯦꯠ ꯇꯧꯕꯥ꯫ ꯀꯅꯥꯅꯥ ꯊꯀꯏ? ꯃꯥꯏꯄꯥꯀꯄꯥ, ꯒꯦꯝ ꯑꯗꯨ ꯃꯥꯏꯊꯤꯕꯥ ꯄꯤꯕꯥ ꯄ꯭ꯂꯦꯌꯔꯁꯤꯡ ꯅꯠꯠꯔꯒꯥ ꯕꯦꯠ ꯑꯗꯨ ꯃꯥꯏꯊꯤꯕꯥ ꯄꯤꯕꯥ ꯄ꯭ꯂꯦꯌꯔꯁꯤꯡ꯫",
+    if (includesDrinkingPrompts)
       "frikiQuestionPenalty": "ꯍꯥꯢꯕꯥ ꯉꯝꯗꯕꯥ ꯅꯇ꯭ꯔꯒꯥ ꯍꯥꯟꯅꯥ ꯍꯥꯢꯈ꯭ꯔꯕꯥ ꯍꯥꯢꯕꯥ ꯃꯤꯅꯥ ꯃꯍꯥꯛꯀꯤ ꯌꯨ ꯃꯊꯛ ꯂꯣꯏꯁꯤꯜꯂꯨ"
   },
   "block:pa_Arab_PK": <String, Object>{
@@ -104783,6 +104786,8 @@ const Map<String, Map<String, Object>> appLocalizationData = <String, Map<String
     "versusTextBeerPongCups": "剩餘杯子",
     "versusTextDarts": "飛鏢",
     "versusTextDartsInfo": "每位玩家投擲三次。先停下水平標記，再停下垂直標記。將三次得分相加。雙倍區得兩倍分，三倍區得三倍分；外靶心得25分，內靶心得50分。總分最高者獲勝。總分相同則為平局。",
+    "versusTextDartsHorizontal": "水平",
+    "versusTextDartsVertical": "垂直",
     if (includesDrinkingPrompts)
       "achievementDescription_wombo_combo_bottoms_up": "發現每一個飲酒提示。",
     if (includesDrinkingPrompts)

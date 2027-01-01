@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/scheduler.dart' show TickerCanceled;
 
 import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
@@ -281,12 +282,10 @@ class _BeerPongPainter extends CustomPainter {
       final guide = (x: direction.x * .27, y: BeerPong.origin.y + (direction.y - BeerPong.origin.y) * .27);
       final start = geometry.project(BeerPong.origin);
       final end = geometry.project(guide);
-      if (showGuide) {
-        for (var i = 1; i < 6; i++) {
-          final a = Offset.lerp(start, end, i / 6)!;
-          final b = Offset.lerp(start, end, (i + .5) / 6)!;
-          canvas.drawLine(a, b, Paint()..color = Colors.white..strokeWidth = 2.4..strokeCap = StrokeCap.round);
-        }
+      if (showGuide) for (var i = 1; i < 6; i++) {
+        final a = Offset.lerp(start, end, i / 6)!;
+        final b = Offset.lerp(start, end, (i + .5) / 6)!;
+        canvas.drawLine(a, b, Paint()..color = Colors.white..strokeWidth = 2.4..strokeCap = StrokeCap.round);
       }
       _ball(canvas, geometry, BeerPong.origin, start + drag);
     }

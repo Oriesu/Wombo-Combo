@@ -6,7 +6,6 @@ import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/top_bar/dark_mode/app_dark_mode_controller.dart';
 import 'package:wombo_combo_test_target/common/screen_components.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
-import 'package:wombo_combo_test_target/screens/generic/generic_game_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/versus_drinking_prompt.dart';
 import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
 
@@ -33,9 +32,6 @@ void main() {
     await AppEventThemeController.instance.applyPreferences(eventsEnabled: false);
     await tester.pumpWidget(app(rules: true));
     await tester.pumpAndSettle();
-    expect(find.byType(GenericGameScreen), findsOneWidget);
-    expect(find.byType(GenericMainAction), findsOneWidget);
-    expect(find.ancestor(of: find.text('Rules'), matching: find.byType(GenericPromptPanel)), findsOneWidget);
     expect(find.text('Next Challenge'), findsOneWidget);
     final button = tester.widget<ElevatedButton>(find.widgetWithText(ElevatedButton, 'Next Challenge'));
     expect(button.style!.backgroundColor!.resolve({}), const Color(0xFF856554));

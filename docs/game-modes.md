@@ -51,8 +51,6 @@ Civilians each receive one common word, infiltrators a related word linked to an
 
 ## Versus
 
-Versus and the prompt modes use the same Generic screen for the title, optional player row, challenge button, instructions, optional label and footer. Versus chooses the challenge and handles navigation, scoring and the transition from rules to play. Games that need the full play area replace the scrollable sections while retaining the shared footer and banner handling.
-
 Versus offers 37 challenges. The 21 interactive games are also available directly from the Minigames gallery. The other 16 are played by the participants with instructions on screen.
 
 | Interactive | External |

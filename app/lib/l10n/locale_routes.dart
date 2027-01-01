@@ -129,7 +129,7 @@ Map<String, String> _expandRouteGroups(Map<String, String> groups) {
     final countries = parts.skip(script == null ? 1 : 2);
     if (!countries.every(RegExp(r'^[A-Z]{2}$').hasMatch)) continue;
     for (final country in countries) {
-      final tag = script == null ? '${language}_$country' : '${language}_${script}_$country';
+      final tag = [language, if (script != null) script, country].join('_');
       if (routes.containsKey(tag)) throw StateError('Duplicate catalog country: $tag');
       routes[tag] = block;
       if (script != null) countryBlocks.putIfAbsent('${language}_$country', () => []).add(block);
@@ -466,9 +466,7 @@ String gameCatalogFor({required String languageCode, String? scriptCode, String?
 String? uiLocaleRouteFor({required String languageCode, String? scriptCode, String? countryCode}) {
   final block = gameCatalogFor(languageCode: languageCode, scriptCode: scriptCode, countryCode: countryCode);
   if (block == gameDataUltimateFallback && languageCode.toLowerCase() != 'en' &&
-      localeRouteFor(languageCode: languageCode, scriptCode: scriptCode, countryCode: countryCode) == null) {
-    return null;
-  }
+      localeRouteFor(languageCode: languageCode, scriptCode: scriptCode, countryCode: countryCode) == null) return null;
   return gameCatalogRepresentatives[block];
 }
 
