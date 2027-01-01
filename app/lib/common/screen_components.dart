@@ -596,6 +596,30 @@ Future<void> showGameOverlay(BuildContext context, {
 Color gameOverlayBorder(BuildContext context) => AppEventPalette.isSeasonal ? AppEventPalette.border(context)
     : (LightButtonTone.darkActive || AppAccessibility.highContrast(context) ? AppEventPalette.uiWhite : Colors.white.withValues(alpha: 0.16));
 
+class GameOverlayPanel extends StatelessWidget {
+  const GameOverlayPanel({super.key, required this.child, this.width});
+
+  final Widget child;
+  final double? width;
+
+  @override
+  Widget build(BuildContext context) => Material(
+    type: MaterialType.transparency,
+    child: SafeArea(
+      minimum: const EdgeInsets.symmetric(horizontal: 16, vertical: 20),
+      child: Center(
+        child: ConstrainedBox(
+          constraints: BoxConstraints(
+            maxWidth: (LayoutMetrics.screenWidth(context) * 0.92 * LayoutMetrics.safety).clamp(0.0, 480.0).toDouble(),
+            maxHeight: MediaQuery.sizeOf(context).height * 0.82 * LayoutMetrics.safety
+          ),
+          child: Container(width: width, decoration: gameOverlayDecoration(context), clipBehavior: Clip.antiAlias, child: child)
+        )
+      )
+    )
+  );
+}
+
 BoxDecoration gameOverlayDecoration(BuildContext context) => BoxDecoration(
   color: AppEventPalette.isSeasonal ? AppEventPalette.overlayBackground(context)
       : (LightButtonTone.darkActive || AppAccessibility.highContrast(context) ? Colors.black : null),

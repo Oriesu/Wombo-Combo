@@ -140,39 +140,21 @@ class _LanguageSelectorOverlayState extends State<LanguageSelectorOverlay> {
 
   @override
   Widget build(BuildContext context) {
-    final size = MediaQuery.sizeOf(context);
     final languages = _languages;
-
-    return Material(
-      type: MaterialType.transparency,
-      child: SafeArea(
-        minimum: const EdgeInsets.symmetric(horizontal: 16, vertical: 20),
-        child: Center(
-          child: ConstrainedBox(
-            constraints: BoxConstraints(
-              maxWidth: (LayoutMetrics.screenWidth(context) * 0.92 * LayoutMetrics.safety).clamp(0.0, 480.0).toDouble(),
-              maxHeight: size.height * 0.82 * LayoutMetrics.safety
-            ),
-            child: Container(
-              decoration: gameOverlayDecoration(context),
-              clipBehavior: Clip.antiAlias,
-              child: Column(
-                children: [
-                  _buildHeader(context, languages),
-                  Padding(padding: const EdgeInsets.fromLTRB(16, 0, 16, 14), child: _buildSearchField(context)),
-                  Container(height: 1, color: AppEventPalette.uiWhite.withValues(alpha: 0.10)),
-                  Expanded(
-                    child: languages == null ? Center(
-                      child: CircularProgressIndicator(color: _accent, strokeWidth: 2.5)
-                    ) : _buildLanguageList(languages)
-                  ),
-                  if (_selecting)
-                    LinearProgressIndicator(minHeight: 2, color: _accent, backgroundColor: Colors.transparent)
-                ]
-              )
-            )
-          )
-        )
+    return GameOverlayPanel(
+      child: Column(
+        children: [
+          _buildHeader(context, languages),
+          Padding(padding: const EdgeInsets.fromLTRB(16, 0, 16, 14), child: _buildSearchField(context)),
+          Container(height: 1, color: AppEventPalette.uiWhite.withValues(alpha: 0.10)),
+          Expanded(
+            child: languages == null ? Center(
+              child: CircularProgressIndicator(color: _accent, strokeWidth: 2.5)
+            ) : _buildLanguageList(languages)
+          ),
+          if (_selecting)
+            LinearProgressIndicator(minHeight: 2, color: _accent, backgroundColor: Colors.transparent)
+        ]
       )
     );
   }

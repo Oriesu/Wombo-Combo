@@ -96,9 +96,13 @@ class RepositorySourceTests(unittest.TestCase):
             catalogs = {Path(name) for name in sources if name.endswith(".arb")}
             shared = {path.name for path in catalogs if path.parent == Path("l10n")}
             supplements = {path.name for path in catalogs if path.parent == Path("l10n/non_ios")}
-            self.assertEqual(len(shared), 182)
+            blocks = {path.name for path in catalogs if path.parent == Path("l10n/blocks")}
+            extras = {path.name for path in catalogs if path.parent == Path("l10n/non_ios/blocks")}
+            self.assertEqual((len(shared), len(blocks)), (171, 28))
+            self.assertEqual(len(extras), 0 if platform == "ios" else 26)
+            self.assertTrue(extras <= blocks)
             self.assertEqual(supplements, set() if platform == "ios" else shared)
-            self.assertEqual(len(catalogs), len(shared) + len(supplements))
+            self.assertEqual(len(catalogs), len(shared) + len(supplements) + len(blocks) + len(extras))
             validate_imports(platform, sources)
 
 
