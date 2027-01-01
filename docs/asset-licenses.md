@@ -23,7 +23,9 @@ This register identifies third-party and public-domain resources, their applicab
 
 ## Asset declaration check
 
-Only `app/assets/bottles/bottle_game.webp` is packaged for the bottle overlay and Game Stats exporter. The other tracked bottle designs are source-only: they are explicitly listed in `SOURCE_ONLY_ASSETS` in the asset-layout verifier and are not shipped in the Flutter asset package. This avoids adding roughly 12 MB of unused artwork to each app. Review provenance and intended use before packaging any additional designs; update both the manifest and verifier when promoting one to a runtime asset. The declaration does not grant rights to the artwork.
+The bottle overlay and Game Stats exporter use `app/assets/bottles/bottle_game.webp`. The asset-layout verifier lists 19 soda bottles and four cans in `SOURCE_ONLY_ASSETS`, keeping about 16 MB of artwork out of each Flutter app. The 19 transparent 560 × 1750 WebP bottles combine a generated PET bottle shape with the original caps and labels fitted to the molded edges.
+
+Review provenance and intended use before packaging any additional designs. Update both the manifest and verifier when promoting a design to a runtime asset. The declaration does not grant rights to the artwork.
 
 ## Publication boundary
 
