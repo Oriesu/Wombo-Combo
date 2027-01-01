@@ -25,6 +25,7 @@ import '../../common/ad_banner.dart';
 import '../../common/platform_configuration.dart';
 import '../../common/screen_components.dart';
 import '../../common/event_theme.dart';
+import 'generic_game_footer.dart';
 import 'generic_versus_game_frame.dart';
 import '../../data/prompt_pool_repository.dart';
 import '../versus/games/versus_higher_lower_screen.dart';
@@ -293,7 +294,7 @@ class _VersusScreenState extends State<GenericVersusScreen> with GamePlayClock<G
         child: Column(
           children: [
             Expanded(child: content),
-            const RepaintBoundary(child: AdBanner())
+            const CompactGameBottomBar(banner: RepaintBoundary(child: AdBanner()))
           ]
         )
       )

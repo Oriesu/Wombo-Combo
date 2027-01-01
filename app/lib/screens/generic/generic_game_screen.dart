@@ -6,6 +6,7 @@ import '../../common/event_theme.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/platform_configuration.dart';
 import '../../common/screen_components.dart';
+import 'generic_game_footer.dart';
 import 'generic_layout_metrics.dart';
 
 typedef GenericSection = Widget Function(GenericLayoutMetrics metrics);
@@ -29,10 +30,11 @@ class GenericGameScreen extends StatelessWidget {
     final screen = MediaQuery.sizeOf(context);
     return GameScaffold(
       easterEggId: easterEggId,
-      bottomNavigationBar: Column(mainAxisSize: MainAxisSize.min, children: [
-        SafeArea(top: false, child: Center(heightFactor: 1, child: SizedBox(width: _width(screen.width), child: footer))),
-        if (!usesWebGameLayout && !bannerHosted) const AdBanner()
-      ]),
+      bottomNavigationBar: CompactGameBottomBar(
+        bannerHosted: bannerHosted,
+        footer: Center(heightFactor: 1, child: SizedBox(width: _width(screen.width), child: footer)),
+        banner: !usesWebGameLayout && !bannerHosted ? const AdBanner() : null
+      ),
       body: SafeArea(bottom: false, child: LayoutBuilder(builder: (context, viewport) {
         if (expandedBody != null) return expandedBody!(viewport);
         final metrics = GenericLayoutMetrics(
