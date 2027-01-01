@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import 'common/layout_metrics.dart';
+import 'common/screen_components.dart';
 import 'common/event_theme.dart';
 import 'common/halloween_animation_overlay.dart';
 import 'common/player/player_provider.dart';
@@ -222,14 +223,14 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
                   // Route builders may resolve text styles before entering a
                   // Scaffold or Material. Supply real theme typography at
                   // the navigator root instead of WidgetsApp's error style.
-                  child: DefaultTextStyle(
+                  child: GameBackdrop(child: DefaultTextStyle(
                     style: (Theme.of(stableContext).textTheme.bodyMedium ?? const TextStyle())
                         .copyWith(inherit: false),
                     child: LightButtonColors(child: HalloweenAnimationOverlay(
                       enabled: AppEventPalette.isHalloween,
                       child: child
                     ))
-                  )
+                  ))
                 )
               )
             )
@@ -249,7 +250,7 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
             ? contrastTheme
             : AppEventPalette.forMode(AppEventThemeController.instance.selected, dark: true),
         routes: widget.runtime.routes,
-        home: Scaffold(resizeToAvoidBottomInset: false, extendBody: true, body: const AddPlayersScreen()),
+        home: const AddPlayersScreen(),
         debugShowCheckedModeBanner: false
       )
     );

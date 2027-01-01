@@ -61,7 +61,7 @@ class AppTopBar extends StatelessWidget {
   void _openGamesScreen(BuildContext context) {
     AppAudioController.instance.playTick();
     Navigator.of(context).push(
-      MaterialPageRoute<void>(builder: (_) => const GamesScreen())
+      gameScreenRoute((_) => const GamesScreen(), context: context)
     );
   }
 

@@ -204,14 +204,10 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
   Future<void> _launchTeamVersus(VersusChallenge challenge) async {
     // Keep team-vs-team behavior even without registered member names.
     await Navigator.of(context).push<void>(
-      MaterialPageRoute<void>(
-        builder: (_) => GenericVersusScreen(
-          players: <String>[context.l10n.blueTeam, context.l10n.redTeam],
-          teamMatch: true,
-          drinkingEnabled: _showDrinkingRules,
-          fixedChallenge: challenge
-        )
-      )
+      gameScreenRoute((_) => GenericVersusScreen(
+        players: <String>[context.l10n.blueTeam, context.l10n.redTeam],
+        teamMatch: true, drinkingEnabled: _showDrinkingRules, fixedChallenge: challenge
+      ), context: context)
     );
   }
 

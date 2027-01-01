@@ -51,13 +51,9 @@ class GamesScreen extends StatelessWidget {
     unawaited(AchievementService.instance.recordGalleryMinigame(challenge.name));
     AppAudioController.instance.playTick();
     Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        builder: (_) => GenericVersusScreen(
-          players: duelists,
-          fixedChallenge: challenge,
-          fromGallery: true
-        )
-      )
+      gameScreenRoute((_) => GenericVersusScreen(
+        players: duelists, fixedChallenge: challenge, fromGallery: true
+      ), context: context)
     );
   }
 

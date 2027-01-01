@@ -29,7 +29,7 @@ class AppLocalizations {
 
   static final List<Locale> supportedLocales = gameCatalogRepresentatives.values.map(_localeFromTag).toList(growable: false);
 
-  String get gameCatalog => gameCatalogFor(languageCode: locale.languageCode, scriptCode: locale.scriptCode, countryCode: locale.countryCode);
+  late final String gameCatalog = gameCatalogFor(languageCode: locale.languageCode, scriptCode: locale.scriptCode, countryCode: locale.countryCode);
 
   static Locale _localeFromTag(String tag) {
     final parts = tag.split('_');
@@ -52,12 +52,12 @@ class AppLocalizations {
     return parts.join('_');
   }
 
-  Iterable<String> get _fallbackKeys sync* {
+  late final List<String> _fallbackKeys = _resolveFallbackKeys();
+
+  List<String> _resolveFallbackKeys() {
     final block = gameCatalog;
-    yield 'block:$block';
     final language = gameLanguageFor(block);
-    yield language;
-    if (language != 'en') yield 'en';
+    return <String>['block:$block', language, if (language != 'en') 'en'];
   }
 
   String get catalogSignature => _fallbackKeys.where((key) => appLocalizationData.containsKey(key) ||

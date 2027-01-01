@@ -51,9 +51,9 @@ class _WomboComboScreenState extends State<WomboComboScreen> with GamePlayClock<
     _launchingBoardVersus = true;
     try {
       AppAudioController.instance.playTick();
-      await Navigator.of(context).push<void>(MaterialPageRoute<void>(
-        builder: (_) => GenericVersusScreen(players: logic.versusPlayers, fixedChallenge: challenge, drinkingEnabled: logic.showDrinkingRules)
-      ));
+      await Navigator.of(context).push<void>(gameScreenRoute((_) => GenericVersusScreen(
+        players: logic.versusPlayers, fixedChallenge: challenge, drinkingEnabled: logic.showDrinkingRules
+      ), context: context));
       if (mounted && logic.activeVersusChallenge == challenge) logic.hideDiceOverlay();
     } finally {
       _launchingBoardVersus = false;
