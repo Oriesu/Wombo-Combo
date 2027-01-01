@@ -53,7 +53,7 @@ The Bottle and Fortune Wheel overlays use rotation listenables so that ongoing m
 
 ### Generic and Versus screen ownership
 
-`app/lib/screens/generic/generic_versus_screen.dart` owns the Versus round selection, player draw, fixed-challenge routing and navigation. `generic_versus_game_frame.dart` presents its rules and hosts the selected content using the same `GenericGameScreen`, prompt panel and footer as the prompt modes. Callers import the canonical Generic sources directly. Interactive minigame implementations and their state remain in `screens/versus/games/`. Returning from a game to its rules resets that game without drawing a new challenge; leaving the rules returns to the originating screen.
+`app/lib/screens/generic/generic_versus_screen.dart` owns the Versus round selection, player draw, fixed-challenge routing and navigation. `generic_versus_game_frame.dart` presents its rules and hosts the selected content using the same `GenericGameScreen`, prompt panel and footer as the prompt modes. Generic footers remove the extra gap below the controls only while the banner is loaded and confirmed. The system safe inset then sits below the banner; without confirmation the normal gap and inset remain below the controls. Versus shares the banner confirmation across rounds. Callers import the canonical Generic sources directly. Interactive minigame implementations and their state remain in `screens/versus/games/`. Returning from a game to its rules resets that game without drawing a new challenge; leaving the rules returns to the originating screen.
 
 ## State and service boundaries
 

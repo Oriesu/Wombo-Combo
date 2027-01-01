@@ -1,11 +1,12 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
-import '../../common/ad_banner.dart';
 import '../../common/app_accessibility.dart';
 import '../../common/event_theme.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/platform_configuration.dart';
 import '../../common/screen_components.dart';
+import 'generic_game_footer.dart';
 import 'generic_layout_metrics.dart';
 
 typedef GenericSection = Widget Function(GenericLayoutMetrics metrics);
@@ -13,13 +14,14 @@ typedef GenericSection = Widget Function(GenericLayoutMetrics metrics);
 class GenericGameScreen extends StatelessWidget {
   const GenericGameScreen({
     super.key, this.title, this.subtitle, this.action, this.prompt, required this.footer,
-    this.easterEggId, this.isTruthDare = false, this.bannerHosted = false, this.expandedBody
+    this.easterEggId, this.isTruthDare = false, this.bannerHosted = false, this.bannerConfirmed, this.expandedBody
   });
 
   final String? title, easterEggId;
   final GenericSection? subtitle, action, prompt;
   final Widget footer;
   final bool isTruthDare, bannerHosted;
+  final ValueListenable<bool>? bannerConfirmed;
   final Widget Function(BoxConstraints viewport)? expandedBody;
 
   static double _width(double available) => (available * GenericLayoutMetrics.widthFraction).clamp(0.0, 500.0).toDouble();
@@ -29,10 +31,11 @@ class GenericGameScreen extends StatelessWidget {
     final screen = MediaQuery.sizeOf(context);
     return GameScaffold(
       easterEggId: easterEggId,
-      bottomNavigationBar: Column(mainAxisSize: MainAxisSize.min, children: [
-        SafeArea(top: false, child: Center(heightFactor: 1, child: SizedBox(width: _width(screen.width), child: footer))),
-        if (!usesWebGameLayout && !bannerHosted) const AdBanner()
-      ]),
+      bottomNavigationBar: GameBottomBar(
+        bannerConfirmed: bannerConfirmed,
+        showBanner: !usesWebGameLayout && !bannerHosted,
+        footer: Center(heightFactor: 1, child: SizedBox(width: _width(screen.width), child: footer)),
+      ),
       body: SafeArea(bottom: false, child: LayoutBuilder(builder: (context, viewport) {
         if (expandedBody != null) return expandedBody!(viewport);
         final metrics = GenericLayoutMetrics(

@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import '../../common/player/player_name.dart';
 import '../../common/app_accessibility.dart';
@@ -15,12 +16,17 @@ import 'generic_game_screen.dart';
 /// Marks a Versus route whose banner is owned by the round-independent shell.
 /// This keeps the mounted AdWidget alive when the minigame changes.
 class VersusBannerHost extends InheritedWidget {
-  const VersusBannerHost({super.key, required super.child});
+  const VersusBannerHost({super.key, this.confirmed, required super.child});
+
+  final ValueListenable<bool>? confirmed;
+
+  static ValueListenable<bool>? confirmedOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<VersusBannerHost>()?.confirmed;
 
   static bool isActive(BuildContext context) => context.dependOnInheritedWidgetOfExactType<VersusBannerHost>() != null;
 
   @override
-  bool updateShouldNotify(VersusBannerHost oldWidget) => false;
+  bool updateShouldNotify(VersusBannerHost oldWidget) => confirmed != oldWidget.confirmed;
 }
 
 /// Presentation of random Versus without named participants.
@@ -314,6 +320,7 @@ class VersusGameFrame extends StatelessWidget {
       ]),
       expandedBody: expandGameContent && showContent ? expandedGameBody : null,
       bannerHosted: VersusBannerHost.isActive(context),
+      bannerConfirmed: VersusBannerHost.confirmedOf(context),
       footer: footerActions
     );
   }

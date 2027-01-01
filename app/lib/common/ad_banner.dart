@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
 class AdBanner extends StatelessWidget {
-  const AdBanner({super.key});
+  const AdBanner({super.key, this.onConfirmedChanged});
+
+  final ValueChanged<bool>? onConfirmedChanged;
 
   @override
   Widget build(BuildContext context) => const SizedBox.shrink();
