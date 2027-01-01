@@ -8,6 +8,7 @@ import '../../../common/app_accessibility.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
+import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 
@@ -90,6 +91,8 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
     }
     final now = _clock.elapsedMilliseconds;
     if (now - _lastTapMs[player] < _minTapIntervalMs) return;
+
+    AppAudioController.instance.playTick();
 
     final reduceMotion = AppAccessibility.reduceMotion(context);
     final position = _position(player, reduceMotion);

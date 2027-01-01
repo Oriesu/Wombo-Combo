@@ -10,6 +10,7 @@ import '../../../common/app_accessibility.dart';
 import '../../../common/app_assets.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/layout_metrics.dart';
+import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 
@@ -158,6 +159,7 @@ class _VersusWantedScreenState extends State<VersusWantedScreen> {
     if (!_started || _finished) return;
     final icon = _targets[player][index];
     if (icon.asset != _targetIndex || icon.found) return;
+    AppAudioController.instance.playTick();
     setState(() {
       icon.found = true;
       _points[player]++;

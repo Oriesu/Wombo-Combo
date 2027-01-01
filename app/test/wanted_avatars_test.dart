@@ -37,6 +37,15 @@ void main() {
       ];
       expect(field.where((image) => (_originalImage(image.image) as AssetImage).assetName == avatars.first), hasLength(3));
     }
+    final target = avatars.first;
+    final targetIndex = (List<int>.generate(35, (i) => i)).firstWhere((index) {
+      final image = tester.widget<Image>(find.descendant(of: find.byKey(ValueKey('wanted_0_$index')), matching: find.byType(Image)));
+      return (_originalImage(image.image) as AssetImage).assetName == target;
+    });
+    await tester.tap(find.byKey(ValueKey('wanted_0_$targetIndex')));
+    await tester.pump();
+    expect(find.byKey(ValueKey('wanted_0_$targetIndex')), findsNothing);
+    expect(find.text('1/3'), findsOneWidget);
     await tester.pumpWidget(const SizedBox.shrink());
     await tester.pump(const Duration(seconds: 4));
   });
