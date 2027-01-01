@@ -17,7 +17,7 @@ The current Android, iOS and Web projects use the modern Flutter toolchain; the 
 
 ## Game modes
 
-Wombo Combo includes the board game, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3, 2, 1...!, Team Challenges, Horse Race, Roulette, Impostor and Versus. Versus offers 36 challenges, including 20 interactive games available directly from the Minigames gallery. The interactive catalog includes Four in a Row, three-piece tic-tac-toe, Brisca, Secret Sum, Barrier Race, Cumulative Stopwatch and Beer Pong. iOS opens the Normal board and offers Roulette for fun or with points from the shared reward balance. Android, Android Legacy and Web also offer the With alcohol board and Shots roulette. See [Game modes and rules](docs/game-modes.md).
+Wombo Combo includes the board game, Never Have I Ever, Most Likely, Terrible Decisions, Truth or Dare, 3, 2, 1...!, Team Challenges, Horse Race, Roulette, Impostor and Versus. Versus offers 37 challenges, including 21 interactive games available directly from the Minigames gallery. The interactive catalog includes Four in a Row, three-piece tic-tac-toe, Brisca, Secret Sum, Barrier Race, Cumulative Stopwatch, Beer Pong and Darts. iOS opens the Normal board and offers Roulette for fun or with points from the shared reward balance. Android, Android Legacy and Web also offer the With alcohol board and Shots roulette. See [Game modes and rules](docs/game-modes.md).
 
 ## Progression and native services
 
@@ -61,7 +61,7 @@ Add `--release` to update the rolling GitHub Release too. Android can also uploa
 
 ## Localization
 
-The four applications share one collection of 107 UI ARB catalogs and each selects 230 game-content JSON cultural blocks. Cultural blocks adapt regional references in game phrases; neither number is a count of distinct languages. See [UI localization](docs/ui-localization.md) and [game localization](docs/game-localization.md).
+The four applications share one collection of 171 generic UI ARB catalogs and 28 sparse block overrides; each application selects 249 game-content JSON cultural blocks. Cultural blocks adapt regional references in game phrases; neither number is a count of distinct languages. See [UI localization](docs/ui-localization.md) and [game localization](docs/game-localization.md).
 
 ## License and contributions
 

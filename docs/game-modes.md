@@ -25,13 +25,17 @@ Registered player names display their assigned avatars in the player and team ma
 | Wombo Combo board | Opens Normal directly | Offers Normal and With alcohol |
 | Roulette | For fun and points betting | For fun, points betting and Shots |
 | Drinking rules setting | Unavailable | Enabled by default and configurable in Appearance |
-| Team Challenges | 117 entries, ending in an animal-charades relay | 132 entries, ending in the Valar Drinkghulis relay |
+| Team Challenges | 118 expanded entries, ending in an animal-charades relay | 133 expanded entries, ending in the Valar Drinkghulis relay |
 
 The Normal board uses questions, social challenges and playable Versus duels. With alcohol uses a separate layout with drinking actions, collective outcomes, board rules and its own instructions. In the non-iOS editions, each content catalog includes 33 board rules and 88 drinking instructions. The iOS catalogs omit both pools. Alcohol references in iOS conversation prompts are treated as topics for questions, trivia or choices.
 
-The Drinking rules setting controls shared penalty labels in supported standalone modes. Team Challenges presents the shared losing-team penalty separately from its catalog text. The non-iOS Team Challenges catalog also includes some activities whose instructions involve drinking. Versus shows the optional betting and drinking prompt on non-iOS targets; board duels follow the board’s own With alcohol setting. The original board applies its own rules independently of the setting. The Fortune Wheel uses “Everyone wins!” on all platforms.
+The Drinking rules setting controls shared penalty labels in supported standalone modes and the Versus rules panel on non-iOS targets. Team Challenges presents the shared losing-team penalty separately from its catalog text; some catalog activities themselves involve drinking. A board duel also requires the board’s With alcohol setting for the Versus drinking label to appear. The board’s own landing rules remain determined by the selected board. iOS omits the optional drinking labels. The Fortune Wheel uses “Everyone wins!” on all platforms.
 
 With alcohol shows a localized penalty alongside geek questions. Normal presents the question alone. The penalty follows the active interface locale. See [UI localization](ui-localization.md).
+
+## Controls and presentation
+
+In 3, 2, 1...!, Next Challenge remains available after generating a prompt; Start Timer is a separate footer action enabled for a prepared prompt. The timer and its caption are inside the prompt panel. Versus shows Next Challenge in the rules only for random selection; fixed challenges return to their origin instead. The Minigames gallery uses three columns, fits labels and icons when possible, and scrolls the grid internally when needed. The Wombo Combo dice and timer overlays put the continuation hint below the panel, as plain text; Roulette uses the same localized hint.
 
 ## Team Challenges and Roulette
 
@@ -47,7 +51,7 @@ Civilians each receive one common word, infiltrators a related word linked to an
 
 ## Versus
 
-Versus offers 36 challenges. The 20 interactive games are also available directly from the Minigames gallery. The other 16 are played by the participants with instructions on screen.
+Versus offers 37 challenges. The 21 interactive games are also available directly from the Minigames gallery. The other 16 are played by the participants with instructions on screen.
 
 | Interactive | External |
 | --- | --- |
@@ -75,7 +79,7 @@ Versus offers 36 challenges. The 20 interactive games are also available directl
 
 Classic tic-tac-toe, three-piece tic-tac-toe and Four in a Row use the same face-down tile surface and border tokens as Memory, while retaining their X/O marks and rules. Four in a row uses a seven-column, six-row board. Drop a piece into a column to connect four horizontally, vertically or diagonally. In three-piece tic-tac-toe, each player places three pieces, then has five turns to move one of their pieces to any empty square. Three in a line wins immediately. A full board in Four in a row or eight turns per player in three-piece tic-tac-toe ends in a draw if neither player has won.
 
-Brisca deals three cards per player from the event-appropriate Spanish deck. The highest trump wins the trick, or the highest card of the suit led if there is no trump. A joker beats other cards. If both players use jokers, the first wins. Each trick winner leads the next trick, and the player with the most of the three tricks wins. In Secret sum, each player privately chooses a number from 1 to 3 and predicts the sum, from 2 to 6. The closest prediction wins, with a draw for equal distances.
+Brisca deals three cards per player from the event-appropriate Spanish deck. The highest trump wins the trick, or the highest card of the suit led if there is no trump. Brisca excludes jokers in every season; the trump card and both hands use the standard 40-card ranks. Each trick winner leads the next trick, and the player with the most of the three tricks wins. In Secret sum, each player privately chooses a number from 1 to 3 and predicts the sum, from 2 to 6. The closest prediction wins, with a draw for equal distances.
 
 Wanted draws the target and decoys for both players from the five starting avatars and any avatars already acquired when the round starts.
 
@@ -85,7 +89,7 @@ The direct minigames gallery (games/games_screen.dart) opens interactive games u
 
 The barrier race engine implements a 9×9 board with each player starting in the middle of an opposite edge. On each turn, a player moves orthogonally or places one of their ten two-edge barriers. Barriers cannot overlap or cross, and both players must retain a path to their goal edge. Adjacent opponents may be jumped; if the straight jump is blocked, an available perpendicular jump is allowed. The first player to reach the opposite edge wins. Barrier Race is available in the gallery, random Versus, Teams and board duels.
 
-Beer Pong is a virtual-only skill game: each player has three throws at an identical set of ten empty cups. Flick the ball upward to throw it: direction, distance and speed determine the animated arc. The throw is controlled by the flick gesture. Each successful cup scores one point and is removed. The rack resets for the second player; the higher score wins, with a draw for equal scores. No real drinking is required.
+Beer Pong is a virtual-only skill game: each player has three throws at an identical set of ten empty cups. Flick the ball upward to throw it: direction, distance and speed determine the animated arc. Each successful cup scores one point and is removed. The rack resets for the second player; the higher score wins, with a draw for equal scores. No real drinking is required.
 
 Precision has no round countdown: each player has three attempts and the round ends after all six attempts. Each attempt earns up to 100 points.
 

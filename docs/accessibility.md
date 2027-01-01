@@ -82,10 +82,16 @@ Screen readers may speak secret words or hands when they are revealed. Headphone
 | Precision | Labeled target, score announcements and slower motion | The moving indicator remains visual and time-dependent |
 | Pong | Labeled field, score announcements and motion adaptation | Spatial tracking and gesture-controlled paddles |
 | Wanted | Labeled target, score and result; reduced motion | Moving targets intentionally excluded from semantic navigation |
+| Secret Sum | Discrete labeled number and prediction choices, selected states and a handoff screen | Verify private choices and confirmation with a screen reader |
+| Barrier Race | Labeled cells and barrier anchors, selected placement controls and player reserves | A 9×9 board can make touch targets smaller than 48 logical pixels; verify focus traversal and barrier placement on narrow screens |
+| Cumulative Stopwatch | Discrete start/stop action and textual handoff | The five-second limit is intrinsic; no untimed equivalent is provided |
+| Beer Pong | Cup count and score feedback, reduced flight duration | The shot requires an upward flick from the ball; no keyboard or screen-reader aiming and power alternative is implemented |
+| Darts | Labeled tracks, score feedback and slower markers with reduced motion | Stopping both moving markers still requires visual timing; no nonvisual equivalent is implemented |
+
 
 Memory leaves unmatched pairs visible for six seconds when Flutter indicates accessible navigation, compared with 950 milliseconds for ordinary interaction. Scoring rules are the same.
 
-Reflex, visual-search, precision and simultaneous-interaction games may lack equivalent nonvisual, untimed or single-switch alternatives. A semantic label alone does not eliminate these barriers. Physical and social challenges may also require abilities beyond the interface.
+Reflex, visual-search, precision and simultaneous-interaction games may lack equivalent nonvisual, untimed or single-switch alternatives. These modes retain their original mechanics; labels and slower animation alone do not make a visual timing task nonvisual. A semantic label alone does not eliminate these barriers. Physical and social challenges may also require abilities beyond the interface.
 
 ## Implementation
 
@@ -163,7 +169,7 @@ Use the in-app bug-report form when accessible, or another available support cha
 
 ## Direct minigames gallery
 
-The minigames gallery opens the interactive Versus games without drawing from its random challenge pool and uses localized generic player labels. Verify both entry paths, return navigation, focus, text scaling, timing, secret information and reduced motion on each platform. Shared screens do not establish independent gallery accessibility. See [Game modes](game-modes.md).
+The minigames gallery opens the interactive Versus games without drawing from its random challenge pool and uses localized generic player labels. The gallery fits three columns to the viewport, adjusts ordinary label size and icons, and scrolls the grid internally when the available height or enlarged text requires it. Back remains visible. Verify both entry paths, return navigation, focus, text scaling, timing, secret information and reduced motion on each platform. Shared screens do not establish independent gallery accessibility. See [Game modes](game-modes.md).
 
 In the normal light appearance, Button 1 and Button 2 have independent RGB settings. Their defaults are cyan (`#00CCFF`) and pink (`#FF00CC`). Select either button below the RGB sliders to edit it, then use Apply to save. Select the active button again to edit the interface color. Normal light buttons use white text and icons; verify contrast with custom colors.
 

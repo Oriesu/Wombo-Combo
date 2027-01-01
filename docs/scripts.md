@@ -101,12 +101,14 @@ python3 -m scripts.localization.verify_l10n_impostor_card
 python3 -m scripts.localization.audit_yo_nunca_locales --out /tmp/never-have-i-ever.md --json-out /tmp/never-have-i-ever.json
 ```
 
-The asset layout verifier checks directory and file declarations in the asset packages and the selected local dependencies of each application. Use a full Git checkout and stage canonical resources under `app/assets/`; maintain the relevant package manifests when adding directories or individual exceptions. The media audit is read-only; inspect dynamic asset paths before removing candidates. For interface editing, use the canonical ARB workflow described in [UI localization](ui-localization.md). The root entry point `dart scripts/generate_ui_localizations.dart` is an alias for the generator.
+The asset layout verifier checks directory and file declarations in the asset packages and the selected local dependencies of each application. At this revision it reports the undeclared `app/assets/bottles/` files; see [Asset declaration check](asset-licenses.md#asset-declaration-check). Treat the failure as an outstanding resource issue, not a successful release check. Use a full Git checkout and stage canonical resources under `app/assets/`; maintain the relevant package manifests when adding directories or individual exceptions. The media audit is read-only; inspect dynamic asset paths before removing candidates. For interface editing, use the canonical ARB workflow described in [UI localization](ui-localization.md). The root entry point `dart scripts/generate_ui_localizations.dart` is an alias for the generator.
 
 ```sh
 python3 -m scripts.impostor.verify_impostor_game_data --regional-report /tmp/impostor-regional.json
 python3 -m scripts.impostor.audit_impostor_coverage
 ```
+
+The Play Game Stats exporter also validates its runtime schema before export. At this revision its Versus groups omit Beer Pong and Darts and the expected count is stale, so validation fails until the exporter is reconciled with `VersusChallenge` and `GameStatsReporter`. See [Game Stats](game-stats.md#console-configuration). This does not change local statistics.
 
 Impostor draft review CSVs use `scripts/impostor_review/`. See [Game localization](game-localization.md) for linguistic review requirements.
 

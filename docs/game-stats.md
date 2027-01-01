@@ -16,14 +16,14 @@ On iOS the local board panel includes only the eight landing types on the Normal
 
 ## Console configuration
 
-The Google Play Console configuration has not been imported or published yet. The proposed 43 visible stats comprise (seven slots remain available):
+The repository does not establish the current Google Play Console publication state; verify it in the console before importing. The proposed 43 visible stats comprise (seven slots remain available):
 
 - 1 overall progress percentage.
 - 16 play-time counters (total and 15 individual modes).
 - 6 prompt counters.
 - 7 game, generation and spin counters, including the bottle and fortune wheel.
 - 12 board cell counters (excluding start/end).
-- 1 Versus match counter covering all 36 modes. Individual identifiers are still sent, and local per-mode statistics are unchanged. Versus generation and play time remain separate metrics.
+- 1 Versus match counter covering all 37 modes. Individual identifiers are still sent, and local per-mode statistics are unchanged. Versus generation and play time remain separate metrics.
 
 Three event types use stable names and properties. Time is summed in seconds; progress is an absolute percentage from 0 to 100. No competitive stats are enabled by default.
 
@@ -34,7 +34,7 @@ python3 -m pip install Pillow
 python3 app/tool/game_stats/export_play_game_stats.py --default-locale es-ES
 ```
 
-The output is in `build/play-game-stats/`. Use `--locales` to specify the actual translations already enabled in Play Games (for example `--locales es-ES en-US`). The generator covers 44 base languages plus Play Console regional variants. Existing game labels are read from the current ARBs, including regional overrides when available; missing translations fall back to English with warnings. The game's extra languages outside the Play Games supported list remain local-only. Review warnings, translations and generated icons before import.
+The intended output is in `build/play-game-stats/`. At this revision, schema validation fails because the exporter’s Versus groups omit Beer Pong and Darts and retain an older expected count. Reconcile `GROUPS` and `validate_runtime_schema()` with the Dart reporter and enum before relying on an export; no console import is implied. Use `--locales` to specify the actual translations already enabled in Play Games (for example `--locales es-ES en-US`). The generator covers 44 base languages plus Play Console regional variants. Existing game labels are read from the current ARBs, including regional overrides when available; missing translations fall back to English with warnings. The game's extra languages outside the Play Games supported list remain local-only. Review warnings, translations and generated icons before import.
 
 1. Open the game's Play Games Services settings in Play Console and locate Game Stats.
 2. Import `PlayerGameEvent.csv` in the event-schema section.

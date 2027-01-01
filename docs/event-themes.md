@@ -49,7 +49,7 @@ Gregorian Easter Sunday is calculated each year. Turning off Event interface sel
 
 ## Seasonal game rules
 
-- Christmas and Halloween add two distinct jokers to the Spanish and poker decks where supported, regardless of appearance mode. Blackjack keeps its 52-card deck.
+- Christmas and Halloween add two distinct jokers to the Spanish and poker decks where supported, regardless of appearance mode. Brisca explicitly excludes jokers in all seasons; Blackjack keeps its 52-card deck.
 - Horse race: the normal and Easter decks have 48 cards without jokers. With the Halloween or Christmas deck, a drawn joker advances every unfinished horse by one position. A revealed track joker moves every unfinished horse back one position, stopping at the starting line. Simultaneous finishers share the win.
 - Five-card draw: jokers substitute the cards that maximize the evaluated hand. Five of a kind outranks a straight flush; ties use the rank of the five cards.
 - Higher/lower: either card being a joker makes the prediction correct.
@@ -84,8 +84,7 @@ and falls back to the original asset key if an override does not exist.
 Seasonal poker decks intentionally inherit the normal card back because there
 is no `Reverso.webp` under the seasonal poker directories.
 
-Asset declarations for each event subdirectory are in the four `pubspec.yaml`
-files. The theme controller is in `lib/common/event_theme.dart`.
+Asset declarations for event subdirectories are in the shared asset package’s `app/assets/pubspec.yaml`; the applications depend on that package. The theme controller is in `app/lib/common/event_theme.dart`.
 
 ## Android home widgets
 
