@@ -86,7 +86,7 @@ class _HigherLowerState extends State<VersusHigherLowerScreen> with CardFlipTran
 
   void _begin() {
     if (_stage != _Stage.intro || flippingCard) return;
-    unawaited(flipCardTo(() => _stage = _Stage.handoff));
+    setState(() => _stage = _Stage.handoff);
   }
 
   void _ready() {

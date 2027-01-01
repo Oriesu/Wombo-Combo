@@ -1,3 +1,4 @@
+import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../common/event_theme.dart';
 import 'dart:async';
 import 'dart:math' as math;
@@ -74,6 +75,7 @@ class _VersusPongScreenState extends State<VersusPongScreen> {
   }
 
   void _rebound(double paddle) {
+    AppAudioController.instance.playTick();
     final velocity = pongRebound((vx: _vx, vy: _vy), _ballX - paddle);
     _vx = velocity.vx;
     _vy = velocity.vy;

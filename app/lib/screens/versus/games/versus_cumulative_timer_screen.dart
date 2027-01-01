@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
@@ -66,6 +67,7 @@ class _VersusCumulativeTimerScreenState extends State<VersusCumulativeTimerScree
       _scheduleDeadline();
       setState(() {});
     }
+    AppAudioController.instance.playTick();
   }
 
   @override

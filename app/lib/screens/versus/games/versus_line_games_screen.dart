@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
+import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
@@ -33,12 +34,18 @@ class _VersusLineGamesScreenState extends State<VersusLineGamesScreen> {
 
   void _tapSquare(int index) {
     if (!_game.isMoving) {
-      setState(() => _game.place(index));
+      if (_game.place(index)) {
+        AppAudioController.instance.playTick();
+        setState(() {});
+      }
     } else if (_game.ownerAt(index) == _game.currentPlayer) {
       setState(() => _selected = _selected == index ? null : index);
     } else {
       final from = _selected;
-      if (from != null && _game.move(from, index)) setState(() => _selected = null);
+      if (from != null && _game.move(from, index)) {
+        AppAudioController.instance.playTick();
+        setState(() => _selected = null);
+      }
     }
   }
 
@@ -127,7 +134,11 @@ class _VersusLineGamesScreenState extends State<VersusLineGamesScreen> {
       for (var row = 0; row < _game.rows; row++)
         _cellDescription(text, row * _game.columns + column)
     ].join(', ');
-    void drop() => setState(() => _game.drop(column));
+    void drop() {
+      if (!_game.drop(column)) return;
+      AppAudioController.instance.playTick();
+      setState(() {});
+    }
     final onTap = position == null ? null : drop;
 
     return AccessibleTapTarget(

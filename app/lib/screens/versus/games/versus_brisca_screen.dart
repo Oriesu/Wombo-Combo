@@ -1,3 +1,4 @@
+import 'dart:async' show unawaited;
 import 'package:flutter/material.dart';
 
 import '../../../common/app_accessibility.dart';
@@ -28,18 +29,26 @@ class _VersusBriscaScreenState extends State<VersusBriscaScreen> {
   bool _started = false;
   bool _handVisible = false;
 
-  void _start() => setState(() => _started = true);
+  void _start() {
+    unawaited(AppAudioController.instance.playCardFlipUntilMidpoint());
+    setState(() => _started = true);
+  }
 
   void _play(int index) {
     if (!_handVisible) return;
     final player = _match.turn;
     if (!_match.play(player, index)) return;
-    AppAudioController.instance.playTick();
+    unawaited(AppAudioController.instance.playCardFlipUntilMidpoint());
     setState(() => _handVisible = false);
   }
 
+  void _revealHand() {
+    unawaited(AppAudioController.instance.playCardFlipUntilMidpoint());
+    setState(() => _handVisible = true);
+  }
+
   void _nextTrick() {
-    AppAudioController.instance.playTick();
+    unawaited(AppAudioController.instance.playCardFlipUntilMidpoint());
     setState(_match.nextTrick);
   }
 
@@ -157,9 +166,12 @@ class _VersusBriscaScreenState extends State<VersusBriscaScreen> {
               textAlign: TextAlign.center, style: TextStyle(color: ink)),
             const SizedBox(height: 8)
           ],
-          GameActionButton(
+          ElevatedButton(
             style: GameActionButton.versusStyle(context, player: _match.turn),
-            onPressed: pendingNext ? _nextTrick : () => setState(() => _handVisible = true),
+            onPressed: pendingNext ? () {
+              AppAudioController.instance.playTick();
+              _nextTrick();
+            } : _revealHand,
             child: Text(text.value(pendingNext ? 'briscaNextTrick' : 'briscaShowHand'), textAlign: TextAlign.center)
           )
         ]

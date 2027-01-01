@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/layout_metrics.dart';
@@ -46,6 +47,10 @@ class _SecretSumState extends State<VersusSecretSumScreen> {
   Widget _picker(String label, int first, int last, int? selected, ValueChanged<int> choose) {
     final fill = VersusTileStyle.faceDownColor(context);
     final ink = VersusTileStyle.readableOn(fill, AppEventPalette.uiWhite);
+    void select(int value) {
+      AppAudioController.instance.playTick();
+      choose(value);
+    }
     return Column(children: [
       Semantics(header: true, child: Text(label, textAlign: TextAlign.center,
         style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white),
@@ -55,13 +60,13 @@ class _SecretSumState extends State<VersusSecretSumScreen> {
           AccessibleTapTarget(
             key: ValueKey('secret-choice-$label-$value'),
             label: '$label: $value', selected: selected == value,
-            onTap: () => choose(value),
+            onTap: () => select(value),
             child: ConstrainedBox(
               constraints: AppAccessibility.tapTarget,
               child: Material(
                 color: fill, shape: VersusTileStyle.shape(context, selected: selected == value),
                 clipBehavior: Clip.antiAlias,
-                child: InkWell(onTap: () => choose(value),
+                child: InkWell(onTap: () => select(value),
                   child: Padding(padding: const EdgeInsets.all(12),
                     child: Text('$value', textAlign: TextAlign.center,
                       style: TextStyle(color: ink, fontWeight: FontWeight.w700,

@@ -2,11 +2,10 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
+import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
-import '../../../common/layout_metrics.dart';
 import '../../../common/player/player_name.dart';
-import '../../../common/screen_components.dart';
 import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 import 'versus_beer_pong.dart';
@@ -29,7 +28,6 @@ class _VersusBeerPongScreenState extends State<VersusBeerPongScreen> with Single
   double _aim = 0;
   double _power = .45;
   BeerPongPoint? _flight;
-  bool? _lastHit;
   Offset? _dragStart;
   Offset _dragDelta = Offset.zero;
   Offset _flightStart = Offset.zero;
@@ -55,7 +53,6 @@ class _VersusBeerPongScreenState extends State<VersusBeerPongScreen> with Single
     final power = _power;
     setState(() {
       _flight = BeerPong.landing(aim, power);
-      _lastHit = null;
       _flightStart = _dragDelta * .32;
       _dragDelta = Offset.zero;
       _dragging = false;
@@ -67,21 +64,16 @@ class _VersusBeerPongScreenState extends State<VersusBeerPongScreen> with Single
       return;
     }
     if (!mounted) return;
+    final player = _game.player;
     final result = _game.shoot(aim, power);
+    if (result?.cup != null) AppAudioController.instance.playTick();
     setState(() {
       _flight = null;
-      _lastHit = result?.cup != null;
-    });
-  }
-
-  void _nextPlayer() {
-    if (!_game.nextPlayer()) return;
-    setState(() {
-      _aim = 0;
-      _power = .45;
-      _lastHit = null;
-      _dragDelta = Offset.zero;
-      _dragging = false;
+      if (_game.player != player) {
+        _aim = 0;
+        _power = .45;
+        _flightStart = Offset.zero;
+      }
     });
   }
 
@@ -166,29 +158,18 @@ class _VersusBeerPongScreenState extends State<VersusBeerPongScreen> with Single
     ]
   ));
 
-  Widget _button(BuildContext context, String label, VoidCallback? callback, String key) => SizedBox(
-    width: double.infinity, child: ElevatedButton(
-      key: ValueKey(key), onPressed: callback, style: GameActionButton.actionStyle(context,
-        tone: LightButtonTone.forPlayer(_game.waitingForNext ? 1 : _game.player), minimumSize: const Size(48, 48),
-        side: AppAccessibility.highContrast(context) ? const BorderSide(color: Colors.white, width: 2) : BorderSide.none),
-      child: Text(label, textAlign: TextAlign.center,
-        style: TextStyle(fontWeight: FontWeight.w800, fontSize: LayoutMetrics.font(context, 16)))
-    )
-  );
-
   @override
   Widget build(BuildContext context) {
     final text = VersusText.of(context);
     final winner = _game.winner;
     final finished = winner != null;
-    final waiting = _game.waitingForNext;
     return VersusGameFrame(
       title: text.value('beerPong'), players: widget.players, onBack: widget.onBack,
       showTitle: !_started, showPlayers: !_started, showBetPrompt: !_started,
       instructions: !_started ? text.value('beerPongInfo') : null,
       start: !_started ? () => setState(() => _started = true) : null,
       next: finished ? widget.onNext : null, showContent: _started,
-      status: _started && !finished ? text.turn(widget.players[waiting ? 1 : _game.player]) : null,
+      status: _started && !finished ? text.turn(widget.players[_game.player]) : null,
       result: winner == null ? null : winner == -1 ? text.value('draw') : text.winner(widget.players[winner]),
       content: const SizedBox.shrink(),
       contentBuilder: (_, available) => Column(
@@ -196,17 +177,7 @@ class _VersusBeerPongScreenState extends State<VersusBeerPongScreen> with Single
         children: [
           Row(children: [_score(context, text, 0), _score(context, text, 1)]),
           const SizedBox(height: 8),
-          _board(context, text, available),
-          if (_lastHit != null)
-            Semantics(liveRegion: true, child: Text(_lastHit! ? '+1' : '+0',
-              key: const ValueKey('beer-pong-feedback'), semanticsLabel: '${text.value('precisionPoints')}: ${_lastHit! ? '+1' : '+0'}',
-              textAlign: TextAlign.center,
-              style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white), fontWeight: FontWeight.w800))),
-          if (waiting) ...[
-            PlayerName(widget.players[1], prefix: '${text.value('clockPass')} ', textAlign: TextAlign.center,
-              style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white))),
-            _button(context, text.value('start'), _nextPlayer, 'beer-pong-next-player')
-          ]
+          _board(context, text, available)
         ]
       )
     );

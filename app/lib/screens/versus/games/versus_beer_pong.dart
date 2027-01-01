@@ -36,8 +36,7 @@ class BeerPong {
   int score(int player) => _hits[player].length;
   int shots(int player) => _shots[player];
   bool get finished => _shots[1] == shotsPerPlayer;
-  bool get waitingForNext => _player == 0 && _shots[0] == shotsPerPlayer;
-  bool get canShoot => !finished && !waitingForNext;
+  bool get canShoot => !finished;
   int? get winner => !finished ? null : score(0) == score(1) ? -1 : score(0) > score(1) ? 0 : 1;
   Set<int> get remaining => {for (var index = 0; index < cups.length; index++) if (!_hits[_player].contains(index)) index};
 
@@ -64,12 +63,8 @@ class BeerPong {
     }
     if (hit != null) _hits[_player].add(hit);
     _shots[_player]++;
+    if (_player == 0 && _shots[0] == shotsPerPlayer) _player = 1;
     return (landing: point, cup: hit);
   }
 
-  bool nextPlayer() {
-    if (!waitingForNext) return false;
-    _player = 1;
-    return true;
-  }
 }

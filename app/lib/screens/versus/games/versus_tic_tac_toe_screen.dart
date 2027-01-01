@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/layout_metrics.dart';
 import '../../generic/generic_versus_game_frame.dart';
@@ -26,6 +27,7 @@ class _VersusTicTacToeScreenState extends State<VersusTicTacToeScreen> {
 
   void _play(int index) {
     if (!_started || _winner != null || _cells[index] != null) return;
+    AppAudioController.instance.playTick();
     setState(() {
       _cells[index] = _turn;
       const lines = <List<int>>[

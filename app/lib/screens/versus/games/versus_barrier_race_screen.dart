@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
+import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/player/player_name.dart';
 import '../../generic/generic_versus_game_frame.dart';
@@ -28,12 +29,18 @@ class _VersusBarrierRaceScreenState extends State<VersusBarrierRaceScreen> {
   static const _marks = ['●', '◆'];
 
   void _move(int cell) {
-    if (_game.move(cell)) setState(() => _placement = null);
+    if (_game.move(cell)) {
+      AppAudioController.instance.playTick();
+      setState(() => _placement = null);
+    }
   }
 
   void _place(int row, int column) {
     final orientation = _placement;
-    if (orientation != null && _game.placeBarrier(row, column, orientation)) setState(() => _placement = null);
+    if (orientation != null && _game.placeBarrier(row, column, orientation)) {
+      AppAudioController.instance.playTick();
+      setState(() => _placement = null);
+    }
   }
 
   @override
@@ -80,7 +87,10 @@ class _VersusBarrierRaceScreenState extends State<VersusBarrierRaceScreen> {
       label: Text(label), avatar: RotatedBox(quarterTurns: orientation == RaceBarrierOrientation.vertical ? 1 : 0,
         child: Icon(icon, size: 18)),
       selected: _placement == orientation,
-      onSelected: active && (orientation == null || canBuild) ? (_) => setState(() => _placement = orientation) : null
+      onSelected: active && (orientation == null || canBuild) ? (_) {
+        AppAudioController.instance.playTick();
+        setState(() => _placement = orientation);
+      } : null
     );
 
     return Column(
