@@ -6,7 +6,7 @@ import '../../common/event_theme.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/platform_configuration.dart';
 import '../../common/screen_components.dart';
-import 'generic_game_footer.dart';
+import '../../common/game_bottom_bar.dart';
 import 'generic_layout_metrics.dart';
 
 typedef GenericSection = Widget Function(GenericLayoutMetrics metrics);

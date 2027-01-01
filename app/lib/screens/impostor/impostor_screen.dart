@@ -7,7 +7,7 @@ import 'package:flutter/material.dart';
 import '../../common/player/player_name.dart';
 import '../../common/flutter_compat.dart';
 
-import '../../common/ad_banner.dart';
+import '../../common/game_bottom_bar.dart';
 import '../../common/app_accessibility.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/screen_components.dart';
@@ -735,71 +735,66 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
 
     return GameScaffold(
       easterEggId: _phase == _Phase.setup ? 'impostor' : null,
-      bottomNavigationBar: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          SafeArea(
-            top: false,
-            child: Center(
-              child: SizedBox(
-                width: footerWidth,
-                child: Padding(
-                  padding: EdgeInsets.fromLTRB(
-                    footerWidth * 0.02,
-                    0,
-                    footerWidth * 0.02,
-                    LayoutMetrics.screenH(context, 8)
+      bottomNavigationBar: GameBottomBar(
+        showBanner: true,
+        unconfirmedPadding: LayoutMetrics.screenH(context, 8),
+        footer: Center(
+          child: SizedBox(
+            width: footerWidth,
+            child: Padding(
+              padding: EdgeInsets.fromLTRB(
+                footerWidth * 0.02,
+                0,
+                footerWidth * 0.02,
+                0
+              ),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.center,
+                children: [
+                  GameBackButton(
+                    label: context.l10n.back,
+                    onPressed: () => Navigator.of(context).pop(),
+                    iconSize: LayoutMetrics.icon(context, 16),
+                    radius: 10,
+                    minimumSize: Size(footerWidth * 0.22, footerHeight),
+                    padding: EdgeInsets.symmetric(
+                      horizontal: footerWidth * 0.025,
+                      vertical: LayoutMetrics.screenH(context, 6)
+                    )
                   ),
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.center,
-                    children: [
-                      GameBackButton(
-                        label: context.l10n.back,
-                        onPressed: () => Navigator.of(context).pop(),
-                        iconSize: LayoutMetrics.icon(context, 16),
-                        radius: 10,
-                        minimumSize: Size(footerWidth * 0.22, footerHeight),
-                        padding: EdgeInsets.symmetric(
-                          horizontal: footerWidth * 0.025,
-                          vertical: LayoutMetrics.screenH(context, 6)
-                        )
-                      ),
-                      if (footerAction != null) ...[
-                        SizedBox(width: footerWidth * 0.03),
-                        Expanded(
-                          child: SizedBox(
-                            key: ValueKey(_phase == _Phase.setup ? 'impostor_start_action' : 'impostor_footer_action'),
-                            height: footerHeight,
-                            child: ElevatedButton(
-                              onPressed: footerAction.onPressed,
-                              style: GameActionButton.navigationStyle(context, tone: LightButtonTone.first, fallback: blue,
-                                enabled: footerAction.onPressed != null, padding: const EdgeInsets.symmetric(horizontal: 8),
-                                disabledFill: Colors.white12, disabledForeground: AppEventPalette.neutralInk(Colors.white54)),
-                              child: FittedBox(
-                                fit: BoxFit.scaleDown,
-                                child: Text(
-                                  footerAction.label,
-                                  maxLines: 1,
-                                  softWrap: false,
-                                  textAlign: TextAlign.center,
-                                  style: TextStyle(
-                                    fontSize: LayoutMetrics.font(context, 16),
-                                    fontWeight: FontWeight.bold
-                                  )
-                                )
+                  if (footerAction != null) ...[
+                    SizedBox(width: footerWidth * 0.03),
+                    Expanded(
+                      child: SizedBox(
+                        key: ValueKey(_phase == _Phase.setup ? 'impostor_start_action' : 'impostor_footer_action'),
+                        height: footerHeight,
+                        child: ElevatedButton(
+                          onPressed: footerAction.onPressed,
+                          style: GameActionButton.navigationStyle(context, tone: LightButtonTone.first, fallback: blue,
+                            enabled: footerAction.onPressed != null, padding: const EdgeInsets.symmetric(horizontal: 8),
+                            disabledFill: Colors.white12, disabledForeground: AppEventPalette.neutralInk(Colors.white54)),
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: Text(
+                              footerAction.label,
+                              maxLines: 1,
+                              softWrap: false,
+                              textAlign: TextAlign.center,
+                              style: TextStyle(
+                                fontSize: LayoutMetrics.font(context, 16),
+                                fontWeight: FontWeight.bold
                               )
                             )
                           )
                         )
-                      ]
-                    ]
-                  )
-                )
+                      )
+                    )
+                  ]
+                ]
               )
             )
-          ),
-          const AdBanner()
-        ]
+          )
+        )
       ),
       body: SafeArea(
         bottom: false,
