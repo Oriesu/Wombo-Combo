@@ -13,7 +13,7 @@ import '../../common/screen_components.dart';
 import '../../common/event_theme.dart';
 import '../../l10n/l10n.dart';
 import '../../top_bar/audio/app_audio_controller.dart';
-import '../versus/versus_screen.dart';
+import '../generic/generic_versus_screen.dart';
 import '../versus/versus_text.dart';
 import '../../common/webp_icon.dart';
 
@@ -28,38 +28,11 @@ class GamesScreen extends StatelessWidget {
 
   static String titleFor(BuildContext context) => context.l10n.minigamesTitle;
 
-  static String _iconFor(VersusChallenge game) => switch (game) {
-    VersusChallenge.ticTacToe => 'ui_grid_on.webp',
-    VersusChallenge.pong => 'minigame_pong.svg',
-    VersusChallenge.memory => 'ui_extension.webp',
-    VersusChallenge.poker => 'minigame_poker.svg',
-    VersusChallenge.wanted => 'ui_center_focus_strong.webp',
-    VersusChallenge.tapRace => 'ui_touch_app.webp',
-    VersusChallenge.trafficLight => 'ui_traffic.webp',
-    VersusChallenge.perfectTimer => 'minigame_perfect_timer.svg',
-    VersusChallenge.cumulativeTimer => 'minigame_cumulative_timer.svg',
-    VersusChallenge.beerPong => 'minigame_beer_pong.svg',
-    VersusChallenge.darts => 'minigame_darts.svg',
-    VersusChallenge.higherLower => 'ui_trending_up.webp',
-    VersusChallenge.cardMatch => 'minigame_card_match.svg',
-    VersusChallenge.precision => 'ui_gps_fixed.webp',
-    VersusChallenge.blackjack => 'minigame_blackjack.svg',
-    VersusChallenge.diceDuel => 'ui_casino.webp',
-    VersusChallenge.connectFour => 'minigame_connect_four.svg',
-    VersusChallenge.slidingTicTacToe => 'minigame_sliding_tic_tac_toe.svg',
-    VersusChallenge.brisca => 'ui_style.webp',
-    VersusChallenge.secretSum => 'minigame_secret_sum.svg',
-    VersusChallenge.barrierRace => 'minigame_barrier_race.svg',
-    _ => 'ui_sports_esports.webp'
-  };
-
   Widget _buildIcon(BuildContext context, VersusChallenge game) {
-    final asset = _iconFor(game);
+    final asset = game.galleryIcon!;
     final color = AppEventPalette.headingColor;
     if (!asset.endsWith('.svg')) return WebpIcon(asset, color: color, size: 52);
-    final tint = AppEventPalette.neutralInk(color);
-    final opacity = IconTheme.of(context).opacity ?? 1;
-    final effectiveTint = tint.withValues(alpha: (tint.a * opacity).clamp(0.0, 1.0).toDouble());
+    final effectiveTint = iconTint(context, color)!;
     return SvgPicture.asset(
       appAssetKey('assets/icons/$asset'),
       width: 52, height: 52, colorFilter: ColorFilter.mode(effectiveTint, BlendMode.srcIn),
@@ -78,13 +51,9 @@ class GamesScreen extends StatelessWidget {
     unawaited(AchievementService.instance.recordGalleryMinigame(challenge.name));
     AppAudioController.instance.playTick();
     Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        builder: (_) => VersusScreen(
-          players: duelists,
-          fixedChallenge: challenge,
-          fromGallery: true
-        )
-      )
+      gameScreenRoute((_) => GenericVersusScreen(
+        players: duelists, fixedChallenge: challenge, fromGallery: true
+      ), context: context)
     );
   }
 

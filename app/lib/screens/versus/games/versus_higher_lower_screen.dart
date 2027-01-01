@@ -8,9 +8,9 @@ import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/seasonal_cards.dart';
 import '../../../common/layout_metrics.dart';
-import '../../../top_bar/audio/app_audio_controller.dart';
+import '../../../common/card_flip_transition.dart';
 import '../../../l10n/l10n.dart';
-import '../versus_game_frame.dart';
+import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 import '../../../common/webp_icon.dart';
 
@@ -44,7 +44,7 @@ class _PlayingCard {
 
 enum _Stage { intro, handoff, guessing, showing }
 
-class _HigherLowerState extends State<VersusHigherLowerScreen> {
+class _HigherLowerState extends State<VersusHigherLowerScreen> with CardFlipTransition<VersusHigherLowerScreen> {
   static const int _guesses = 5;
   final List<List<_PlayingCard>> _hands = <List<_PlayingCard>>[<_PlayingCard>[], <_PlayingCard>[]];
   final List<int> _scores = <int>[0, 0];
@@ -52,7 +52,6 @@ class _HigherLowerState extends State<VersusHigherLowerScreen> {
   int _index = 0;
   bool _correct = false;
   _Stage _stage = _Stage.intro;
-  bool _flippingCard = false;
 
   @override
   void initState() {
@@ -75,18 +74,8 @@ class _HigherLowerState extends State<VersusHigherLowerScreen> {
     }
   }
 
-  /// Reveal the next card at the sound midpoint, like Caballos.
-  Future<void> _flipCardTo(VoidCallback change) async {
-    if (_flippingCard) return;
-    setState(() => _flippingCard = true);
-    if (!AppAccessibility.reduceMotion(context)) {
-      await AppAudioController.instance.playCardFlipUntilMidpoint();
-    }
-    if (!mounted) return;
-    setState(() {
-      change();
-      _flippingCard = false;
-    });
+  @override
+  void onCardFlipped() {
     if (_stage == _Stage.guessing || _stage == _Stage.showing) {
       final cards = _hands[_player];
       for (final card in [cards[_index], if (_stage == _Stage.showing) cards[_index + 1]]) {
@@ -96,22 +85,22 @@ class _HigherLowerState extends State<VersusHigherLowerScreen> {
   }
 
   void _begin() {
-    if (_stage != _Stage.intro || _flippingCard) return;
-    unawaited(_flipCardTo(() => _stage = _Stage.handoff));
+    if (_stage != _Stage.intro || flippingCard) return;
+    setState(() => _stage = _Stage.handoff);
   }
 
   void _ready() {
-    if (_stage != _Stage.handoff || _flippingCard) return;
-    unawaited(_flipCardTo(() => _stage = _Stage.guessing));
+    if (_stage != _Stage.handoff || flippingCard) return;
+    unawaited(flipCardTo(() => _stage = _Stage.guessing));
   }
 
   void _guess(bool higher) {
-    if (_stage != _Stage.guessing || _flippingCard) return;
+    if (_stage != _Stage.guessing || flippingCard) return;
     final cards = _hands[_player];
     final correct = cards[_index].isJoker || cards[_index + 1].isJoker ||
         (higher ? cards[_index + 1].rank > cards[_index].rank
         : cards[_index + 1].rank < cards[_index].rank);
-    unawaited(_flipCardTo(() {
+    unawaited(flipCardTo(() {
       _correct = correct;
       if (correct) _scores[_player]++;
       _stage = _Stage.showing;
@@ -119,7 +108,7 @@ class _HigherLowerState extends State<VersusHigherLowerScreen> {
   }
 
   void _advance() {
-    if (_stage != _Stage.showing || _flippingCard) return;
+    if (_stage != _Stage.showing || flippingCard) return;
     if (_index == _guesses - 1) {
       if (_player == 1) {
         // No card sound when leaving for the next challenge.
@@ -127,14 +116,14 @@ class _HigherLowerState extends State<VersusHigherLowerScreen> {
         return;
       }
       // Play the same card sound before hiding the hand for the next player.
-      unawaited(_flipCardTo(() {
+      unawaited(flipCardTo(() {
         _player = 1;
         _index = 0;
         _stage = _Stage.handoff;
       }));
       return;
     }
-    unawaited(_flipCardTo(() {
+    unawaited(flipCardTo(() {
       _index++;
       _stage = _Stage.guessing;
     }));
@@ -166,7 +155,7 @@ class _HigherLowerState extends State<VersusHigherLowerScreen> {
   }
 
   Widget _action(BuildContext context, String text, VoidCallback action, {LightButtonTone? tone}) => GameActionButton.turn(context,
-    player: _player, tone: tone, label: text, onPressed: _flippingCard ? null : action, fontWeight: FontWeight.w700);
+    player: _player, tone: tone, label: text, onPressed: flippingCard ? null : action, fontWeight: FontWeight.w700);
 
   @override
   Widget build(BuildContext context) {

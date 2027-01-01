@@ -106,7 +106,7 @@ Future<bool> legacyExplorerUnlocked(SharedPreferences prefs) async {
   final oldLegacy = prefs.getBool(legacyExplorerKey);
   final earned = (oldLegacy ?? const <String>{
     'never_have_i_ever', 'most_likely', 'terrible_decisions', 'truth_or_dare', 'one_two_three', 'team_challenges'
-  }.every(modes.contains)) || GenericAchievementMode.values.every((mode) => modes.contains(mode.storageKey));
+  }.every(modes.contains)) || genericAchievementKeys.keys.every((mode) => modes.contains(mode.storageKey));
   await prefs.setBool(explorerMigrationKey, earned);
   return earned;
 }

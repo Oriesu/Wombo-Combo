@@ -1,12 +1,13 @@
 import 'dart:async';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
-import '../versus_game_frame.dart';
+import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 import '../../../common/webp_icon.dart';
 
@@ -89,11 +90,14 @@ class _VersusTrafficLightScreenState extends State<VersusTrafficLightScreen> {
 
   void _tap(int player) {
     if (_phase == _LightPhase.red) {
+      AppAudioController.instance.playTick();
       _finish(falseStartPlayer: player);
       return;
     }
     if (_phase != _LightPhase.green || _times[player] != null) return;
-    setState(() => _times[player] = _watch.elapsedMicroseconds);
+    final elapsed = _watch.elapsedMicroseconds;
+    AppAudioController.instance.playTick();
+    setState(() => _times[player] = elapsed);
     if (_times.every((time) => time != null)) _finish();
   }
 

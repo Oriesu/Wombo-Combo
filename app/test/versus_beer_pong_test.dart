@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_beer_pong.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_beer_pong_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
 
 BeerPongShot? aimAt(BeerPong game, int cup) {
   final target = BeerPong.cups[cup];
@@ -36,9 +36,10 @@ void main() {
     expect(aimAt(game, 1)!.cup, 1);
     expect(game.score(0), 2);
     expect(game.shots(0), 3);
-    expect(game.waitingForNext, isTrue);
-    expect(aimAt(game, 2), isNull);
+    expect(game.player, 1);
+    expect(game.canShoot, isTrue);
     expect(game.shots(0), 3);
+    expect(game.shots(1), 0);
   });
 
   test('each participant gets three shots on an identical fresh rack', () {
@@ -46,12 +47,9 @@ void main() {
     for (final cup in [0, 1, 2]) {
       expect(aimAt(game, cup)!.cup, cup);
     }
-    expect(game.remaining, hasLength(7));
-    expect(game.nextPlayer(), isTrue);
     expect(game.player, 1);
     expect(game.remaining, hasLength(10));
     expect(game.shots(1), 0);
-    expect(game.nextPlayer(), isFalse);
     for (final cup in [0, 1, 2]) {
       expect(aimAt(game, cup)!.cup, cup);
     }
@@ -68,7 +66,7 @@ void main() {
       expect(game.shoot(0, 0)!.cup, isNull);
     }
     expect(game.score(0), 0);
-    game.nextPlayer();
+    expect(game.player, 1);
     expect(aimAt(game, 7)!.cup, 7);
     game.shoot(0, 0);
     game.shoot(0, 0);
@@ -87,7 +85,6 @@ void main() {
     expect(() => game.shoot(double.nan, 0), throwsArgumentError);
     expect(() => game.shoot(0, 2), throwsArgumentError);
     expect(game.shots(0), 0);
-    expect(game.nextPlayer(), isFalse);
   });
 
   test('flick direction and speed determine trajectory without a timing meter', () {

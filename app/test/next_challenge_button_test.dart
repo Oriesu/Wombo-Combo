@@ -8,7 +8,7 @@ import 'package:wombo_combo_test_target/common/screen_components.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/screens/generic/generic_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_higher_lower_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
 
 void main() {
   const players = ['Ana', 'Bea'];

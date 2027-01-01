@@ -12,9 +12,18 @@ import 'package:wombo_combo_test_target/screens/versus/games/versus_darts_screen
 import 'package:wombo_combo_test_target/screens/versus/games/versus_cumulative_timer_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_line_games_screen.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_secret_sum_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_screen.dart' show VersusChallenge;
+import 'package:wombo_combo_test_target/screens/versus/versus_challenge.dart';
 
 void main() {
+  test('playable challenges own their gallery icons', () {
+    final playable = VersusChallenge.values.where((game) => game.onPhone).toList();
+    expect(playable, hasLength(21));
+    expect(playable.map((game) => game.galleryIcon).whereType<String>(), hasLength(21));
+    expect(VersusChallenge.darts.galleryIcon, 'minigame_darts.svg');
+    expect(VersusChallenge.ticTacToe.galleryIcon, 'ui_grid_on.webp');
+    expect(VersusChallenge.rockPaper.galleryIcon, isNull);
+  });
+
   testWidgets('gallery fits normal screens and scrolls internally for large text', (tester) async {
     SharedPreferences.setMockInitialValues({});
     await tester.runAsync(() => GameData.ensureLoaded(const Locale('en')));

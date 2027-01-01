@@ -8,7 +8,7 @@ import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../l10n/l10n.dart';
 import '../../../top_bar/audio/app_audio_controller.dart';
-import '../versus_game_frame.dart';
+import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 
 /// One fair six-sided roll per player, using the Wombo Combo dice assets.

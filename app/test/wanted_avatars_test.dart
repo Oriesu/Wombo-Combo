@@ -5,7 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wombo_combo_test_target/achievements/reward_shop.dart';
 import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_wanted_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
 import 'package:wombo_combo_test_target/screens/versus/versus_text.dart';
 
 ImageProvider _originalImage(ImageProvider provider) =>

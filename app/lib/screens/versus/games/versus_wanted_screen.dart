@@ -10,7 +10,7 @@ import '../../../common/app_accessibility.dart';
 import '../../../common/app_assets.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/layout_metrics.dart';
-import '../versus_game_frame.dart';
+import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 
 /// Two independent moving playfields. Each player searches for the displayed

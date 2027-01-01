@@ -7,8 +7,7 @@ import 'package:wombo_combo_test_target/top_bar/dark_mode/app_dark_mode_controll
 import 'package:wombo_combo_test_target/common/screen_components.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
 import 'package:wombo_combo_test_target/screens/generic/generic_game_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_drinking_prompt.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

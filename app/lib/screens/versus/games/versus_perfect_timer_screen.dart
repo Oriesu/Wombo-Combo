@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
+import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/layout_metrics.dart';
-import '../versus_game_frame.dart';
+import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 
 /// Two hidden stopwatch attempts, played consecutively on one phone.
@@ -41,14 +42,17 @@ class _PerfectTimerState extends State<VersusPerfectTimerScreen> {
   }
 
   void _press() {
+    if (_stage != _Stage.ready && _stage != _Stage.running) return;
     switch (_stage) {
       case _Stage.ready:
         _watch..reset()..start();
+        AppAudioController.instance.playTick();
         setState(() => _stage = _Stage.running);
         break;
       case _Stage.running:
         _watch.stop();
         final elapsed = _watch.elapsedMicroseconds;
+        AppAudioController.instance.playTick();
         setState(() {
           _times[_player] = elapsed;
           if (_player == 0) {

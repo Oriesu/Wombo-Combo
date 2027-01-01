@@ -1,10 +1,11 @@
+import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../common/event_theme.dart';
 import 'dart:async';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
-import '../versus_game_frame.dart';
+import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 import 'versus_pong_physics.dart';
 
@@ -74,6 +75,7 @@ class _VersusPongScreenState extends State<VersusPongScreen> {
   }
 
   void _rebound(double paddle) {
+    AppAudioController.instance.playTick();
     final velocity = pongRebound((vx: _vx, vy: _vy), _ballX - paddle);
     _vx = velocity.vx;
     _vy = velocity.vy;

@@ -38,13 +38,16 @@ class PromptPoolRepository {
 
     var remaining = await _loadRemaining(poolKey, length);
     // The Teams relay closes the cycle on every platform.
-    List<int> selectableCandidates(List<int> pending) => pending.where((index) {
-      if (poolKey == PromptPoolKeys.equipos &&
-          index == length - 1 && pending.length > 1) {
-        return false;
-      }
-      return isSelectable == null || isSelectable(index);
-    }).toList(growable: false);
+    List<int> selectableCandidates(List<int> pending) {
+      if (poolKey != PromptPoolKeys.equipos && isSelectable == null) return pending;
+      return pending.where((index) {
+        if (poolKey == PromptPoolKeys.equipos &&
+            index == length - 1 && pending.length > 1) {
+          return false;
+        }
+        return isSelectable == null || isSelectable(index);
+      }).toList(growable: false);
+    }
 
     var candidates = selectableCandidates(remaining);
 

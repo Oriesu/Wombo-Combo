@@ -1,3 +1,4 @@
+import '../../data/main_game_mode.dart';
 import '../../achievements/game_statistics.dart';
 import '../../achievements/game_play_clock.dart';
 import '../../common/easter_egg.dart';
@@ -18,7 +19,6 @@ import '../../top_bar/appearance/app_drinking_rules_controller.dart';
 import '../../data/game_data.dart';
 import '../../data/prompt_pool_repository.dart';
 import '../../data/prompt_pool_indices.dart';
-import '../../achievements/achievement_catalog.dart';
 import '../../achievements/achievement_service.dart';
 import '../../l10n/l10n.dart';
 import 'generic_game_screen.dart';
@@ -72,13 +72,13 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
   bool get _canViewTeams => _isTeams && widget.players.length >= 3;
   bool get _isTruth => logic.currentSourceKey == _truthPool;
 
-  GenericAchievementMode get _achievementMode => switch (widget.game) {
-    SimplePromptGame.yoNunca => GenericAchievementMode.neverHaveIEver,
-    SimplePromptGame.quienMasProbable => GenericAchievementMode.mostLikely,
-    SimplePromptGame.terriblesDecisiones => GenericAchievementMode.terribleDecisions,
-    SimplePromptGame.verdadReto => GenericAchievementMode.truthOrDare,
-    SimplePromptGame.oneTwoThree => GenericAchievementMode.oneTwoThree,
-    SimplePromptGame.equipos => GenericAchievementMode.teamChallenges
+  MainGameMode get _achievementMode => switch (widget.game) {
+    SimplePromptGame.yoNunca => MainGameMode.neverHaveIEver,
+    SimplePromptGame.quienMasProbable => MainGameMode.mostLikely,
+    SimplePromptGame.terriblesDecisiones => MainGameMode.terribleDecisions,
+    SimplePromptGame.verdadReto => MainGameMode.truthOrDare,
+    SimplePromptGame.oneTwoThree => MainGameMode.oneTwoThree,
+    SimplePromptGame.equipos => MainGameMode.teamChallenges
   };
 
   void _recordModePlayed() {
@@ -204,14 +204,10 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
   Future<void> _launchTeamVersus(VersusChallenge challenge) async {
     // Keep team-vs-team behavior even without registered member names.
     await Navigator.of(context).push<void>(
-      MaterialPageRoute<void>(
-        builder: (_) => VersusScreen(
-          players: <String>[context.l10n.blueTeam, context.l10n.redTeam],
-          teamMatch: true,
-          drinkingEnabled: _showDrinkingRules,
-          fixedChallenge: challenge
-        )
-      )
+      gameScreenRoute((_) => GenericVersusScreen(
+        players: <String>[context.l10n.blueTeam, context.l10n.redTeam],
+        teamMatch: true, drinkingEnabled: _showDrinkingRules, fixedChallenge: challenge
+      ), context: context)
     );
   }
 

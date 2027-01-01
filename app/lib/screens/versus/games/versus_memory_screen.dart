@@ -1,20 +1,22 @@
 import 'dart:async';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
+import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/layout_metrics.dart';
-import '../versus_game_frame.dart';
+import '../../generic/generic_versus_game_frame.dart';
 import '../versus_text.dart';
 import 'versus_tile_style.dart';
 import '../../../common/webp_icon.dart';
 
 class VersusMemoryScreen extends StatefulWidget {
   const VersusMemoryScreen({
-    super.key, required this.players, required this.onNext, required this.onBack
+    super.key, required this.players, required this.onNext, required this.onBack, this.random
   });
 
+  final math.Random? random;
   final List<String> players;
   final VoidCallback onNext;
   final VoidCallback onBack;
@@ -42,7 +44,7 @@ class _VersusMemoryScreenState extends State<VersusMemoryScreen> {
   void initState() {
     super.initState();
     _cards = <int>[0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5]
-      ..shuffle(math.Random());
+      ..shuffle(widget.random ?? math.Random());
   }
 
   @override
@@ -57,6 +59,7 @@ class _VersusMemoryScreenState extends State<VersusMemoryScreen> {
       return;
     }
 
+    AppAudioController.instance.playTick();
     final text = VersusText.of(context);
     setState(() {
       _faceUp.add(index);
@@ -76,11 +79,7 @@ class _VersusMemoryScreenState extends State<VersusMemoryScreen> {
       });
     } else {
       setState(() => _locked = true);
-      // A screen reader needs time to announce the revealed pair. Ordinary
-      // touch gameplay keeps its original timing and rules.
-      final hideDelay = MediaQuery.accessibleNavigationOf(context)
-          ? const Duration(seconds: 6)
-          : const Duration(milliseconds: 950);
+      const hideDelay = Duration(milliseconds: 950);
       _hideTimer = Timer(hideDelay, () {
         if (!mounted) return;
         setState(() {

@@ -15,9 +15,16 @@ class GameData {
   static bool get isLoaded => _data != null;
   static String? get loadedLocale => _loadedLocale;
 
-  static Future<void> ensureLoaded([Locale? locale]) async {
-    if (_data != null) return;
-    await loadForLocale(locale ?? PlatformDispatcher.instance.locale);
+  static Future<void> _loadQueue = Future<void>.value();
+  static Future<void>? _pendingLoad;
+  static String? _pendingCatalog;
+
+  static Future<void> ensureLoaded([Locale? locale]) {
+    if (locale == null) {
+      if (_pendingLoad != null) return _pendingLoad!;
+      if (_data != null) return Future<void>.value();
+    }
+    return loadForLocale(locale ?? PlatformDispatcher.instance.locale);
   }
 
   static List<String> get rules => includesDrinkingPrompts ? _list('rules') : const <String>[];
@@ -51,44 +58,56 @@ class GameData {
       .map((key) => key.substring(prefix.length, key.length - 5)).toSet();
   }
 
-  static Future<void> loadForLocale(Locale locale) async {
-    FlutterError? lastError;
-    for (final code in catalogCandidates(locale)) {
-      try {
-        final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_$code.json'));
-        final decoded = jsonDecode(raw);
-        if (decoded is! Map<String, dynamic>) {
-          throw const FormatException('game_data.json debe contener un objeto JSON en la raíz.');
-        }
+  static Future<void> loadForLocale(Locale locale) {
+    final code = gameCatalogFor(languageCode: locale.languageCode, scriptCode: locale.scriptCode, countryCode: locale.countryCode);
+    if (_pendingCatalog == code) return _pendingLoad!;
+    if (_pendingLoad == null && _loadedLocale == code) return Future<void>.value();
 
-        final data = _validateAndFreeze(decoded);
-        // Resolve the actual vocabulary before publishing the loaded catalog.
-        // Achievement progress and the game must use the same fallback.
-        if (!data.containsKey('impostorComunes')) {
-          final rawFallback = await rootBundle.loadString(
-            appAssetKey('assets/i18n/game_data_en_world.json')
-          );
-          final fallback = _validateAndFreeze(jsonDecode(rawFallback) as Map<String, dynamic>);
-          for (final key in ['impostorComunes', 'impostorSimilares']) {
-            final words = fallback[key];
-            if (words == null) throw FormatException('Missing fallback Impostor list "$key".');
-            data[key] = words;
-          }
-        }
-        _data = Map<String, List<String>>.unmodifiable(data);
-        _loadedLocale = code;
-        return;
-      } on FlutterError catch (error) {
-        lastError = error;
+    late final Future<void> task;
+    task = _loadQueue.then((_) async {
+      if (_loadedLocale != code) await _loadCatalog(code);
+    }).whenComplete(() {
+      if (identical(_pendingLoad, task)) {
+        _pendingLoad = null;
+        _pendingCatalog = null;
       }
-    }
+    });
+    _pendingLoad = task;
+    _pendingCatalog = code;
+    _loadQueue = task.then<void>((_) {}, onError: (Object _, StackTrace __) {});
+    return task;
+  }
 
-    throw StateError(
-      'No se pudo cargar ningún archivo de contenido del juego. '
-      'Comprueba que assets/i18n/game_data_$gameDataUltimateFallback.json '
-      'esté declarado en pubspec.yaml.'
-      '${lastError == null ? '' : ' Error original: $lastError'}'
-    );
+  static Future<void> _loadCatalog(String code) async {
+    FlutterError? lastError;
+    try {
+      final raw = await rootBundle.loadString(appAssetKey('assets/i18n/game_data_$code.json'), cache: false);
+      final decoded = jsonDecode(raw);
+      if (decoded is! Map<String, dynamic>) {
+        throw const FormatException('game_data.json debe contener un objeto JSON en la raíz.');
+      }
+
+      final data = _validateAndFreeze(decoded);
+      // Resolve the actual vocabulary before publishing the loaded catalog.
+      // Achievement progress and the game must use the same fallback.
+      if (!data.containsKey('impostorComunes')) {
+        final rawFallback = await rootBundle.loadString(
+          appAssetKey('assets/i18n/game_data_en_world.json'), cache: false
+        );
+        final fallback = _validateAndFreeze(jsonDecode(rawFallback) as Map<String, dynamic>);
+        for (final key in ['impostorComunes', 'impostorSimilares']) {
+          final words = fallback[key];
+          if (words == null) throw FormatException('Missing fallback Impostor list "$key".');
+          data[key] = words;
+        }
+      }
+      _data = Map<String, List<String>>.unmodifiable(data);
+      _loadedLocale = code;
+      return;
+    } on FlutterError catch (error) {
+      lastError = error;
+    }
+    throw StateError('No se pudo cargar el catálogo "$code". Error original: $lastError');
   }
 
   static List<String> _list(String key) {

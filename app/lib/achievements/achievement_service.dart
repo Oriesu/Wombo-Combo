@@ -1,3 +1,4 @@
+import '../data/main_game_mode.dart';
 import 'dart:async' show Timer, unawaited;
 import 'dart:convert';
 
@@ -319,19 +320,21 @@ class AchievementService extends ChangeNotifier {
     required int index,
     required int length
   }) {
+    var changed = false;
     return _enqueue(() async {
       if (length <= 0 || index < 0 || index >= length) return;
       await _ensureInitialized();
 
-      final discovered = await _readDiscovered(poolKey, length);
+      final discovered = await _readDiscovered(poolKey, length, onMigrated: () => changed = true);
       if (!discovered.add(index)) return;
 
       await AchievementBackend.writePool(_prefs!, '$discoveredPrefix$poolKey', _encodedDiscovered(poolKey, discovered));
+      changed = true;
 
       final update = AchievementRules.forPromptPool(poolKey: poolKey, discovered: discovered.length, total: length);
       await preserveCatalogAchievements(_prefs!, update);
       if (!usesWebGameLayout) await _syncRemote(update);
-    });
+    }, didChange: () => changed);
   }
 
   Future<bool> _legacyExplorerUnlocked() => legacyExplorerUnlocked(_prefs!);
@@ -365,39 +368,52 @@ class AchievementService extends ChangeNotifier {
     await _recordBooleanAchievement(storageKey: christmasSwitchKey, achievementKey: AchievementKeys.christmasListSwitch);
   }
 
-  Future<void> _recordSeasonalItem(String storageKey, String id) => _enqueue(() async {
-    await _ensureInitialized();
-    final ids = _prefs!.getStringList(storageKey)?.toSet() ?? <String>{};
-    if (!ids.add(id)) return;
-    await _prefs!.setStringList(storageKey, ids.toList()..sort());
-    if (!usesWebGameLayout) await _syncRemote(_seasonalProgress());
-  });
+  Future<void> _recordSeasonalItem(String storageKey, String id) {
+    var changed = false;
+    return _enqueue(() async {
+      await _ensureInitialized();
+      final ids = _prefs!.getStringList(storageKey)?.toSet() ?? <String>{};
+      if (!ids.add(id)) return;
+      await _prefs!.setStringList(storageKey, ids.toList()..sort());
+      changed = true;
+      if (!usesWebGameLayout) await _syncRemote(_seasonalProgress());
+    }, didChange: () => changed);
+  }
 
   AchievementSyncUpdate _seasonalProgress() => seasonalProgress(_prefs!);
 
-  Future<void> recordGalleryMinigame(String game) => _enqueue(() async {
-    await _ensureInitialized();
-    if (!galleryAchievementGames.contains(game)) return;
-    final games = _prefs!.getStringList(galleryGamesKey)?.toSet() ?? <String>{};
-    if (games.add(game)) {
+  Future<void> recordGalleryMinigame(String game) {
+    var changed = false;
+    return _enqueue(() async {
+      await _ensureInitialized();
+      if (!galleryAchievementGames.contains(game)) return;
+      final games = _prefs!.getStringList(galleryGamesKey)?.toSet() ?? <String>{};
+      if (!games.add(game)) return;
       await _prefs!.setStringList(galleryGamesKey, games.toList());
+      changed = true;
       await preserveGalleryCompletion(_prefs!);
       final update = _crossModeProgress();
       await preserveCatalogAchievements(_prefs!, update);
       await _syncRemote(update);
-    }
-  });
+    }, didChange: () => changed);
+  }
 
-  Future<void> recordImpostorWins(Map<String, String> winners) => _enqueue(() async {
-    await _ensureInitialized();
-    const key = 'achievement_impostor_role_wins_v1';
-    final wins = _prefs!.getStringList(key)?.toSet() ?? <String>{};
-    for (final entry in winners.entries) {
-      wins.add(jsonEncode([entry.key.trim().toLowerCase(), entry.value]));
-    }
-    await _prefs!.setStringList(key, wins.toList());
-    await _syncRemote(_crossModeProgress());
-  });
+  Future<void> recordImpostorWins(Map<String, String> winners) {
+    var changed = false;
+    return _enqueue(() async {
+      await _ensureInitialized();
+      const key = 'achievement_impostor_role_wins_v1';
+      final wins = _prefs!.getStringList(key)?.toSet() ?? <String>{};
+      final previousLength = wins.length;
+      for (final entry in winners.entries) {
+        wins.add(jsonEncode([entry.key.trim().toLowerCase(), entry.value]));
+      }
+      if (wins.length == previousLength) return;
+      await _prefs!.setStringList(key, wins.toList());
+      changed = true;
+      await _syncRemote(_crossModeProgress());
+    }, didChange: () => changed);
+  }
 
   AchievementSyncUpdate _crossModeProgress() {
     final roles = <String, Set<String>>{};
@@ -414,20 +430,22 @@ class AchievementService extends ChangeNotifier {
     });
   }
 
-  Future<void> recordGenericModePlayed(GenericAchievementMode mode) {
+  Future<void> recordGenericModePlayed(MainGameMode mode) {
+    if (!genericAchievementKeys.containsKey(mode)) throw ArgumentError.value(mode, 'mode');
+    var changed = false;
     return _enqueue(() async {
       await _ensureInitialized();
       final prefs = _prefs!;
+      final migrate = prefs.getBool(explorerMigrationKey) == null;
       await _legacyExplorerUnlocked();
+      changed = migrate;
       final played = prefs.getStringList(playedModesKey)?.toSet() ?? <String>{};
-      final changed = played.add(mode.storageKey);
-
-      if (changed) {
+      if (played.add(mode.storageKey)) {
         await prefs.setStringList(playedModesKey, played.toList()..sort());
+        changed = true;
       }
-
-      if (!usesWebGameLayout) await _syncRemote(await _explorerProgress());
-    });
+      if (changed && !usesWebGameLayout) await _syncRemote(await _explorerProgress());
+    }, didChange: () => changed);
   }
 
   Future<void> recordWomboComboStarted() => _enqueue(() async {
@@ -799,7 +817,7 @@ class AchievementService extends ChangeNotifier {
     });
   }
 
-  Future<Set<int>> _readDiscovered(String poolKey, int length) async {
+  Future<Set<int>> _readDiscovered(String poolKey, int length, {VoidCallback? onMigrated}) async {
     final raw = await AchievementBackend.readPool(_prefs!, '$discoveredPrefix$poolKey');
     if (raw != null && (usesWebGameLayout || raw.isNotEmpty)) {
       return _decodePoolIndices(poolKey, raw, length);
@@ -822,6 +840,7 @@ class AchievementService extends ChangeNotifier {
 
     if (usesWebGameLayout || discovered.isNotEmpty) {
       await AchievementBackend.writePool(_prefs!, '$discoveredPrefix$poolKey', _encodedDiscovered(poolKey, discovered));
+      onMigrated?.call();
     }
 
     return discovered;
@@ -858,12 +877,18 @@ class AchievementService extends ChangeNotifier {
     _initialized = true;
   }
 
-  Future<void> _enqueue(Future<void> Function() operation, {bool refresh = true}) {
-    final pending = _mutationQueue.then((_) => operation()).whenComplete(() {
-      _scheduleCloudSave();
+  Future<void> _enqueue(Future<void> Function() operation, {bool refresh = true, bool Function()? didChange}) {
+    final pending = _mutationQueue.then((_) async {
+      try {
+        await operation();
+      } finally {
+        if (didChange?.call() ?? true) {
+          _scheduleCloudSave();
+          if (refresh) refreshRewards();
+        }
+      }
     });
-    final next = refresh ? pending.whenComplete(refreshRewards) : pending;
-    _mutationQueue = next.catchError((Object _) {});
-    return next;
+    _mutationQueue = pending.catchError((Object _) {});
+    return pending;
   }
 }

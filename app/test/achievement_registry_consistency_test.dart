@@ -44,9 +44,9 @@ void main() {
   });
 
   test('Party Mode Explorer requires eleven main modes and preserves legacy unlocks', () {
-    final original = GenericAchievementMode.values.where((mode) => mode != GenericAchievementMode.impostor && mode != GenericAchievementMode.versus)
+    final original = genericAchievementKeys.keys.where((mode) => mode != MainGameMode.impostor && mode != MainGameMode.versus)
       .map((mode) => mode.storageKey).toSet();
-    final all = GenericAchievementMode.values.map((mode) => mode.storageKey).toSet();
+    final all = genericAchievementKeys.keys.map((mode) => mode.storageKey).toSet();
     expect(original.length, 6);
     expect(all.union({MainGameMode.womboCombo.storageKey, MainGameMode.roulette.storageKey, MainGameMode.horseRace.storageKey}),
       MainGameMode.values.map((mode) => mode.storageKey).toSet());

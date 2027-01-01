@@ -3,7 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 import 'package:wombo_combo_test_target/screens/versus/games/versus_barrier_race.dart';
 import 'package:wombo_combo_test_target/screens/versus/games/versus_barrier_race_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
 import 'package:wombo_combo_test_target/common/app_accessibility.dart';
 
 const horizontal = RaceBarrierOrientation.horizontal;

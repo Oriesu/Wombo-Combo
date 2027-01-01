@@ -1,3 +1,4 @@
+import '../../data/main_game_mode.dart';
 import '../../achievements/game_statistics.dart';
 import '../../common/player/linked_player_draw.dart';
 import '../../achievements/game_play_clock.dart';
@@ -6,7 +7,6 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../../common/player/player_provider.dart';
-import '../../achievements/achievement_catalog.dart';
 import '../../achievements/achievement_service.dart';
 import '../versus/versus_text.dart';
 import '../versus/versus_physical_challenge_screen.dart';
@@ -40,8 +40,6 @@ import '../versus/games/versus_secret_sum_screen.dart';
 export '../versus/versus_challenge.dart' show VersusChallenge;
 import '../versus/versus_challenge.dart';
 
-/// Compatibility name for existing board, gallery and player-setup callers.
-typedef VersusScreen = GenericVersusScreen;
 
 class GenericVersusScreen extends StatefulWidget {
   const GenericVersusScreen({super.key, required this.players, this.fixedChallenge, this.teamMatch = false, this.fromGallery = false, this.drinkingEnabled});
@@ -94,7 +92,7 @@ class _VersusScreenState extends State<GenericVersusScreen> with GamePlayClock<G
       _challenge = fixed;
       _duelists = widget.players.take(2).toList(growable: false);
       _round = 1;
-      unawaited(AchievementService.instance.recordGenericModePlayed(GenericAchievementMode.versus));
+      unawaited(AchievementService.instance.recordGenericModePlayed(MainGameMode.versus));
     } else {
       unawaited(_drawRound());
     }
@@ -144,7 +142,7 @@ class _VersusScreenState extends State<GenericVersusScreen> with GamePlayClock<G
       _round++;
       _drawingRound = false;
     });
-    unawaited(AchievementService.instance.recordGenericModePlayed(GenericAchievementMode.versus));
+    unawaited(AchievementService.instance.recordGenericModePlayed(MainGameMode.versus));
   }
 
   /// Draw two distinct players, each removed from the pending list.

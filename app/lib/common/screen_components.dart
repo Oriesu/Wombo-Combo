@@ -138,6 +138,15 @@ class _EasterPatternPainter extends BoxPainter {
   }
 }
 
+class GameBackdrop extends StatelessWidget {
+  const GameBackdrop({super.key, required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => DecoratedBox(decoration: GameScaffold.decorationFor(context), child: child);
+}
+
 class GameScaffold extends StatelessWidget {
   const GameScaffold({
     super.key,
@@ -175,8 +184,7 @@ class GameScaffold extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return DecoratedBox(
-      decoration: decorationFor(context),
+    return GameBackdrop(
       child: Scaffold(
         resizeToAvoidBottomInset: false, backgroundColor: backgroundColor,
         body: easterEggId == null ? body : EasterEggArea(id: easterEggId!, child: body), bottomNavigationBar: bottomNavigationBar

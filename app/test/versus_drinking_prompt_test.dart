@@ -3,8 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wombo_combo_test_target/common/drinking_prompts.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_drinking_prompt.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
 import 'package:wombo_combo_test_target/top_bar/appearance/app_drinking_rules_controller.dart';
 
 void main() {
