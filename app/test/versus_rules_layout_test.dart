@@ -34,6 +34,9 @@ void main() {
     expect(find.text('Next Challenge'), findsOneWidget);
     final button = tester.widget<ElevatedButton>(find.widgetWithText(ElevatedButton, 'Next Challenge'));
     expect(button.style!.backgroundColor!.resolve({}), const Color(0xFF856554));
+    final instructions = tester.widget<Text>(find.text('Rules'));
+    expect(instructions.style!.color, AppEventPalette.versusCellColor);
+
     expect(find.byWidgetPredicate((widget) => widget is Image && widget.image is AssetImage &&
       (widget.image as AssetImage).assetName == 'assets/icons/versus.webp'), findsOneWidget);
     if (includesDrinkingPrompts) {

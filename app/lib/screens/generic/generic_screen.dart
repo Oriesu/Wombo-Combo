@@ -292,7 +292,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     SimplePromptGame.quienMasProbable => (context.l10n.mostLikelyUpper, null),
     SimplePromptGame.terriblesDecisiones => (context.l10n.whatDoYouPreferUpper, null),
     SimplePromptGame.oneTwoThree => (context.l10n.nextChallenge, null),
-    SimplePromptGame.equipos => (context.l10n.nextChallenge, LightButtonTone.first),
+    SimplePromptGame.equipos => (context.l10n.nextChallenge, null),
     SimplePromptGame.verdadReto => ('', null)
   };
 
@@ -349,6 +349,10 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
   }
 
   Color _promptColor() {
+    if (_isTeams) {
+      return !AppEventPalette.isSeasonal && AppEventPalette.darkAppearance
+          ? AppEventPalette.darkInk : _accentColor();
+    }
     if (AppEventPalette.isSeasonal) {
       return AppEventPalette.usesFestiveSurfaces
           ? (AppEventPalette.darkAppearance ? AppEventPalette.secondary(context) : AppEventPalette.festiveNeutral)
@@ -625,7 +629,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
     final promptStyle = (Theme.of(context).textTheme.bodyMedium ?? const TextStyle()).copyWith(
       inherit: false,
       decoration: TextDecoration.none,
-      fontSize: metrics.promptFontSize,
+      fontSize: LayoutMetrics.font(context, 15),
       fontWeight: FontWeight.w500,
       color: AppAccessibility.readableAccentText(context, _promptColor()),
       height: _isTruthDare ? 1.6 : 1.5
@@ -646,7 +650,7 @@ class SimplePromptScreenState extends State<SimplePromptScreen> with GamePlayClo
                 easterDareText(Text(_displayPrompt(), style: promptStyle, textAlign: TextAlign.center))
               else
                 Text.rich(
-                  PlayerName.promptSpan(context, promptParts, logic.players, metrics.promptFontSize, style: promptStyle),
+                  PlayerName.promptSpan(context, promptParts, logic.players, LayoutMetrics.font(context, 15), style: promptStyle),
                   style: promptStyle, textAlign: TextAlign.center, softWrap: true),
               if (teamChallenge != null) ...[
                 SizedBox(height: maxPromptHeight * 0.055),

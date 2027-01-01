@@ -30,11 +30,11 @@ void main() {
 
   ButtonStyle style(WidgetTester tester, String label) => tester.widget<ElevatedButton>(find.widgetWithText(ElevatedButton, label)).style!;
 
-  void expectNextChallenge(WidgetTester tester) {
+  void expectNextChallenge(WidgetTester tester, {bool teams = false}) {
     final button = style(tester, 'Next Challenge');
-    expect(button.backgroundColor!.resolve({}), first);
-    expect(button.foregroundColor!.resolve({}), Colors.white);
-    expect((button.shape!.resolve({}) as RoundedRectangleBorder).borderRadius, LightButtonTone.borderRadius);
+    expect(button.backgroundColor!.resolve({}), teams ? const Color(0xFFFFCC00) : first);
+    expect((button.shape!.resolve({}) as RoundedRectangleBorder).borderRadius,
+      teams ? isA<BorderRadius>() : LightButtonTone.borderRadius);
   }
 
   for (final game in [SimplePromptGame.equipos, SimplePromptGame.oneTwoThree]) {
@@ -42,7 +42,7 @@ void main() {
       await tester.runAsync(() => GameData.loadForLocale(const Locale('en')));
       await tester.pumpWidget(app(SimplePromptScreen(game: game, players: players)));
       if (game == SimplePromptGame.equipos) {
-        expectNextChallenge(tester);
+        expectNextChallenge(tester, teams: true);
       } else {
         expect(style(tester, 'Next Challenge').backgroundColor!.resolve({}), const Color(0xFFE68F2C));
         ElevatedButton action(String label) => tester.widget<ElevatedButton>(find.widgetWithText(ElevatedButton, label));

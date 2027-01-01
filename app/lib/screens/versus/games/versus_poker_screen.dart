@@ -165,7 +165,7 @@ class _VersusPokerScreenState extends State<VersusPokerScreen> {
   Widget _rulesExamples(BuildContext context) {
     final text = VersusText.of(context);
     final labels = PokerRulesLabels.forLocale(text.localizations.locale);
-    final ink = AppEventPalette.lightTextColor(Colors.white);
+    final ink = VersusGameFrame.rulesTextColor(context);
     final examples = pokerHandExamples.where((example) =>
         example.category != 9 || AppEventPalette.isSeasonal);
     final suits = [text.value('heart'), text.value('diamond'), text.value('clover'), text.value('spade')];

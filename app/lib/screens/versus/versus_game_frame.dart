@@ -96,6 +96,10 @@ class VersusGameFrame extends StatelessWidget {
   final String? result;
   final String? status;
 
+  static Color rulesTextColor(BuildContext context) => AppAccessibility.readableAccentText(context,
+    AppEventPalette.isSeasonal ? AppEventPalette.action(context)
+      : AppEventPalette.darkAppearance ? AppEventPalette.darkInk : AppEventPalette.versusCellColor);
+
   @override
   Widget build(BuildContext context) {
     final rulesAction = showContent ? VersusPresentationScope.rulesAction(context) : null;
@@ -130,6 +134,9 @@ class VersusGameFrame extends StatelessWidget {
         : AppEventPalette.usesFestiveSurfaces && !AppEventPalette.darkAppearance ? AppEventPalette.lightPrimaryText
         : (AppEventPalette.isSeasonal ? AppEventPalette.secondary(context)
             : AppAccessibility.readableAccentText(context, const Color(0xFFFFA9DA)));
+    // Match the rules prompt to the Versus action, including the dark palette.
+    final rulesStyle = TextStyle(color: rulesTextColor(context),
+      fontSize: LayoutMetrics.font(context, 15), height: 1.4);
     final scope = context.dependOnInheritedWidgetOfExactType<VersusPresentationScope>();
     final rulesNext = !showContent && instructions != null ? (scope == null ? next : scope.onNextChallenge) : null;
     final footerNext = showContent && !(scope?.fixed ?? false) ? next : null;
@@ -373,11 +380,9 @@ class VersusGameFrame extends StatelessWidget {
                                   mainAxisSize: MainAxisSize.min,
                                   children: [
                                     if (instructions?.isNotEmpty ?? false)
-                                      Text(instructions!, textAlign: TextAlign.center, style: TextStyle(
-                                          color: AppEventPalette.lightTextColor(Colors.white),
-                                          fontSize: LayoutMetrics.font(context, 15),
-                                          height: 1.4)),
-                                    if (instructionsContent != null) instructionsContent!,
+                                      Text(instructions!, textAlign: TextAlign.center, style: rulesStyle),
+                                    if (instructionsContent != null)
+                                      DefaultTextStyle.merge(style: rulesStyle, child: instructionsContent!),
                                     if (displayDrinkingPrompt) ...[
                                       const SizedBox(height: 12),
                                       const VersusDrinkingPrompt()

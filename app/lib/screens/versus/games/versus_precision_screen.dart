@@ -293,7 +293,7 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
       instructionsContent: !_started ? Padding(
         padding: const EdgeInsets.only(top: 8),
         child: Text('${text.value('precisionAttempt')} 0/3',
-          textAlign: TextAlign.center, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white)))
+          textAlign: TextAlign.center, style: TextStyle(color: VersusGameFrame.rulesTextColor(context)))
       ) : null,
       start: !_started ? _start : null,
       next: _finished ? widget.onNext : null,
