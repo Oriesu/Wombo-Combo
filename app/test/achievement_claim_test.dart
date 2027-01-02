@@ -59,17 +59,18 @@ void main() {
   test('shop rotation keeps offers until the next 24 hour boundary including seasonal changes', () {
     final owned = {RewardShop.permanent.last};
     final initial = ShopSelection.draw(DateTime(2026, 12, 9, 12), owned);
-    expect(initial.images.toSet(), hasLength(6));
+    expect(initial.images.toSet(), hasLength(3));
     expect(initial.images, everyElement(predicate<String>((id) =>
       RewardShop.permanent.contains(id) && !RewardShop.starters.contains(id) && !owned.contains(id))));
     expect(initial.event, isNull);
     final persisted = ShopSelection.fromJson(initial.toJson());
     expect(persisted.at(DateTime(2026, 12, 10, 11, 59), owned).images, initial.images);
-    final legacy = ShopSelection.fromJson(ShopSelection(initial.startsAt, initial.images.take(5).toList(), null).toJson());
+    final oldOffers = RewardShop.permanent.skip(RewardShop.starters.length).take(6).toList();
+    final legacy = ShopSelection.fromJson({'start': initial.startsAt.millisecondsSinceEpoch, 'images': oldOffers, 'event': null});
     final migrated = legacy.at(DateTime(2026, 12, 9, 13), owned);
     expect(migrated.startsAt, legacy.startsAt);
-    expect(migrated.images.take(5), legacy.images);
-    expect(migrated.images.toSet(), hasLength(6));
+    expect(migrated.images, oldOffers.take(3));
+    expect(migrated.bottles.toSet(), hasLength(3));
     final firstEventOffer = persisted.at(DateTime(2026, 12, 10, 11, 59), owned);
     expect(firstEventOffer.imageSlots(owned.contains), ['gift', ...initial.images.skip(1)]);
     final purchased = {...owned, initial.images[1], 'gift'};
@@ -88,7 +89,8 @@ void main() {
     final lastImage = RewardShop.permanent.last;
     final almostSoldOut = ShopSelection.draw(initial.startsAt, RewardShop.permanent.where((id) => id != lastImage).toSet());
     expect(almostSoldOut.images, [lastImage]);
-    expect(almostSoldOut.imageSlots((_) => false), [lastImage, null, null, null, null, null]);
+    expect(almostSoldOut.imageSlots((_) => false), [lastImage, null, null]);
+    expect(almostSoldOut.bottles, hasLength(3));
   });
 
   testWidgets('a previously unlocked reward can be claimed only once at narrow width', (tester) async {

@@ -17,7 +17,21 @@ Adding a player named exactly `TestingAndReview` or its alias `TestAndReview` cr
 | Fortune Wheel | 200 |
 | Link players | 250 |
 
-The shop displays permanent features above six rotating avatar offers. The 34 avatars include 31 permanent images and three seasonal images. The starting avatars are an ice cube, dart, soda bottle, billiards ball and phone. Permanent avatar offers cost 15 points. Seasonal offers cost 30 points, except for Santa, which is the free Christmas gift. The rotation starts on the first shop visit and the header shows the time until the next rotation. The shop and trophy mark unclaimed free offers with a red dot. The notification remains while any free feature or seasonal avatar is available, even after all claimable achievement rewards have been collected. The shared regression suite checks that acquiring the free offer does not reduce the balance and clears the notification when no other free offers or claimable rewards remain.
+The six permanent features appear above three avatar offers and three bottle offers.
+The 34 avatars include 31 permanent images and three seasonal images.
+The starting avatars are an ice cube, dart, soda bottle, billiards ball and phone.
+Permanent avatar offers cost 15 points. Seasonal offers cost 30 points, except for Santa, the free Christmas gift.
+Seasonal offers occupy the first avatar slot. The shop and trophy mark unclaimed free offers with a red dot.
+
+The bottom three cards have a 2:3 width-to-height ratio. Each displays one bottle with its 15-point price below.
+The pool contains 17 Spin the Bottle designs. It excludes the original game bottle, Mystery Drink, Liquid Gold and all cans.
+Bottle purchases unlock designs independently of the 150-point game and stay separate from player avatars.
+
+Both categories rotate every 24 hours from the first shop visit. The header counts down to the next rotation.
+The shop keeps the same offers across restarts. Purchases leave their slots empty until the next rotation.
+Bottle draws prioritize unowned designs absent from the previous rotation, without duplicates within a rotation.
+If fewer than three designs remain available, the remaining cards stay empty.
+When opening a saved six-avatar rotation, the shop retains the first three avatar slots and the original refresh time.
 
 The player manager opens the avatar chooser from a registered player's name or picture. Manual selection saves an owned avatar to that player. Automatic assignments are remembered by player name before roster changes, so moving or removing a player does not change the remaining players' avatars; manual choices retain precedence. With reordering unlocked, hold a player tag and drag it to the insertion marker. With player linking unlocked, hold over another player for 450 ms and release to link or unlink the pair. The roster also exposes screen-reader custom actions for moving a player to an adjacent position and linking or unlinking eligible partners. Each player can have one partner. Linked partners receive preference when eligible for some prompt draws and for the second Versus duelist. Links belong to the active roster. Reordering preserves the active pairings, board positions and turn.
 

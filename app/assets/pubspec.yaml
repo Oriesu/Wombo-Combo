@@ -12,7 +12,24 @@ dependencies:
 flutter:
   assets:
     - barajaEsp/
+    - bottles/67up.webp
+    - bottles/7down_invertida.webp
     - bottles/bottle_game.webp
+    - bottles/capricorn_orange.webp
+    - bottles/combocola.webp
+    - bottles/combocola_zero.webp
+    - bottles/festea_mango_chamomile.webp
+    - bottles/festea_peach.webp
+    - bottles/fun-ta_limon.webp
+    - bottles/fun-ta_naranja.webp
+    - bottles/mountain_dare_code_red.webp
+    - bottles/mountain_dare_original.webp
+    - bottles/partea_limon.webp
+    - bottles/partea_maracuya.webp
+    - bottles/pisces_lemon.webp
+    - bottles/spite_lemon_lime.webp
+    - bottles/spite_tropical.webp
+    - bottles/wombo_cola_clasica.webp
     - dados/
     - eventos/halloween/
     - eventos/halloween/barajaEsp/

@@ -17,6 +17,11 @@ void main() {
     expect(keys.where((key) => key.startsWith('packages/__OTHER_CATALOG_PACKAGE__/i18n/')), isEmpty);
     expect(keys.where((key) => key.startsWith('packages/__OTHER_ICON_PACKAGE__/')), isEmpty);
     expect(keys.where((key) => key.startsWith('packages/wombo_combo_assets_native/')).length, __NATIVE_COUNT__);
+    final bottles = ['bottle_game', ...RewardShop.bottles.keys].map((id) => appAssetKey('assets/bottles/$id.webp'));
+    expect(keys.where((key) => key.startsWith(appAssetKey('assets/bottles/'))), unorderedEquals(bottles));
+    for (final id in RewardShop.bottles.keys) {
+      expect((await AppEventThemeController.instance.bundle.load(RewardShop.image(id))).lengthInBytes, greaterThan(0));
+    }
     for (final path in [...RewardShop.images.map(RewardShop.image), 'assets/bottles/bottle_game.webp', 'assets/icons/beer.webp', 'assets/icons/ui_bug.webp', 'assets/eventos/pascua/huevo1.webp',
       'assets/i18n/game_data_es_AD_BR_DE_ES_FR_GI_MA_PH_PT_RO.json', 'assets/dados/dice_roll.__AUDIO_EXT__', 'assets/barajaEsp/card_flip.__AUDIO_EXT__', 'assets/tick.wav',
       'assets/icons/ui_github.webp', 'assets/icons/ui_google_play.webp', 'assets/icons/ui_app_store.webp',

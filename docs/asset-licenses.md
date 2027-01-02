@@ -23,8 +23,9 @@ This register identifies third-party and public-domain resources, their applicab
 
 ## Asset declaration check
 
-The bottle overlay and Game Stats exporter use `app/assets/bottles/bottle_game.webp`.
-The asset-layout verifier lists 19 bottles and four cans in `SOURCE_ONLY_ASSETS`, keeping about 16 MB of artwork out of each Flutter app.
+The bottle overlay starts with `app/assets/bottles/bottle_game.webp`. The Game Stats exporter also uses this image.
+All four applications bundle the original bottle and 17 designs for the reward shop and bottle selector.
+The asset-layout verifier keeps Mystery Drink, Liquid Gold and the four cans in `SOURCE_ONLY_ASSETS`.
 The 19 transparent 560 × 1750 WebP bottles retain their original labels and cap colors across three generated PET shapes.
 Capricorn Orange, Pisces Lemon, both Spite flavors and Wombo Cola Clásica use the straight-sided 2 L shape.
 The four FesTea and ParTea bottles use an iced tea shape with a wide cap, rounded corners and embossed leaves.

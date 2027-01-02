@@ -22,31 +22,14 @@ SELECTIONS = {
 }
 RESOURCE_DIRS = set(PACKAGES.values()) - {""}
 
-# Source-only artwork: do not ship unused bottle designs in every app.
+# Source-only artwork: do not ship unused drink designs in every app.
 SOURCE_ONLY_ASSETS = frozenset({
-    "bottles/67up.webp",
-    "bottles/7down_invertida.webp",
     "bottles/blue_cow_sugarfree.webp",
     "bottles/booster.webp",
-    "bottles/capricorn_orange.webp",
-    "bottles/combocola.webp",
-    "bottles/combocola_zero.webp",
-    "bottles/festea_mango_chamomile.webp",
-    "bottles/festea_peach.webp",
-    "bottles/fun-ta_limon.webp",
-    "bottles/fun-ta_naranja.webp",
     "bottles/green_goat.webp",
     "bottles/liquid_gold.webp",
-    "bottles/mountain_dare_code_red.webp",
-    "bottles/mountain_dare_original.webp",
     "bottles/mystery_drink.webp",
-    "bottles/partea_limon.webp",
-    "bottles/partea_maracuya.webp",
-    "bottles/pisces_lemon.webp",
     "bottles/red_buff.webp",
-    "bottles/spite_lemon_lime.webp",
-    "bottles/spite_tropical.webp",
-    "bottles/wombo_cola_clasica.webp",
 })
 
 

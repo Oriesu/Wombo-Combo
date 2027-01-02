@@ -59,6 +59,7 @@ class AchievementService extends ChangeNotifier {
   }
 
   static const _shopKey = 'achievement_purchases_v1';
+  static const _bottleKey = 'selected_bottle_v1';
   static const _reviewCreditKey = 'achievement_review_credit_v1';
   static const _reviewCredit = 1000;
   CloudProgressStore get _cloudStore => CloudProgressStore(_prefs!);
@@ -69,6 +70,24 @@ class AchievementService extends ChangeNotifier {
   bool get hasFreeShopOffer => _initialized && RewardShop.hasFreeOffer(owns, DateTime.now());
   Duration get totalPlayTime => Duration(milliseconds: _prefs == null ? 0 : _cloudStore.playMilliseconds);
   List<String> get ownedImages => List.of(_inventory.images);
+  List<String> get ownedBottles => [RewardShop.defaultBottle, ...RewardShop.bottles.keys.where(owns)];
+
+  String get selectedBottle {
+    final id = _prefs?.getString(_bottleKey);
+    return id != null && RewardShop.bottles.containsKey(id) && owns(id) ? id : RewardShop.defaultBottle;
+  }
+
+  Future<void> selectBottle(String id) async {
+    await _ensureInitialized();
+    if (!ownedBottles.contains(id) || id == selectedBottle) return;
+    try {
+      if (!await _prefs!.setString(_bottleKey, id)) throw StateError('Could not save bottle selection');
+    } catch (_) {
+      await _prefs!.reload();
+      rethrow;
+    }
+  }
+
   String imageFor(String name, int index) {
     final icons = _inventory.images;
     final saved = _prefs?.getString('avatar:$name');
@@ -228,7 +247,8 @@ class AchievementService extends ChangeNotifier {
       if (!RewardShop.purchasableMechanics.contains(id)) return;
     } else {
       final selection = await _selectionAt(DateTime.now());
-      if (!selection.imageSlots(owns).contains(id)) return;
+      final offers = RewardShop.bottles.containsKey(id) ? selection.bottleSlots(owns) : selection.imageSlots(owns);
+      if (!offers.contains(id)) return;
     }
     final wallet = _wallet(AchievementSyncUpdate());
     final price = RewardShop.price(id);

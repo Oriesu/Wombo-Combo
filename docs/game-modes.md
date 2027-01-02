@@ -105,7 +105,15 @@ Wombo Combo's board uses state selection and a separate animated moving marker. 
 
 The trophy opens Achievements and the reward shop. Unlocking Reorder players enables drag-based roster ordering. Choosing an avatar enables manual selection from owned images; automatically assigned avatars are retained when players move or leave the roster. Link players enables pairs in the roster that can influence eligible player draws. These features are described in [Achievements](achievements.md).
 
-Spin the Bottle is available from the top bar after unlocking it and does not require registered players. Drag and release the bottle to rotate it in either direction, or use the Start button to spin without a drag. The Fortune Wheel is also visible after unlocking it, but needs at least two players to spin.
+Spin the Bottle is available from the top bar after unlocking it and does not require registered players.
+Drag and release the bottle to rotate it in either direction, or use the Start button to spin without a drag.
+
+The bottle icon in the upper left opens a selector with the original bottle and purchased designs.
+Tap the left triangle or swipe right to bring in a bottle from the left. Tap the right triangle or swipe left to bring one in from the right.
+The designs wrap in both directions. A single available bottle slides back into view.
+Tap outside the selector to return to the game with the displayed bottle. The device remembers this choice between sessions.
+
+The Fortune Wheel is also visible after unlocking it, but needs at least two players to spin.
 
 The statistics dashboard is opened through the top-bar actions menu once unlocked. It displays overall progression, play time, prompt counts, games and spins, individual Versus counts, board landing types and group activity. Recording does not depend on the dashboard being unlocked. Start and finish spaces are excluded, and iOS displays only Normal-board landing types. See [Game Stats](game-stats.md).
 

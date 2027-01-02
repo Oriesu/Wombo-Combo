@@ -7,6 +7,7 @@ import '../../achievements/achievement_catalog.dart';
 import '../../achievements/achievement_service.dart';
 import '../../achievements/reward_shop.dart';
 import '../../common/app_accessibility.dart';
+import '../../common/app_assets.dart';
 import '../../common/event_theme.dart';
 import '../../common/layout_metrics.dart';
 import '../../common/notification_dot.dart';
@@ -123,7 +124,8 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
           final owned = mechanic && service.owns(id);
           final ink = AppEventPalette.headingColor;
           final gap = LayoutMetrics.byWidth(context, 16);
-          final previewSize = LayoutMetrics.byWidth(context, 160);
+          final previewSize = RewardShop.bottles.containsKey(id)
+              ? math.min(LayoutMetrics.byWidth(context, 280), MediaQuery.sizeOf(context).height * 0.45) : LayoutMetrics.byWidth(context, 160);
           final animationSize = math.min(LayoutMetrics.byWidth(context, 250), MediaQuery.sizeOf(context).height * 0.40);
           return Dialog(
             key: const ValueKey('shop-offer'),
@@ -184,7 +186,7 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     )));
   }
 
-  String _label(String id) => RewardShop.drinks.contains(id) ? id.replaceAll('-', ' ') : context.l10n.shopText(id);
+  String _label(String id) => RewardShop.bottles[id] ?? (RewardShop.drinks.contains(id) ? id.replaceAll('-', ' ') : context.l10n.shopText(id));
 
   Widget _symbol(BuildContext context, String id, double size) => switch (id) {
     RewardShop.reorder => Icon(Icons.swap_horiz, size: size, color: AppEventPalette.headingColor),
@@ -193,6 +195,8 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     RewardShop.wheel => WebpIcon('ui_dharmachakra.webp', size: size, color: AppEventPalette.topBarIcon(context)),
     RewardShop.manual => Icon(Icons.face, size: size, color: AppEventPalette.headingColor),
     RewardShop.links => Icon(Icons.link, size: size, color: AppEventPalette.headingColor),
+    _ when RewardShop.bottles.containsKey(id) => Image.asset(RewardShop.image(id), height: size, fit: BoxFit.contain,
+      cacheHeight: assetDecodeExtent(size, MediaQuery.devicePixelRatioOf(context)), excludeFromSemantics: true),
     _ => avatarImage(RewardShop.image(id), height: size, excludeFromSemantics: true)
   };
 
@@ -211,7 +215,8 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
         builder: (context, snapshot) {
           final balance = snapshot.data?.points;
           final gap = LayoutMetrics.byWidth(context, 10);
-          final offers = _selection?.imageSlots(service.owns);
+          final avatars = _selection?.imageSlots(service.owns);
+          final bottles = _selection?.bottleSlots(service.owns);
           final mechanics = RewardShop.mechanics.keys.toList();
           final columns = MediaQuery.textScalerOf(context).scale(14) >= 28 ? 1 : AppAccessibility.largeText(context) ? 2 : 3;
           return GameScaffold(body: SafeArea(top: false, child: Center(child: ConstrainedBox(
@@ -235,10 +240,13 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
                         _row(mechanics.skip(i).take(columns).toList(), balance, gap, columns, mechanics: true),
                       if (_loadError || snapshot.hasError)
                         TextButton(onPressed: () { service.refreshRewards(); _refresh(); }, child: Text(context.l10n.achievementsRefreshProgress))
-                      else if (offers == null) const Center(child: CircularProgressIndicator())
-                      else
-                        for (var i = 0; i < offers.length; i += columns)
-                          _row(offers.skip(i).take(columns).toList(), balance, gap, columns)
+                      else if (avatars == null || bottles == null) const Center(child: CircularProgressIndicator())
+                      else ...[
+                        for (var i = 0; i < avatars.length; i += columns)
+                          _row(avatars.skip(i).take(columns).toList(), balance, gap, columns),
+                        for (var i = 0; i < bottles.length; i += columns)
+                          _row(bottles.skip(i).take(columns).toList(), balance, gap, columns, bottles: true)
+                      ]
                     ])
                   )
                 ]
@@ -272,10 +280,10 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
     color: AppEventPalette.headingColor, fontSize: LayoutMetrics.font(context, 14), fontWeight: FontWeight.w600
   );
 
-  Widget _row(List<String?> ids, int? balance, double gap, int columns, {bool mechanics = false}) {
+  Widget _row(List<String?> ids, int? balance, double gap, int columns, {bool mechanics = false, bool bottles = false}) {
     return Padding(padding: EdgeInsets.only(top: gap), child: LayoutBuilder(builder: (context, constraints) {
       final width = (constraints.maxWidth - gap * (columns - 1)) / columns;
-      var height = width;
+      var height = bottles ? width * 3 / 2 : width;
       if (mechanics) {
         final padding = LayoutMetrics.byWidth(context, 8);
         for (final id in RewardShop.mechanics.keys) {
@@ -323,7 +331,8 @@ class _ShopScreenState extends State<_ShopScreen> with WidgetsBindingObserver {
       AppAudioController.instance.playTick();
       _showOffer(id, balance);
     }
-    final symbol = _symbol(context, id, width * (mechanic ? 0.35 : 0.66));
+    final size = RewardShop.bottles.containsKey(id) ? height - 3 * padding : width * (mechanic ? 0.35 : 0.66);
+    final symbol = _symbol(context, id, size);
     return Semantics(label: owned ? label : '$label · $price ${context.l10n.versusText("precisionPoints")}',
       value: owned ? context.l10n.achievementsUnlocked : enabled ? context.l10n.shopText('buy') : context.l10n.achievementsLocked,
       button: true, onTap: onTap,

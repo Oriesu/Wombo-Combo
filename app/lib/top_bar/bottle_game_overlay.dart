@@ -9,6 +9,7 @@ import '../achievements/game_play_clock.dart';
 import '../achievements/game_statistics.dart';
 import '../achievements/reward_shop.dart';
 import '../common/app_accessibility.dart';
+import '../common/app_assets.dart';
 import '../common/event_theme.dart';
 import '../common/layout_metrics.dart';
 import '../common/screen_components.dart';
@@ -96,6 +97,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
   final _samples = <(Duration, double)>[];
   final _angle = ValueNotifier<double>(0);
   final _turnTicks = BottleTurnCounter();
+  String _design = AchievementService.instance.selectedBottle;
   Timer? _turnTickTimer;
   int _pendingTurnTicks = 0;
   double _dragTravel = 0;
@@ -237,6 +239,24 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
     super.dispose();
   }
 
+  Future<void> _selectBottle() async {
+    AppAudioController.instance.playTick();
+    final service = AchievementService.instance;
+    final bottles = service.ownedBottles;
+    final initial = math.max(0, bottles.indexOf(_design));
+    var selected = bottles[initial];
+    await showGameOverlay(context, pageBuilder: (context, animation, secondaryAnimation) => _BottleSelector(
+      bottles: bottles, initial: initial, onSelected: (id) => selected = id
+    ));
+    if (selected == _design) return;
+    try {
+      await service.selectBottle(selected);
+      if (mounted) setState(() => _design = service.selectedBottle);
+    } catch (_) {
+      if (mounted) ScaffoldMessenger.maybeOf(context)?.showSnackBar(SnackBar(content: Text(context.l10n.achievementsLoadError)));
+    }
+  }
+
   Widget _bottle(double size) {
     final accent = AppEventPalette.overlayAccent(context);
     return Listener(
@@ -253,7 +273,7 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
           builder: (context, angle, child) => Transform.rotate(angle: angle, child: child),
           child: IgnorePointer(child: RepaintBoundary(child: SizedBox.square(
             dimension: size * 0.88,
-            child: Image.asset('assets/bottles/bottle_game.webp', fit: BoxFit.contain,
+            child: Image.asset(RewardShop.image(_design), fit: BoxFit.contain, gaplessPlayback: true,
               errorBuilder: (context, error, stackTrace) => BottleGraphic(size: size * 0.88, color: accent))
           )))
         ))
@@ -279,7 +299,11 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   Row(textDirection: TextDirection.ltr, children: [
-                    const SizedBox(width: 48),
+                    IconButton(
+                      key: const ValueKey('bottle-selector-button'), tooltip: context.l10n.choose,
+                      onPressed: _selectBottle, constraints: AppAccessibility.tapTarget,
+                      icon: BottleGraphic(size: LayoutMetrics.icon(context, 24), color: accent)
+                    ),
                     Expanded(child: Semantics(header: true, child: Text(
                       title, textAlign: TextAlign.center,
                       style: TextStyle(color: accent, fontSize: LayoutMetrics.font(context, 20),
@@ -314,5 +338,96 @@ class _BottleGameOverlayState extends State<_BottleGameOverlay>
         )
       )
     );
+  }
+}
+
+class _BottleSelector extends StatefulWidget {
+  const _BottleSelector({required this.bottles, required this.initial, required this.onSelected});
+
+  final List<String> bottles;
+  final int initial;
+  final ValueChanged<String> onSelected;
+
+  @override
+  State<_BottleSelector> createState() => _BottleSelectorState();
+}
+
+class _BottleSelectorState extends State<_BottleSelector> with SingleTickerProviderStateMixin {
+  static const _arrowSize = 52.0;
+  late int _page = widget.initial;
+  late final _position = AnimationController.unbounded(vsync: this, value: _page.toDouble());
+
+  String _design(int page) => widget.bottles[page % widget.bottles.length];
+
+  @override
+  void dispose() {
+    _position.dispose();
+    super.dispose();
+  }
+
+  void _move(int step) {
+    if (step != 0) {
+      AppAudioController.instance.playTick();
+      setState(() => _page += step);
+      widget.onSelected(_design(_page));
+    }
+    _position.animateTo(_page.toDouble(), duration: AppAccessibility.duration(context, const Duration(milliseconds: 240)),
+      curve: Curves.easeOutCubic);
+  }
+
+  void _release(DragEndDetails details) {
+    final velocity = details.primaryVelocity ?? 0;
+    final delta = _position.value - _page;
+    if (velocity.abs() > 350) {
+      _move(velocity < 0 ? 1 : -1);
+    } else {
+      _move(delta.abs() > 0.18 ? delta.sign.toInt() : 0);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final accent = AppEventPalette.overlayAccent(context);
+    final height = math.min(LayoutMetrics.byWidth(context, 350), MediaQuery.sizeOf(context).height * 0.60);
+    final decodeHeight = assetDecodeExtent(height, MediaQuery.devicePixelRatioOf(context));
+    final current = RewardShop.bottles[_design(_page)] ?? context.l10n.shopText(RewardShop.bottle);
+    Widget arrow(int step) => IconButton(
+      key: ValueKey(step < 0 ? 'bottle-previous' : 'bottle-next'),
+      tooltip: step < 0 ? context.l10n.previous : context.l10n.next,
+      icon: Icon(step < 0 ? Icons.arrow_left : Icons.arrow_right, textDirection: TextDirection.ltr),
+      iconSize: _arrowSize, padding: EdgeInsets.zero, constraints: AppAccessibility.tapTarget, color: accent, onPressed: () => _move(step)
+    );
+    return GameOverlayPanel(width: 330, child: SizedBox(
+      key: const ValueKey('bottle-selector'), height: height,
+      child: LayoutBuilder(builder: (context, constraints) {
+        final travel = math.max(1.0, constraints.maxWidth - 2 * _arrowSize);
+        return GestureDetector(
+          behavior: HitTestBehavior.opaque,
+          onHorizontalDragStart: (_) => _position.stop(),
+          onHorizontalDragUpdate: (details) {
+            _position.value = (_position.value - details.delta.dx / travel).clamp(_page - 1.0, _page + 1.0);
+          },
+          onHorizontalDragEnd: _release,
+          onHorizontalDragCancel: () => _move(0),
+          child: Row(textDirection: TextDirection.ltr, children: [
+            arrow(-1),
+            Expanded(child: Semantics(label: current, image: true, liveRegion: true, child: ClipRect(
+              child: AnimatedBuilder(animation: _position, builder: (context, _) {
+                final center = _position.value.round();
+                return Stack(fit: StackFit.expand, children: [
+                  for (var i = center - 1; i <= center + 1; i++)
+                    FractionalTranslation(key: ValueKey(i), translation: Offset(i - _position.value, 0), child: Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 16),
+                      child: Image.asset(RewardShop.image(_design(i)), fit: BoxFit.contain, cacheHeight: decodeHeight,
+                        excludeFromSemantics: true)
+                    ))
+                ]);
+              })
+            ))),
+            arrow(1)
+          ])
+        );
+      })
+    ));
   }
 }
