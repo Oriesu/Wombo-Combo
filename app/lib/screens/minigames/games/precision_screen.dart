@@ -9,8 +9,8 @@ import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../top_bar/audio/app_audio_controller.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
 
 /// Two independently moving precision bars, three attempts per player.
 /// An accurate stop scores up to 100 points; the highest total wins.
@@ -285,7 +285,7 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
             ? text.value('draw')
             : text.winner(widget.players[winner]);
 
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('precision'),
       players: widget.players,
       onBack: widget.onBack,
@@ -296,7 +296,7 @@ class _VersusPrecisionScreenState extends State<VersusPrecisionScreen> {
       instructionsContent: !_started ? Padding(
         padding: const EdgeInsets.only(top: 8),
         child: Text('${text.value('precisionAttempt')} 0/3',
-          textAlign: TextAlign.center, style: TextStyle(color: VersusGameFrame.rulesTextColor(context)))
+          textAlign: TextAlign.center, style: TextStyle(color: GenericChallengeFrame.rulesTextColor(context)))
       ) : null,
       start: !_started ? _start : null,
       next: _finished ? widget.onNext : null,

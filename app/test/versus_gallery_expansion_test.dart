@@ -6,13 +6,13 @@ import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/screens/games/games_screen.dart';
 import 'package:wombo_combo_test_target/screens/generic/generic_versus_screen.dart' show GenericVersusScreen;
-import 'package:wombo_combo_test_target/screens/versus/games/versus_brisca_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_beer_pong_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_darts_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_cumulative_timer_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_line_games_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_secret_sum_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_challenge.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/brisca_screen.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/beer_pong_screen.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/darts_screen.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/cumulative_timer_screen.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/line_games_screen.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/secret_sum_screen.dart';
+import 'package:wombo_combo_test_target/screens/generic/versus_challenge.dart';
 
 void main() {
   test('playable challenges own their gallery icons', () {

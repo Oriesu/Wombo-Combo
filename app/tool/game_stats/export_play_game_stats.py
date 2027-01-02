@@ -146,7 +146,7 @@ def validate_runtime_schema():
     member_count = sum(len(members) for members, _ in GROUPS.values())
     if actual != expected or member_count != len(expected):
         raise ValueError("Versus grouping and Dart reporter differ or contain duplicates")
-    enum_source = (APP / "lib" / "screens" / "versus" / "versus_challenge.dart").read_text(encoding="utf-8")
+    enum_source = (APP / "lib" / "screens" / "generic" / "versus_challenge.dart").read_text(encoding="utf-8")
     enum_body = re.search(r"enum VersusChallenge\s*\{([^;]+);", enum_source)
     if not enum_body or set(re.findall(r"\b\w+\b", enum_body[1])) != set(expected):
         raise ValueError("Versus enum changed; review the Game Stats groups")

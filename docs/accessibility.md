@@ -108,8 +108,8 @@ Paths are canonical and relative to `app/`. Each application receives its select
 | `lib/top_bar/dark_mode/app_dark_mode_controller.dart` | Unified dark/high-contrast state and persistence |
 | `lib/app.dart` | Preference observation and effective MediaQuery configuration |
 | `lib/l10n/locale_typography.dart` | Locale-specific text scaling |
-| `lib/screens/versus/games/` | Game-specific accessibility adaptations |
-| `lib/screens/versus/games/versus_tile_style.dart` | Shared face-down tile surface, borders, selection styling and readable mark colors |
+| `lib/screens/minigames/games/` | Game-specific accessibility adaptations |
+| `lib/screens/minigames/games/tile_style.dart` | Shared face-down tile surface, borders, selection styling and readable mark colors |
 
 `AccessibleTapTarget` exposes a button role, label, enabled state, optional selection and value, and semantic action. It excludes child semantics to prevent duplicates. It must accompany equivalent touch interaction; it does not automatically implement keyboard focus or keyboard events.
 

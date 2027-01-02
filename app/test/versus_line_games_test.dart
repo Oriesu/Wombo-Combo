@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_line_game.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/line_game.dart';
 
 void main() {
   test('Connect Four stacks discs and detects horizontal, vertical and diagonal wins', () {

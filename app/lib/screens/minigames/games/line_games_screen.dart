@@ -6,10 +6,10 @@ import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
-import 'versus_line_game.dart';
-import 'versus_tile_style.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
+import 'line_game.dart';
+import 'tile_style.dart';
 
 class VersusLineGamesScreen extends StatefulWidget {
   const VersusLineGamesScreen({
@@ -56,7 +56,7 @@ class _VersusLineGamesScreenState extends State<VersusLineGamesScreen> {
     final winner = _game.winner;
     final result = winner != null ? text.winner(widget.players[winner]) : _game.isDraw ? text.value('draw') : null;
 
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value(key),
       players: widget.players,
       onBack: widget.onBack,

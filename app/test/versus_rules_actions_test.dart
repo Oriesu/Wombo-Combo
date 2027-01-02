@@ -3,7 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 import 'package:wombo_combo_test_target/common/event_theme.dart';
 
-import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_game_screen.dart';
 
 void main() {
   testWidgets('Random rules show independent Next Challenge and Start actions', (tester) async {
@@ -11,9 +11,9 @@ void main() {
     var start = 0;
     await tester.pumpWidget(MaterialApp(
       builder: (_, child) => DefaultAssetBundle(bundle: EventAssetBundle(AppEventTheme.normal), child: child!),
-      home: VersusBannerHost(child: VersusPresentationScope(
+      home: GenericBannerHost(child: GenericChallengeScope(
       anonymous: false, onNextChallenge: () => next++,
-      child: VersusGameFrame(title: 'Game', players: const ['Ana', 'Bea'], onBack: () {},
+      child: GenericChallengeFrame(title: 'Game', players: const ['Ana', 'Bea'], onBack: () {},
         instructions: 'Rules', showContent: false, content: const SizedBox.shrink(), start: () => start++)
     ))));
     final nextButton = find.widgetWithText(ElevatedButton, 'Next Challenge');
@@ -34,9 +34,9 @@ void main() {
   testWidgets('Fixed rules and results do not offer Next Challenge', (tester) async {
     Widget app(bool playing) => MaterialApp(
       builder: (_, child) => DefaultAssetBundle(bundle: EventAssetBundle(AppEventTheme.normal), child: child!),
-      home: VersusBannerHost(child: VersusPresentationScope(
+      home: GenericBannerHost(child: GenericChallengeScope(
       anonymous: false, fixed: true,
-      child: VersusGameFrame(title: 'Game', players: const ['Ana', 'Bea'], onBack: () {},
+      child: GenericChallengeFrame(title: 'Game', players: const ['Ana', 'Bea'], onBack: () {},
         instructions: playing ? null : 'Rules', showContent: playing, content: const SizedBox.shrink(),
         start: playing ? null : () {}, next: playing ? () {} : null)
     )));

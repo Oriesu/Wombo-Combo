@@ -2,7 +2,7 @@ import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wombo_combo_test_target/screens/caballos/caballos_logic.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/brisca_match.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/brisca_match.dart';
 
 Carta card(String suit, int value) => Carta(suit: suit, value: '$value');
 

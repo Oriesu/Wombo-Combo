@@ -10,8 +10,8 @@ import '../../../common/seasonal_cards.dart';
 import '../../../l10n/poker_rules_labels.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../top_bar/audio/app_audio_controller.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
 import '../../../common/webp_icon.dart';
 
 /// Heads-up 5-Card Draw, 52 cards (54 in seasonal themes), one draw of up to 3 cards per player.
@@ -157,7 +157,7 @@ class _VersusPokerScreenState extends State<VersusPokerScreen> {
   Widget _rulesExamples(BuildContext context) {
     final text = VersusText.of(context);
     final labels = PokerRulesLabels.forLocale(text.localizations.locale);
-    final ink = VersusGameFrame.rulesTextColor(context);
+    final ink = GenericChallengeFrame.rulesTextColor(context);
     final examples = pokerHandExamples.where((example) =>
         example.category != 9 || AppEventPalette.isSeasonal);
     final suits = [text.value('heart'), text.value('diamond'), text.value('clover'), text.value('spade')];
@@ -315,7 +315,7 @@ class _VersusPokerScreenState extends State<VersusPokerScreen> {
             ? text.value('draw')
             : text.winner(widget.players[_winner!])
         : null;
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('poker'),
       showTitle: _phase == _Phase.intro,
       showPlayers: _phase == _Phase.intro,

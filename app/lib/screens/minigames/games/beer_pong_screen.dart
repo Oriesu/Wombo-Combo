@@ -6,9 +6,9 @@ import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/player/player_name.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
-import 'versus_beer_pong.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
+import 'beer_pong.dart';
 
 class VersusBeerPongScreen extends StatefulWidget {
   const VersusBeerPongScreen({super.key, required this.players, required this.onNext, required this.onBack});
@@ -163,7 +163,7 @@ class _VersusBeerPongScreenState extends State<VersusBeerPongScreen> with Single
     final text = VersusText.of(context);
     final winner = _game.winner;
     final finished = winner != null;
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('beerPong'), players: widget.players, onBack: widget.onBack,
       showTitle: !_started, showPlayers: !_started, showBetPrompt: !_started,
       instructions: !_started ? text.value('beerPongInfo') : null,

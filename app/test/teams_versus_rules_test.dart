@@ -4,14 +4,14 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_text.dart';
+import 'package:wombo_combo_test_target/screens/generic/versus_text.dart';
 import 'package:wombo_combo_test_target/common/platform_configuration.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_indices.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_repository.dart';
 import 'package:wombo_combo_test_target/screens/generic/generic_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_tic_tac_toe_screen.dart';
-import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/tic_tac_toe_screen.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_game_screen.dart';
 import 'package:wombo_combo_test_target/screens/generic/generic_versus_screen.dart';
 
 void main() {
@@ -50,7 +50,7 @@ void main() {
     final versus = tester.widget<GenericVersusScreen>(find.byType(GenericVersusScreen));
     expect(versus.fixedChallenge, challenge);
     expect(versus.teamMatch, isTrue);
-    final rules = tester.widget<VersusGameFrame>(find.byType(VersusGameFrame));
+    final rules = tester.widget<GenericChallengeFrame>(find.byType(GenericChallengeFrame));
     expect(rules.instructions, isNotEmpty);
     await tester.pumpWidget(const SizedBox.shrink());
     await tester.pumpAndSettle();

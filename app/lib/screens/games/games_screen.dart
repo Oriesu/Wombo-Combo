@@ -14,7 +14,7 @@ import '../../common/event_theme.dart';
 import '../../l10n/l10n.dart';
 import '../../top_bar/audio/app_audio_controller.dart';
 import '../generic/generic_versus_screen.dart';
-import '../versus/versus_text.dart';
+import '../generic/versus_text.dart';
 import '../../common/webp_icon.dart';
 
 /// Direct access to the interactive Versus minigames, without drawing from

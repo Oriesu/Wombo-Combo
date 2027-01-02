@@ -8,37 +8,18 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../../common/player/player_provider.dart';
 import '../../achievements/achievement_service.dart';
-import '../versus/versus_text.dart';
-import '../versus/games/versus_tic_tac_toe_screen.dart';
-import '../versus/games/versus_pong_screen.dart';
-import '../versus/games/versus_memory_screen.dart';
-import '../versus/games/versus_poker_screen.dart';
-import '../versus/games/versus_wanted_screen.dart';
-import '../versus/games/versus_tap_race_screen.dart';
-import '../versus/games/versus_traffic_light_screen.dart';
-import '../versus/games/versus_perfect_timer_screen.dart';
-import '../versus/games/versus_cumulative_timer_screen.dart';
-import '../versus/games/versus_beer_pong_screen.dart';
-import '../versus/games/versus_darts_screen.dart';
+import 'versus_text.dart';
 import '../../common/ad_banner.dart';
 import '../../common/game_bottom_bar.dart';
 import '../../common/platform_configuration.dart';
 import '../../common/screen_components.dart';
 import '../../common/event_theme.dart';
-import 'generic_versus_game_frame.dart';
+import 'generic_game_screen.dart';
+import '../minigames/minigame_view.dart';
 import '../../data/prompt_pool_repository.dart';
-import '../versus/games/versus_higher_lower_screen.dart';
-import '../versus/games/versus_card_match_screen.dart';
-import '../versus/games/versus_precision_screen.dart';
-import '../versus/games/versus_barrier_race_screen.dart';
-import '../versus/games/versus_blackjack_screen.dart';
-import '../versus/games/versus_dice_duel_screen.dart';
-import '../versus/games/versus_line_games_screen.dart';
-import '../versus/games/versus_brisca_screen.dart';
-import '../versus/games/versus_secret_sum_screen.dart';
 
-export '../versus/versus_challenge.dart' show VersusChallenge;
-import '../versus/versus_challenge.dart';
+export 'versus_challenge.dart' show VersusChallenge;
+import 'versus_challenge.dart';
 
 
 class GenericVersusScreen extends StatefulWidget {
@@ -230,62 +211,25 @@ class _VersusScreenState extends State<GenericVersusScreen> with GamePlayClock<G
                 key: challenge.onPhone
                     ? ValueKey<(int, int)>((_round, _gameRevision))
                     : const ValueKey<String>('physical'),
-                child: VersusPresentationScope(
+                child: GenericChallengeScope(
                   anonymous: widget.players.length < 2,
                   drinkingEnabled: widget.drinkingEnabled,
                   onPlayed: _recordPlayed,
                   onRules: _returnToRules,
                   fixed: widget.fixedChallenge != null,
                   onNextChallenge: widget.fixedChallenge == null ? _nextFromRules : null,
-                  child: switch (challenge) {
-        VersusChallenge.ticTacToe => VersusTicTacToeScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.pong => VersusPongScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.memory => VersusMemoryScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.poker => VersusPokerScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.wanted => VersusWantedScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.tapRace => VersusTapRaceScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.trafficLight => VersusTrafficLightScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.perfectTimer => VersusPerfectTimerScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.cumulativeTimer => VersusCumulativeTimerScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.darts => VersusDartsScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.beerPong => VersusBeerPongScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.higherLower => VersusHigherLowerScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.cardMatch => VersusCardMatchScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.precision => VersusPrecisionScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.blackjack => VersusBlackjackScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.diceDuel => VersusDiceDuelScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.connectFour => VersusLineGamesScreen(
-          connectFour: true, players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.slidingTicTacToe => VersusLineGamesScreen(
-          connectFour: false, players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.brisca => VersusBriscaScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.secretSum => VersusSecretSumScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        VersusChallenge.barrierRace => VersusBarrierRaceScreen(
-          players: duelists, onNext: _nextRound, onBack: _exit),
-        _ => VersusGameFrame(
-          title: challenge.title(text),
-          instructions: challenge.physicalInstructions(text),
-          players: duelists, next: _nextRound, onBack: _exit,
-          showBetPrompt: true, showContent: false, content: const SizedBox.shrink())
-                }
+                  child: buildMinigame(
+                    challenge, players: duelists, onNext: _nextRound, onBack: _exit
+                  ) ?? GenericChallengeFrame(
+                    title: challenge.title(text),
+                    instructions: challenge.physicalInstructions(text),
+                    players: duelists,
+                    next: _nextRound,
+                    onBack: _exit,
+                    showBetPrompt: true,
+                    showContent: false,
+                    content: const SizedBox.shrink()
+                  )
                 )
               );
 
@@ -296,7 +240,7 @@ class _VersusScreenState extends State<GenericVersusScreen> with GamePlayClock<G
       );
     }
 
-    return VersusBannerHost(
+    return GenericBannerHost(
       confirmed: _bannerConfirmed,
       child: DecoratedBox(
         decoration: GameScaffold.decorationFor(context),

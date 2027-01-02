@@ -3,7 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:wombo_combo_test_target/common/event_theme.dart';
-import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_game_screen.dart';
 import 'package:wombo_combo_test_target/screens/generic/generic_versus_screen.dart';
 
 void main() {
@@ -21,7 +21,7 @@ void main() {
         home: Builder(builder: (context) => Scaffold(
           body: TextButton(
             onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(
-              builder: (_) => VersusBannerHost(child: GenericVersusScreen(
+              builder: (_) => GenericBannerHost(child: GenericVersusScreen(
                 players: const ['Ana', 'Bea'], fixedChallenge: VersusChallenge.ticTacToe,
                 teamMatch: origin == 'teams', fromGallery: origin == 'gallery'
               ))
@@ -55,7 +55,7 @@ void main() {
       builder: (_, child) => DefaultAssetBundle(bundle: AppEventThemeController.instance.bundle, child: child!),
       home: Builder(builder: (context) => Scaffold(body: TextButton(
         onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(
-          builder: (_) => VersusBannerHost(child: GenericVersusScreen(
+          builder: (_) => GenericBannerHost(child: GenericVersusScreen(
             players: const ['Ana', 'Bea'], fixedChallenge: VersusChallenge.rockPaper
           ))
         )),

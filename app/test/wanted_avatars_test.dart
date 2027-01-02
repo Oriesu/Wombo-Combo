@@ -4,9 +4,9 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:wombo_combo_test_target/achievements/reward_shop.dart';
 import 'package:wombo_combo_test_target/common/event_theme.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_wanted_screen.dart';
-import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_text.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/wanted_screen.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_game_screen.dart';
+import 'package:wombo_combo_test_target/screens/generic/versus_text.dart';
 
 ImageProvider _originalImage(ImageProvider provider) =>
     provider is ResizeImage ? _originalImage(provider.imageProvider) : provider;
@@ -17,9 +17,9 @@ void main() {
     await AppEventThemeController.instance.applyPreferences(eventsEnabled: false);
     await tester.pumpWidget(MaterialApp(
       builder: (context, child) => DefaultAssetBundle(bundle: AppEventThemeController.instance.bundle, child: child!),
-      home: VersusBannerHost(child: VersusWantedScreen(players: const ['Ana', 'Luis'], onNext: () {}, onBack: () {}))
+      home: GenericBannerHost(child: VersusWantedScreen(players: const ['Ana', 'Luis'], onNext: () {}, onBack: () {}))
     ));
-    final frame = tester.element(find.byType(VersusGameFrame));
+    final frame = tester.element(find.byType(GenericChallengeFrame));
     await tester.tap(find.widgetWithText(ElevatedButton, VersusText.of(frame).value('start')));
     await tester.pump();
     await tester.pump();

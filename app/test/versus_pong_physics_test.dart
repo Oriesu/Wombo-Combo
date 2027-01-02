@@ -2,7 +2,7 @@ import 'dart:math' as math;
 
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:wombo_combo_test_target/screens/versus/games/versus_pong_physics.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/pong_physics.dart';
 
 double speed(PongVelocity velocity) => math.sqrt(velocity.vx * velocity.vx + velocity.vy * velocity.vy);
 

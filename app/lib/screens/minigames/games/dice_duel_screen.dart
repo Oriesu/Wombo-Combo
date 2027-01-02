@@ -8,8 +8,8 @@ import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../l10n/l10n.dart';
 import '../../../top_bar/audio/app_audio_controller.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
 
 /// One fair six-sided roll per player, using the Wombo Combo dice assets.
 class VersusDiceDuelScreen extends StatefulWidget {
@@ -144,7 +144,7 @@ class _DiceDuelState extends State<VersusDiceDuelScreen> {
         : text.winner(widget.players[winner]);
     final status = _started && !_finished
         ? text.turn(widget.players[_turn]) : null;
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('diceDuel'),
       players: widget.players,
       onBack: widget.onBack,

@@ -8,7 +8,7 @@ import '../../common/screen_components.dart';
 import '../../top_bar/audio/app_audio_controller.dart';
 import '../../data/prompt_pool_repository.dart';
 import '../../data/prompt_pool_indices.dart';
-import '../versus/versus_challenge.dart';
+import 'versus_challenge.dart';
 
 typedef PromptSource = List<String> Function();
 

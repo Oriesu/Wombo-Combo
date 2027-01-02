@@ -2,7 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:wombo_combo_test_target/common/platform_configuration.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_keys.dart';
 import 'package:wombo_combo_test_target/data/main_game_mode.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_challenge.dart';
+import 'package:wombo_combo_test_target/screens/generic/versus_challenge.dart';
 import 'package:wombo_combo_test_target/achievements/achievement_catalog.dart';
 
 void main() {

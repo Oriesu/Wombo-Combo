@@ -5,8 +5,8 @@ import '../../../common/app_accessibility.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
 
 /// Ten-second simultaneous button-mashing duel on a shared phone.
 class VersusTapRaceScreen extends StatefulWidget {
@@ -144,7 +144,7 @@ class _VersusTapRaceScreenState extends State<VersusTapRaceScreen> {
         : winner == -1 ? text.value('draw')
         : text.winner(widget.players[winner]);
 
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('tapRace'),
       players: widget.players,
       onBack: widget.onBack,

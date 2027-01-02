@@ -2,9 +2,9 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_darts.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_darts_screen.dart';
-import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/darts.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/darts_screen.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_game_screen.dart';
 
 void main() {
   test('all twenty sectors score singles, doubles and triples in board order', () {
@@ -49,7 +49,7 @@ void main() {
   });
 
   testWidgets('horizontal locks before vertical and each shot requires a fresh stop', (tester) async {
-    await tester.pumpWidget(MaterialApp(home: VersusGameFrameTestHost()));
+    await tester.pumpWidget(MaterialApp(home: GenericChallengeFrameTestHost()));
     await tester.tap(find.text('Start'));
     await tester.pump();
     final horizontal = find.byKey(const ValueKey('darts-horizontal-marker'));
@@ -87,11 +87,11 @@ void main() {
   });
 }
 
-class VersusGameFrameTestHost extends StatelessWidget {
-  const VersusGameFrameTestHost({super.key});
+class GenericChallengeFrameTestHost extends StatelessWidget {
+  const GenericChallengeFrameTestHost({super.key});
 
   @override
-  Widget build(BuildContext context) => VersusBannerHost(
+  Widget build(BuildContext context) => GenericBannerHost(
     child: VersusDartsScreen(players: const ['Ana', 'Bea'], onBack: () {}, onNext: () {})
   );
 }

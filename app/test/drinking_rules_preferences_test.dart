@@ -6,8 +6,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wombo_combo_test_target/common/platform_configuration.dart';
 import 'package:wombo_combo_test_target/screens/wombo_combo/game_board.dart';
 import 'package:wombo_combo_test_target/screens/generic/generic_logic.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_challenge.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_text.dart';
+import 'package:wombo_combo_test_target/screens/generic/versus_challenge.dart';
+import 'package:wombo_combo_test_target/screens/generic/versus_text.dart';
 import 'package:wombo_combo_test_target/screens/wombo_combo/wombo_combo_logic.dart';
 import 'package:wombo_combo_test_target/top_bar/appearance/app_drinking_rules_controller.dart';
 

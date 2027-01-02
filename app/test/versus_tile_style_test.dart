@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_tile_style.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/tile_style.dart';
 
 void main() {
   test('marks remain legible on light and dark tiles', () {

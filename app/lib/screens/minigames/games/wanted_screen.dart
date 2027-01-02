@@ -11,8 +11,8 @@ import '../../../common/app_assets.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../top_bar/audio/app_audio_controller.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
 
 /// Two independent moving playfields. Each player searches for the displayed
 /// target in their own half, scoring points during the same timed round.
@@ -245,7 +245,7 @@ class _VersusWantedScreenState extends State<VersusWantedScreen> {
         ? text.value('draw')
         : _winner != null ? text.winner(widget.players[_winner!]) : null;
 
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('wanted'),
       showTitle: !_started,
       showPlayers: !_started,
