@@ -603,5 +603,6 @@
   "versusTextDarts": "Dardus",
   "versusTextDartsHorizontal": "Orizontal",
   "versusTextDartsVertical": "Vertikal",
-  "versusTextDartsInfo": "Káda jogador ta lança três dárdu. Para markadôr orizontál, dipôs markadôr vertikál. Djunta pontuâs di três lansamentus. Dúplis ta konta dôs bês, tríplis três bês, sentru di fóra 25 i sentru di déntu 50. Kén ki ten más pontus ganha. Suma igual é un impáti."
+  "versusTextDartsInfo": "Káda jogador ta lança três dárdu. Para markadôr orizontál, dipôs markadôr vertikál. Djunta pontuâs di três lansamentus. Dúplis ta konta dôs bês, tríplis três bês, sentru di fóra 25 i sentru di déntu 50. Kén ki ten más pontus ganha. Suma igual é un impáti.",
+  "impostorTextClue": "Pista"
 }

@@ -587,5 +587,6 @@
   "versusTextDarts": "Darts",
   "versusTextDartsInfo": "Bawat manlalaro ay naghahagis ng tatlong darts. Itigil ang pahalang na marker, pagkatapos ay ang vertical na marker. Idagdag ang mga score ng tatlong throws. Ang mga doble ay nagbibilang ng dalawang beses, tatlong beses na triple, ang panlabas na sentro 25 at ang panloob na sentro 50. Ang pinakamataas na kabuuang panalo. Ang mga pantay na kabuuan ay isang tie.",
   "versusTextDartsHorizontal": "Pahalang",
-  "versusTextDartsVertical": "Patayo"
+  "versusTextDartsVertical": "Patayo",
+  "impostorTextClue": "Pahiwatig"
 }

@@ -587,5 +587,6 @@
   "versusTextDarts": "חצים",
   "versusTextDartsInfo": "כל שחקן זורק שלושה חצים. עצור את הסמן האופקי, ולאחר מכן את הסמן האנכי. הוסף את התוצאות של שלוש ההטלות. כפילים סופרים פעמיים, שלוש פעמים שלוש פעמים, המרכז החיצוני 25 והמרכז הפנימי 50. הסכום הגבוה ביותר מנצח. סכומים שווים הם תיקו.",
   "versusTextDartsHorizontal": "אופקי",
-  "versusTextDartsVertical": "אנכי"
+  "versusTextDartsVertical": "אנכי",
+  "impostorTextClue": "רֶמֶז"
 }

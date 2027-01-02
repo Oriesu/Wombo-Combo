@@ -587,5 +587,6 @@
   "versusTextDarts": "Darts",
   "versusTextDartsInfo": "Minden játékos három nyilat dob. Állítsa le a vízszintes, majd a függőleges jelölőt. Add össze a három dobás pontszámát. A duplák kétszer számítanak, a triplák háromszor, a külső center 25, a belső center pedig 50. A legtöbb nyer. Az egyenlő összegek döntetlent jelentenek.",
   "versusTextDartsHorizontal": "Vízszintes",
-  "versusTextDartsVertical": "Függőleges"
+  "versusTextDartsVertical": "Függőleges",
+  "impostorTextClue": "Nyom"
 }

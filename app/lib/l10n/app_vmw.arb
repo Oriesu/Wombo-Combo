@@ -599,5 +599,6 @@
   "versusTextBeerPongAim": "Ephiro",
   "versusTextBeerPongPower": "Ikuru",
   "versusTextBeerPongShoot": "Thaka",
-  "versusTextBeerPongCups": "Ikopo sikhalevo"
+  "versusTextBeerPongCups": "Ikopo sikhalevo",
+  "impostorTextClue": "Clue"
 }

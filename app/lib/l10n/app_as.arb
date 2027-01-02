@@ -587,5 +587,6 @@
   "versusTextDarts": "ডাৰ্টছ",
   "versusTextDartsInfo": "প্ৰতিজন খেলুৱৈয়ে তিনিটা ডাৰ্ট নিক্ষেপ কৰে। অনুভূমিক মাৰ্কাৰটো বন্ধ কৰক, তাৰ পিছত উলম্ব মাৰ্কাৰটো। তিনিটা থ্ৰ’ৰ স্ক’ৰ যোগ কৰক। ডাবলছ দুবাৰ, ট্ৰিপল তিনিবাৰ, বাহিৰৰ কেন্দ্ৰ ২৫ আৰু ভিতৰৰ কেন্দ্ৰ ৫০। সৰ্বোচ্চ মুঠ জয়। সমান মুঠ এটা টাই।",
   "versusTextDartsHorizontal": "অনুভূমিক",
-  "versusTextDartsVertical": "উলম্ব"
+  "versusTextDartsVertical": "উলম্ব",
+  "impostorTextClue": "সূত্ৰ"
 }

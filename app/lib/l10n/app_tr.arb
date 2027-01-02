@@ -587,5 +587,6 @@
   "versusTextDarts": "Dart",
   "versusTextDartsInfo": "Her oyuncu üç dart atar. Yatay işaretçiyi, ardından dikey işaretçiyi durdurun. Üç atışın puanlarını ekleyin. Çiftler iki kez, üçler üç kez sayılır; dış merkez 25 ve iç orta 50. Toplamda en yüksek olan kazanır. Eşit toplamlar beraberliktir.",
   "versusTextDartsHorizontal": "Yatay",
-  "versusTextDartsVertical": "Dikey"
+  "versusTextDartsVertical": "Dikey",
+  "impostorTextClue": "İpucu"
 }

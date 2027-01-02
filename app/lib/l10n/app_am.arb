@@ -587,5 +587,6 @@
   "versusTextDarts": "ዳርትስ",
   "versusTextDartsInfo": "እያንዳንዱ ተጫዋች ሶስት ፍላጻዎችን ይጥላል. አግድም ምልክት ማድረጊያውን, ከዚያም ቋሚውን ምልክት ያቁሙ. የሶስቱን ውርወራ ውጤቶች ይጨምሩ። ድርብ ሁለት ጊዜ, ሶስት እጥፍ, ውጫዊው ማእከል 25 እና ውስጣዊው 50. ከፍተኛው ጠቅላላ ያሸንፋል. እኩል ድምር እኩል ነው።",
   "versusTextDartsHorizontal": "አግድም",
-  "versusTextDartsVertical": "አቀባዊ"
+  "versusTextDartsVertical": "አቀባዊ",
+  "impostorTextClue": "ፍንጭ"
 }

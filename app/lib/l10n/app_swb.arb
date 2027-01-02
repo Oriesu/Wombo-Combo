@@ -599,5 +599,6 @@
   "versusTextBeerPongAim": "Kulenga",
   "versusTextBeerPongPower": "Nguvu",
   "versusTextBeerPongShoot": "Ponya",
-  "versusTextBeerPongCups": "Vikombe vilivyobaki"
+  "versusTextBeerPongCups": "Vikombe vilivyobaki",
+  "impostorTextClue": "Clue"
 }

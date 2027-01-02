@@ -603,5 +603,6 @@
   "versusTextDarts": "IiDarts",
   "versusTextDartsInfo": "Umdlali ngamnye ujula iidati ezintathu. Misa isiphawuli esithe tye, emva koko isiphawuli esithe nkqo. Yongeza amanqaku okujula okuthathu. Ukuphinda kabini kubala kabini, kathathu kathathu, iziko elingaphandle 25 kunye neziko elingaphakathi 50. Iitotali ezilinganayo ziqhina.",
   "versusTextDartsHorizontal": "Ukuthe tye",
-  "versusTextDartsVertical": "Ngokuthe nkqo"
+  "versusTextDartsVertical": "Ngokuthe nkqo",
+  "impostorTextClue": "Umkhondo"
 }

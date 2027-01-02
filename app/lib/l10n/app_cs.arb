@@ -587,5 +587,6 @@
   "versusTextDarts": "Šipky",
   "versusTextDartsInfo": "Každý hráč hodí tři šipky. Zastavte vodorovnou značku, poté vertikální značku. Sečtěte skóre tří hodů. Dvojky se počítají dvakrát, trojky třikrát, vnější střed 25 a vnitřní střed 50. Nejvyšší součet vyhrává. Stejné součty jsou nerozhodné.",
   "versusTextDartsHorizontal": "Horizontální",
-  "versusTextDartsVertical": "Vertikální"
+  "versusTextDartsVertical": "Vertikální",
+  "impostorTextClue": "Vodítko"
 }

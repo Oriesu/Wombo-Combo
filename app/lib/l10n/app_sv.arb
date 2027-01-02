@@ -587,5 +587,6 @@
   "versusTextDarts": "Dart",
   "versusTextDartsInfo": "Varje spelare kastar tre pilar. Stoppa den horisontella markören, sedan den vertikala markören. Lägg till poängen för de tre kasten. Dubblar räknas två gånger, tre gånger tre gånger, den yttre mitten 25 och den inre mitten 50. Den högsta summan vinner. Lika summor är oavgjort.",
   "versusTextDartsHorizontal": "Horisontell",
-  "versusTextDartsVertical": "Vertikal"
+  "versusTextDartsVertical": "Vertikal",
+  "impostorTextClue": "Ledtråd"
 }

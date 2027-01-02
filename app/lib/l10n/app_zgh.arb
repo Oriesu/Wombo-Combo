@@ -599,5 +599,6 @@
   "versusTextBeerPongAim": "ⵉⵙⵡⵉ",
   "versusTextBeerPongPower": "ⵜⴰⵣⵎⴻⵔⵜ",
   "versusTextBeerPongShoot": "ⴹⴳⴻⵔ",
-  "versusTextBeerPongCups": "ⵉⴽⵉⵙⴰⵏ ⵉⵇⵇⵉⵎⴻⵏ"
+  "versusTextBeerPongCups": "ⵉⴽⵉⵙⴰⵏ ⵉⵇⵇⵉⵎⴻⵏ",
+  "impostorTextClue": "ⵍⵉⵛⴰⵔⴰⵜ"
 }

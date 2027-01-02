@@ -603,5 +603,6 @@
   "versusTextDarts": "Ol dart",
   "versusTextDartsInfo": "Wanwan pilaia i tromoi tripela dart. Stopim 'horizontal' mak, na bihain 'vertical' mak. Putim ol skoa bilong tripela tromoi. Ol dabol i kaunim tupela taim, ol tripol i kaunim tripela taim, ausait senta 25 na insait senta 50. Nambawan namba i win. Ol wankain total em i wankain.",
   "versusTextDartsHorizontal": "Horisontal",
-  "versusTextDartsVertical": "Vertikal"
+  "versusTextDartsVertical": "Vertikal",
+  "impostorTextClue": "Klu"
 }

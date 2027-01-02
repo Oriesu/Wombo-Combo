@@ -603,5 +603,6 @@
   "versusTextDarts": "Darts",
   "versusTextDartsInfo": "Masha langai mi gaw dart masum lang kabai ai. Horizontal marker hpe jahkring kau u, dai hpang vertical marker hpe jahkring kau u. Dai masum lang gap ai a jahpan ni hpe jat bang u. Doubles hpe lahkawng lang, triple hpe masum lang hti nna, shinggan center 25, kata center 50. Total law dik ai wa gaw awng dang ai. Maren mara total ni gaw tie re.",
   "versusTextDartsHorizontal": "Dingdung hku",
-  "versusTextDartsVertical": "Dingyang"
+  "versusTextDartsVertical": "Dingyang",
+  "impostorTextClue": "Byin sa majun"
 }

@@ -587,5 +587,6 @@
   "versusTextDarts": "डार्ट्स",
   "versusTextDartsInfo": "प्रत्येक खेळाडू तीन डार्ट्स फेकतो. क्षैतिज मार्कर थांबवा, नंतर अनुलंब मार्कर. तीन फेकांचे गुण जोडा. दुहेरीची संख्या दोनदा, तिप्पट तीन वेळा, बाह्य केंद्र 25 आणि अंतर्गत केंद्र 50. एकूण सर्वाधिक विजय. समान बेरीज एक टाय आहे.",
   "versusTextDartsHorizontal": "क्षैतिज",
-  "versusTextDartsVertical": "उभ्या"
+  "versusTextDartsVertical": "उभ्या",
+  "impostorTextClue": "सुगावा"
 }

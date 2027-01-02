@@ -587,5 +587,6 @@
   "versusTextDarts": "Phi tiêu",
   "versusTextDartsInfo": "Mỗi người chơi ném ba phi tiêu. Dừng điểm đánh dấu ngang, sau đó đến điểm đánh dấu dọc. Cộng điểm của ba lần ném. Nhân đôi tính hai lần, nhân ba ba lần, trung tâm ngoài 25 và trung tâm bên trong 50. Tổng điểm cao nhất sẽ thắng. Tổng số bằng nhau là hòa.",
   "versusTextDartsHorizontal": "ngang",
-  "versusTextDartsVertical": "Dọc"
+  "versusTextDartsVertical": "Dọc",
+  "impostorTextClue": "đầu mối"
 }

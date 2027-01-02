@@ -587,5 +587,6 @@
   "versusTextDarts": "Dart",
   "versusTextDartsInfo": "Hver spiller kaster tre piler. Stopp den horisontale markøren, deretter den vertikale markøren. Legg til poengsummene for de tre kastene. Dobler teller to ganger, tre ganger tre ganger, ytre senter 25 og indre senter 50. Den høyeste totalen vinner. Like sum er uavgjort.",
   "versusTextDartsHorizontal": "Horisontalt",
-  "versusTextDartsVertical": "Vertikal"
+  "versusTextDartsVertical": "Vertikal",
+  "impostorTextClue": "Ledetråd"
 }

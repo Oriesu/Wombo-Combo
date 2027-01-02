@@ -599,5 +599,6 @@
   "versusTextBeerPongAim": "Kutala kwikwata",
   "versusTextBeerPongPower": "Bukole",
   "versusTextBeerPongShoot": "Kandula",
-  "versusTextBeerPongCups": "Bikopo byashala"
+  "versusTextBeerPongCups": "Bikopo byashala",
+  "impostorTextClue": "Clue"
 }

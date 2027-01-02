@@ -603,5 +603,6 @@
   "versusTextDarts": "डार्ट्स",
   "versusTextDartsInfo": "हर खिलाड़ी तीन डार्ट फेंकत है। क्षैतिज मार्कर का रोकौ, फिर ऊर्ध्वाधर मार्कर का। तीन फेंक के स्कोर जोड़ौ। डबल्स दुइ बार गिना जात है, ट्रिपल तीन बार, बाहरी केंद्र 25 अऊर भीतरी केंद्र 50। सबसे अधिक कुल जीतत है। बराबर कुल एक टाई है।",
   "versusTextDartsHorizontal": "क्षैतिज",
-  "versusTextDartsVertical": "ऊर्ध्वाधर"
+  "versusTextDartsVertical": "ऊर्ध्वाधर",
+  "impostorTextClue": "इसारा"
 }

@@ -603,5 +603,6 @@
   "versusTextDarts": "Darts",
   "versusTextDartsInfo": "Joueur bu nekk dafay sànni ñetti dart. Taxawal màrker bu tëdd bi, nga daal di taxawal màrker bu taxaw bi. Yokk poñ yi ci ñetti sànni yi. Double yi dañuy lim ñaari yoon, triple yi ñetti yoon, digg bi ci biti 25, digg bi ci biir 50. Total bi gëna bari mooy jël ndam li. Total yu tolloo ñooy benn.",
   "versusTextDartsHorizontal": "tëdd",
-  "versusTextDartsVertical": "taxaw"
+  "versusTextDartsVertical": "taxaw",
+  "impostorTextClue": "Tegtal"
 }

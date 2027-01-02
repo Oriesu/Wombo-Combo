@@ -587,5 +587,6 @@
   "versusTextDarts": "Dardos",
   "versusTextDartsInfo": "Cada jogador lança três dardos. Pare o marcador horizontal e depois o marcador vertical. Some as pontuações dos três lances. As duplas contam duas vezes, as triplas três vezes, o centro externo 25 e o centro interno 50. O total mais alto vence. Totais iguais são um empate.",
   "versusTextDartsHorizontal": "Horizontais",
-  "versusTextDartsVertical": "Verticais"
+  "versusTextDartsVertical": "Verticais",
+  "impostorTextClue": "Dica"
 }

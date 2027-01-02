@@ -587,5 +587,6 @@
   "versusTextDarts": "Pikado",
   "versusTextDartsInfo": "Svaki igrač baca tri strelice. Zaustavite vodoravni marker, a zatim okomiti marker. Dodajte rezultate triju bacanja. Parovi se broje dvaput, trostruki tri puta, vanjsko središte 25, a unutarnje središte 50. Najveći zbroj pobjeđuje. Jednaki zbrojevi su neriješeni.",
   "versusTextDartsHorizontal": "Horizontalno",
-  "versusTextDartsVertical": "Okomito"
+  "versusTextDartsVertical": "Okomito",
+  "impostorTextClue": "Trag"
 }

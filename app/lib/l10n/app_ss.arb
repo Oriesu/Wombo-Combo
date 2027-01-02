@@ -603,5 +603,6 @@
   "versusTextDarts": "Imicibisholo",
   "versusTextDartsInfo": "Umdlali ngamunye uphosa imicibisholo lemitsatfu. Yeka umaki lovundlile, bese umaki lomile. Faka emaphuzu ekuphonsa lokutsatfu. Ema-doubles abalwa kabili, ema-triples katsatfu, sikhungo sangaphandle 25 kanye nesikhungo sangekhatsi 50. Inani leliphakeme liyawina. Emanani lalinganako ayithayi.",
   "versusTextDartsHorizontal": "Lokuvundlile",
-  "versusTextDartsVertical": "Kumile"
+  "versusTextDartsVertical": "Kumile",
+  "impostorTextClue": "Luphawu"
 }

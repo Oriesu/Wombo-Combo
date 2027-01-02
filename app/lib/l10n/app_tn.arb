@@ -603,5 +603,6 @@
   "versusTextDarts": "Metsu",
   "versusTextDartsInfo": "Motshameki mongwe le mongwe o latlhela metsu e meraro. Emisa tshupo e e rapaletseng, morago ga moo tshupo e e emeng. Tsenya maduo a diphoso tse tharo. Di-double di bala gabedi, di-triple di bala makgetlo a le mararo, bogare jo bo kwa ntle bo le 25 mme bogare jo bo ka fa teng ke 50. Palogotlhe e e kwa godimo e a fenya. Dipalopalo tse di lekanang ke tae.",
   "versusTextDartsHorizontal": "E e rapaletseng",
-  "versusTextDartsVertical": "Go tsepama"
+  "versusTextDartsVertical": "Go tsepama",
+  "impostorTextClue": "Lesedi"
 }

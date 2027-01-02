@@ -587,5 +587,6 @@
   "versusTextDarts": "Dart",
   "versusTextDartsInfo": "Hvør leikari kastar tríggjar pílar. Steðga vatnrætta markørinum, síðani loddrætta markørinum. Legg stigini av teimum trimum kastinum saman. Tvímansleikur telur tvær ferðir, trímansleikur tríggjar ferðir, ytri miðjan 25 og innari miðjan 50. Hægsta samlaða vinnur. Javnar samlaðar eru javnleikur.",
   "versusTextDartsHorizontal": "Vatnrætt",
-  "versusTextDartsVertical": "Loddrætt"
+  "versusTextDartsVertical": "Loddrætt",
+  "impostorTextClue": "Spor"
 }

@@ -587,5 +587,6 @@
   "versusTextDarts": "Darts",
   "versusTextDartsInfo": "ແຕ່ລະຜູ້ນຖິ້ມສາມ Darts. ຢຸດເຄື່ອງໝາຍແນວນອນ, ຈາກນັ້ນເຄື່ອງໝາຍແນວຕັ້ງ. ເພີ່ມຄະແນນຂອງສາມຖິ້ມ. Doubles ນັບສອງຄັ້ງ, triples ສາມຄັ້ງ, ສູນນອກ 25 ແລະສູນກາງພາຍໃນ 50. ຊະນະທັງຫມົດສູງສຸດ. ຈຳນວນເທົ່າກັນແມ່ນສະເໝີກັນ.",
   "versusTextDartsHorizontal": "ລວງນອນ",
-  "versusTextDartsVertical": "ຕັ້ງ"
+  "versusTextDartsVertical": "ຕັ້ງ",
+  "impostorTextClue": "ຂໍ້ຄຶດ"
 }

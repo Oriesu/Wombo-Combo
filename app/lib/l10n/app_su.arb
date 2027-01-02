@@ -603,5 +603,6 @@
   "versusTextDarts": "Darts",
   "versusTextDartsInfo": "Unggal pamuter throws tilu anak panah. Ngeureunkeun spidol horizontal, lajeng spidol nangtung. Tambahkeun skor tina tilu throws. Ganda cacah dua kali, triples tilu kali, puseur luar 25 jeung puseur jero 50. Jumlah pangluhurna ngéléhkeun . Jumlahna sarua nyaéta dasi.",
   "versusTextDartsHorizontal": "Horizontal",
-  "versusTextDartsVertical": "Nangtung"
+  "versusTextDartsVertical": "Nangtung",
+  "impostorTextClue": "Pitunjuk"
 }

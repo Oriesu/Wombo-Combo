@@ -603,5 +603,6 @@
   "versusTextDarts": "Darts",
   "versusTextDartsInfo": "Buli muzannyi akuba emisinde esatu. Yimirizza akabonero akawanvu, olwo akabonero akayimiridde. Gattako obubonero bw’okusuula essatu. Doubles zibala emirundi ebiri, triples emirundi esatu, outer center 25 ate inner center 50. Omugatte ogusinga obunene gwe guwangula. Omugatte ogw’enkanankana guba gwa kukwatagana.",
   "versusTextDartsHorizontal": "Okwesimbye (horizontal).",
-  "versusTextDartsVertical": "Ensimbye"
+  "versusTextDartsVertical": "Ensimbye",
+  "impostorTextClue": "Akabonero"
 }

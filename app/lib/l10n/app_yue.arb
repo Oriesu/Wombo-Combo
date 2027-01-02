@@ -587,5 +587,6 @@
   "versusTextDarts": "飛鏢",
   "versusTextDartsInfo": "每個玩家拋出三個飛鏢。停止橫向標記，然後停止垂直標記。加埋三次投擲嘅分數。雙打計兩次，三打計三次，外中場25，內中場50，總數最高嘅人贏。總數相等係平手。",
   "versusTextDartsHorizontal": "橫向",
-  "versusTextDartsVertical": "垂直"
+  "versusTextDartsVertical": "垂直",
+  "impostorTextClue": "提示"
 }
