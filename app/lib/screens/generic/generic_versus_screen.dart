@@ -9,7 +9,6 @@ import 'package:provider/provider.dart';
 import '../../common/player/player_provider.dart';
 import '../../achievements/achievement_service.dart';
 import '../versus/versus_text.dart';
-import '../versus/versus_physical_challenge_screen.dart';
 import '../versus/games/versus_tic_tac_toe_screen.dart';
 import '../versus/games/versus_pong_screen.dart';
 import '../versus/games/versus_memory_screen.dart';
@@ -281,10 +280,11 @@ class _VersusScreenState extends State<GenericVersusScreen> with GamePlayClock<G
           players: duelists, onNext: _nextRound, onBack: _exit),
         VersusChallenge.barrierRace => VersusBarrierRaceScreen(
           players: duelists, onNext: _nextRound, onBack: _exit),
-        _ => VersusPhysicalChallengeScreen(
+        _ => VersusGameFrame(
           title: challenge.title(text),
-          instructions: challenge.instructions(text),
-          players: duelists, onNext: _nextRound, onBack: _exit)
+          instructions: challenge.physicalInstructions(text),
+          players: duelists, next: _nextRound, onBack: _exit,
+          showBetPrompt: true, showContent: false, content: const SizedBox.shrink())
                 }
                 )
               );

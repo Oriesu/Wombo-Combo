@@ -86,7 +86,8 @@ enum VersusChallenge {
     VersusChallenge.darts => 'darts'
   });
 
-  String instructions(VersusText text) => text.value(switch (this) {
+  /// Rules for challenges without an interactive minigame screen.
+  String physicalInstructions(VersusText text) => text.value(switch (this) {
     VersusChallenge.rockPaper => 'rockPaperInfo',
     VersusChallenge.oddsEvens => 'oddsEvensInfo',
     VersusChallenge.thumbWar => 'thumbWarInfo',
@@ -103,16 +104,6 @@ enum VersusChallenge {
     VersusChallenge.twerkDuel => 'twerkDuelInfo',
     VersusChallenge.objectFlirtDuel => 'objectFlirtDuelInfo',
     VersusChallenge.floorRaceDuel => 'floorRaceDuelInfo',
-    VersusChallenge.blackjack => 'blackjackInfo',
-    VersusChallenge.diceDuel => 'diceDuelInfo',
-    VersusChallenge.connectFour => 'connectFourInfo',
-    VersusChallenge.slidingTicTacToe => 'slidingTicTacToeInfo',
-    VersusChallenge.brisca => 'briscaInfo',
-    VersusChallenge.secretSum => 'secretSumInfo',
-    VersusChallenge.barrierRace => 'barrierRaceInfo',
-    VersusChallenge.cumulativeTimer => 'cumulativeTimerInfo',
-    VersusChallenge.beerPong => 'beerPongInfo',
-    VersusChallenge.darts => 'dartsInfo',
-    _ => ''
+    _ => throw StateError('Interactive challenge $name has its own instructions.')
   });
 }
