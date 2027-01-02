@@ -603,5 +603,6 @@
   "versusTextDarts": "Imyambi",
   "versusTextDartsInfo": "Umukinyi wese atera imiheto itatu. Hagarika ikimenyetso kiringaniye, hanyuma ikimenyetso gihagaze. Wongereko amanota y’ivyo bitero bitatu. Ivyiyumviro bibiri biharurwa incuro zibiri, ivy’inyuma biharurwa incuro zitatu, hagati y’inyuma 25, hagati y’imbere 50. Igitigiri kinini cane ni co gitsinda. Ivyiyumviro bingana ni ugutsinda.",
   "versusTextDartsHorizontal": "Uburinganire",
-  "versusTextDartsVertical": "Uguhagarara"
+  "versusTextDartsVertical": "Uguhagarara",
+  "impostorTextClue": "Icemeza"
 }

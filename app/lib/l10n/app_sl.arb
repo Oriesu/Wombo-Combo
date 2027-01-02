@@ -587,5 +587,6 @@
   "versusTextDarts": "Pikado",
   "versusTextDartsInfo": "Vsak igralec vrže tri puščice. Zaustavite vodoravni marker in nato navpični marker. Dodajte rezultate treh metov. Dvojice štejejo dvakrat, trojke trikrat, zunanja sredina 25 in notranja sredina 50. Zmaga najvišji seštevek. Enaki seštevki so izenačeni.",
   "versusTextDartsHorizontal": "Vodoravno",
-  "versusTextDartsVertical": "Navpično"
+  "versusTextDartsVertical": "Navpično",
+  "impostorTextClue": "Namig"
 }

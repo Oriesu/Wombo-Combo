@@ -587,5 +587,6 @@
   "versusTextDarts": "Pílukast",
   "versusTextDartsInfo": "Hver leikmaður kastar þremur pílum. Stöðvaðu lárétta merkið og síðan lóðrétta merkið. Bættu við stigum úr köstunum þremur. Tvímenningur gildir tvisvar, þrefaldur þrisvar sinnum, ytri miðju 25 og innri miðja 50. Hæsti heildarfjöldi vinnur. Jöfn heildartölur eru jafntefli.",
   "versusTextDartsHorizontal": "Lárétt",
-  "versusTextDartsVertical": "Lóðrétt"
+  "versusTextDartsVertical": "Lóðrétt",
+  "impostorTextClue": "Vísbending"
 }

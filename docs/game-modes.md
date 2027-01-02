@@ -47,7 +47,7 @@ Roulette's For fun option uses points without changing the reward balance. The p
 
 At least three players with unique names are required. At least one impostor; impostors must be strictly fewer than half of players. Infiltrators are optional; the combined hidden roles cannot exceed half of players. One to three keywords, with at least two regular civilians per keyword. Multiple voting rounds require secret voting and at least four players. With three players, only the secret-voting option is shown; tied ballots can still be repeated.
 
-Civilians each receive one common word, infiltrators a related word linked to an actual civilian keyword, and impostors no word. The game supports private reveal and optional secret voting. Pairs are drawn by persistent semantic index. Common-word discoveries count toward vocabulary achievements, not infiltrator-only words. See [Game localization](game-localization.md) and [Accessibility](accessibility.md).
+Civilians each receive one common word and infiltrators a related word linked to an actual civilian keyword. By default impostors see only their role message. The optional Clue setting also shows one actual infiltrator’s word, or a similar word from the selected pair when there is no infiltrator. The clue is fixed for the game and is only shown on the impostor’s private card. The game supports private reveal and optional secret voting. Pairs are drawn by persistent semantic index. Common-word discoveries count toward vocabulary achievements, not infiltrator-only words. See [Game localization](game-localization.md) and [Accessibility](accessibility.md).
 
 ## Versus
 

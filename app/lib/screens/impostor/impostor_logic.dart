@@ -11,7 +11,8 @@ class ImpostorSettings {
     required this.infiltrators,
     required this.wordCount,
     required this.secretVoting,
-    required this.multipleVotingRounds
+    required this.multipleVotingRounds,
+    this.impostorClue = false
   });
 
   final int impostors;
@@ -19,6 +20,7 @@ class ImpostorSettings {
   final int wordCount;
   final bool secretVoting;
   final bool multipleVotingRounds;
+  final bool impostorClue;
 
   /// Strictly fewer than half of the original players may be impostors.
   static int maxImpostorsFor(int playerCount) => (playerCount - 1) ~/ 2;
@@ -82,7 +84,7 @@ class ImpostorBallotResult {
 }
 
 class ImpostorGame {
-  ImpostorGame._(this.settings, this.players, this.words, this._random);
+  ImpostorGame._(this.settings, this.players, this.words, this._random, this._impostorClue);
 
   static Future<ImpostorGame> create({
     required List<String> playerNames,
@@ -146,13 +148,25 @@ class ImpostorGame {
       ),
       growable: false
     );
-    return ImpostorGame._(settings, people, words, generator);
+    String? clue;
+    if (settings.impostorClue) {
+      final undercover = people.where((p) => p.role == ImpostorRole.infiltrator).toList(growable: false);
+      final index = undercover.isEmpty
+          ? generator.nextInt(words.length)
+          : undercover[generator.nextInt(undercover.length)].wordIndex!;
+      clue = words[index].similar;
+    }
+    return ImpostorGame._(settings, people, words, generator, clue);
   }
 
   final ImpostorSettings settings;
   final List<ImpostorParticipant> players;
   final List<ImpostorWordPair> words;
   final math.Random _random;
+  final String? _impostorClue;
+
+  String? clueFor(ImpostorParticipant player) =>
+      player.role == ImpostorRole.impostor ? _impostorClue : null;
   final Map<String, String> _ballots = <String, String>{};
   int round = 1;
 

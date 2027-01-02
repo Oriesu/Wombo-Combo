@@ -587,5 +587,6 @@
   "versusTextDarts": "Freccette",
   "versusTextDartsInfo": "Ogni giocatore lancia tre freccette. Ferma il marcatore orizzontale, poi il marcatore verticale. Somma i punteggi dei tre lanci. I doppi contano due volte, i tripli tre volte, il centro esterno 25 e il centro interno 50. Vince il totale più alto. Totali uguali costituiscono un pareggio.",
   "versusTextDartsHorizontal": "Orizzontale",
-  "versusTextDartsVertical": "Verticale"
+  "versusTextDartsVertical": "Verticale",
+  "impostorTextClue": "Indizio"
 }

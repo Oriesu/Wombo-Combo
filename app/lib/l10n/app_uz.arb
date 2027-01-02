@@ -587,5 +587,6 @@
   "versusTextDarts": "Darts",
   "versusTextDartsInfo": "Har bir o'yinchi uchta dart tashlaydi. Gorizontal markerni, keyin vertikal markerni to'xtating. Uchta otish natijalarini qo'shing. Ikki marta hisoblangan ikki marta, uch marta uch marta, tashqi markaz 25 va ichki markaz 50. Eng yuqori umumiy g'alaba. Teng natija - tenglik.",
   "versusTextDartsHorizontal": "Gorizontal",
-  "versusTextDartsVertical": "Vertikal"
+  "versusTextDartsVertical": "Vertikal",
+  "impostorTextClue": "Ishora"
 }

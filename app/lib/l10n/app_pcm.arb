@@ -587,5 +587,6 @@
   "versusTextDarts": "Darts",
   "versusTextDartsHorizontal": "Horizontal",
   "versusTextDartsVertical": "Vertical",
-  "versusTextDartsInfo": "Each player throw three darts. Stop the horizontal marker first, then the vertical one. Add the three scores. Double na 2 times, triple na 3 times; outer centre na 25, inner centre na 50. Highest total win; equal score na draw."
+  "versusTextDartsInfo": "Each player throw three darts. Stop the horizontal marker first, then the vertical one. Add the three scores. Double na 2 times, triple na 3 times; outer centre na 25, inner centre na 50. Highest total win; equal score na draw.",
+  "impostorTextClue": "Clue"
 }

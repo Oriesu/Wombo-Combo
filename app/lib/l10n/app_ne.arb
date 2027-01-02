@@ -587,5 +587,6 @@
   "versusTextDarts": "डार्ट्स",
   "versusTextDartsInfo": "प्रत्येक खेलाडीले तीन डार्टहरू फेंक्छन्। तेर्सो मार्कर रोक्नुहोस्, त्यसपछि ठाडो मार्कर। तीन थ्रोको स्कोर थप्नुहोस्। डबल्स दुई पटक, तीन पटक तीन पटक, बाहिरी केन्द्र 25 र भित्री केन्द्र 50। उच्चतम कुल जीत। बराबर योग एक टाई हो।",
   "versusTextDartsHorizontal": "तेर्सो",
-  "versusTextDartsVertical": "ठाडो"
+  "versusTextDartsVertical": "ठाडो",
+  "impostorTextClue": "सुराग"
 }

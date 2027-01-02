@@ -603,5 +603,6 @@
   "versusTextDarts": "Ti darts",
   "versusTextDartsInfo": "Mutlangi un’wana ni un’wana u hoxa miseve yinharhu. Yimisa ximaki lexi nga etlhelo, kutani u yimisa ximaki lexi nga etlhelo. Engetelani swikoweto swa swihoxo swinharhu. Doubles yi hlayiwa kambirhi, triples kanharhu, outer center 25 na inner center 50. Nhlayo ya le henhla ya hlula. Tinhlayo hinkwato leti ringanaka i ku ringana.",
   "versusTextDartsHorizontal": "Ku rhendzeleka",
-  "versusTextDartsVertical": "Ku yimile"
+  "versusTextDartsVertical": "Ku yimile",
+  "impostorTextClue": "Xikombiso"
 }

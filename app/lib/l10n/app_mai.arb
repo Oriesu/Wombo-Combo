@@ -603,5 +603,6 @@
   "versusTextDarts": "डार्ट्स",
   "versusTextDartsInfo": "प्रत्येक खिलाड़ी तीन टा डार्ट फेकैत अछि। क्षैतिज मार्कर बंद करू, फेर ऊर्ध्वाधर मार्कर। तीनू फेक के स्कोर जोड़ू। युगल के गिनती दू बेर, ट्रिपल तीन बेर, बाहरी केंद्र 25 आ भीतरी केंद्र 50. सब सं बेसी कुल जीत. बराबर कुल टाई होइत अछि।",
   "versusTextDartsHorizontal": "क्षैतिज",
-  "versusTextDartsVertical": "ऊर्ध्वाधर"
+  "versusTextDartsVertical": "ऊर्ध्वाधर",
+  "impostorTextClue": "संकेत"
 }

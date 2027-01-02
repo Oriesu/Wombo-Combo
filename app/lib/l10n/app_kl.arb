@@ -587,5 +587,6 @@
   "versusTextDarts": "Dart",
   "versusTextDartsInfo": "Arsaattartut ataasiakkaat pingasut dart-inik katersuipput. Horisontalimik nalunaarsuineq unitsiguk, taava vertikalimik nalunaarsuineq. Kassinerit pingasut score-iat ilanngukkit. Marloriarluni marloriarluni naatsorsorneqartarpoq, marloriarluni marloriarluni, avatangiisit 25-t aammalu innermik anitsisartoq 50. Katillugit annerpaaq ajugaasarpoq. Eqqissisimasumik katillugit tassaapput eqimattat.",
   "versusTextDartsHorizontal": "Napparissumik",
-  "versusTextDartsVertical": "Vertikalimik"
+  "versusTextDartsVertical": "Vertikalimik",
+  "impostorTextClue": "Liimmi"
 }

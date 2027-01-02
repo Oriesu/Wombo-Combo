@@ -587,5 +587,6 @@
   "versusTextDarts": "Fléchettes",
   "versusTextDartsInfo": "Chaque joueur lance trois fléchettes. Arrêtez d’abord le repère horizontal, puis le vertical. Additionnez les points des trois lancers. Les doubles comptent deux fois, les triples trois fois ; le centre extérieur vaut 25 et le centre intérieur 50. Le total le plus élevé gagne. En cas d’égalité, il y a match nul.",
   "versusTextDartsHorizontal": "Horizontal",
-  "versusTextDartsVertical": "Vertical"
+  "versusTextDartsVertical": "Vertical",
+  "impostorTextClue": "Indice"
 }

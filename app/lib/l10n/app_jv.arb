@@ -603,5 +603,6 @@
   "versusTextDarts": "Darts",
   "versusTextDartsInfo": "Saben pemain mbuwang telung panah. Mungkasi tandha horisontal, banjur tandha vertikal. Tambah skor saka telung uncalan. Ganda count kaping pindho, telung kaping telu, tengah njaba 25 lan tengah utama 50. Total paling menang . Total padha dasi.",
   "versusTextDartsHorizontal": "Horisontal",
-  "versusTextDartsVertical": "Vertikal"
+  "versusTextDartsVertical": "Vertikal",
+  "impostorTextClue": "Petunjuk"
 }

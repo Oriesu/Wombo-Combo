@@ -587,5 +587,6 @@
   "versusTextDarts": "Darts",
   "versusTextDartsInfo": "Buri mukinnyi atera imyambi itatu. Hagarika ikimenyetso cya horizontal, hanyuma uhagarike ikimenyetso. Ongeramo amanota ya bitatu. Inshuro ebyiri zibara kabiri, inshuro eshatu, hagati yinyuma 25 na centre y'imbere 50. Igiteranyo kinini kiratsinda. Ingano ingana ni karuvati.",
   "versusTextDartsHorizontal": "Uhagaritse",
-  "versusTextDartsVertical": "Uhagaritse"
+  "versusTextDartsVertical": "Uhagaritse",
+  "impostorTextClue": "Ibimenyetso"
 }

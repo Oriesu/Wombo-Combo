@@ -62,6 +62,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
   int _wordCount = 1;
   bool _secret = false;
   bool _multiple = false;
+  bool _clue = false;
   bool _starting = false;
   ImpostorGame? _game;
   int _revealPlayer = 0;
@@ -100,6 +101,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
       _wordCount = 1;
       _secret = false;
       _multiple = false;
+      _clue = false;
       _game = null;
       _revealPlayer = 0;
       _cardVisible = false;
@@ -130,7 +132,8 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
           infiltrators: _infiltrators,
           wordCount: _wordCount,
           secretVoting: !anonymous && _secret,
-          multipleVotingRounds: !anonymous && _secret && playerNames.length > 3 && _multiple
+          multipleVotingRounds: !anonymous && _secret && playerNames.length > 3 && _multiple,
+          impostorClue: _clue
         ),
         locale: locale
       );
@@ -337,7 +340,18 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
               info('undercoverInfo'),
               divider(),
               _counter(t('keyWords'), _wordCount, 1, _maxWords < 1 ? 1 : _maxWords, (value) => setState(() => _wordCount = value)),
-              info('keyWordsInfo')
+              info('keyWordsInfo'),
+              divider(),
+              Material(type: MaterialType.transparency, child: compatibleSwitchTile(
+                context: context, adaptive: true, dense: true, contentPadding: EdgeInsets.zero,
+                title: Text(t('clue'), style: TextStyle(color: AppEventPalette.christmasIndicatorText)),
+                value: _clue, activeColor: switchRed, activeTrackColor: switchRed?.withValues(alpha: 0.65),
+                inactiveThumbColor: switchRed, inactiveTrackColor: switchRed?.withValues(alpha: 0.25),
+                onChanged: (value) {
+                  AppAudioController.instance.playTick();
+                  setState(() => _clue = value);
+                }
+              ))
             ]
           ),
           padding: EdgeInsets.symmetric(horizontal: inset, vertical: gap * 0.6)
@@ -412,6 +426,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
     final game = _game!;
     final player = game.players[_revealPlayer];
     final word = game.wordFor(player);
+    final clue = game.clueFor(player);
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       _panel(Column(children: [
         Text(t('passTo'), style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white70))),
@@ -430,7 +445,7 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
           final cardWidth = math.min(335.0, LayoutMetrics.containerWidth(available.maxWidth, 0.92));
           return Center(child: AccessibleTapTarget(
         label: _cardVisible ? t('hideCard') : t('revealCard'),
-        value: _cardVisible ? (word ?? t('impostorCard')) : null,
+        value: _cardVisible ? [word ?? t('impostorCard'), if (clue != null) clue].join('. ') : null,
         onTap: _toggleSecretCard,
         child: GestureDetector(
           key: const ValueKey('impostor_secret_card'),
@@ -480,6 +495,13 @@ class _ImpostorScreenState extends State<ImpostorScreen> with GamePlayClock<Impo
                 const SizedBox(height: 15),
                 Text(word ?? t('impostorCard'), textAlign: TextAlign.center, style: TextStyle(color: AppEventPalette.lightTextColor(Colors.white),
                     fontSize: LayoutMetrics.font(context, 27), fontWeight: FontWeight.bold)),
+                if (clue != null) ...[
+                  const SizedBox(height: 10),
+                  Text(clue, textAlign: TextAlign.center, style: TextStyle(
+                    color: AppEventPalette.lightTextColor(Colors.white),
+                    fontSize: LayoutMetrics.font(context, 22), fontWeight: FontWeight.w600
+                  ))
+                ],
                 const SizedBox(height: 12),
                 Text(t('hideCard'),
                   key: const ValueKey('impostor_hide_hint'),

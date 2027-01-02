@@ -587,5 +587,6 @@
   "versusTextDarts": "Shigjetat",
   "versusTextDartsInfo": "Secili lojtar hedh tre shigjeta. Ndaloni shënuesin horizontal, pastaj shënuesin vertikal. Shtoni rezultatet e tre gjuajtjeve. Dyshet numërohen dy herë, trefishat tre herë, qendra e jashtme 25 dhe qendra e brendshme 50. Fiton totali më i lartë. Totalet e barabarta janë barazim.",
   "versusTextDartsHorizontal": "Horizontale",
-  "versusTextDartsVertical": "Vertikale"
+  "versusTextDartsVertical": "Vertikale",
+  "impostorTextClue": "E dhënë"
 }

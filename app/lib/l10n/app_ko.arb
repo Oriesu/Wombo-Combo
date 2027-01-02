@@ -587,5 +587,6 @@
   "versusTextDarts": "다트",
   "versusTextDartsInfo": "각 플레이어는 세 개의 다트를 던집니다. 수평 마커를 중지한 다음 수직 마커를 중지합니다. 세 번 던진 점수를 더하세요. 더블은 2번, 트리플은 3번으로 계산되며 바깥쪽 중앙은 25, 안쪽 중앙은 50입니다. 합계가 가장 높은 쪽이 승리합니다. 합계가 동일하면 동점입니다.",
   "versusTextDartsHorizontal": "수평",
-  "versusTextDartsVertical": "수직"
+  "versusTextDartsVertical": "수직",
+  "impostorTextClue": "단서"
 }

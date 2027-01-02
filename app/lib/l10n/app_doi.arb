@@ -603,5 +603,6 @@
   "versusTextDarts": "डार्ट्स",
   "versusTextDartsInfo": "हर खिलाड़ी त्रै डार्ट फेंकदा ऐ। क्षैतिज निशान बंद करो, फिर खड़ी निशान। त्रै थ्रो दे स्कोर जोड़ो। डबल्स दी गिनती दो बारी, ट्रिपल्स त्रै बारी, बाहरी केंद्र 25 ते अंदरूनी केंद्र 50. सारें शा मती कुल जीत। बराबर कुल इक टाई होंदी ऐ।",
   "versusTextDartsHorizontal": "क्षैतिज",
-  "versusTextDartsVertical": "खड़ी"
+  "versusTextDartsVertical": "खड़ी",
+  "impostorTextClue": "सराग"
 }

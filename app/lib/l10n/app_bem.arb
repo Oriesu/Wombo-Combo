@@ -603,5 +603,6 @@
   "versusTextDarts": "Darts",
   "versusTextDartsInfo": "Kaseebanya umo umo apoosa imipeto itatu. Lekeni akamanyililo akalungama, lyena akamanyililo akaimikwa. Ukubikako amano ya kupoosa kwatatu. Ukupenda imiku ibili, ukupenda imiku itatu imiku itatu, pa kati ka kunse 25 kabili pa kati 50. Ukulonganika kwakulisha e kucimfya. Amapekanyo ayalingana ni tai.",
   "versusTextDartsHorizontal": "Ukulungama",
-  "versusTextDartsVertical": "Ukuiminina"
+  "versusTextDartsVertical": "Ukuiminina",
+  "impostorTextClue": "Icishibilo"
 }
