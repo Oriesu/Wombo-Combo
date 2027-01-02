@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
+import '../../../common/dice_roll_timing.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
@@ -30,7 +31,8 @@ class _DiceDuelState extends State<VersusDiceDuelScreen> {
   final _rolls = <int?>[null, null];
   Timer? _animation;
   int _turn = 0;
-  int _preview = 1;
+  int? _preview;
+  bool _diceSoundStarted = false;
   bool _started = false;
   bool _rolling = false;
   bool _finished = false;
@@ -38,37 +40,45 @@ class _DiceDuelState extends State<VersusDiceDuelScreen> {
   @override
   void dispose() {
     _animation?.cancel();
+    if (_diceSoundStarted) AppAudioController.instance.stopDiceRoll();
     super.dispose();
   }
 
   void _roll() {
     if (!_started || _rolling || _finished) return;
+    _diceSoundStarted = true;
     AppAudioController.instance.playDiceRoll();
-    final finalValue = _random.nextInt(6) + 1;
+    var previous = _rolls[_turn] ?? 6;
     if (AppAccessibility.reduceMotion(context)) {
-      _finishRoll(finalValue);
+      for (var step = 0; step < diceRollIntervals.length; step++) {
+        previous = nextDiceFace(_random, previous);
+      }
+      _finishRoll(previous);
       return;
     }
     setState(() {
       _rolling = true;
-      _preview = _random.nextInt(6) + 1;
+      _preview = null;
     });
-    var frames = 0;
+    var step = 0;
     _animation?.cancel();
-    _animation = Timer.periodic(const Duration(milliseconds: 85), (timer) {
-      if (!mounted) {
-        timer.cancel();
-        return;
-      }
-      frames++;
-      if (frames >= 9) {
-        timer.cancel();
-        _animation = null;
-        _finishRoll(finalValue);
-      } else {
-        setState(() => _preview = _random.nextInt(6) + 1);
-      }
-    });
+
+    void scheduleNextChange() {
+      _animation = Timer(diceRollIntervals[step], () {
+        if (!mounted) return;
+        previous = nextDiceFace(_random, previous);
+        step++;
+        if (step == diceRollIntervals.length) {
+          _animation = null;
+          _finishRoll(previous);
+          return;
+        }
+        setState(() => _preview = previous);
+        scheduleNextChange();
+      });
+    }
+
+    scheduleNextChange();
   }
 
   void _finishRoll(int value) {
@@ -86,7 +96,7 @@ class _DiceDuelState extends State<VersusDiceDuelScreen> {
 
   Widget _die(int player, double size) {
     final rollingThis = _rolling && _turn == player;
-    final value = rollingThis ? _preview : _rolls[player];
+    final value = rollingThis ? _preview ?? _rolls[player] : _rolls[player];
     return Expanded(child: Semantics(
       container: true,
       liveRegion: !rollingThis && value != null,

@@ -1,3 +1,4 @@
+import '../../common/dice_roll_timing.dart';
 import '../../achievements/game_statistics.dart';
 import '../../common/player/player_provider.dart';
 import 'dart:async';
@@ -429,23 +430,11 @@ class WomboComboLogic extends ChangeNotifier {
     if (reduceMotion) {
       var previousValue = diceValue;
       for (var step = 0; step < 5; step++) {
-        int newValue;
-        do {
-          newValue = _random.nextInt(6) + 1;
-        } while (newValue == previousValue);
-        previousValue = newValue;
+        previousValue = nextDiceFace(_random, previousValue);
       }
       unawaited(_presentAndMove(previousValue, generation, reduceMotion: true));
       return;
     }
-
-    const rollIntervals = <Duration>[
-      Duration(milliseconds: 100),
-      Duration(milliseconds: 150),
-      Duration(milliseconds: 200),
-      Duration(milliseconds: 250),
-      Duration(milliseconds: 300)
-    ];
 
     var step = 0;
     var lastDiceValue = diceValue;
@@ -453,21 +442,16 @@ class WomboComboLogic extends ChangeNotifier {
     _diceRollTimer?.cancel();
 
     void scheduleNextChange() {
-      if (_disposed || step >= rollIntervals.length) return;
+      if (_disposed || step >= diceRollIntervals.length) return;
 
-      _diceRollTimer = Timer(rollIntervals[step], () {
+      _diceRollTimer = Timer(diceRollIntervals[step], () {
         if (_disposed) return;
 
-        int newValue;
-        do {
-          newValue = _random.nextInt(6) + 1;
-        } while (newValue == lastDiceValue);
-
-        diceValue = newValue;
-        lastDiceValue = newValue;
+        diceValue = nextDiceFace(_random, lastDiceValue);
+        lastDiceValue = diceValue;
         step++;
 
-        if (step >= rollIntervals.length) {
+        if (step >= diceRollIntervals.length) {
           _diceRollTimer = null;
           unawaited(_presentAndMove(diceValue, generation));
           return;

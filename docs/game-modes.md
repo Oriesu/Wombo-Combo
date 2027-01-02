@@ -93,6 +93,8 @@ The barrier race engine implements a 9×9 board with each player starting in the
 
 Beer Pong is a virtual-only skill game: each player has three throws at an identical set of ten empty cups. Flick the ball upward to throw it: direction, distance and speed determine the animated arc. Each successful cup scores one point and is removed. After the third throw the second player starts automatically with a fresh rack; a removed cup plays a tick. The higher score wins, with a draw for equal scores. No real drinking is required.
 
+Dice Duel uses the same five face changes and increasing delays as Wombo Combo. The first face change follows the dice sound trigger by 100 ms; reduced motion shows only the final result.
+
 Precision has no round countdown: each player has three attempts and the round ends after all six attempts. Each attempt earns up to 100 points.
 
 Memory hides mismatched cards after 950 ms, including with accessibility navigation; the live announcement remains available. Board placements, Pong paddle rebounds, reaction and stopwatch buttons, Secret Sum choices, Barrier Race actions, valid Precision stops and found Wanted targets play a tick. Brisca synchronizes the visible card change to the midpoint of the same card sound used by Five-card Poker, when starting, revealing a hand, playing a card and beginning a new trick. Revealing a hand and playing a card replace the tick; starting and beginning a new trick retain it. Five-card Poker and Higher or Lower do not play a card sound on the initial Start action.
