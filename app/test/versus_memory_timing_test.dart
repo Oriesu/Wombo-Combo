@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wombo_combo_test_target/common/app_accessibility.dart';
 import 'package:wombo_combo_test_target/common/event_theme.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_memory_screen.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/memory_screen.dart';
 
 void main() {
   testWidgets('a mismatched pair is hidden within one second even with accessibility navigation', (tester) async {

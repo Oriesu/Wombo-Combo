@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:wombo_combo_test_target/achievements/game_stats_reporter.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_challenge.dart';
+import 'package:wombo_combo_test_target/screens/generic/versus_challenge.dart';
 
 void main() {
   test('sends increments and effective seconds, not accumulated totals', () {

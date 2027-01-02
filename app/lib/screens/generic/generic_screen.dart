@@ -25,7 +25,7 @@ import 'generic_game_screen.dart';
 import '../../common/screen_components.dart';
 import '../../common/event_theme.dart';
 import 'generic_versus_screen.dart';
-import '../versus/versus_text.dart';
+import 'versus_text.dart';
 
 enum SimplePromptGame {
   yoNunca,

@@ -10,9 +10,9 @@ import '../../../common/player/player_name.dart';
 import '../../../common/screen_components.dart';
 import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../l10n/l10n.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
-import 'versus_darts.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
+import 'darts.dart';
 
 class VersusDartsScreen extends StatefulWidget {
   const VersusDartsScreen({super.key, required this.players, required this.onNext, required this.onBack});
@@ -176,7 +176,7 @@ class _DartsScreenState extends State<VersusDartsScreen> {
     final winner = _game.winner;
     final result = winner == null ? null : winner == -1 ? text.value('draw') : text.winner(widget.players[winner]);
     final status = _started && !_game.finished ? text.turn(widget.players[_showResult ? _lastPlayer : _game.player]) : null;
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('darts'), players: widget.players, onBack: widget.onBack,
       showTitle: !_started, showPlayers: !_started, showBetPrompt: !_started,
       instructions: !_started ? text.value('dartsInfo') : null, start: !_started ? _start : null,

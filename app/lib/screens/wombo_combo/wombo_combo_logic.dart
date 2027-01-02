@@ -15,8 +15,8 @@ import '../../achievements/achievement_service.dart';
 import '../../l10n/app_localizations.dart';
 import 'game_board.dart';
 import '../generic/generic_logic.dart';
-import '../versus/versus_challenge.dart';
-import '../versus/versus_text.dart';
+import '../generic/versus_challenge.dart';
+import '../generic/versus_text.dart';
 
 class WomboComboLogic extends ChangeNotifier {
   static const List<BoardCell> _initialBoardConfig = <BoardCell>[

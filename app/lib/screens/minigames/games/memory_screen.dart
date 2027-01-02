@@ -6,9 +6,9 @@ import '../../../common/player/player_name.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/layout_metrics.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
-import 'versus_tile_style.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
+import 'tile_style.dart';
 import '../../../common/webp_icon.dart';
 
 class VersusMemoryScreen extends StatefulWidget {
@@ -99,7 +99,7 @@ class _VersusMemoryScreenState extends State<VersusMemoryScreen> {
         : _scores[0] == _scores[1] ? text.value('draw')
         : text.winner(widget.players[_scores[0] > _scores[1] ? 0 : 1]);
 
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('memory'),
       showTitle: !_started,
       players: widget.players,

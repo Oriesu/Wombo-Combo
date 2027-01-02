@@ -22,8 +22,8 @@ import '../../common/event_theme.dart';
 import '../../top_bar/app_top_bar.dart';
 
 import '../generic/generic_versus_screen.dart';
-import '../generic/generic_versus_game_frame.dart';
-import '../versus/versus_text.dart';
+import '../generic/generic_game_screen.dart';
+import '../generic/versus_text.dart';
 
 part 'wombo_combo_overlays.dart';
 

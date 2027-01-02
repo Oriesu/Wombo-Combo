@@ -1,7 +1,7 @@
 import '../common/drinking_prompts.dart';
 import '../data/prompt_pool_keys.dart';
 import '../data/main_game_mode.dart';
-import '../screens/versus/versus_challenge.dart';
+import '../screens/generic/versus_challenge.dart';
 
 abstract final class AchievementKeys {
   static const String womboComboRulebook = 'wombo_combo_rulebook';

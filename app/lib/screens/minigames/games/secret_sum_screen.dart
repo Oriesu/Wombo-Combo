@@ -6,9 +6,9 @@ import '../../../common/app_accessibility.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/screen_components.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
-import 'versus_tile_style.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
+import 'tile_style.dart';
 
 class VersusSecretSumScreen extends StatefulWidget {
   const VersusSecretSumScreen({super.key, required this.players, required this.onNext, required this.onBack});
@@ -85,7 +85,7 @@ class _SecretSumState extends State<VersusSecretSumScreen> {
     final finished = _stage == _Stage.finished;
     final sum = finished ? _choices.first.number + _choices.last.number : 0;
     final style = TextStyle(color: AppEventPalette.lightTextColor(Colors.white), fontSize: LayoutMetrics.font(context, 18));
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('secretSum'), players: widget.players, onBack: widget.onBack,
       showTitle: intro, showPlayers: intro, showBetPrompt: intro, showContent: !intro,
       instructions: intro ? text.value('secretSumInfo') : null,

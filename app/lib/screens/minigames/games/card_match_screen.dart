@@ -12,8 +12,8 @@ import '../../../common/event_theme.dart';
 import '../../../common/seasonal_cards.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../top_bar/audio/app_audio_controller.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
 import '../../../common/webp_icon.dart';
 
 /// Twenty random pairs from one shuffled deck in twenty seconds.
@@ -301,7 +301,7 @@ class _VersusCardMatchScreenState extends State<VersusCardMatchScreen> {
         ? text.value('draw')
         : text.winner(widget.players[winner]);
 
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('cardMatch'),
       players: widget.players,
       onBack: widget.onBack,

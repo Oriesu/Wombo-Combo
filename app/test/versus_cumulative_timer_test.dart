@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_cumulative_timer.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_cumulative_timer_screen.dart';
-import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/cumulative_timer.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/cumulative_timer_screen.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_game_screen.dart';
 
 class ManualStopwatch extends Stopwatch {
   int _elapsed = 0;
@@ -72,7 +72,7 @@ void main() {
 
   testWidgets('a single stopped stopwatch passes between players and times out on the overshooting turn', (tester) async {
     final clock = ManualStopwatch();
-    await tester.pumpWidget(MaterialApp(home: VersusBannerHost(child: VersusCumulativeTimerScreen(
+    await tester.pumpWidget(MaterialApp(home: GenericBannerHost(child: VersusCumulativeTimerScreen(
       players: const ['Ana', 'Bea'], onBack: () {}, onNext: () {}, stopwatch: clock
     ))));
     Future<void> tap(Finder finder) async {
@@ -80,15 +80,15 @@ void main() {
       await tester.tap(finder);
       await tester.pumpAndSettle();
     }
-    final frame = find.byType(VersusGameFrame);
+    final frame = find.byType(GenericChallengeFrame);
     await tap(find.text('Start'));
-    expect(tester.widget<VersusGameFrame>(frame).status, 'Turn: Ana');
+    expect(tester.widget<GenericChallengeFrame>(frame).status, 'Turn: Ana');
     await tap(find.text('Start timer'));
     clock.advance(2000000);
     expect(find.text('2.000000 s'), findsNothing);
     await tap(find.text('STOP!'));
     expect(clock.isRunning, isFalse);
-    expect(tester.widget<VersusGameFrame>(frame).status, 'Turn: Bea');
+    expect(tester.widget<GenericChallengeFrame>(frame).status, 'Turn: Bea');
     clock.advance(5000000);
     expect(clock.elapsedMicroseconds, 2000000);
     await tap(find.text('Start timer'));
@@ -96,8 +96,8 @@ void main() {
     await tester.pump(const Duration(milliseconds: 3100));
     await tester.pumpAndSettle();
     expect(clock.isRunning, isFalse);
-    expect(tester.widget<VersusGameFrame>(frame).result, 'Ana wins!');
-    expect(tester.widget<VersusGameFrame>(frame).next, isNotNull);
+    expect(tester.widget<GenericChallengeFrame>(frame).result, 'Ana wins!');
+    expect(tester.widget<GenericChallengeFrame>(frame).next, isNotNull);
     expect(find.text('STOP!'), findsNothing);
     expect(tester.takeException(), isNull);
   });

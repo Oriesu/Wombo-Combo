@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:wombo_combo_test_target/screens/versus/games/versus_barrier_race.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_barrier_race_screen.dart';
-import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/barrier_race.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/barrier_race_screen.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_game_screen.dart';
 import 'package:wombo_combo_test_target/common/app_accessibility.dart';
 
 const horizontal = RaceBarrierOrientation.horizontal;
@@ -123,7 +123,7 @@ void main() {
   });
 
   testWidgets('the new minigame supports moving and placing a barrier through its controls', (tester) async {
-    await tester.pumpWidget(MaterialApp(home: VersusBannerHost(child: VersusBarrierRaceScreen(
+    await tester.pumpWidget(MaterialApp(home: GenericBannerHost(child: VersusBarrierRaceScreen(
       players: const ['Ana', 'Bea'], onBack: () {}, onNext: () {}
     ))));
 
@@ -134,15 +134,15 @@ void main() {
     }
 
     await tap(find.text('Start'));
-    final frame = find.byType(VersusGameFrame);
-    expect(tester.widget<VersusGameFrame>(frame).status, 'Turn: Ana');
+    final frame = find.byType(GenericChallengeFrame);
+    expect(tester.widget<GenericChallengeFrame>(frame).status, 'Turn: Ana');
     final move = find.byKey(const ValueKey('barrier-cell-13'));
     await tap(move);
     expect(tester.widget<AccessibleTapTarget>(move).value, 'Ana');
-    expect(tester.widget<VersusGameFrame>(frame).status, 'Turn: Bea');
+    expect(tester.widget<GenericChallengeFrame>(frame).status, 'Turn: Bea');
     await tap(find.text('Horizontal barrier'));
     await tap(find.byKey(const ValueKey('barrier-anchor-0-3')));
-    expect(tester.widget<VersusGameFrame>(frame).status, 'Turn: Ana');
+    expect(tester.widget<GenericChallengeFrame>(frame).status, 'Turn: Ana');
     expect(find.text('◆  9/10'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
@@ -152,7 +152,7 @@ void main() {
     tester.view.physicalSize = const Size(407, 841);
     addTearDown(tester.view.resetDevicePixelRatio);
     addTearDown(tester.view.resetPhysicalSize);
-    await tester.pumpWidget(MaterialApp(home: VersusBannerHost(child: VersusBarrierRaceScreen(
+    await tester.pumpWidget(MaterialApp(home: GenericBannerHost(child: VersusBarrierRaceScreen(
       players: const ['Ana', 'Bea'], onBack: () {}, onNext: () {}
     ))));
     await tester.tap(find.text('Start'));

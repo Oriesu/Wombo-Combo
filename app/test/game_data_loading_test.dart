@@ -11,8 +11,8 @@ import 'package:wombo_combo_test_target/achievements/achievement_progress.dart';
 import 'package:wombo_combo_test_target/screens/impostor/impostor_words.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_indices.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_keys.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_challenge.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_text.dart';
+import 'package:wombo_combo_test_target/screens/generic/versus_challenge.dart';
+import 'package:wombo_combo_test_target/screens/generic/versus_text.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
 import 'package:wombo_combo_test_target/screens/wombo_combo/wombo_combo_logic.dart';
 

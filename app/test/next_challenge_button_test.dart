@@ -7,8 +7,8 @@ import 'package:wombo_combo_test_target/common/event_theme.dart';
 import 'package:wombo_combo_test_target/common/screen_components.dart';
 import 'package:wombo_combo_test_target/data/game_data.dart';
 import 'package:wombo_combo_test_target/screens/generic/generic_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_higher_lower_screen.dart';
-import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/higher_lower_screen.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_game_screen.dart';
 
 void main() {
   const players = ['Ana', 'Bea'];
@@ -25,7 +25,7 @@ void main() {
       data: MediaQuery.of(context).copyWith(disableAnimations: true),
       child: DefaultAssetBundle(bundle: events.bundle, child: child!)
     ),
-    home: VersusBannerHost(child: screen)
+    home: GenericBannerHost(child: screen)
   );
 
   ButtonStyle style(WidgetTester tester, String label) => tester.widget<ElevatedButton>(find.widgetWithText(ElevatedButton, label)).style!;
@@ -72,7 +72,7 @@ void main() {
 
   testWidgets('Versus footer uses Button 1 and advances the challenge', (tester) async {
     var advances = 0;
-    await tester.pumpWidget(app(VersusGameFrame(
+    await tester.pumpWidget(app(GenericChallengeFrame(
       title: 'Versus', players: players, onBack: () {}, content: const SizedBox.shrink(), next: () => advances++
     )));
     expectNextChallenge(tester);

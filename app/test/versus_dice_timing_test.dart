@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_dice_duel_screen.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_game_screen.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/dice_duel_screen.dart';
 
 void main() {
   testWidgets('Dice keep their face until the first Wombo Combo interval', (tester) async {
-    await tester.pumpWidget(MaterialApp(home: VersusBannerHost(child: VersusDiceDuelScreen(
+    await tester.pumpWidget(MaterialApp(home: GenericBannerHost(child: VersusDiceDuelScreen(
       players: const ['Ana', 'Bea'], onBack: () {}, onNext: () {}
     ))));
     await tester.ensureVisible(find.text('Start'));

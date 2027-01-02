@@ -8,8 +8,8 @@ import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../l10n/l10n.dart';
 import '../../../common/card_flip_transition.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
 import '../../../common/webp_icon.dart';
 
 /// Two-player, no-dealer blackjack. Each player aims for the highest total
@@ -217,7 +217,7 @@ class _BlackjackState extends State<VersusBlackjackScreen> with CardFlipTransiti
     final result = finished
         ? _winner == -1 ? text.value('draw') : text.winner(widget.players[_winner])
         : null;
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('blackjack'),
       players: widget.players,
       onBack: widget.onBack,

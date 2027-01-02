@@ -5,9 +5,9 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/app_accessibility.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
-import 'versus_pong_physics.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
+import 'pong_physics.dart';
 
 /// Portrait Pong: each player controls a wide paddle from one end of the phone.
 /// Keeping the paddle ownership per pointer permits simultaneous two-finger play.
@@ -151,7 +151,7 @@ class _VersusPongScreenState extends State<VersusPongScreen> {
     final text = VersusText.of(context);
     final done = _winner != null;
     final highContrast = AppAccessibility.highContrast(context);
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('pong'),
       showTitle: !_started,
       players: widget.players,

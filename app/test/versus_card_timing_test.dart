@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wombo_combo_test_target/common/app_accessibility.dart';
 import 'package:wombo_combo_test_target/common/event_theme.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_brisca_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_darts_screen.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/brisca_screen.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/darts_screen.dart';
 
 Widget testApp(Widget home) => MaterialApp(
   locale: const Locale('en'),

@@ -3,7 +3,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 import '../common/platform_target.dart';
-import '../screens/versus/versus_challenge.dart';
+import '../screens/generic/versus_challenge.dart';
 
 /// Game Stats is independent of rewards, cloud saves and the local dashboard.
 /// Only the already verified Play Games account may receive new activity.

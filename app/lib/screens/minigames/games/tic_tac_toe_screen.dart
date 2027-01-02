@@ -3,9 +3,9 @@ import 'package:flutter/material.dart';
 import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/layout_metrics.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
-import 'versus_tile_style.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
+import 'tile_style.dart';
 
 class VersusTicTacToeScreen extends StatefulWidget {
   const VersusTicTacToeScreen({
@@ -56,7 +56,7 @@ class _VersusTicTacToeScreenState extends State<VersusTicTacToeScreen> {
         ? text.value('draw')
         : finished ? text.winner(widget.players[_winner!]) : null;
 
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('ticTacToe'),
       showTitle: !_started,
       players: widget.players,

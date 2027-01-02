@@ -10,8 +10,8 @@ import '../../../common/screen_components.dart';
 import '../../../l10n/l10n.dart';
 import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../caballos/caballos_logic.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
 import 'brisca_match.dart';
 
 class VersusBriscaScreen extends StatefulWidget {
@@ -96,7 +96,7 @@ class _VersusBriscaScreenState extends State<VersusBriscaScreen> with CardFlipTr
     final status = !_started || winner != null ? null
         : trickWinner == null ? text.turn(widget.players[_match.turn]) : text.winner(widget.players[trickWinner]);
 
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('brisca'),
       players: widget.players,
       onBack: widget.onBack,

@@ -6,7 +6,7 @@ import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 import '../common/drinking_prompts.dart';
 import '../common/app_assets.dart';
 import '../l10n/locale_routes.dart';
-import '../screens/versus/versus_challenge.dart';
+import '../screens/generic/versus_challenge.dart';
 
 class GameData {
   static Map<String, List<String>>? _data;

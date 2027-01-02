@@ -9,9 +9,9 @@ import 'package:wombo_combo_test_target/achievements/cloud_progress.dart';
 import 'package:wombo_combo_test_target/common/app_accessibility.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_indices.dart';
 import 'package:wombo_combo_test_target/data/prompt_pool_keys.dart';
-import 'package:wombo_combo_test_target/screens/versus/games/versus_secret_sum_screen.dart';
-import 'package:wombo_combo_test_target/screens/versus/versus_challenge.dart';
-import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
+import 'package:wombo_combo_test_target/screens/minigames/games/secret_sum_screen.dart';
+import 'package:wombo_combo_test_target/screens/generic/versus_challenge.dart';
+import 'package:wombo_combo_test_target/screens/generic/generic_game_screen.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -135,7 +135,7 @@ void main() {
 
   for (final (guessA, guessB, outcome) in [(4, 6, 'Ana wins!'), (2, 4, 'Bea wins!'), (3, 5, 'Draw!')]) {
     testWidgets('Secret sum hides the first choices and resolves $outcome', (tester) async {
-      await tester.pumpWidget(MaterialApp(home: VersusBannerHost(child: VersusSecretSumScreen(
+      await tester.pumpWidget(MaterialApp(home: GenericBannerHost(child: VersusSecretSumScreen(
         players: const ['Ana', 'Bea'], onBack: () {}, onNext: () {}
       ))));
       Future<void> tap(Finder finder) async {

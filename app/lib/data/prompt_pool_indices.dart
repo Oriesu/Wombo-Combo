@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import '../common/platform_configuration.dart';
-import '../screens/versus/versus_challenge.dart';
+import '../screens/generic/versus_challenge.dart';
 import 'teams_prompt_pool.dart';
 import 'prompt_pool_keys.dart';
 

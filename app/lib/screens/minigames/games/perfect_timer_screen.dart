@@ -5,8 +5,8 @@ import '../../../common/app_accessibility.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/layout_metrics.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
 
 /// Two hidden stopwatch attempts, played consecutively on one phone.
 class VersusPerfectTimerScreen extends StatefulWidget {
@@ -78,7 +78,7 @@ class _PerfectTimerState extends State<VersusPerfectTimerScreen> {
     final text = VersusText.of(context);
     final finished = _stage == _Stage.finished;
     final contrast = AppAccessibility.highContrast(context);
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('perfectTimer'),
       players: widget.players,
       onBack: widget.onBack,

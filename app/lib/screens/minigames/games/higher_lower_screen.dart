@@ -10,8 +10,8 @@ import '../../../common/seasonal_cards.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../common/card_flip_transition.dart';
 import '../../../l10n/l10n.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
 import '../../../common/webp_icon.dart';
 
 /// Five predictions each, using unique individual WebP cards from one deck.
@@ -161,7 +161,7 @@ class _HigherLowerState extends State<VersusHigherLowerScreen> with CardFlipTran
   Widget build(BuildContext context) {
     final text = VersusText.of(context);
 
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('higherLower'),
       players: widget.players,
       onBack: widget.onBack,

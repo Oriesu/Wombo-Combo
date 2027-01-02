@@ -5,10 +5,10 @@ import 'package:flutter/material.dart';
 import '../../../top_bar/audio/app_audio_controller.dart';
 import '../../../common/app_accessibility.dart';
 import '../../../common/player/player_name.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
-import 'versus_barrier_race.dart';
-import 'versus_tile_style.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
+import 'barrier_race.dart';
+import 'tile_style.dart';
 
 class VersusBarrierRaceScreen extends StatefulWidget {
   const VersusBarrierRaceScreen({super.key, required this.players, required this.onNext, required this.onBack});
@@ -47,7 +47,7 @@ class _VersusBarrierRaceScreenState extends State<VersusBarrierRaceScreen> {
   Widget build(BuildContext context) {
     final text = VersusText.of(context);
     final winner = _game.winner;
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('barrierRace'), players: widget.players, onBack: widget.onBack,
       showTitle: !_started, showPlayers: !_started, showBetPrompt: !_started,
       instructions: !_started ? text.value('barrierRaceInfo') : null,

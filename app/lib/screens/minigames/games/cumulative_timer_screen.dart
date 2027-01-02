@@ -7,9 +7,9 @@ import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
 import '../../../common/player/player_name.dart';
 import '../../../common/screen_components.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
-import 'versus_cumulative_timer.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
+import 'cumulative_timer.dart';
 
 class VersusCumulativeTimerScreen extends StatefulWidget {
   const VersusCumulativeTimerScreen({super.key, required this.players, required this.onNext, required this.onBack, this.stopwatch});
@@ -77,7 +77,7 @@ class _VersusCumulativeTimerScreenState extends State<VersusCumulativeTimerScree
     final winner = _game.winner;
     final finished = winner != null;
     final contrast = AppAccessibility.highContrast(context);
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('cumulativeTimer'), players: widget.players, onBack: widget.onBack,
       showTitle: !_started, showPlayers: !_started, showBetPrompt: !_started,
       instructions: !_started ? text.value('cumulativeTimerInfo') : null,

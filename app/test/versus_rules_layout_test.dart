@@ -7,7 +7,6 @@ import 'package:wombo_combo_test_target/top_bar/dark_mode/app_dark_mode_controll
 import 'package:wombo_combo_test_target/common/screen_components.dart';
 import 'package:wombo_combo_test_target/l10n/app_localizations.dart';
 import 'package:wombo_combo_test_target/screens/generic/generic_game_screen.dart';
-import 'package:wombo_combo_test_target/screens/generic/generic_versus_game_frame.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -17,9 +16,9 @@ void main() {
     localizationsDelegates: AppLocalizations.localizationsDelegates,
     supportedLocales: AppLocalizations.supportedLocales,
     builder: (_, child) => DefaultAssetBundle(bundle: AppEventThemeController.instance.bundle, child: child!),
-    home: VersusBannerHost(child: VersusPresentationScope(
+    home: GenericBannerHost(child: GenericChallengeScope(
       anonymous: false, drinkingEnabled: true, onNextChallenge: rules ? () {} : null,
-      child: VersusGameFrame(
+      child: GenericChallengeFrame(
         title: 'Test', players: const ['Ana', 'Bea'], onBack: () {},
         content: const SizedBox.shrink(), instructions: 'Rules', showBetPrompt: true,
         showContent: !rules, next: rules ? () {} : null, start: rules ? null : () {}

@@ -7,8 +7,8 @@ import '../../../common/app_accessibility.dart';
 import '../../../common/screen_components.dart';
 import '../../../common/event_theme.dart';
 import '../../../common/layout_metrics.dart';
-import '../../generic/generic_versus_game_frame.dart';
-import '../versus_text.dart';
+import '../../generic/generic_game_screen.dart';
+import '../../generic/versus_text.dart';
 import '../../../common/webp_icon.dart';
 
 /// Both players compete at once. An early press is a false start; after the
@@ -154,7 +154,7 @@ class _VersusTrafficLightScreenState extends State<VersusTrafficLightScreen> {
         ? text.value('draw')
         : text.winner(widget.players[_winner!]);
 
-    return VersusGameFrame(
+    return GenericChallengeFrame(
       title: text.value('trafficLight'),
       players: widget.players,
       onBack: widget.onBack,
